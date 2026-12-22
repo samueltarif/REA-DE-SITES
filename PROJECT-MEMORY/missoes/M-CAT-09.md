@@ -1,7 +1,7 @@
 <!-- GERADO AUTOMATICAMENTE pela CLI da memória (build). NÃO EDITE: fonte = data/missoes/M-CAT-09.json -->
 # M-CAT-09 — Catalogo industrial, item 09: regulador Generant 4GDR-500B-V-C e laboratorio do catalogo
 
-> Documento gerado · revisão da memória 678 · hash-dados: 9d89d8c1446d2eae · gerado em 2026-12-22T14:44:17-03:00
+> Documento gerado · revisão da memória 684 · hash-dados: 6c691a32acfbb959 · gerado em 2026-12-22T16:28:41-03:00
 > Para alterar, edite os registros em `data/` pela CLI e rode `build`.
 
 **Situação:** AGUARDANDO_REVISAO_HUMANA · técnica: sim · revisão humana: REGISTRADA

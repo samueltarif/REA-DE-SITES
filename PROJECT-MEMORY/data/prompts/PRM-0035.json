@@ -8,13 +8,14 @@
   "agent": "Claude Code",
   "textFile": "prompts/PRM-0035/texto-original.md",
   "objective": "Aprovar o Generant refinado e preparar o projeto para continuar em outro computador: Git, portabilidade, licencas, GitHub e pacote privado.",
-  "result": "Em execucao.",
+  "result": "Repositorio publico no GitHub, clone limpo testado e pacote privado verificado.",
   "status": "EM_USO",
   "changes": [],
   "evidenceDocs": [
-    "CONTINUAR-EM-OUTRO-PC.md"
+    "CONTINUAR-EM-OUTRO-PC.md",
+    "docs/missao-port-01/00-RELATORIO.md"
   ],
-  "rev": 1,
-  "updatedAt": "2026-12-22T14:27:10-03:00",
+  "rev": 2,
+  "updatedAt": "2026-12-22T16:28:22-03:00",
   "updatedBy": "Claude Code"
 }

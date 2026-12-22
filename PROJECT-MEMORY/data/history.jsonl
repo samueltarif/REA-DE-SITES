@@ -1029,3 +1029,13 @@
 {"at": "2026-12-22T14:44:16-03:00", "action": "DECISION_ACCEPT", "agent": "Claude Code", "id": "ADR-0039", "summary": "ADR-0039 ACEITA por Samuel (APR-0059)"}
 {"at": "2026-12-22T14:44:16-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0123", "summary": "CKP-0123 M-PORT-01: Caminhos portateis, regras de Git/LFS, guia, avisos de licenca e ferramenta do pacote privado prontos"}
 {"at": "2026-12-22T14:44:17-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "201 arquivos gerados"}
+{"at": "2026-12-22T16:28:23-03:00", "action": "SAVE", "agent": "Claude Code", "id": "PRM-0035", "summary": "PRM-0035 atualizado"}
+{"at": "2026-12-22T16:28:32-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0124", "summary": "CKP-0124 M-PORT-01: Repositorio publicado em main, clone do GitHub testado e pacote privado verificado"}
+{"at": "2026-12-22T16:28:33-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-PORT-01", "summary": "M-PORT-01: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE"}
+{"at": "2026-12-22T16:28:33-03:00", "action": "MISSION_FINISH", "agent": "Claude Code", "id": "M-PORT-01", "summary": "M-PORT-01 concluída tecnicamente"}
+{"at": "2026-12-22T16:28:33-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-PORT-01", "summary": "M-PORT-01: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA"}
+{"at": "2026-12-22T16:28:33-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0125", "summary": "CKP-0125 M-PORT-01: conclusão técnica"}
+{"at": "2026-12-22T16:28:33-03:00", "action": "REVIEW_REQUEST", "agent": "Claude Code", "id": "M-PORT-01", "summary": "M-PORT-01 revisão de encerramento"}
+{"at": "2026-12-22T16:28:37-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "201 arquivos gerados"}
+{"at": "2026-12-22T16:28:42-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "197 arquivos gerados"}
+{"at": "2026-12-22T16:28:50-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-22-1628.zip (1174 arquivos)"}

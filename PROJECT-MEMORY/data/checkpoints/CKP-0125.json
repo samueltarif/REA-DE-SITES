@@ -1,0 +1,20 @@
+{
+  "id": "CKP-0125",
+  "mission": "M-PORT-01",
+  "agent": "Claude Code",
+  "at": "2026-12-22T16:28:33-03:00",
+  "kind": "AUTO_MISSION_FINISH",
+  "step": "conclusão técnica",
+  "done": [],
+  "pending": [],
+  "tests": [],
+  "resumePoint": "aguardar revisão humana de Samuel; não iniciar a missão seguinte",
+  "notes": "",
+  "activeWork": [],
+  "memoryRevision": 683,
+  "dataHash": "7293a531e9156e40",
+  "files": [],
+  "rev": 1,
+  "updatedAt": "2026-12-22T16:28:33-03:00",
+  "updatedBy": "Claude Code"
+}

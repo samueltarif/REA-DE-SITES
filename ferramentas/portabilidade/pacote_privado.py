@@ -31,7 +31,7 @@ PASTAS_FORA = {"node_modules", ".next", ".nuxt", ".output", "dist", "coverage", 
 RAIZ_FORA = {"5.3", "blender.crt", "blender.shared", "license", "FreeCAD 26.3", ".git"}
 PREFIXOS_FORA = ("PROJECT-MEMORY/exports/", "backups-codigo/git-historico/premium-react-engine.git/",
                  "backups-codigo/git-historico/premium-web-lab.git/", "PACOTE-PRIVADO")
-FINAIS_FORA = (".pyc", ".log", ".tsbuildinfo", ".fcbak", ".blend1", ".blend2", ".pem", ".key", ".pfx")
+FINAIS_FORA = (".pyc", ".tsbuildinfo", ".fcbak", ".blend1", ".blend2", ".pem", ".key", ".pfx")
 JA_COMPACTADO = {".zip", ".png", ".jpg", ".webp", ".avif", ".mp4", ".webm", ".pdf", ".bundle", ".woff", ".woff2", ".7z"}
 
 
@@ -52,6 +52,12 @@ def grupo(rel: str) -> str:
     return "1"
 
 
+def descartavel(rel: str) -> bool:
+    """Temporários. Os registros (.log) das missões em docs são evidência e entram no pacote."""
+    nome = rel.lower()
+    return nome.endswith(FINAIS_FORA) or (nome.endswith(".log") and not nome.startswith("docs/"))
+
+
 def privados() -> tuple[list[str], list[str]]:
     """Arquivos fora do Git que precisam de cópia, e credenciais encontradas (só os nomes)."""
     saida = subprocess.run(["git", "ls-files", "-z"], cwd=RAIZ, capture_output=True, check=True).stdout
@@ -66,7 +72,7 @@ def privados() -> tuple[list[str], list[str]]:
             caminho = f"{rel}/{nome}"
             if segredo(nome):
                 credenciais.append(caminho)
-            elif not (caminho in no_git or caminho.startswith(PREFIXOS_FORA) or nome.lower().endswith(FINAIS_FORA)
+            elif not (caminho in no_git or caminho.startswith(PREFIXOS_FORA) or descartavel(caminho)
                       or nome == "next-env.d.ts" or caminho == "PROJECT-MEMORY/34"):
                 lista.append(caminho)
     return lista, credenciais

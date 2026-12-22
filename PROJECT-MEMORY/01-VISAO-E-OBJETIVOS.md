@@ -1,7 +1,7 @@
 <!-- GERADO AUTOMATICAMENTE pela CLI da memória (build). NÃO EDITE: fonte = data/project.json -->
 # 01 — Visão e objetivos
 
-> Documento gerado · revisão da memória 678 · hash-dados: 9d89d8c1446d2eae · gerado em 2026-12-22T14:44:17-03:00
+> Documento gerado · revisão da memória 684 · hash-dados: 6c691a32acfbb959 · gerado em 2026-12-22T16:28:41-03:00
 > Para alterar, edite os registros em `data/` pela CLI e rode `build`.
 
 O projeto REA SITES pretende construir uma infraestrutura profissional e reutilizável para desenvolvimento de sites comerciais tridimensionais premium.

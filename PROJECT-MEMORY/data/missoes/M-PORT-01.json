@@ -2,7 +2,7 @@
   "id": "M-PORT-01",
   "title": "Preparar o projeto para continuar em outro computador",
   "order": 5.32,
-  "state": "EM_EXECUCAO",
+  "state": "AGUARDANDO_REVISAO_HUMANA",
   "objective": "Caminhos portateis, repositorio Git publico sem ativos restritos, pacote privado verificado e guia de retomada",
   "sourceLevel": "PLANEJAMENTO",
   "agents": [],
@@ -11,7 +11,10 @@
     "M-CAT-09.1"
   ],
   "evidence": [
-    "CONTINUAR-EM-OUTRO-PC.md"
+    "CONTINUAR-EM-OUTRO-PC.md",
+    "docs/missao-port-01/00-RELATORIO.md",
+    "AVISOS-DE-LICENCA.md",
+    "ferramentas/portabilidade/pacote_privado.py"
   ],
   "conflicts": [],
   "notes": "",
@@ -21,15 +24,18 @@
     "APR-0059"
   ],
   "humanReview": {
-    "status": "NAO_APLICAVEL"
+    "status": "PENDENTE"
   },
   "authorization": {
     "status": "APROVADO",
     "approvalId": "APR-0059"
   },
-  "technical": {},
-  "rev": 4,
-  "updatedAt": "2026-12-22T14:27:11-03:00",
+  "technical": {
+    "completedAt": "2026-12-22T16:28:33-03:00",
+    "summary": "Repositorio unico em https://github.com/samueltarif/REA-DE-SITES, caminhos portateis, clone limpo reproduzindo sites, laboratorios e modelos, e pacote privado com SHA-256."
+  },
+  "rev": 7,
+  "updatedAt": "2026-12-22T16:28:33-03:00",
   "updatedBy": "Claude Code",
   "stateHistory": [
     {
@@ -45,6 +51,20 @@
       "at": "2026-12-22T14:27:11-03:00",
       "by": "Claude Code",
       "note": "início da execução"
+    },
+    {
+      "from": "EM_EXECUCAO",
+      "to": "CONCLUIDA_TECNICAMENTE",
+      "at": "2026-12-22T16:28:33-03:00",
+      "by": "Claude Code",
+      "note": "Repositorio unico em https://github.com/samueltarif/REA-DE-SITES, caminhos portateis, clone limpo reproduzindo sites, laboratorios e modelos, e pacote privado com SHA-256."
+    },
+    {
+      "from": "CONCLUIDA_TECNICAMENTE",
+      "to": "AGUARDANDO_REVISAO_HUMANA",
+      "at": "2026-12-22T16:28:33-03:00",
+      "by": "Claude Code",
+      "note": "aguardando revisão humana obrigatória"
     }
   ]
 }

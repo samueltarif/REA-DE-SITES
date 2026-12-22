@@ -1,10 +1,10 @@
 <!-- GERADO AUTOMATICAMENTE pela CLI da memória (build). NÃO EDITE: fonte = data/missoes/M-PORT-01.json -->
 # M-PORT-01 — Preparar o projeto para continuar em outro computador
 
-> Documento gerado · revisão da memória 678 · hash-dados: 9d89d8c1446d2eae · gerado em 2026-12-22T14:44:17-03:00
+> Documento gerado · revisão da memória 684 · hash-dados: 6c691a32acfbb959 · gerado em 2026-12-22T16:28:41-03:00
 > Para alterar, edite os registros em `data/` pela CLI e rode `build`.
 
-**Situação:** EM_EXECUCAO · técnica: não · revisão humana: NAO_APLICAVEL
+**Situação:** AGUARDANDO_REVISAO_HUMANA · técnica: sim · revisão humana: PENDENTE
 
 **Objetivo:** Caminhos portateis, repositorio Git publico sem ativos restritos, pacote privado verificado e guia de retomada
 
@@ -18,6 +18,9 @@
 
 ## Evidências
 - CONTINUAR-EM-OUTRO-PC.md
+- docs/missao-port-01/00-RELATORIO.md
+- AVISOS-DE-LICENCA.md
+- ferramentas/portabilidade/pacote_privado.py
 
 ## Conflitos
 - (nenhum)

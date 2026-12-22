@@ -1,7 +1,7 @@
 <!-- GERADO AUTOMATICAMENTE pela CLI da memória (build). NÃO EDITE: fonte = data/checkpoints + data/project.json -->
 # Checkpoints
 
-> Documento gerado · revisão da memória 678 · hash-dados: 9d89d8c1446d2eae · gerado em 2026-12-22T14:44:17-03:00
+> Documento gerado · revisão da memória 684 · hash-dados: 6c691a32acfbb959 · gerado em 2026-12-22T16:28:41-03:00
 > Para alterar, edite os registros em `data/` pela CLI e rode `build`.
 
 ## Checkpoints de execução (retomada de missão)
@@ -131,6 +131,8 @@
 | CKP-0121 | 2026-12-22T13:57:36-03:00 | M-CAT-09.1 | Claude Code | MANUAL | Versao refinada entregue | Aguardar avaliacao visual de Samuel. Se aprovada, congelar com hashes a pasta cat-09-generant-4gdr-500b-refinado. Nao fazer commit, push ou deploy. |
 | CKP-0122 | 2026-12-22T14:27:12-03:00 | M-PORT-01 | Claude Code | MANUAL | Auditoria do Git, tamanhos e licencas concluida | Tornar caminhos portateis (scripts, workspace.config.json, catalogo), montar .gitignore/.gitattributes, commit e push em main, clone limpo, pacote privado. |
 | CKP-0123 | 2026-12-22T14:44:16-03:00 | M-PORT-01 | Claude Code | MANUAL | Caminhos portateis, regras de Git/LFS, guia, avisos de licenca e ferramenta do pacote privado prontos | Rodar testes em clone local, corrigir, commit e push em main, conferir clone do GitHub, gerar e verificar o pacote privado, encerrar a missao. |
+| CKP-0124 | 2026-12-22T16:28:26-03:00 | M-PORT-01 | Claude Code | MANUAL | Repositorio publicado em main, clone do GitHub testado e pacote privado verificado | Samuel copia o pacote privado para o outro computador e segue CONTINUAR-EM-OUTRO-PC.md. Nenhuma outra missao autorizada. |
+| CKP-0125 | 2026-12-22T16:28:33-03:00 | M-PORT-01 | Claude Code | AUTO_MISSION_FINISH | conclusão técnica | aguardar revisão humana de Samuel; não iniciar a missão seguinte |
 
 ## Checkpoints Git conhecidos
 

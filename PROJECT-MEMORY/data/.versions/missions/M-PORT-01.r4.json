@@ -1,0 +1,50 @@
+{
+  "id": "M-PORT-01",
+  "title": "Preparar o projeto para continuar em outro computador",
+  "order": 5.32,
+  "state": "EM_EXECUCAO",
+  "objective": "Caminhos portateis, repositorio Git publico sem ativos restritos, pacote privado verificado e guia de retomada",
+  "sourceLevel": "PLANEJAMENTO",
+  "agents": [],
+  "historical": false,
+  "dependencies": [
+    "M-CAT-09.1"
+  ],
+  "evidence": [
+    "CONTINUAR-EM-OUTRO-PC.md"
+  ],
+  "conflicts": [],
+  "notes": "",
+  "preflightCategories": [],
+  "relatedErrors": [],
+  "approvalIds": [
+    "APR-0059"
+  ],
+  "humanReview": {
+    "status": "NAO_APLICAVEL"
+  },
+  "authorization": {
+    "status": "APROVADO",
+    "approvalId": "APR-0059"
+  },
+  "technical": {},
+  "rev": 4,
+  "updatedAt": "2026-12-22T14:27:11-03:00",
+  "updatedBy": "Claude Code",
+  "stateHistory": [
+    {
+      "from": "PLANEJADA",
+      "to": "AUTORIZADA",
+      "at": "2026-12-22T14:27:11-03:00",
+      "by": "Claude Code",
+      "note": "autorização registrada"
+    },
+    {
+      "from": "AUTORIZADA",
+      "to": "EM_EXECUCAO",
+      "at": "2026-12-22T14:27:11-03:00",
+      "by": "Claude Code",
+      "note": "início da execução"
+    }
+  ]
+}

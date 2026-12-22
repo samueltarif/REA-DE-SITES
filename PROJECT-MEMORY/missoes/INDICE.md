@@ -1,7 +1,7 @@
 <!-- GERADO AUTOMATICAMENTE pela CLI da memória (build). NÃO EDITE: fonte = data/missoes -->
 # Histórico de missões
 
-> Documento gerado · revisão da memória 678 · hash-dados: 9d89d8c1446d2eae · gerado em 2026-12-22T14:44:17-03:00
+> Documento gerado · revisão da memória 684 · hash-dados: 6c691a32acfbb959 · gerado em 2026-12-22T16:28:41-03:00
 > Para alterar, edite os registros em `data/` pela CLI e rode `build`.
 
 | ID | Missão | Situação |
@@ -53,7 +53,7 @@
 | [M-CAT-02](M-CAT-02.md) | Catalogo industrial, item 02: estudo 3D da HEROSE 01331.2533.000 | APROVADA · técnica: sim · revisão humana: REGISTRADA |
 | [M-CAT-09](M-CAT-09.md) | Catalogo industrial, item 09: regulador Generant 4GDR-500B-V-C e laboratorio do catalogo | AGUARDANDO_REVISAO_HUMANA · técnica: sim · revisão humana: REGISTRADA |
 | [M-CAT-09.1](M-CAT-09.1.md) | Catalogo industrial, item 09: ajuste visual do Generant 4GDR-500B-V-C em tres areas | AGUARDANDO_REVISAO_HUMANA · técnica: sim · revisão humana: REGISTRADA |
-| [M-PORT-01](M-PORT-01.md) | Preparar o projeto para continuar em outro computador | EM_EXECUCAO · técnica: não · revisão humana: NAO_APLICAVEL |
+| [M-PORT-01](M-PORT-01.md) | Preparar o projeto para continuar em outro computador | AGUARDANDO_REVISAO_HUMANA · técnica: sim · revisão humana: PENDENTE |
 | [M-06](M-06.md) | Engine gráfica compartilhada e componentes reutilizáveis | PLANEJADA · técnica: não · revisão humana: NAO_APLICAVEL |
 | [M-07](M-07.md) | Direção artística, identidade visual e scroll cinematográfico | PLANEJADA · técnica: não · revisão humana: NAO_APLICAVEL |
 | [M-08](M-08.md) | Skills especializadas e automação da produção | PLANEJADA · técnica: não · revisão humana: NAO_APLICAVEL |

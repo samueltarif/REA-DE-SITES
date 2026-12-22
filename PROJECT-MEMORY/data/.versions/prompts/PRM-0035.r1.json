@@ -1,0 +1,20 @@
+{
+  "version": "1",
+  "author": "Samuel Tarif",
+  "textStatus": "ORIGINAL",
+  "id": "PRM-0035",
+  "mission": "M-PORT-01",
+  "date": "2026-12-22T17:15:09Z",
+  "agent": "Claude Code",
+  "textFile": "prompts/PRM-0035/texto-original.md",
+  "objective": "Aprovar o Generant refinado e preparar o projeto para continuar em outro computador: Git, portabilidade, licencas, GitHub e pacote privado.",
+  "result": "Em execucao.",
+  "status": "EM_USO",
+  "changes": [],
+  "evidenceDocs": [
+    "CONTINUAR-EM-OUTRO-PC.md"
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-22T14:27:10-03:00",
+  "updatedBy": "Claude Code"
+}

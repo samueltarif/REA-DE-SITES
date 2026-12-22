@@ -1,11 +1,11 @@
 <!-- GERADO AUTOMATICAMENTE pela CLI da memória (build). NÃO EDITE: fonte = data/missoes + data/project.json -->
 # 13 — Próxima missão
 
-> Documento gerado · revisão da memória 678 · hash-dados: 9d89d8c1446d2eae · gerado em 2026-12-22T14:44:17-03:00
+> Documento gerado · revisão da memória 684 · hash-dados: 6c691a32acfbb959 · gerado em 2026-12-22T16:28:41-03:00
 > Para alterar, edite os registros em `data/` pela CLI e rode `build`.
 
 ## Em andamento
-- M-PORT-01 Preparar o projeto para continuar em outro computador (EM_EXECUCAO)
+- (nenhum)
 
 ## Próxima no roadmap: M-03.1B.3 — Comparador gráfico profissional e cena de referência única
 

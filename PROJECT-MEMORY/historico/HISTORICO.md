@@ -1,11 +1,20 @@
 <!-- GERADO AUTOMATICAMENTE pela CLI da memória (build). NÃO EDITE: fonte = data/history.jsonl -->
 # Histórico de alterações da memória
 
-> Documento gerado · revisão da memória 678 · hash-dados: 9d89d8c1446d2eae · gerado em 2026-12-22T14:44:17-03:00
+> Documento gerado · revisão da memória 684 · hash-dados: 6c691a32acfbb959 · gerado em 2026-12-22T16:28:41-03:00
 > Para alterar, edite os registros em `data/` pela CLI e rode `build`.
 
 Últimos 300 eventos (o arquivo completo é append-only).
 
+- 2026-12-22T16:28:37-03:00 · cli · BUILD ·  · 201 arquivos gerados
+- 2026-12-22T16:28:33-03:00 · Claude Code · REVIEW_REQUEST · M-PORT-01 · M-PORT-01 revisão de encerramento
+- 2026-12-22T16:28:33-03:00 · Claude Code · CHECKPOINT · CKP-0125 · CKP-0125 M-PORT-01: conclusão técnica
+- 2026-12-22T16:28:33-03:00 · Claude Code · MISSION_STATE · M-PORT-01 · M-PORT-01: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA
+- 2026-12-22T16:28:33-03:00 · Claude Code · MISSION_FINISH · M-PORT-01 · M-PORT-01 concluída tecnicamente
+- 2026-12-22T16:28:33-03:00 · Claude Code · MISSION_STATE · M-PORT-01 · M-PORT-01: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE
+- 2026-12-22T16:28:32-03:00 · Claude Code · CHECKPOINT · CKP-0124 · CKP-0124 M-PORT-01: Repositorio publicado em main, clone do GitHub testado e pacote privado verificado
+- 2026-12-22T16:28:23-03:00 · Claude Code · SAVE · PRM-0035 · PRM-0035 atualizado
+- 2026-12-22T14:44:17-03:00 · cli · BUILD ·  · 201 arquivos gerados
 - 2026-12-22T14:44:16-03:00 · Claude Code · CHECKPOINT · CKP-0123 · CKP-0123 M-PORT-01: Caminhos portateis, regras de Git/LFS, guia, avisos de licenca e ferramenta do pacote privado prontos
 - 2026-12-22T14:44:16-03:00 · Claude Code · DECISION_ACCEPT · ADR-0039 · ADR-0039 ACEITA por Samuel (APR-0059)
 - 2026-12-22T14:43:58-03:00 · Claude Code · DECISION_ADD · ADR-0039 · ADR-0039 Repositorio unico publico, com pacote privado para o que nao pode ser publicado [PROPOSTA]
@@ -297,12 +306,3 @@
 - 2026-12-21T10:03:44-03:00 · cli · EXPORT ·  · pacote REA-SITES-CONTEXTO-2026-12-21-1003.zip (901 arquivos)
 - 2026-12-21T10:03:37-03:00 · cli · BUILD ·  · 163 arquivos gerados
 - 2026-12-21T10:03:31-03:00 · cli · BUILD ·  · 167 arquivos gerados
-- 2026-12-21T10:03:24-03:00 · Antigravity · WORK_FINISH · WRK-0023 · WRK-0023 CONCLUIDO
-- 2026-12-21T10:03:24-03:00 · Antigravity · REVIEW_REQUEST · M-F3.9 · M-F3.9 revisão de encerramento
-- 2026-12-21T10:03:24-03:00 · Antigravity · CHECKPOINT · CKP-0084 · CKP-0084 M-F3.9: conclusão técnica
-- 2026-12-21T10:03:24-03:00 · Antigravity · MISSION_STATE · M-F3.9 · M-F3.9: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA
-- 2026-12-21T10:03:24-03:00 · Antigravity · MISSION_FINISH · M-F3.9 · M-F3.9 concluída tecnicamente
-- 2026-12-21T10:03:24-03:00 · Antigravity · MISSION_STATE · M-F3.9 · M-F3.9: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE
-- 2026-12-21T10:03:23-03:00 · Antigravity · AI_VALIDATION · VAL-0016 · VAL-0016 PASS M-F3.9
-- 2026-12-21T10:03:23-03:00 · Antigravity · CHECKPOINT · CKP-0083 · CKP-0083 M-F3.9: escopo WRK-0023 declarado
-- 2026-12-21T10:03:23-03:00 · Antigravity · WORK_START · WRK-0023 · Antigravity iniciou M-F3.9

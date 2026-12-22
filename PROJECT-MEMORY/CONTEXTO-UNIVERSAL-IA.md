@@ -1,7 +1,7 @@
 <!-- GERADO AUTOMATICAMENTE pela CLI da memória (build). NÃO EDITE: fonte = data/ -->
 # Contexto universal para qualquer IA
 
-> Projeto: REA SITES — Premium 3D Studio · gerado em 2026-12-22T14:44:17-03:00 · revisão da memória 678 · hash-dados: 9d89d8c1446d2eae
+> Projeto: REA SITES — Premium 3D Studio · gerado em 2026-12-22T16:28:41-03:00 · revisão da memória 684 · hash-dados: 6c691a32acfbb959
 > Documento autossuficiente para qualquer IA, sem histórico de conversa. Se o hash divergir de `memoria status`, rode `memoria build`.
 
 ## Como usar
@@ -98,7 +98,7 @@ O usuário deseja utilizar essa infraestrutura em diversos clientes e segmentos.
 | M-CAT-02 | Catalogo industrial, item 02: estudo 3D da HEROSE 01331.2533.000 | APROVADA | sim | REGISTRADA | APROVADO |
 | M-CAT-09 | Catalogo industrial, item 09: regulador Generant 4GDR-500B-V-C e laboratorio do catalogo | AGUARDANDO_REVISAO_HUMANA | sim | REGISTRADA | APROVADO |
 | M-CAT-09.1 | Catalogo industrial, item 09: ajuste visual do Generant 4GDR-500B-V-C em tres areas | AGUARDANDO_REVISAO_HUMANA | sim | REGISTRADA | APROVADO |
-| M-PORT-01 | Preparar o projeto para continuar em outro computador | EM_EXECUCAO | não | NAO_APLICAVEL | APROVADO |
+| M-PORT-01 | Preparar o projeto para continuar em outro computador | AGUARDANDO_REVISAO_HUMANA | sim | PENDENTE | APROVADO |
 | M-06 | Engine gráfica compartilhada e componentes reutilizáveis | PLANEJADA | não | NAO_APLICAVEL | NAO_AUTORIZADA |
 | M-07 | Direção artística, identidade visual e scroll cinematográfico | PLANEJADA | não | NAO_APLICAVEL | NAO_AUTORIZADA |
 | M-08 | Skills especializadas e automação da produção | PLANEJADA | não | NAO_APLICAVEL | NAO_AUTORIZADA |
@@ -106,7 +106,7 @@ O usuário deseja utilizar essa infraestrutura em diversos clientes e segmentos.
 | M-10 | Automação da produção de sites para múltiplos clientes | PLANEJADA | não | NAO_APLICAVEL | NAO_AUTORIZADA |
 | M-F4 | F4 - Site 02 S. Tarif Industrial: valvula criogenica, gelo 3D e direcao artistica | APROVADA | sim | REGISTRADA | APROVADO |
 
-Em andamento: M-PORT-01.
+Em andamento: nenhuma.
 Próxima planejada por numeração (NÃO autorizada): M-03.1B.3 — Comparador gráfico profissional e cena de referência única (fase F2).
 Ordem oficial de fases aprovada por Samuel (ADR-0024, ADR-0028): F0 → F1 → F3 → F4 → F2 → F5 → F6 → F7 → F8 → F9. Fase AUTORIZADA: F1 — Estabilização local do motor Fizzi (missão M-F1, APR-0011, executor Antigravity). Fase AUTORIZADA: F3 — Site 01 — Vitaminas em gomas (marca S. Tarif) (missão M-F3.1 (somente F3.1; F3.2–F3.9 NÃO autorizadas), APR-0014, executor Antigravity (aguardando briefing artístico)). Próxima fase depois dela: F3 — Site 01, vitaminas em gomas da marca S. Tarif (autorizada somente F3.1 via APR-0014; aguardando briefing artístico) (NÃO autorizada).
 
@@ -232,11 +232,11 @@ Requisitos do açaí: 28 itens obrigatórios em REQ-ACAI (Missão 05.2), preserv
 - Decisões complementares (ADR-0026): Prismic opcional; GLBs industriais corrigidos em staging, sem promover modelos públicos; Nuxt preservado como laboratório; validador de assets preservado; vulnerabilidades preservadas até a F8.
 
 ## Último checkpoint
-CKP-0123 · missão M-PORT-01 · 2026-12-22T14:44:16-03:00 · Claude Code
+CKP-0125 · missão M-PORT-01 · 2026-12-22T16:28:33-03:00 · Claude Code
 
-Etapa: Caminhos portateis, regras de Git/LFS, guia, avisos de licenca e ferramenta do pacote privado prontos
+Etapa: conclusão técnica
 
-Ponto de retomada: Rodar testes em clone local, corrigir, commit e push em main, conferir clone do GitHub, gerar e verificar o pacote privado, encerrar a missao.
+Ponto de retomada: aguardar revisão humana de Samuel; não iniciar a missão seguinte
 
 ## Próximo passo autorizado
 Nenhum. F3 (Site 01) encerrada; M-F4.2 APROVADA com ressalvas (APR-0044; commit local 03284bb). M-F4 e M-F4.1 aguardam revisao de Samuel. A F2 e obrigatoria antes da F5.

@@ -1,0 +1,20 @@
+{
+  "id": "CKP-0124",
+  "mission": "M-PORT-01",
+  "agent": "Claude Code",
+  "at": "2026-12-22T16:28:26-03:00",
+  "kind": "MANUAL",
+  "step": "Repositorio publicado em main, clone do GitHub testado e pacote privado verificado",
+  "done": [],
+  "pending": [],
+  "tests": [],
+  "resumePoint": "Samuel copia o pacote privado para o outro computador e segue CONTINUAR-EM-OUTRO-PC.md. Nenhuma outra missao autorizada.",
+  "notes": "",
+  "activeWork": [],
+  "memoryRevision": 679,
+  "dataHash": "4fcb6d144b4b0cdd",
+  "files": [],
+  "rev": 1,
+  "updatedAt": "2026-12-22T16:28:32-03:00",
+  "updatedBy": "Claude Code"
+}

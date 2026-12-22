@@ -1,7 +1,7 @@
 <!-- GERADO AUTOMATICAMENTE pela CLI da memória (build). NÃO EDITE: fonte = data/ -->
 # Contexto para Claude
 
-> Projeto: REA SITES — Premium 3D Studio · gerado em 2026-12-22T14:44:17-03:00 · revisão da memória 678 · hash-dados: 9d89d8c1446d2eae
+> Projeto: REA SITES — Premium 3D Studio · gerado em 2026-12-22T16:28:41-03:00 · revisão da memória 684 · hash-dados: 6c691a32acfbb959
 > Se o hash não coincidir com `memoria status`, regenere com `memoria build`.
 
 ## Seu papel
@@ -41,7 +41,7 @@ O projeto REA SITES pretende construir uma infraestrutura profissional e reutili
 - Verificação: `memoria validate` (presença na memória) e `ferramentas/verificar-requisitos-site/ (verificar_estatico.py e verificar_execucao.mjs)` (no site). Grupos: REQ-IDI, REQ-ASS. Evidência: PRM-0012 §3 (Samuel Tarif, 2026-12-17).
 
 ## Missão ativa
-- M-PORT-01 Preparar o projeto para continuar em outro computador (EM_EXECUCAO; )
+- (nenhum)
 
 ## Próxima missão planejada por numeração (não autorizada)
 M-03.1B.3 — Comparador gráfico profissional e cena de referência única (fase F2)
@@ -73,6 +73,7 @@ Ordem oficial de fases aprovada por Samuel (ADR-0024, ADR-0028): F0 → F1 → F
 - M-F2 F2 consolidada - validação da válvula v3 para o Site 02
 - M-CAT-09 Catalogo industrial, item 09: regulador Generant 4GDR-500B-V-C e laboratorio do catalogo
 - M-CAT-09.1 Catalogo industrial, item 09: ajuste visual do Generant 4GDR-500B-V-C em tres areas
+- M-PORT-01 Preparar o projeto para continuar em outro computador
 
 ## Próxima ação
 M-PORT-01 (continuidade em outro computador): repositório único na raiz, publicado em https://github.com/samueltarif/REA-DE-SITES (main, Git LFS), e pacote privado com o que não pode ser publicado. Guia: CONTINUAR-EM-OUTRO-PC.md. M-CAT-09.1 (Generant refinado) aprovada visualmente em 2026-12-22 (APR-0058) e congelada; M-CAT-09 continua como padrão mínimo do catálogo (ADR-0038). Pendentes: ERR-0099 (manopla da variante), ERR-0100 (licença do CAD Generant: não publicar), ERR-0101 (pontas do corpo da HEROSE 01321, adiada por Samuel: não corrigir nem cobrar até novo pedido), ERR-0095 a ERR-0098 (otimização conjunta), ERR-0093, ERR-0094, ERR-0058 (autoria dos HDRIs do curso) e ERR-0060 (licença GSAP). Sem deploy. Nenhuma outra missão autorizada; aguardar instrução de Samuel.
@@ -89,7 +90,7 @@ Nenhum. F3 (Site 01) encerrada; M-F4.2 APROVADA com ressalvas (APR-0044; commit 
 - Requisitos universais em todos os sites: pt-BR integral e assinatura "Design e desenvolvimento por S. Tarif" no rodapé (ADR-0025).
 
 ## Último checkpoint
-CKP-0123 (M-PORT-01, 2026-12-22T14:44:16-03:00): Rodar testes em clone local, corrigir, commit e push em main, conferir clone do GitHub, gerar e verificar o pacote privado, encerrar a missao.
+CKP-0125 (M-PORT-01, 2026-12-22T16:28:33-03:00): aguardar revisão humana de Samuel; não iniciar a missão seguinte
 Protocolo obrigatório para qualquer IA: `PROTOCOLO-CONTINUIDADE-IA.md`; contexto universal: `CONTEXTO-UNIVERSAL-IA.md`; retomada: `memoria checkpoint resume`.
 
 ## Referências estéticas aprovadas por Samuel
@@ -259,7 +260,7 @@ Instrumentação industrial; Válvulas; Reguladores; Manômetros; Máquinas indu
 - M-CAT-02 Catalogo industrial, item 02: estudo 3D da HEROSE 01331.2533.000: APROVADA (concluída tecnicamente; revisão humana REGISTRADA)
 - M-CAT-09 Catalogo industrial, item 09: regulador Generant 4GDR-500B-V-C e laboratorio do catalogo: AGUARDANDO_REVISAO_HUMANA (concluída tecnicamente; revisão humana REGISTRADA)
 - M-CAT-09.1 Catalogo industrial, item 09: ajuste visual do Generant 4GDR-500B-V-C em tres areas: AGUARDANDO_REVISAO_HUMANA (concluída tecnicamente; revisão humana REGISTRADA)
-- M-PORT-01 Preparar o projeto para continuar em outro computador: EM_EXECUCAO
+- M-PORT-01 Preparar o projeto para continuar em outro computador: AGUARDANDO_REVISAO_HUMANA (concluída tecnicamente; revisão humana PENDENTE)
 - M-06 Engine gráfica compartilhada e componentes reutilizáveis: PLANEJADA
 - M-07 Direção artística, identidade visual e scroll cinematográfico: PLANEJADA
 - M-08 Skills especializadas e automação da produção: PLANEJADA

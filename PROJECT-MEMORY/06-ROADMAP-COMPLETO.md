@@ -1,7 +1,7 @@
 <!-- GERADO AUTOMATICAMENTE pela CLI da memória (build). NÃO EDITE: fonte = data/missoes/*.json -->
 # 06 — Roadmap completo
 
-> Documento gerado · revisão da memória 678 · hash-dados: 9d89d8c1446d2eae · gerado em 2026-12-22T14:44:17-03:00
+> Documento gerado · revisão da memória 684 · hash-dados: 6c691a32acfbb959 · gerado em 2026-12-22T16:28:41-03:00
 > Para alterar, edite os registros em `data/` pela CLI e rode `build`.
 
 Implementação, validação técnica e aprovação humana são etapas distintas. Missões futuras NÃO estão autorizadas.
@@ -55,7 +55,7 @@ Implementação, validação técnica e aprovação humana são etapas distintas
 | M-CAT-02 | Catalogo industrial, item 02: estudo 3D da HEROSE 01331.2533.000 | APROVADA · técnica: sim · revisão humana: REGISTRADA | — | PLANEJAMENTO |
 | M-CAT-09 | Catalogo industrial, item 09: regulador Generant 4GDR-500B-V-C e laboratorio do catalogo | AGUARDANDO_REVISAO_HUMANA · técnica: sim · revisão humana: REGISTRADA | — | PLANEJAMENTO |
 | M-CAT-09.1 | Catalogo industrial, item 09: ajuste visual do Generant 4GDR-500B-V-C em tres areas | AGUARDANDO_REVISAO_HUMANA · técnica: sim · revisão humana: REGISTRADA | — | PLANEJAMENTO |
-| M-PORT-01 | Preparar o projeto para continuar em outro computador | EM_EXECUCAO · técnica: não · revisão humana: NAO_APLICAVEL | — | PLANEJAMENTO |
+| M-PORT-01 | Preparar o projeto para continuar em outro computador | AGUARDANDO_REVISAO_HUMANA · técnica: sim · revisão humana: PENDENTE | — | PLANEJAMENTO |
 | M-06 | Engine gráfica compartilhada e componentes reutilizáveis | PLANEJADA · técnica: não · revisão humana: NAO_APLICAVEL | Claude Code | PLANEJAMENTO |
 | M-07 | Direção artística, identidade visual e scroll cinematográfico | PLANEJADA · técnica: não · revisão humana: NAO_APLICAVEL | Antigravity | PLANEJAMENTO |
 | M-08 | Skills especializadas e automação da produção | PLANEJADA · técnica: não · revisão humana: NAO_APLICAVEL | Claude Code, Antigravity | PLANEJAMENTO |

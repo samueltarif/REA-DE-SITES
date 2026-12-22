@@ -1,11 +1,12 @@
 <!-- GERADO AUTOMATICAMENTE pela CLI da memória (build). NÃO EDITE: fonte = data/missoes -->
 # Evidências locais referenciadas
 
-> Documento gerado · revisão da memória 678 · hash-dados: 9d89d8c1446d2eae · gerado em 2026-12-22T14:44:17-03:00
+> Documento gerado · revisão da memória 684 · hash-dados: 6c691a32acfbb959 · gerado em 2026-12-22T16:28:41-03:00
 > Para alterar, edite os registros em `data/` pela CLI e rode `build`.
 
 - 3d-toolchain/asset-validator
 - AGENTS.md
+- AVISOS-DE-LICENCA.md
 - CONTINUAR-EM-OUTRO-PC.md
 - D:\REA SITES\docs\missao-f3-3-webgl\00-RESUMO-EXECUTIVO.md
 - D:\REA SITES\docs\missao-f3-3-webgl\S-Tarif-F3-3-Entregas-Portatil.zip
@@ -130,6 +131,7 @@
 - docs/missao-f5-1-volante/comparativo-1-regiao-superior.jpg
 - docs/missao-f5-1-volante/comparativo-2-base.jpg
 - docs/missao-f5-1-volante/comparativo-3-volante.jpg
+- docs/missao-port-01/00-RELATORIO.md
 - docs/organizacao-workspace/00-RESUMO-EXECUTIVO.md
 - experimentos-3d/cat-02-herose-01331/LEIA-ME.md
 - experimentos-3d/cat-02-herose-01331/comparacao/01-referencia-x-resultado.jpg
@@ -147,6 +149,7 @@
 - experimentos-3d/f3-1a-realismo/blend/f3_2_identidade_A_mestre.blend
 - experimentos-3d/f3-1a-realismo/blend/f3_2_identidade_B_mestre.blend
 - experimentos-3d/laboratorio-catalogo/LEIA-ME.md
+- ferramentas/portabilidade/pacote_privado.py
 - premium-react-engine/package.json
 - prompts/PRM-0013/texto-original.md
 - workspace.config.json

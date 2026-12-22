@@ -1,7 +1,7 @@
 <!-- GERADO AUTOMATICAMENTE pela CLI da memória (build). NÃO EDITE: fonte = data/missoes -->
 # Histórico de missões
 
-> Documento gerado · revisão da memória 684 · hash-dados: 6c691a32acfbb959 · gerado em 2026-12-22T16:28:41-03:00
+> Documento gerado · revisão da memória 699 · hash-dados: ed5a1ad36cfdec5e · gerado em 2026-12-22T17:11:14-03:00
 > Para alterar, edite os registros em `data/` pela CLI e rode `build`.
 
 | ID | Missão | Situação |
@@ -54,6 +54,7 @@
 | [M-CAT-09](M-CAT-09.md) | Catalogo industrial, item 09: regulador Generant 4GDR-500B-V-C e laboratorio do catalogo | AGUARDANDO_REVISAO_HUMANA · técnica: sim · revisão humana: REGISTRADA |
 | [M-CAT-09.1](M-CAT-09.1.md) | Catalogo industrial, item 09: ajuste visual do Generant 4GDR-500B-V-C em tres areas | AGUARDANDO_REVISAO_HUMANA · técnica: sim · revisão humana: REGISTRADA |
 | [M-PORT-01](M-PORT-01.md) | Preparar o projeto para continuar em outro computador | AGUARDANDO_REVISAO_HUMANA · técnica: sim · revisão humana: PENDENTE |
+| [M-CAT-09.2](M-CAT-09.2.md) | Corrigir a borracha do obturador no Generant | AGUARDANDO_REVISAO_HUMANA · técnica: sim · revisão humana: PENDENTE |
 | [M-06](M-06.md) | Engine gráfica compartilhada e componentes reutilizáveis | PLANEJADA · técnica: não · revisão humana: NAO_APLICAVEL |
 | [M-07](M-07.md) | Direção artística, identidade visual e scroll cinematográfico | PLANEJADA · técnica: não · revisão humana: NAO_APLICAVEL |
 | [M-08](M-08.md) | Skills especializadas e automação da produção | PLANEJADA · técnica: não · revisão humana: NAO_APLICAVEL |

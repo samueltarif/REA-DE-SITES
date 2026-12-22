@@ -1,7 +1,7 @@
 <!-- GERADO AUTOMATICAMENTE pela CLI da memória (build). NÃO EDITE: fonte = data/aprovacoes -->
 # Aprovações humanas registradas
 
-> Documento gerado · revisão da memória 684 · hash-dados: 6c691a32acfbb959 · gerado em 2026-12-22T16:28:41-03:00
+> Documento gerado · revisão da memória 699 · hash-dados: ed5a1ad36cfdec5e · gerado em 2026-12-22T17:11:14-03:00
 > Para alterar, edite os registros em `data/` pela CLI e rode `build`.
 
 Somente manifestações explícitas de Samuel Tarif, com evidência. Validações de IA ficam em `data/validacoes-ia` e não são aprovações.
@@ -67,3 +67,4 @@ Somente manifestações explícitas de Samuel Tarif, com evidência. Validaçõe
 | APR-0057 | M-CAT-09.1 | INICIO | APROVADO | 2026-12-22 | Samuel Tarif (2026-12-22T16:00:04Z, thread do projeto, cmsg_01VV156pVjM3DQV5Rg9qvr8hKdekZYdDks5wxjBNP45ubh, PRM-0034): 'Preserve todo o trabalho realizado, com exceção dos três refinamentos destacados na imagem anexa.' | Claude Code |
 | APR-0058 | M-CAT-09.1 | VISUAL | APROVADO | 2026-12-22 | Samuel Tarif (2026-12-22T17:15:09Z, thread do projeto, cmsg_01VV156pVjM3DQV5Rg9qvr8hHDnyke77hPZyjNXRjdGPr8, PRM-0035): 'Aprovo visualmente o refinamento do Generant.' | Claude Code |
 | APR-0059 | M-PORT-01 | INICIO | APROVADO | 2026-12-22 | Samuel Tarif (2026-12-22T17:15:09Z, thread do projeto, cmsg_01VV156pVjM3DQV5Rg9qvr8hHDnyke77hPZyjNXRjdGPr8, PRM-0035): 'Antes de iniciar qualquer outra missão, prepare o projeto completo para continuidade em outro computador.' Complemento (17:16:53Z): 'pode ser repositorio publico' | Claude Code |
+| APR-0060 | M-CAT-09.2 | INICIO | APROVADO | 2026-12-22 | Samuel Tarif (2026-12-22T19:21:17Z, thread do projeto, cmsg_01VV156pVjM3DQV5Rg9qvr8hXENQsFyToGDeyeFGedRS57, PRM-0036): 'essa borracha fica dentro na parede da parte inferior' | Claude Code |

@@ -1,0 +1,20 @@
+{
+  "id": "CKP-0128",
+  "mission": "M-CAT-09.2",
+  "agent": "Claude Code",
+  "at": "2026-12-22T17:11:14-03:00",
+  "kind": "MANUAL",
+  "step": "Commit e push da correcao autorizados por Samuel",
+  "done": [],
+  "pending": [],
+  "tests": [],
+  "resumePoint": "Aguardar avaliacao visual de Samuel; se aprovada, refazer a lista de hashes congelados.",
+  "notes": "",
+  "activeWork": [],
+  "memoryRevision": 698,
+  "dataHash": "c51bed137d321945",
+  "files": [],
+  "rev": 1,
+  "updatedAt": "2026-12-22T17:11:14-03:00",
+  "updatedBy": "Claude Code"
+}

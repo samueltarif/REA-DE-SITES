@@ -1,0 +1,31 @@
+{
+  "id": "M-CAT-09.2",
+  "title": "Corrigir a borracha do obturador no Generant",
+  "order": 5.33,
+  "state": "PLANEJADA",
+  "objective": "Anel no canal da parede interna do obturador, encostado no tubo central da tampa, como no desenho GDR-500",
+  "sourceLevel": "PLANEJAMENTO",
+  "agents": [],
+  "historical": false,
+  "dependencies": [
+    "M-CAT-09.1"
+  ],
+  "evidence": [
+    "experimentos-3d/cat-09-generant-4gdr-500b-refinado/LEIA-ME.md"
+  ],
+  "conflicts": [],
+  "notes": "",
+  "preflightCategories": [],
+  "relatedErrors": [],
+  "approvalIds": [],
+  "humanReview": {
+    "status": "NAO_APLICAVEL"
+  },
+  "authorization": {
+    "status": "NAO_AUTORIZADA"
+  },
+  "technical": {},
+  "rev": 1,
+  "updatedAt": "2026-12-22T17:09:33-03:00",
+  "updatedBy": "Claude Code"
+}

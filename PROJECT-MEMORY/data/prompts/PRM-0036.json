@@ -1,0 +1,23 @@
+{
+  "version": "1",
+  "author": "Samuel Tarif",
+  "textStatus": "ORIGINAL",
+  "id": "PRM-0036",
+  "mission": "M-CAT-09.2",
+  "date": "2026-12-22T19:21:17Z",
+  "agent": "Claude Code",
+  "textFile": "prompts/PRM-0036/texto-original.md",
+  "objective": "Corrigir a posicao da borracha do obturador no corte do Generant; registrar que o repositorio deve ser privado.",
+  "result": "Borracha corrigida conforme o desenho do fabricante. As 19:50Z de 2026-12-22 o GitHub ainda mostrava o repositorio como publico, sem login.",
+  "status": "EM_USO",
+  "changes": [],
+  "evidenceDocs": [
+    "experimentos-3d/cat-09-generant-4gdr-500b-refinado/LEIA-ME.md",
+    "experimentos-3d/cat-09-generant-4gdr-500b-refinado/guia_inferior.py",
+    "experimentos-3d/cat-09-generant-4gdr-500b-refinado/validador/conferencia_glb.json",
+    "experimentos-3d/cat-09-generant-4gdr-500b-refinado/comparacao/07-borracha-antes-depois.jpg"
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-22T17:09:31-03:00",
+  "updatedBy": "Claude Code"
+}

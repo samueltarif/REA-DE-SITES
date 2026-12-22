@@ -29,10 +29,10 @@
   {"id": "sensor", "titulo": "Tubo sensor", "nos": ["Tubo_Sensor"], "material": "Aço inoxidável", "origem": "ilustrativa", "texto": "Leva a pressão de saída até a face do diafragma.", "separa": [0, 16, 0]},
   {"id": "disco", "titulo": "Disco de vedação", "nos": ["Disco_Vedacao"], "material": "Fluoroelastômero (código V)", "origem": "ilustrativa", "texto": "Fecha a passagem contra a sede do corpo.", "separa": [0, -20, 0]},
   {"id": "obturador", "titulo": "Obturador", "nos": ["Obturador"], "material": "Latão usinado", "origem": "ilustrativa", "texto": "Abre e fecha a passagem do gás.", "separa": [0, -28, 0]},
-  {"id": "anel-obturador", "titulo": "Anel do obturador", "nos": ["Anel_Obturador"], "material": "Fluoroelastômero (código V)", "origem": "ilustrativa", "texto": "Veda e amortece o movimento do obturador.", "separa": [0, -37, 0]},
-  {"id": "mola-obturador", "titulo": "Mola do obturador", "nos": ["Mola_Obturador"], "material": "Aço mola", "origem": "ilustrativa", "texto": "Empurra o obturador de volta para a sede.", "separa": [0, -50, 0]},
+  {"id": "anel-obturador", "titulo": "Anel do obturador", "nos": ["Anel_Obturador"], "material": "Fluoroelastômero (código V)", "origem": "ilustrativa", "texto": "Fica em um canal na parede interna do obturador, encostado no tubo da tampa. Veda e amortece o movimento.", "separa": [0, -37, 0]},
+  {"id": "mola-obturador", "titulo": "Mola do obturador", "nos": ["Mola_Obturador"], "material": "Aço mola", "origem": "ilustrativa", "texto": "Fica dentro do tubo da tampa e empurra o obturador de volta para a sede.", "separa": [0, -50, 0]},
   {"id": "anel-tampa", "titulo": "Anel da tampa", "nos": ["Anel_Tampa"], "material": "Fluoroelastômero (código V)", "origem": "ilustrativa", "texto": "Veda a rosca da tampa inferior.", "separa": [0, -63, 0]},
-  {"id": "tampa", "titulo": "Tampa inferior", "nos": ["Tampa_Inferior"], "material": "Latão usinado", "origem": "cad", "texto": "Guia o obturador e dá acesso à sede. O lado de fora vem do CAD oficial.", "separa": [0, -72, 0]},
+  {"id": "tampa", "titulo": "Tampa inferior", "nos": ["Tampa_Inferior"], "material": "Latão usinado", "origem": "cad", "texto": "O tubo central guia o obturador e abriga a mola. O lado de fora vem do CAD oficial; o de dentro segue o desenho em corte.", "separa": [0, -72, 0]},
   {"id": "tampao", "titulo": "Tampão de ¼\" NPT", "nos": ["Tampao"], "material": "Latão usinado", "origem": "estimada", "texto": "Fecha a porta auxiliar de trás. O formato foi estimado, porque não há desenho publicado.", "separa": [0, 0, -30]}
  ],
  "corte": {"modo": "malha", "ocultar": ["Parafuso_3", "Parafuso_4", "Parafuso_5"]},

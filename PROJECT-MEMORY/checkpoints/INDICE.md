@@ -1,7 +1,7 @@
 <!-- GERADO AUTOMATICAMENTE pela CLI da memória (build). NÃO EDITE: fonte = data/checkpoints + data/project.json -->
 # Checkpoints
 
-> Documento gerado · revisão da memória 684 · hash-dados: 6c691a32acfbb959 · gerado em 2026-12-22T16:28:41-03:00
+> Documento gerado · revisão da memória 699 · hash-dados: ed5a1ad36cfdec5e · gerado em 2026-12-22T17:11:14-03:00
 > Para alterar, edite os registros em `data/` pela CLI e rode `build`.
 
 ## Checkpoints de execução (retomada de missão)
@@ -133,6 +133,9 @@
 | CKP-0123 | 2026-12-22T14:44:16-03:00 | M-PORT-01 | Claude Code | MANUAL | Caminhos portateis, regras de Git/LFS, guia, avisos de licenca e ferramenta do pacote privado prontos | Rodar testes em clone local, corrigir, commit e push em main, conferir clone do GitHub, gerar e verificar o pacote privado, encerrar a missao. |
 | CKP-0124 | 2026-12-22T16:28:26-03:00 | M-PORT-01 | Claude Code | MANUAL | Repositorio publicado em main, clone do GitHub testado e pacote privado verificado | Samuel copia o pacote privado para o outro computador e segue CONTINUAR-EM-OUTRO-PC.md. Nenhuma outra missao autorizada. |
 | CKP-0125 | 2026-12-22T16:28:33-03:00 | M-PORT-01 | Claude Code | AUTO_MISSION_FINISH | conclusão técnica | aguardar revisão humana de Samuel; não iniciar a missão seguinte |
+| CKP-0126 | 2026-12-22T17:09:55-03:00 | M-CAT-09.2 | Claude Code | MANUAL | Guia do obturador refeita, GLBs gerados, conferidos e no laboratorio | Aguardar avaliacao de Samuel; se aprovada, refazer a lista de hashes congelados, atualizar o pacote privado e pedir autorizacao para commit e push. |
+| CKP-0127 | 2026-12-22T17:10:04-03:00 | M-CAT-09.2 | Claude Code | AUTO_MISSION_FINISH | conclusão técnica | aguardar revisão humana de Samuel; não iniciar a missão seguinte |
+| CKP-0128 | 2026-12-22T17:11:14-03:00 | M-CAT-09.2 | Claude Code | MANUAL | Commit e push da correcao autorizados por Samuel | Aguardar avaliacao visual de Samuel; se aprovada, refazer a lista de hashes congelados. |
 
 ## Checkpoints Git conhecidos
 

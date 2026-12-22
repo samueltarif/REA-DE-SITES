@@ -1,14 +1,14 @@
 <!-- GERADO AUTOMATICAMENTE pela CLI da memória (build). NÃO EDITE: fonte = data/ -->
 # Contexto universal para qualquer IA
 
-> Projeto: REA SITES — Premium 3D Studio · gerado em 2026-12-22T16:28:41-03:00 · revisão da memória 684 · hash-dados: 6c691a32acfbb959
+> Projeto: REA SITES — Premium 3D Studio · gerado em 2026-12-22T17:11:14-03:00 · revisão da memória 699 · hash-dados: ed5a1ad36cfdec5e
 > Documento autossuficiente para qualquer IA, sem histórico de conversa. Se o hash divergir de `memoria status`, rode `memoria build`.
 
 ## Como usar
 Leia este arquivo inteiro antes de agir. Depois siga [PROTOCOLO-CONTINUIDADE-IA.md](PROTOCOLO-CONTINUIDADE-IA.md) e confira [CHECKPOINT-ATUAL.md](CHECKPOINT-ATUAL.md). Sem acesso ao disco, peça a Samuel o pacote `PROJECT-MEMORY/exports/REA-SITES-CONTEXTO-*.zip`.
 
 ## Identidade
-REA SITES — Premium 3D Studio, repositório público https://github.com/samueltarif/REA-DE-SITES. Responsável humano, proprietário das decisões e aprovador final: Samuel Tarif. Agentes: Claude Code, Antigravity e ChatGPT. Orçamento adicional: R$ 0,00.
+REA SITES — Premium 3D Studio, repositório https://github.com/samueltarif/REA-DE-SITES (Samuel decidiu em 2026-12-22 que ele deve ser privado). Responsável humano, proprietário das decisões e aprovador final: Samuel Tarif. Agentes: Claude Code, Antigravity e ChatGPT. Orçamento adicional: R$ 0,00.
 
 ## Objetivo comercial
 O projeto REA SITES pretende construir uma infraestrutura profissional e reutilizável para desenvolvimento de sites comerciais tridimensionais premium.
@@ -99,6 +99,7 @@ O usuário deseja utilizar essa infraestrutura em diversos clientes e segmentos.
 | M-CAT-09 | Catalogo industrial, item 09: regulador Generant 4GDR-500B-V-C e laboratorio do catalogo | AGUARDANDO_REVISAO_HUMANA | sim | REGISTRADA | APROVADO |
 | M-CAT-09.1 | Catalogo industrial, item 09: ajuste visual do Generant 4GDR-500B-V-C em tres areas | AGUARDANDO_REVISAO_HUMANA | sim | REGISTRADA | APROVADO |
 | M-PORT-01 | Preparar o projeto para continuar em outro computador | AGUARDANDO_REVISAO_HUMANA | sim | PENDENTE | APROVADO |
+| M-CAT-09.2 | Corrigir a borracha do obturador no Generant | AGUARDANDO_REVISAO_HUMANA | sim | PENDENTE | APROVADO |
 | M-06 | Engine gráfica compartilhada e componentes reutilizáveis | PLANEJADA | não | NAO_APLICAVEL | NAO_AUTORIZADA |
 | M-07 | Direção artística, identidade visual e scroll cinematográfico | PLANEJADA | não | NAO_APLICAVEL | NAO_AUTORIZADA |
 | M-08 | Skills especializadas e automação da produção | PLANEJADA | não | NAO_APLICAVEL | NAO_AUTORIZADA |
@@ -232,11 +233,11 @@ Requisitos do açaí: 28 itens obrigatórios em REQ-ACAI (Missão 05.2), preserv
 - Decisões complementares (ADR-0026): Prismic opcional; GLBs industriais corrigidos em staging, sem promover modelos públicos; Nuxt preservado como laboratório; validador de assets preservado; vulnerabilidades preservadas até a F8.
 
 ## Último checkpoint
-CKP-0125 · missão M-PORT-01 · 2026-12-22T16:28:33-03:00 · Claude Code
+CKP-0128 · missão M-CAT-09.2 · 2026-12-22T17:11:14-03:00 · Claude Code
 
-Etapa: conclusão técnica
+Etapa: Commit e push da correcao autorizados por Samuel
 
-Ponto de retomada: aguardar revisão humana de Samuel; não iniciar a missão seguinte
+Ponto de retomada: Aguardar avaliacao visual de Samuel; se aprovada, refazer a lista de hashes congelados.
 
 ## Próximo passo autorizado
 Nenhum. F3 (Site 01) encerrada; M-F4.2 APROVADA com ressalvas (APR-0044; commit local 03284bb). M-F4 e M-F4.1 aguardam revisao de Samuel. A F2 e obrigatoria antes da F5.

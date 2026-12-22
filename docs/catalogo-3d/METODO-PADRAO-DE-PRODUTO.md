@@ -15,6 +15,7 @@ Cada produto novo deve alcançar ou superar esse nível. Este documento não aut
 
 - Recortar o STEP oficial em peças reais, em vez de redesenhar o exterior.
 - Interior por revolução a partir do desenho em corte, marcado como ilustrativo peça por peça.
+- Conferir cada vedação do corte contra o desenho: em que peça fica o canal e em que parede ela encosta (erro corrigido na M-CAT-09.2).
 - Conferir no B-Rep: sólidos válidos, cotas contra a ficha, interferência montado e nos extremos do curso.
 - Furo com raio igual ao do CAD abre a malha: usar folga de 0,03 mm.
 - Refazer trechos em que o CAD deixa anéis de centésimos de milímetro, que quebram o sombreado.
@@ -64,7 +65,7 @@ Medidos em 2026-12-22: altura 139,75 mm; flange 80,95 mm contra 80,96 da ficha; 
 ## Versões congeladas do Generant
 
 - `generant-4gdr-500b-congelado.sha256`: primeira versão aprovada (APR-0056).
-- `generant-4gdr-500b-refinado-congelado.sha256`: versão refinada aprovada (APR-0058), usada no laboratório.
+- `generant-4gdr-500b-refinado-congelado.sha256`: versão refinada aprovada (APR-0058). O laboratório usa essa versão com a guia do obturador corrigida (M-CAT-09.2), que aguarda avaliação; a lista de hashes só muda depois da aprovação.
 
 Conferir com `sha256sum -c` dentro da pasta de cada modelo. Em 22/12/2026 (M-PORT-01), quatro scripts da primeira versão
 (`conferir_glb`, `gerar_cad`, `montar_glbs`, `pecas`) trocaram só a linha do caminho fixo, e a lista foi refeita. GLBs, STEP,

@@ -1039,3 +1039,23 @@
 {"at": "2026-12-22T16:28:37-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "201 arquivos gerados"}
 {"at": "2026-12-22T16:28:42-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "197 arquivos gerados"}
 {"at": "2026-12-22T16:28:50-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-22-1628.zip (1174 arquivos)"}
+{"at": "2026-12-22T17:09:31-03:00", "action": "SAVE", "agent": "Claude Code", "id": "PRM-0036", "summary": "PRM-0036 registrado"}
+{"at": "2026-12-22T17:09:33-03:00", "action": "MISSION_REGISTER", "agent": "Claude Code", "id": "M-CAT-09.2", "summary": "M-CAT-09.2 registrada (PLANEJADA)"}
+{"at": "2026-12-22T17:09:36-03:00", "action": "HUMAN_APPROVAL", "agent": "Claude Code", "id": "APR-0060", "summary": "APR-0060 INICIO APROVADO M-CAT-09.2"}
+{"at": "2026-12-22T17:09:36-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Claude Code", "id": "M-CAT-09.2", "summary": "M-CAT-09.2 <- APR-0060"}
+{"at": "2026-12-22T17:09:36-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-CAT-09.2", "summary": "M-CAT-09.2: PLANEJADA -> AUTORIZADA"}
+{"at": "2026-12-22T17:09:36-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-CAT-09.2", "summary": "M-CAT-09.2: AUTORIZADA -> EM_EXECUCAO"}
+{"at": "2026-12-22T17:09:36-03:00", "action": "project-update", "agent": "Claude Code", "id": "M-CAT-09.2", "summary": "Repositorio deve ser privado; proxima acao M-CAT-09.2"}
+{"at": "2026-12-22T17:09:52-03:00", "action": "SAVE", "agent": "Claude Code", "id": "ADR-0039", "summary": "ADR-0039: repositorio passa a privado por decisao de Samuel"}
+{"at": "2026-12-22T17:10:03-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0126", "summary": "CKP-0126 M-CAT-09.2: Guia do obturador refeita, GLBs gerados, conferidos e no laboratorio"}
+{"at": "2026-12-22T17:10:04-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-CAT-09.2", "summary": "M-CAT-09.2: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE"}
+{"at": "2026-12-22T17:10:04-03:00", "action": "MISSION_FINISH", "agent": "Claude Code", "id": "M-CAT-09.2", "summary": "M-CAT-09.2 concluída tecnicamente"}
+{"at": "2026-12-22T17:10:04-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-CAT-09.2", "summary": "M-CAT-09.2: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA"}
+{"at": "2026-12-22T17:10:04-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0127", "summary": "CKP-0127 M-CAT-09.2: conclusão técnica"}
+{"at": "2026-12-22T17:10:04-03:00", "action": "REVIEW_REQUEST", "agent": "Claude Code", "id": "M-CAT-09.2", "summary": "M-CAT-09.2 revisão de encerramento"}
+{"at": "2026-12-22T17:10:07-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "202 arquivos gerados"}
+{"at": "2026-12-22T17:10:13-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "198 arquivos gerados"}
+{"at": "2026-12-22T17:10:21-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-22-1710.zip (1189 arquivos)"}
+{"at": "2026-12-22T17:11:13-03:00", "action": "project-update", "agent": "Claude Code", "id": "M-CAT-09.2", "summary": "Commit e push da M-CAT-09.2 autorizados por Samuel"}
+{"at": "2026-12-22T17:11:14-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0128", "summary": "CKP-0128 M-CAT-09.2: Commit e push da correcao autorizados por Samuel"}
+{"at": "2026-12-22T17:11:16-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "202 arquivos gerados"}

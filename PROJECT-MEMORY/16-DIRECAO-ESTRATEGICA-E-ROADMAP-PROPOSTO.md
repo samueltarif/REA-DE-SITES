@@ -1,7 +1,7 @@
 <!-- GERADO AUTOMATICAMENTE pela CLI da memória (build). NÃO EDITE: fonte = data/project.json -->
 # 16 — Direção estratégica e roadmap proposto
 
-> Documento gerado · revisão da memória 684 · hash-dados: 6c691a32acfbb959 · gerado em 2026-12-22T16:28:41-03:00
+> Documento gerado · revisão da memória 699 · hash-dados: ed5a1ad36cfdec5e · gerado em 2026-12-22T17:11:14-03:00
 > Para alterar, edite os registros em `data/` pela CLI e rode `build`.
 
 Roadmap **aprovado por Samuel** (APR-0008, ADR-0024 ACEITA (PRM-0012 §2); oficialização e início da F1: APR-0011, ADR-0028 ACEITA (Samuel Tarif, 2026-12-17, PRM-0013)). Ordem de execução das fases: F0 → F1 → F3 → F4 → F2 → F5 → F6 → F7 → F8 → F9. A aprovação do planejamento NÃO autoriza iniciar fases: cada fase exige autorização explícita (approval record INICIO). Identificadores históricos preservados; o detalhamento por missão continua em [06-ROADMAP-COMPLETO.md](06-ROADMAP-COMPLETO.md).
@@ -250,7 +250,7 @@ Roadmap OFICIAL aprovado por Samuel (ADR-0024; oficializado em PRM-0013, ADR-002
 | M-F3.8 | F3.8 — Auditoria independente | APROVADA | F3 | Subetapa F3.8 — Auditoria independente (PLANEJADA, NÃO autorizada). |
 | M-F3.9 | F3.9 — Aprovação estética final | APROVADA | F3 | Subetapa F3.9 — Aprovação estética final (PLANEJADA, NÃO autorizada). |
 
-Missões oficiais fora da matriz (mantidas sem alteração): M-CAT-02, M-CAT-09, M-CAT-09.1, M-F2, M-F3.1A, M-F3.4A, M-F3.7A, M-F4, M-F4.1, M-F4.2, M-F5, M-F5.1, M-PORT-01
+Missões oficiais fora da matriz (mantidas sem alteração): M-CAT-02, M-CAT-09, M-CAT-09.1, M-CAT-09.2, M-F2, M-F3.1A, M-F3.4A, M-F3.7A, M-F4, M-F4.1, M-F4.2, M-F5, M-F5.1, M-PORT-01
 
 ## Decisões que aguardam Samuel
 - Enviar o briefing artístico para o início da produção da F3.1 (M-F3.1 — Direção artística e propostas visuais, já autorizada via APR-0014).

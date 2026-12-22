@@ -1,14 +1,14 @@
 <!-- GERADO AUTOMATICAMENTE pela CLI da memória (build). NÃO EDITE: fonte = data/ -->
 # Contexto para Claude
 
-> Projeto: REA SITES — Premium 3D Studio · gerado em 2026-12-22T16:28:41-03:00 · revisão da memória 684 · hash-dados: 6c691a32acfbb959
+> Projeto: REA SITES — Premium 3D Studio · gerado em 2026-12-22T17:11:14-03:00 · revisão da memória 699 · hash-dados: ed5a1ad36cfdec5e
 > Se o hash não coincidir com `memoria status`, regenere com `memoria build`.
 
 ## Seu papel
 Você é o Claude Code: engenharia gráfica, auditoria independente, validadores, automação, análise de GLB, otimização, diagnóstico, arquitetura, memória permanente e revisão técnica do trabalho do Antigravity.
 
 ## Identidade
-REA SITES — Premium 3D Studio, repositório público https://github.com/samueltarif/REA-DE-SITES. Responsável humano, proprietário das decisões e aprovador final: Samuel Tarif. Agentes: Claude Code, Antigravity e ChatGPT. Orçamento adicional: R$ 0,00.
+REA SITES — Premium 3D Studio, repositório https://github.com/samueltarif/REA-DE-SITES (Samuel decidiu em 2026-12-22 que ele deve ser privado). Responsável humano, proprietário das decisões e aprovador final: Samuel Tarif. Agentes: Claude Code, Antigravity e ChatGPT. Orçamento adicional: R$ 0,00.
 
 ## Objetivo
 O projeto REA SITES pretende construir uma infraestrutura profissional e reutilizável para desenvolvimento de sites comerciais tridimensionais premium.
@@ -74,9 +74,10 @@ Ordem oficial de fases aprovada por Samuel (ADR-0024, ADR-0028): F0 → F1 → F
 - M-CAT-09 Catalogo industrial, item 09: regulador Generant 4GDR-500B-V-C e laboratorio do catalogo
 - M-CAT-09.1 Catalogo industrial, item 09: ajuste visual do Generant 4GDR-500B-V-C em tres areas
 - M-PORT-01 Preparar o projeto para continuar em outro computador
+- M-CAT-09.2 Corrigir a borracha do obturador no Generant
 
 ## Próxima ação
-M-PORT-01 (continuidade em outro computador): repositório único na raiz, publicado em https://github.com/samueltarif/REA-DE-SITES (main, Git LFS), e pacote privado com o que não pode ser publicado. Guia: CONTINUAR-EM-OUTRO-PC.md. M-CAT-09.1 (Generant refinado) aprovada visualmente em 2026-12-22 (APR-0058) e congelada; M-CAT-09 continua como padrão mínimo do catálogo (ADR-0038). Pendentes: ERR-0099 (manopla da variante), ERR-0100 (licença do CAD Generant: não publicar), ERR-0101 (pontas do corpo da HEROSE 01321, adiada por Samuel: não corrigir nem cobrar até novo pedido), ERR-0095 a ERR-0098 (otimização conjunta), ERR-0093, ERR-0094, ERR-0058 (autoria dos HDRIs do curso) e ERR-0060 (licença GSAP). Sem deploy. Nenhuma outra missão autorizada; aguardar instrução de Samuel.
+M-CAT-09.2 (borracha do obturador do Generant corrigida conforme o desenho) aguarda avaliação visual de Samuel. Se aprovada, refazer a lista de hashes congelados; commit e push autorizados por Samuel em 2026-12-22T19:56Z ('DEPOIS DESSAS ALTERAÇÕES ATUALIZA O REPOSITORIO'). Repositório: Samuel escreveu em 2026-12-22T19:24Z que o deixou privado, mas às 20:10Z o GitHub ainda o mostrava público sem login; conferir. M-PORT-01 (continuidade em outro computador): repositório único na raiz, publicado em https://github.com/samueltarif/REA-DE-SITES (main, Git LFS), e pacote privado com o que não pode ser publicado. Guia: CONTINUAR-EM-OUTRO-PC.md. M-CAT-09.1 (Generant refinado) aprovada visualmente em 2026-12-22 (APR-0058) e congelada; M-CAT-09 continua como padrão mínimo do catálogo (ADR-0038). Pendentes: ERR-0099 (manopla da variante), ERR-0100 (licença do CAD Generant: não publicar), ERR-0101 (pontas do corpo da HEROSE 01321, adiada por Samuel: não corrigir nem cobrar até novo pedido), ERR-0095 a ERR-0098 (otimização conjunta), ERR-0093, ERR-0094, ERR-0058 (autoria dos HDRIs do curso) e ERR-0060 (licença GSAP). Sem deploy. Nenhuma outra missão autorizada; aguardar instrução de Samuel.
 
 ## Próximo passo autorizado
 Nenhum. F3 (Site 01) encerrada; M-F4.2 APROVADA com ressalvas (APR-0044; commit local 03284bb). M-F4 e M-F4.1 aguardam revisao de Samuel. A F2 e obrigatoria antes da F5.
@@ -90,7 +91,7 @@ Nenhum. F3 (Site 01) encerrada; M-F4.2 APROVADA com ressalvas (APR-0044; commit 
 - Requisitos universais em todos os sites: pt-BR integral e assinatura "Design e desenvolvimento por S. Tarif" no rodapé (ADR-0025).
 
 ## Último checkpoint
-CKP-0125 (M-PORT-01, 2026-12-22T16:28:33-03:00): aguardar revisão humana de Samuel; não iniciar a missão seguinte
+CKP-0128 (M-CAT-09.2, 2026-12-22T17:11:14-03:00): Aguardar avaliacao visual de Samuel; se aprovada, refazer a lista de hashes congelados.
 Protocolo obrigatório para qualquer IA: `PROTOCOLO-CONTINUIDADE-IA.md`; contexto universal: `CONTEXTO-UNIVERSAL-IA.md`; retomada: `memoria checkpoint resume`.
 
 ## Referências estéticas aprovadas por Samuel
@@ -261,6 +262,7 @@ Instrumentação industrial; Válvulas; Reguladores; Manômetros; Máquinas indu
 - M-CAT-09 Catalogo industrial, item 09: regulador Generant 4GDR-500B-V-C e laboratorio do catalogo: AGUARDANDO_REVISAO_HUMANA (concluída tecnicamente; revisão humana REGISTRADA)
 - M-CAT-09.1 Catalogo industrial, item 09: ajuste visual do Generant 4GDR-500B-V-C em tres areas: AGUARDANDO_REVISAO_HUMANA (concluída tecnicamente; revisão humana REGISTRADA)
 - M-PORT-01 Preparar o projeto para continuar em outro computador: AGUARDANDO_REVISAO_HUMANA (concluída tecnicamente; revisão humana PENDENTE)
+- M-CAT-09.2 Corrigir a borracha do obturador no Generant: AGUARDANDO_REVISAO_HUMANA (concluída tecnicamente; revisão humana PENDENTE)
 - M-06 Engine gráfica compartilhada e componentes reutilizáveis: PLANEJADA
 - M-07 Direção artística, identidade visual e scroll cinematográfico: PLANEJADA
 - M-08 Skills especializadas e automação da produção: PLANEJADA

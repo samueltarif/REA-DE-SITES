@@ -1,7 +1,7 @@
 <!-- GERADO AUTOMATICAMENTE pela CLI da memória (build). NÃO EDITE: fonte = data/prompts -->
 # Biblioteca de prompts
 
-> Documento gerado · revisão da memória 684 · hash-dados: 6c691a32acfbb959 · gerado em 2026-12-22T16:28:41-03:00
+> Documento gerado · revisão da memória 699 · hash-dados: ed5a1ad36cfdec5e · gerado em 2026-12-22T17:11:14-03:00
 > Para alterar, edite os registros em `data/` pela CLI e rode `build`.
 
 | ID | Missão | Versão | Agente | Texto | Objetivo | Arquivo |
@@ -41,3 +41,4 @@
 | PRM-0033 | M-CAT-09 | 1 | Claude Code | ORIGINAL | Aprovar o Generant, definir o padrao minimo do catalogo e registrar o metodo. | prompts/PRM-0033/texto-original.md |
 | PRM-0034 | M-CAT-09.1 | 1 | Claude Code | ORIGINAL | Refinar tres areas do Generant pela foto (saliencia, ressalto e porta aberta) em nova versao visual, preservando o CAD oficial. Acompanha captura de tela com as areas circuladas. | prompts/PRM-0034/texto-original.md |
 | PRM-0035 | M-PORT-01 | 1 | Claude Code | ORIGINAL | Aprovar o Generant refinado e preparar o projeto para continuar em outro computador: Git, portabilidade, licencas, GitHub e pacote privado. | prompts/PRM-0035/texto-original.md |
+| PRM-0036 | M-CAT-09.2 | 1 | Claude Code | ORIGINAL | Corrigir a posicao da borracha do obturador no corte do Generant; registrar que o repositorio deve ser privado. | prompts/PRM-0036/texto-original.md |

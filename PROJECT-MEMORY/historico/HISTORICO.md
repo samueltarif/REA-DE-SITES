@@ -1,11 +1,32 @@
 <!-- GERADO AUTOMATICAMENTE pela CLI da memória (build). NÃO EDITE: fonte = data/history.jsonl -->
 # Histórico de alterações da memória
 
-> Documento gerado · revisão da memória 684 · hash-dados: 6c691a32acfbb959 · gerado em 2026-12-22T16:28:41-03:00
+> Documento gerado · revisão da memória 699 · hash-dados: ed5a1ad36cfdec5e · gerado em 2026-12-22T17:11:14-03:00
 > Para alterar, edite os registros em `data/` pela CLI e rode `build`.
 
 Últimos 300 eventos (o arquivo completo é append-only).
 
+- 2026-12-22T17:11:14-03:00 · Claude Code · CHECKPOINT · CKP-0128 · CKP-0128 M-CAT-09.2: Commit e push da correcao autorizados por Samuel
+- 2026-12-22T17:11:13-03:00 · Claude Code · project-update · M-CAT-09.2 · Commit e push da M-CAT-09.2 autorizados por Samuel
+- 2026-12-22T17:10:21-03:00 · cli · EXPORT ·  · pacote REA-SITES-CONTEXTO-2026-12-22-1710.zip (1189 arquivos)
+- 2026-12-22T17:10:13-03:00 · cli · BUILD ·  · 198 arquivos gerados
+- 2026-12-22T17:10:07-03:00 · cli · BUILD ·  · 202 arquivos gerados
+- 2026-12-22T17:10:04-03:00 · Claude Code · REVIEW_REQUEST · M-CAT-09.2 · M-CAT-09.2 revisão de encerramento
+- 2026-12-22T17:10:04-03:00 · Claude Code · CHECKPOINT · CKP-0127 · CKP-0127 M-CAT-09.2: conclusão técnica
+- 2026-12-22T17:10:04-03:00 · Claude Code · MISSION_STATE · M-CAT-09.2 · M-CAT-09.2: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA
+- 2026-12-22T17:10:04-03:00 · Claude Code · MISSION_FINISH · M-CAT-09.2 · M-CAT-09.2 concluída tecnicamente
+- 2026-12-22T17:10:04-03:00 · Claude Code · MISSION_STATE · M-CAT-09.2 · M-CAT-09.2: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE
+- 2026-12-22T17:10:03-03:00 · Claude Code · CHECKPOINT · CKP-0126 · CKP-0126 M-CAT-09.2: Guia do obturador refeita, GLBs gerados, conferidos e no laboratorio
+- 2026-12-22T17:09:52-03:00 · Claude Code · SAVE · ADR-0039 · ADR-0039: repositorio passa a privado por decisao de Samuel
+- 2026-12-22T17:09:36-03:00 · Claude Code · project-update · M-CAT-09.2 · Repositorio deve ser privado; proxima acao M-CAT-09.2
+- 2026-12-22T17:09:36-03:00 · Claude Code · MISSION_STATE · M-CAT-09.2 · M-CAT-09.2: AUTORIZADA -> EM_EXECUCAO
+- 2026-12-22T17:09:36-03:00 · Claude Code · MISSION_STATE · M-CAT-09.2 · M-CAT-09.2: PLANEJADA -> AUTORIZADA
+- 2026-12-22T17:09:36-03:00 · Claude Code · MISSION_LINK_APPROVAL · M-CAT-09.2 · M-CAT-09.2 <- APR-0060
+- 2026-12-22T17:09:36-03:00 · Claude Code · HUMAN_APPROVAL · APR-0060 · APR-0060 INICIO APROVADO M-CAT-09.2
+- 2026-12-22T17:09:33-03:00 · Claude Code · MISSION_REGISTER · M-CAT-09.2 · M-CAT-09.2 registrada (PLANEJADA)
+- 2026-12-22T17:09:31-03:00 · Claude Code · SAVE · PRM-0036 · PRM-0036 registrado
+- 2026-12-22T16:28:50-03:00 · cli · EXPORT ·  · pacote REA-SITES-CONTEXTO-2026-12-22-1628.zip (1174 arquivos)
+- 2026-12-22T16:28:42-03:00 · cli · BUILD ·  · 197 arquivos gerados
 - 2026-12-22T16:28:37-03:00 · cli · BUILD ·  · 201 arquivos gerados
 - 2026-12-22T16:28:33-03:00 · Claude Code · REVIEW_REQUEST · M-PORT-01 · M-PORT-01 revisão de encerramento
 - 2026-12-22T16:28:33-03:00 · Claude Code · CHECKPOINT · CKP-0125 · CKP-0125 M-PORT-01: conclusão técnica
@@ -285,24 +306,3 @@
 - 2026-12-21T10:55:47-03:00 · Antigravity · MISSION_STATE · M-F4 · M-F4: PLANEJADA -> AUTORIZADA
 - 2026-12-21T10:55:46-03:00 · Antigravity · DECISION_ACCEPT · ADR-0037 · ADR-0037 ACEITA por Samuel (APR-0041)
 - 2026-12-21T10:55:46-03:00 · Antigravity · DECISION_ADD · ADR-0037 · ADR-0037 Nova diretriz artistica universal de minimalismo e leveza para todos os proximos sites [PROPOSTA]
-- 2026-12-21T10:55:46-03:00 · Antigravity · MISSION_LINK_APPROVAL · M-F4 · M-F4 <- APR-0041
-- 2026-12-21T10:55:46-03:00 · Antigravity · HUMAN_APPROVAL · APR-0041 · APR-0041 INICIO APROVADO M-F4
-- 2026-12-21T10:55:45-03:00 · Antigravity · MISSION_REGISTER · M-F4 · M-F4 registrada (PLANEJADA)
-- 2026-12-21T10:45:00-03:00 · cli · EXPORT ·  · pacote REA-SITES-CONTEXTO-2026-12-21-1044.zip (914 arquivos)
-- 2026-12-21T10:44:54-03:00 · cli · BUILD ·  · 165 arquivos gerados
-- 2026-12-21T10:44:48-03:00 · cli · BUILD ·  · 169 arquivos gerados
-- 2026-12-21T10:44:45-03:00 · Antigravity · CHECKPOINT · CKP-0085 · CKP-0085 M-F3.9: encerramento oficial Site 01
-- 2026-12-21T10:43:37-03:00 · Antigravity · MISSION_STATE · M-F3.9 · M-F3.9: AGUARDANDO_REVISAO_HUMANA -> APROVADA
-- 2026-12-21T10:43:36-03:00 · Antigravity · MISSION_STATE · M-F3.8 · M-F3.8: AGUARDANDO_REVISAO_HUMANA -> APROVADA
-- 2026-12-21T10:42:35-03:00 · Antigravity · MISSION_LINK_APPROVAL · M-F3.9 · M-F3.9 <- APR-0040
-- 2026-12-21T10:42:35-03:00 · Antigravity · HUMAN_APPROVAL · APR-0040 · APR-0040 VISUAL APROVADO_COM_RESSALVAS M-F3.9
-- 2026-12-21T10:42:35-03:00 · Antigravity · MISSION_LINK_APPROVAL · M-F3.8 · M-F3.8 <- APR-0039
-- 2026-12-21T10:42:35-03:00 · Antigravity · HUMAN_APPROVAL · APR-0039 · APR-0039 VISUAL APROVADO_COM_RESSALVAS M-F3.8
-- 2026-12-21T10:42:34-03:00 · Antigravity · ERROR_SOLVE · ERR-0080 · ERR-0080 -> CORRIGIDO
-- 2026-12-21T10:42:13-03:00 · Antigravity · ERROR_ADD · ERR-0080 · Morango e folha invadem titulo 'Uma experiencia a cada mordida' e ProgressRail encosta em colunas a direita
-- 2026-12-21T10:17:45-03:00 · cli · BUILD ·  · 168 arquivos gerados
-- 2026-12-21T10:17:36-03:00 · Antigravity · ERROR_SOLVE · ERR-0079 · ERR-0079 -> CORRIGIDO
-- 2026-12-21T10:16:50-03:00 · Antigravity · ERROR_ADD · ERR-0079 · Servidor Next.js antigo na porta 3147 apos rebuild de .next gera Application error no cliente
-- 2026-12-21T10:03:44-03:00 · cli · EXPORT ·  · pacote REA-SITES-CONTEXTO-2026-12-21-1003.zip (901 arquivos)
-- 2026-12-21T10:03:37-03:00 · cli · BUILD ·  · 163 arquivos gerados
-- 2026-12-21T10:03:31-03:00 · cli · BUILD ·  · 167 arquivos gerados

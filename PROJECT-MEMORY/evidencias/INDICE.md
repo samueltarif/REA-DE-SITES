@@ -1,7 +1,7 @@
 <!-- GERADO AUTOMATICAMENTE pela CLI da memória (build). NÃO EDITE: fonte = data/missoes -->
 # Evidências locais referenciadas
 
-> Documento gerado · revisão da memória 684 · hash-dados: 6c691a32acfbb959 · gerado em 2026-12-22T16:28:41-03:00
+> Documento gerado · revisão da memória 699 · hash-dados: ed5a1ad36cfdec5e · gerado em 2026-12-22T17:11:14-03:00
 > Para alterar, edite os registros em `data/` pela CLI e rode `build`.
 
 - 3d-toolchain/asset-validator
@@ -140,6 +140,8 @@
 - experimentos-3d/cat-09-generant-4gdr-500b-refinado/LEIA-ME.md
 - experimentos-3d/cat-09-generant-4gdr-500b-refinado/comparacao/01-foto-antes-depois.jpg
 - experimentos-3d/cat-09-generant-4gdr-500b-refinado/comparacao/02-detalhes-foto-antes-depois.jpg
+- experimentos-3d/cat-09-generant-4gdr-500b-refinado/comparacao/07-borracha-antes-depois.jpg
+- experimentos-3d/cat-09-generant-4gdr-500b-refinado/guia_inferior.py
 - experimentos-3d/cat-09-generant-4gdr-500b-refinado/validador/computador/relatorio-qualidade.html
 - experimentos-3d/cat-09-generant-4gdr-500b-refinado/validador/conferencia_glb.json
 - experimentos-3d/cat-09-generant-4gdr-500b/comparacao/01-foto-x-modelo.jpg

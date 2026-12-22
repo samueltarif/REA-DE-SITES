@@ -1,7 +1,7 @@
 <!-- GERADO AUTOMATICAMENTE pela CLI da memória (build). NÃO EDITE: fonte = data/decisoes -->
 # Registro de decisões
 
-> Documento gerado · revisão da memória 684 · hash-dados: 6c691a32acfbb959 · gerado em 2026-12-22T16:28:41-03:00
+> Documento gerado · revisão da memória 699 · hash-dados: ed5a1ad36cfdec5e · gerado em 2026-12-22T17:11:14-03:00
 > Para alterar, edite os registros em `data/` pela CLI e rode `build`.
 
 
@@ -662,7 +662,7 @@
 | decision | A raiz virou um repositorio Git unico, publico, em https://github.com/samueltarif/REA-DE-SITES (branch main, Git LFS para binarios). O que tem licenca restrita (CAD Generant e derivados, fotos e PDFs de fabricantes, fonte Alpino, copias de terceiros), as evidencias pesadas e os backups ficam fora do Git e vao no pacote privado gerado por ferramentas/portabilidade/pacote_privado.py, com SHA-256 de cada arquivo. Scripts calculam a raiz do projeto pela propria localizacao (REA_WORKSPACE_ROOT opcional). |
 | rationale | Os dois sites tinham repositorios locais separados com o e-mail pessoal nos commits; o historico foi preservado em bundles verificados (backups-codigo/git-historico) e nao foi publicado. |
 | consequences | — |
-| limitations | Nao autoriza deploy. A uniao dos dois repositorios locais em um so foi escolha tecnica do Claude Code, reversivel pelos bundles. Arquivo privado novo exige gerar outro pacote. Cota gratuita do Git LFS: 10 GB de armazenamento e 10 GB de trafego por mes. |
+| limitations | Nao autoriza deploy. A uniao dos dois repositorios locais em um so foi escolha tecnica do Claude Code, reversivel pelos bundles. Arquivo privado novo exige gerar outro pacote. Cota gratuita do Git LFS: 10 GB de armazenamento e 10 GB de trafego por mes. Atualizacao de 2026-12-22T19:24Z (PRM-0036): Samuel decidiu que o repositorio deve ser privado. O pacote privado e as exclusoes do Git continuam valendo. |
 | owner | Samuel Tarif |
 | evidence | Samuel Tarif (2026-12-22, PRM-0035): 'Faça commit e push para o repositório privado do projeto', 'Preserve separadamente os ativos que não possam ser enviados ao repositório' e, depois, 'pode ser repositorio publico'. |
 | supersedes | — |

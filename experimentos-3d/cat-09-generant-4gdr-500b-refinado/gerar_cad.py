@@ -16,6 +16,7 @@ import FreeCAD  # noqa: E402
 import numpy as np  # noqa: E402
 import Part  # noqa: E402
 
+import guia_inferior  # noqa: E402
 import malha  # noqa: E402
 import medidas as md  # noqa: E402
 import pecas as pc  # noqa: E402
@@ -85,7 +86,7 @@ def pecas_refinadas():
     furos = pc.cil(K["insertoRaio"], 50, 63).fuse(pc.cil(E["furoRespiroRaio"], 50, 61, -13.6, 0))
     P["Camara_Superior"] = refinos.camara(P["Camara_Superior"], furos)
     P["Corpo"] = refinos.porta(P["Corpo"])
-    return P
+    return guia_inferior.aplicar(P)
 
 
 def precisao(nome, nivel):
@@ -157,7 +158,7 @@ def main():
     med, conf = conferir(P), encaixes(P)
     print("MASSA kg", round(massa, 3))
     print("CONFLITOS", conf or "nenhum")
-    man = {"modelo": "Generant 4GDR-500B-V-C (versao visual refinada)", "unidade": "mm", "documentadas": md.DOC, "cad": md.CAD, "corte": md.CORTE, "estimadas": md.EST, "refinos": {"areaI": refinos.LOB, "areaII": refinos.RES, "areaIII": refinos.PORTA},
+    man = {"modelo": "Generant 4GDR-500B-V-C (versao visual refinada)", "unidade": "mm", "documentadas": md.DOC, "cad": md.CAD, "corte": md.CORTE, "estimadas": md.EST, "refinos": {"areaI": refinos.LOB, "areaII": refinos.RES, "areaIII": refinos.PORTA, "guiaInferior": guia_inferior.G},
            "medido": med, "massaKg": round(massa, 3), "conflitos": conf, "parafusosXY": pc.parafusos_xy(), "pecas": lista}
     (SAIDA / "manifesto_cad.json").write_text(json.dumps(man, indent=1, ensure_ascii=False), encoding="utf-8")
     doc.recompute()

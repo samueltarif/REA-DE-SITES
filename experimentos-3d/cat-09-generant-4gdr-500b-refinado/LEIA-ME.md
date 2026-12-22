@@ -1,6 +1,7 @@
 # Generant 4GDR-500B-V-C, versão visual refinada
 
-**Aprovado visualmente por Samuel Tarif em 22/12/2026 (APR-0058) e congelado.** Hashes em `docs/catalogo-3d/generant-4gdr-500b-refinado-congelado.sha256`.
+**Versão aprovada: APR-0058 (22/12/2026).** Os hashes de `docs/catalogo-3d/generant-4gdr-500b-refinado-congelado.sha256` valem para ela, guardada em `backups-codigo/M-CAT-09.2-20261222/antes`.
+**Depois da aprovação, a parte inferior interna foi corrigida a pedido de Samuel (M-CAT-09.2) e aguarda avaliação.** Veja "Guia do obturador".
 A licença do CAD continua só de estudo: geometria e imagens não vão para o GitHub.
 
 Parte da versão aprovada (`../cat-09-generant-4gdr-500b`, congelada) e muda só três áreas, pedidas por Samuel Tarif em 22/12/2026 com base na foto do fabricante. O CAD oficial e a versão aprovada continuam intactos.
@@ -22,6 +23,10 @@ Ordem: `gerar_cad.py` (freecadcmd), `montar_glbs.py` (Blender), `conferir_glb.py
 | | Fundo | fundo do CAD | furo de broca de 4 mm de diâmetro e 5 mm de profundidade |
 | | Chanfro da boca | largo | estreito, 13,5 mm de diâmetro |
 
+## Guia do obturador (M-CAT-09.2)
+
+Samuel apontou que a borracha fica na parede interna da parte inferior. O desenho GDR-500 confirma: a tampa tem um tubo central, a mola fica dentro dele e o anel vai em um canal da parede interna do obturador, encostado no tubo. Antes, o anel ficava na parede de fora e o tubo não existia. Mudaram `Tampa_Inferior` (só por dentro), `Obturador`, `Anel_Obturador` e `Mola_Obturador`; código em `guia_inferior.py`, imagem em `comparacao/07-borracha-antes-depois.jpg`. As medidas foram lidas do desenho e são ilustrativas.
+
 Correção de textura, sem mudar forma: a mancha clara na lateral das portas auxiliares e a faixa borrada no topo da flange saíram.
 
 ## Estimativas e limites
@@ -36,6 +41,6 @@ Correção de textura, sem mudar forma: a mancha clara na lateral das portas aux
 ## Conferência
 
 - `validador/conferencia_glb.json`: fora das três áreas o desvio em relação ao CAD é o mesmo da versão aprovada (mediana de 0,002 mm; 99% abaixo de 0,18 mm).
-- Só `Corpo` e `Camara_Superior` mudaram; as outras peças têm malha idêntica à aprovada. O tampão da frente saiu.
+- Por fora, só `Corpo` e `Camara_Superior` mudaram; por dentro, as quatro peças da guia do obturador. O tampão da frente saiu.
 - `testes/`: roteiros das imagens de `comparacao/`.
 - Licença: SOMENTE_ESTUDO. Publicar a geometria exige autorização da Generant.

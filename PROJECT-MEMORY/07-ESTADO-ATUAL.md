@@ -1,7 +1,7 @@
 <!-- GERADO AUTOMATICAMENTE pela CLI da memória (build). NÃO EDITE: fonte = data/missoes + erros + trabalho-ativo -->
 # 07 — Estado atual
 
-> Documento gerado · revisão da memória 684 · hash-dados: 6c691a32acfbb959 · gerado em 2026-12-22T16:28:41-03:00
+> Documento gerado · revisão da memória 699 · hash-dados: ed5a1ad36cfdec5e · gerado em 2026-12-22T17:11:14-03:00
 > Para alterar, edite os registros em `data/` pela CLI e rode `build`.
 
 ## Missões em andamento
@@ -31,6 +31,7 @@
 - M-CAT-09 Catalogo industrial, item 09: regulador Generant 4GDR-500B-V-C e laboratorio do catalogo
 - M-CAT-09.1 Catalogo industrial, item 09: ajuste visual do Generant 4GDR-500B-V-C em tres areas
 - M-PORT-01 Preparar o projeto para continuar em outro computador
+- M-CAT-09.2 Corrigir a borracha do obturador no Generant
 
 ## Próxima missão planejada
 M-03.1B.3 — Comparador gráfico profissional e cena de referência única

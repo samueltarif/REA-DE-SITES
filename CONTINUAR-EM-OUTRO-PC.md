@@ -2,7 +2,8 @@
 
 O projeto fica em duas partes:
 
-1. **GitHub** (público): https://github.com/samueltarif/REA-DE-SITES, com código, sites, modelos autorais e memória.
+1. **GitHub**: https://github.com/samueltarif/REA-DE-SITES, com código, sites, modelos autorais e memória.
+   Com o repositório privado, o Git abre o navegador no primeiro clone: entre com a conta do GitHub que tem acesso.
 2. **Pacote privado**: a pasta `PACOTE-PRIVADO-...`, com o que não pode ser publicado. Copie por HD externo ou nuvem privada.
 
 Os comandos abaixo são do PowerShell. A pasta do projeto pode ter qualquer nome e ficar em qualquer disco.

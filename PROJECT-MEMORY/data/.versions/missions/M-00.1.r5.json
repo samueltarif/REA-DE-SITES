@@ -1,0 +1,62 @@
+{
+  "id": "M-00.1",
+  "title": "Memória permanente, governança multiagente e aprovação humana",
+  "order": 0.1,
+  "state": "AGUARDANDO_REVISAO_HUMANA",
+  "agents": [
+    "Claude Code"
+  ],
+  "sourceLevel": "SAMUEL",
+  "objective": "Infraestrutura local de memória, continuidade, prevenção de regressões e controle de aprovações humanas (CLI, dashboard, skill, backup).",
+  "dependencies": [],
+  "evidence": [
+    "docs/missao-00-1-project-memory",
+    "docs/missao-00-1-project-memory/00-RESUMO-EXECUTIVO.md",
+    "docs/missao-00-1-project-memory/evidencias/testes-automatizados.txt",
+    "PROJECT-MEMORY/README.md"
+  ],
+  "technical": {
+    "completedAt": "2026-12-17T07:53:07-03:00",
+    "summary": "Memoria permanente local, CLI, dashboard, banco de erros, governanca de aprovacao, skill de continuidade; 47/47 testes; validate 0 FAIL"
+  },
+  "humanReview": {
+    "status": "REGISTRADA",
+    "byScope": {
+      "PLANEJAMENTO": "APROVADO"
+    }
+  },
+  "authorization": {
+    "status": "APROVADO",
+    "approvalId": "APR-0001"
+  },
+  "conflicts": [],
+  "notes": "Prompt integral preservado em prompts/PRM-0001 (PRM-0001).",
+  "relatedErrors": [],
+  "preflightCategories": [
+    "governanca"
+  ],
+  "approvalIds": [
+    "APR-0001",
+    "APR-0002",
+    "APR-0005"
+  ],
+  "rev": 5,
+  "updatedAt": "2026-12-17T09:01:51-03:00",
+  "updatedBy": "Claude Code",
+  "stateHistory": [
+    {
+      "from": "EM_EXECUCAO",
+      "to": "CONCLUIDA_TECNICAMENTE",
+      "at": "2026-12-17T07:53:07-03:00",
+      "by": "Claude Code",
+      "note": "Memoria permanente local, CLI, dashboard, banco de erros, governanca de aprovacao, skill de continuidade; 47/47 testes; validate 0 FAIL"
+    },
+    {
+      "from": "CONCLUIDA_TECNICAMENTE",
+      "to": "AGUARDANDO_REVISAO_HUMANA",
+      "at": "2026-12-17T07:53:07-03:00",
+      "by": "Claude Code",
+      "note": "aguardando revisão humana obrigatória"
+    }
+  ]
+}

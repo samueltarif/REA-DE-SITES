@@ -1,0 +1,42 @@
+{
+  "id": "CKP-0049",
+  "mission": "M-F3.3",
+  "agent": "Antigravity",
+  "at": "2026-12-17T15:35:30-03:00",
+  "kind": "MANUAL",
+  "step": "M-F3.3 concluida tecnicamente; aguardando revisao visual de Samuel Tarif",
+  "done": [],
+  "pending": [],
+  "tests": [],
+  "resumePoint": "Se Samuel aprovar M-F3.3 e autorizar F3.4, registrar APR e iniciar F3.4 (gomas, frutas e materiais organicos); se pedir ajustes em /lab/vitaminas, aplicar antes de prosseguir",
+  "notes": "",
+  "activeWork": [],
+  "memoryRevision": 288,
+  "dataHash": "b5af202a44f1e497",
+  "files": [
+    {
+      "path": "docs/missao-f3-3-webgl/00-RESUMO-EXECUTIVO.md",
+      "exists": true,
+      "kind": "file",
+      "bytes": 6038,
+      "sha256": "bccfbb9fd680cf489563ff240167c12d5f7e633d13fd724b9cf9dd92a9ac4f2c"
+    },
+    {
+      "path": "docs/missao-f3-3-webgl/galeria.html",
+      "exists": true,
+      "kind": "file",
+      "bytes": 8013670,
+      "sha256": "93ccb49f229c8f32aef3c589174ea79af5aefdb98df125d677e2fb8b36cedb71"
+    },
+    {
+      "path": "premium-react-engine/src/app/lab/vitaminas/page.tsx",
+      "exists": true,
+      "kind": "file",
+      "bytes": 6741,
+      "sha256": "88f0466013d87f6db81ad6d8d7c825db680b56878e02323aff202c6f4764f417"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T15:35:30-03:00",
+  "updatedBy": "Antigravity"
+}

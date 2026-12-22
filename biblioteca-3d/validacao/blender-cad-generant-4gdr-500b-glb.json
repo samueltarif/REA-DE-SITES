@@ -1,0 +1,37 @@
+{
+  "file": "biblioteca-3d/modelos/fabricantes/generant-4gdr-500b/4GDR-500B.glb",
+  "blenderVersion": "5.3.1",
+  "meshCount": 1,
+  "materialCount": 1,
+  "imageCount": 0,
+  "missingImages": [],
+  "totalVertices": 24004,
+  "totalTriangles": 24025,
+  "nonManifoldEdges": 22015,
+  "allMeshesHaveUv": false,
+  "boundsM": {
+    "width": 0.081,
+    "depth": 0.1398,
+    "height": 0.081
+  },
+  "webglCostEstimate": "BAIXO",
+  "suitableForCutaway": false,
+  "parts": [
+    {
+      "name": "Part8^4GDR-500B_CM",
+      "parent": "4GDR-500B",
+      "locationM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 24004,
+      "triangles": 24025,
+      "hasUv": false,
+      "nonManifoldEdges": 22015,
+      "materials": [
+        "mat_0"
+      ]
+    }
+  ]
+}

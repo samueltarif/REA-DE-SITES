@@ -1,0 +1,19 @@
+{
+  "id": "PaintedMetal004",
+  "nome": "Pintura Eletrostática Industrial (PaintedMetal004)",
+  "licenca": "CC0 1.0",
+  "texturas": [
+    "biblioteca-3d/texturas/originais/paintedmetal004/PaintedMetal004_2K-JPG.usdc",
+    "biblioteca-3d/texturas/originais/paintedmetal004/PaintedMetal004_2K-JPG_Color.jpg",
+    "biblioteca-3d/texturas/originais/paintedmetal004/PaintedMetal004_2K-JPG_Displacement.jpg",
+    "biblioteca-3d/texturas/originais/paintedmetal004/PaintedMetal004_2K-JPG_Metalness.jpg",
+    "biblioteca-3d/texturas/originais/paintedmetal004/PaintedMetal004_2K-JPG_NormalDX.jpg",
+    "biblioteca-3d/texturas/originais/paintedmetal004/PaintedMetal004_2K-JPG_NormalGL.jpg",
+    "biblioteca-3d/texturas/originais/paintedmetal004/PaintedMetal004_2K-JPG_Opacity.jpg",
+    "biblioteca-3d/texturas/originais/paintedmetal004/PaintedMetal004_2K-JPG_Roughness.jpg",
+    "biblioteca-3d/texturas/originais/paintedmetal004/PaintedMetal004_2K-JPG.blend",
+    "biblioteca-3d/texturas/originais/paintedmetal004/PaintedMetal004_2K-JPG.mtlx",
+    "biblioteca-3d/texturas/originais/paintedmetal004/PaintedMetal004_2K-JPG.tres",
+    "biblioteca-3d/texturas/originais/paintedmetal004/PaintedMetal004.png"
+  ]
+}

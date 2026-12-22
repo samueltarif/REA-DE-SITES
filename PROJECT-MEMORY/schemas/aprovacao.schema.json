@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Registro de aprovacao",
+  "type": "object",
+  "required": [
+    "id",
+    "mission",
+    "scope",
+    "decision",
+    "date",
+    "approver",
+    "evidence",
+    "recordedBy"
+  ],
+  "properties": {
+    "id": {},
+    "mission": {},
+    "scope": {
+      "enum": [
+        "INICIO",
+        "PLANEJAMENTO",
+        "VISUAL",
+        "COMERCIAL",
+        "PUBLICACAO",
+        "MISSAO_SEGUINTE",
+        "ALTERACAO_REQUISITO",
+        "REFERENCIA"
+      ]
+    },
+    "decision": {
+      "enum": [
+        "APROVADO",
+        "REPROVADO",
+        "APROVADO_COM_RESSALVAS"
+      ]
+    },
+    "date": {},
+    "approver": {},
+    "evidence": {},
+    "recordedBy": {}
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,48 @@
+{
+  "id": "CKP-0035",
+  "mission": "M-F3.1A",
+  "agent": "Antigravity",
+  "at": "2026-12-17T12:18:36-03:00",
+  "kind": "MANUAL",
+  "step": "ERR-0062 e APR-0017 registrados; iniciando Ciclo 01 (geometria do frasco e rosca)",
+  "done": [
+    "APR-0017, ERR-0062, 01-PESQUISA-E-HARDWARE.md, config_render.py, model_frasco.py"
+  ],
+  "pending": [
+    "model_tampa.py, model_rotulo.py, run_ciclo1.py, renders Ciclo 01"
+  ],
+  "tests": [],
+  "resumePoint": "Finalizar scripts tampa/rotulo, gerar textura UV do rotulo e renderizar previews do Ciclo 01.",
+  "notes": "",
+  "activeWork": [
+    "WRK-0012"
+  ],
+  "memoryRevision": 229,
+  "dataHash": "67e3ceeb13304d90",
+  "files": [
+    {
+      "path": "experimentos-3d/f3-1a-realismo/scripts/config_render.py",
+      "exists": true,
+      "kind": "file",
+      "bytes": 4494,
+      "sha256": "7be3ef9079ebe3a80ce17a85136d8290023d21c3ebfdabc2e315a205763d80e5"
+    },
+    {
+      "path": "experimentos-3d/f3-1a-realismo/scripts/model_frasco.py",
+      "exists": true,
+      "kind": "file",
+      "bytes": 6761,
+      "sha256": "e5c5a47304e47761ee4b542835d462e9b888e569ac2697397537f36c036f5479"
+    },
+    {
+      "path": "docs/missao-f3-1a-realismo-3d/01-PESQUISA-E-HARDWARE.md",
+      "exists": true,
+      "kind": "file",
+      "bytes": 3663,
+      "sha256": "87cf773ee9e1003046948ebaab6d3c56e0cb11e764c85c297172bc73d75599e9"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T12:18:37-03:00",
+  "updatedBy": "Antigravity"
+}

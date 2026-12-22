@@ -1,0 +1,26 @@
+{
+  "id": "ADR-0005",
+  "title": "Preferência por recursos profissionais gratuitos com licença verificada",
+  "topic": "recursos",
+  "date": "2026-12-16",
+  "problem": "Origem dos assets?",
+  "context": null,
+  "alternatives": null,
+  "criteria": null,
+  "decision": "CC0/licenças comerciais verificadas; SOMENTE_ESTUDO bloqueado em comercial.",
+  "rationale": "Orçamento zero e segurança jurídica.",
+  "consequences": null,
+  "limitations": null,
+  "owner": "Samuel Tarif",
+  "status": "ACEITA",
+  "evidence": "docs/missao-03-1a-asset-research/09-CLASSIFICACAO-DE-LICENCAS.md",
+  "supersedes": null,
+  "tags": [
+    "licenciamento",
+    "pbr"
+  ],
+  "sourceLevel": "RELATORIO",
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:50-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

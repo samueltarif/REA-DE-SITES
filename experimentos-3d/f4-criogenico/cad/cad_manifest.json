@@ -1,0 +1,378 @@
+{
+  "brand": "S. Tarif",
+  "modelName": "Valvula Globo Criogenica DN25 PN50 H370",
+  "technicalReference": "HEROSE Type 01321 (DN25 .2533 H370 PN50)",
+  "units": "mm",
+  "confirmedDimensions": {
+    "dn": 25,
+    "pn": 50,
+    "faceToFaceMm": 115.0,
+    "heightMm": 370.0,
+    "outsidePipeDiaIsoMm": 33.7,
+    "pipeWallIsoMm": 2.0,
+    "socketDepthMm": 13.0,
+    "handwheelDiaMm": 100.0,
+    "wrenchS1Mm": 7.0,
+    "wrenchS2Mm": 30.0,
+    "minTempC": -196,
+    "maxTempC": 120
+  },
+  "estimatedDimensions": {
+    "bodySphereRadiusMm": 32.5,
+    "bodyNeckRadiusMm": 23.0,
+    "flangeHalfSizeMm": 32.0,
+    "boltPcdHalfMm": 19.8,
+    "seatBoreRadiusMm": 12.5,
+    "extensionOuterRadiusMm": 14.5,
+    "stemRadiusMm": 6.0,
+    "maxStrokeMm": 12.5
+  },
+  "measuredBoundsMm": {
+    "faceToFaceXMm": 115.0,
+    "widthYMm": 108.24,
+    "heightZMm": 405.5,
+    "axisToTopZMm": 370.0
+  },
+  "files": {
+    "fcstd": "experimentos-3d/f4-criogenico/cad/s-tarif-valvula-criogenica-dn25.fcstd",
+    "step": "experimentos-3d/f4-criogenico/cad/s-tarif-valvula-criogenica-dn25.step"
+  },
+  "parts": [
+    {
+      "name": "Corpo_Fundido_Nucleo",
+      "materialId": "Mat_Inox_CF8_Fundido",
+      "objFile": "meshes/Corpo_Fundido_Nucleo.obj",
+      "explodeMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "isValid": true,
+      "volumeMm3": 81188.73,
+      "points": 2917,
+      "facets": 5834,
+      "boundsMm": {
+        "widthMm": 115.0,
+        "depthMm": 32.5,
+        "heightMm": 79.5,
+        "zMinMm": -35.5,
+        "zMaxMm": 44.0
+      }
+    },
+    {
+      "name": "Corpo_Tampa_Corte",
+      "materialId": "Mat_Inox_CF8_Fundido",
+      "objFile": "meshes/Corpo_Tampa_Corte.obj",
+      "explodeMm": [
+        0.0,
+        -72.0,
+        0.0
+      ],
+      "isValid": true,
+      "volumeMm3": 81188.75,
+      "points": 2925,
+      "facets": 5850,
+      "boundsMm": {
+        "widthMm": 115.0,
+        "depthMm": 32.5,
+        "heightMm": 79.5,
+        "zMinMm": -35.5,
+        "zMaxMm": 44.0
+      }
+    },
+    {
+      "name": "Sede_Inox",
+      "materialId": "Mat_Inox_Usinado",
+      "objFile": "meshes/Sede_Inox.obj",
+      "explodeMm": [
+        0.0,
+        0.0,
+        -14.0
+      ],
+      "isValid": true,
+      "volumeMm3": 1835.71,
+      "points": 585,
+      "facets": 1170,
+      "boundsMm": {
+        "widthMm": 32.0,
+        "depthMm": 31.98,
+        "heightMm": 6.5,
+        "zMinMm": -7.5,
+        "zMaxMm": -1.0
+      }
+    },
+    {
+      "name": "Vedacao_Obturador_PTFE",
+      "materialId": "Mat_PTFE_Carbono",
+      "objFile": "meshes/Vedacao_Obturador_PTFE.obj",
+      "explodeMm": [
+        0.0,
+        0.0,
+        12.0
+      ],
+      "isValid": true,
+      "volumeMm3": 1111.37,
+      "points": 360,
+      "facets": 720,
+      "boundsMm": {
+        "widthMm": 31.2,
+        "depthMm": 31.18,
+        "heightMm": 3.0,
+        "zMinMm": -1.1,
+        "zMaxMm": 1.9
+      }
+    },
+    {
+      "name": "Obturador_Bronze",
+      "materialId": "Mat_Bronze_Usinado",
+      "objFile": "meshes/Obturador_Bronze.obj",
+      "explodeMm": [
+        0.0,
+        0.0,
+        28.0
+      ],
+      "isValid": true,
+      "volumeMm3": 14139.19,
+      "points": 1215,
+      "facets": 2426,
+      "boundsMm": {
+        "widthMm": 32.8,
+        "depthMm": 32.78,
+        "heightMm": 28.5,
+        "zMinMm": -4.2,
+        "zMaxMm": 24.3
+      }
+    },
+    {
+      "name": "Mola_Check_Bronze",
+      "materialId": "Mat_Bronze_Mola",
+      "objFile": "meshes/Mola_Check_Bronze.obj",
+      "explodeMm": [
+        0.0,
+        0.0,
+        44.0
+      ],
+      "isValid": true,
+      "volumeMm3": 525.79,
+      "points": 2818,
+      "facets": 5632,
+      "boundsMm": {
+        "widthMm": 20.09,
+        "depthMm": 20.09,
+        "heightMm": 15.7,
+        "zMinMm": 21.15,
+        "zMaxMm": 36.85
+      }
+    },
+    {
+      "name": "Junta_Castelo_PTFE",
+      "materialId": "Mat_PTFE_Natural",
+      "objFile": "meshes/Junta_Castelo_PTFE.obj",
+      "explodeMm": [
+        0.0,
+        0.0,
+        52.0
+      ],
+      "isValid": true,
+      "volumeMm3": 1477.81,
+      "points": 360,
+      "facets": 720,
+      "boundsMm": {
+        "widthMm": 46.0,
+        "depthMm": 45.97,
+        "heightMm": 2.8,
+        "zMinMm": 41.8,
+        "zMaxMm": 44.6
+      }
+    },
+    {
+      "name": "Castelo_Bronze",
+      "materialId": "Mat_Bronze_Castelo",
+      "objFile": "meshes/Castelo_Bronze.obj",
+      "explodeMm": [
+        0.0,
+        0.0,
+        74.0
+      ],
+      "isValid": true,
+      "volumeMm3": 72520.73,
+      "points": 1812,
+      "facets": 3640,
+      "boundsMm": {
+        "widthMm": 64.0,
+        "depthMm": 64.0,
+        "heightMm": 51.0,
+        "zMinMm": 33.0,
+        "zMaxMm": 84.0
+      }
+    },
+    {
+      "name": "Parafusos_Castelo",
+      "materialId": "Mat_Inox_Polido",
+      "objFile": "meshes/Parafusos_Castelo.obj",
+      "explodeMm": [
+        0.0,
+        0.0,
+        110.0
+      ],
+      "isValid": true,
+      "volumeMm3": 16148.89,
+      "points": 3468,
+      "facets": 6904,
+      "boundsMm": {
+        "widthMm": 59.2,
+        "depthMm": 59.19,
+        "heightMm": 37.0,
+        "zMinMm": 33.0,
+        "zMaxMm": 70.0
+      }
+    },
+    {
+      "name": "Tubo_Extensao_Inox",
+      "materialId": "Mat_Inox_TP321",
+      "objFile": "meshes/Tubo_Extensao_Inox.obj",
+      "explodeMm": [
+        0.0,
+        0.0,
+        125.0
+      ],
+      "isValid": true,
+      "volumeMm3": 62573.54,
+      "points": 1350,
+      "facets": 2700,
+      "boundsMm": {
+        "widthMm": 32.2,
+        "depthMm": 32.18,
+        "heightMm": 235.0,
+        "zMinMm": 76.0,
+        "zMaxMm": 311.0
+      }
+    },
+    {
+      "name": "Mola_Prensa_Gaxeta",
+      "materialId": "Mat_Bronze_Mola",
+      "objFile": "meshes/Mola_Prensa_Gaxeta.obj",
+      "explodeMm": [
+        0.0,
+        0.0,
+        140.0
+      ],
+      "isValid": true,
+      "volumeMm3": 482.4,
+      "points": 2498,
+      "facets": 4992,
+      "boundsMm": {
+        "widthMm": 19.0,
+        "depthMm": 18.99,
+        "heightMm": 14.79,
+        "zMinMm": 279.11,
+        "zMaxMm": 293.9
+      }
+    },
+    {
+      "name": "Gaxeta_Grafite_PTFE",
+      "materialId": "Mat_Grafite_PTFE",
+      "objFile": "meshes/Gaxeta_Grafite_PTFE.obj",
+      "explodeMm": [
+        0.0,
+        0.0,
+        152.0
+      ],
+      "isValid": true,
+      "volumeMm3": 3468.36,
+      "points": 1080,
+      "facets": 2160,
+      "boundsMm": {
+        "widthMm": 21.4,
+        "depthMm": 21.39,
+        "heightMm": 15.2,
+        "zMinMm": 294.0,
+        "zMaxMm": 309.2
+      }
+    },
+    {
+      "name": "Porca_Prensa_Gaxeta",
+      "materialId": "Mat_Bronze_Usinado",
+      "objFile": "meshes/Porca_Prensa_Gaxeta.obj",
+      "explodeMm": [
+        0.0,
+        0.0,
+        168.0
+      ],
+      "isValid": true,
+      "volumeMm3": 16002.57,
+      "points": 559,
+      "facets": 1118,
+      "boundsMm": {
+        "widthMm": 34.64,
+        "depthMm": 31.98,
+        "heightMm": 26.0,
+        "zMinMm": 309.0,
+        "zMaxMm": 335.0
+      }
+    },
+    {
+      "name": "Haste_Inox",
+      "materialId": "Mat_Inox_Polido",
+      "objFile": "meshes/Haste_Inox.obj",
+      "explodeMm": [
+        0.0,
+        0.0,
+        95.0
+      ],
+      "isValid": true,
+      "volumeMm3": 41110.36,
+      "points": 4508,
+      "facets": 9012,
+      "boundsMm": {
+        "widthMm": 16.8,
+        "depthMm": 16.79,
+        "heightMm": 355.0,
+        "zMinMm": 15.0,
+        "zMaxMm": 370.0
+      }
+    },
+    {
+      "name": "Volante_Aluminio",
+      "materialId": "Mat_Aluminio_Criogenico",
+      "objFile": "meshes/Volante_Aluminio.obj",
+      "explodeMm": [
+        0.0,
+        0.0,
+        198.0
+      ],
+      "isValid": true,
+      "volumeMm3": 44994.45,
+      "points": 5913,
+      "facets": 11838,
+      "boundsMm": {
+        "widthMm": 99.95,
+        "depthMm": 99.97,
+        "heightMm": 26.0,
+        "zMinMm": 344.0,
+        "zMaxMm": 370.0
+      }
+    },
+    {
+      "name": "Porca_Volante_Inox",
+      "materialId": "Mat_Inox_Polido",
+      "objFile": "meshes/Porca_Volante_Inox.obj",
+      "explodeMm": [
+        0.0,
+        0.0,
+        218.0
+      ],
+      "isValid": true,
+      "volumeMm3": 740.34,
+      "points": 340,
+      "facets": 704,
+      "boundsMm": {
+        "widthMm": 21.98,
+        "depthMm": 21.99,
+        "heightMm": 7.0,
+        "zMinMm": 363.0,
+        "zMaxMm": 370.0
+      }
+    }
+  ]
+}

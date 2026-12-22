@@ -1,0 +1,53 @@
+{
+  "id": "M-F3.1A",
+  "title": "F3.1A — Laboratório de Realismo e Produção Artística 3D",
+  "order": 3.415,
+  "state": "EM_EXECUCAO",
+  "objective": "Produzir prova de conceito 3D em Blender Cycles/AgX com qualidade de fotografia publicitária para S. Tarif — Vitaminas em Gomas: frasco ampulheta com rosca real, tampa cromada e acetinada, 4x3 gomas orgânicas SSS, rótulo metálico UV, frutas realistas, água/respingos 3D, 3 iluminações e 16 renders em ciclos de refinamento.",
+  "sourceLevel": "PLANEJAMENTO",
+  "agents": [],
+  "historical": false,
+  "dependencies": [
+    "M-F3.1"
+  ],
+  "evidence": [],
+  "conflicts": [],
+  "notes": "Missão experimental autorizada (PRM-0017 / APR-0016) após feedback sobre simplificação vetorial da Proposta D. Mantém M-F3.1 aguardando revisão visual e F3.2 NÃO autorizada.",
+  "preflightCategories": [
+    "fizzi",
+    "camera",
+    "qualidade",
+    "ui-comercial"
+  ],
+  "relatedErrors": [],
+  "approvalIds": [
+    "APR-0016"
+  ],
+  "humanReview": {
+    "status": "NAO_APLICAVEL"
+  },
+  "authorization": {
+    "status": "APROVADO",
+    "approvalId": "APR-0016"
+  },
+  "technical": {},
+  "rev": 4,
+  "updatedAt": "2026-12-17T12:16:03-03:00",
+  "updatedBy": "Antigravity",
+  "stateHistory": [
+    {
+      "from": "PLANEJADA",
+      "to": "AUTORIZADA",
+      "at": "2026-12-17T12:16:03-03:00",
+      "by": "Antigravity",
+      "note": "Autorização APR-0016 (PRM-0017) registrada para missão experimental M-F3.1A."
+    },
+    {
+      "from": "AUTORIZADA",
+      "to": "EM_EXECUCAO",
+      "at": "2026-12-17T12:16:03-03:00",
+      "by": "Antigravity",
+      "note": "início da execução"
+    }
+  ]
+}

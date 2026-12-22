@@ -1,0 +1,24 @@
+{
+  "id": "WRK-0024",
+  "agent": "Antigravity",
+  "mission": "M-F4",
+  "startedAt": "2026-12-21T10:56:12-03:00",
+  "authorizedPaths": [
+    "experimentos-3d/f4-criogenico/",
+    "premium-react-engine/src/app/lab/criogenico/",
+    "premium-react-engine/src/components/lab-criogenico/",
+    "premium-react-engine/src/engine/vfx/",
+    "premium-react-engine/public/models/s-tarif-criogenico/",
+    "3d-toolchain/asset-validator/manifests/",
+    "docs/missao-f4-site-02-criogenico/",
+    "PROJECT-MEMORY/"
+  ],
+  "responsibilities": "",
+  "dependencies": [],
+  "status": "CONCLUIDO",
+  "source": "registrado pela CLI",
+  "rev": 2,
+  "updatedAt": "2026-12-21T12:32:03-03:00",
+  "updatedBy": "Claude Code",
+  "finishedAt": "2026-12-21T12:32:03-03:00"
+}

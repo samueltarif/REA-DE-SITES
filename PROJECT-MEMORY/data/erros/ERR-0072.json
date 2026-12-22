@@ -1,0 +1,64 @@
+{
+  "subcategory": null,
+  "tags": [
+    "shader",
+    "desempenho",
+    "f3"
+  ],
+  "discoveredAt": "2026-12-18",
+  "originMission": null,
+  "identifiedInMission": "M-F3.4",
+  "discoveredBy": "Claude Code",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": "Materiais criados uma vez; EnvWarmup PMREM; HDRI anterior mantido durante carga; sombra de contato sem remontagem (corrigido vazamento de render targets). Restam quadros isolados de 100-184 ms e 1o quadro a frio 250-300 ms",
+  "fixedAt": "2026-12-18T11:15:03-03:00",
+  "fixedBy": "Claude Code",
+  "testsRun": [
+    "desempenho.mjs gpu 6 resolucoes",
+    "leak.mjs original: 95 geometrias/37 texturas estaveis"
+  ],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": null,
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-18T08:32:12-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial"
+    }
+  ],
+  "fixEvidence": [
+    "docs/missao-f3-4a-correcoes/00-RELATORIO-M-F3.4A.md",
+    "docs/missao-f3-4a-correcoes/medicoes/desempenho-gpu-1920x1080_1440x900_1366x768_768x1024_390x844_360x800.json",
+    "docs/missao-f3-4a-correcoes/autoauditoria/medicoes/vazamentos.json"
+  ],
+  "sourceLevel": null,
+  "id": "ERR-0072",
+  "title": "Travamento de 0,5 a 1,2 s ao trocar iluminacao (materiais recriados e recompilados)",
+  "category": "desempenho",
+  "classification": "DEFEITO",
+  "status": "PARCIALMENTE_CORRIGIDO",
+  "severity": "P1",
+  "symptoms": "Pior quadro 934-1219 ms ao voltar para Lavanda em desktop/tablet; applyMaterialUpgrades recria materiais quando isDarkEnv muda",
+  "evidence": [
+    "D:\\REA SITES\\docs\\auditoria-f3-claude-code\\00-RELATORIO-AUDITORIA-F3.md"
+  ],
+  "rev": 2,
+  "updatedAt": "2026-12-18T11:15:03-03:00",
+  "updatedBy": "Claude Code"
+}

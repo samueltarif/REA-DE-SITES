@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "rea-asset-validator/manifest.schema.json",
+  "title": "Manifesto de intenção de um asset 3D (REA Asset Validator)",
+  "description": "Declara a intenção física/artística de um GLB. O validador nunca deduz composição pelo nome do material: tudo o que é comparado vem daqui ou de profiles/materials.json.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "descricao": { "type": "string" },
+    "notas": { "type": ["string", "array"] },
+    "source": { "type": "string", "description": "De onde a intenção foi extraída (ex.: inspeção do .blend, especificação JSON)." },
+    "match": {
+      "type": "object",
+      "description": "Aplicação automática. Sem 'match', o manifesto só vale quando passado por --manifest.",
+      "additionalProperties": false,
+      "properties": {
+        "sha256": { "type": "array", "items": { "type": "string", "pattern": "^[0-9a-f]{64}$" } },
+        "paths": { "type": "array", "items": { "type": "string" }, "description": "Relativos à raiz do workspace." },
+        "fileNames": { "type": "array", "items": { "type": "string" }, "description": "Usado apenas quando 'paths' não é informado." }
+      }
+    },
+    "materials": {
+      "type": "object",
+      "description": "Chave = nome do material no GLB.",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "profile": { "enum": ["aco_inox_escovado", "aco_inox_polido", "latao", "bronze", "aluminio", "borracha", "ptfe", "plastico", "vidro", "pintura_industrial", "artistico_generico"] },
+          "expectedBaseColor": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$", "description": "Cor sRGB esperada (comparada por ΔE76 em CIELAB)." },
+          "tint": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+          "roughnessRange": { "$ref": "#/$defs/range01" },
+          "metallicRange": { "$ref": "#/$defs/range01" },
+          "transmissionRange": { "$ref": "#/$defs/range01" },
+          "severity": { "enum": ["P0", "P1", "P2", "P3"] },
+          "action": { "enum": ["FAIL", "WARN"], "description": "Ação para faixas fora do esperado." },
+          "colorAction": { "enum": ["FAIL", "WARN"], "description": "Ação para divergência de cor (padrão FAIL)." },
+          "source": { "type": "string" },
+          "notaCor": { "type": "string" },
+          "notaRoughness": { "type": "string" }
+        }
+      }
+    },
+    "assembly": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "restTolerance": { "type": "number", "exclusiveMinimum": 0 },
+        "components": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "node", "axis", "explodeOffset"],
+            "properties": {
+              "id": { "type": "string" },
+              "node": { "type": "string", "description": "Nome exato do node no GLB." },
+              "axis": { "$ref": "#/$defs/vec3" },
+              "explodeOffset": { "$ref": "#/$defs/vec3" },
+              "rest": { "type": "object", "properties": { "translation": { "$ref": "#/$defs/vec3" } } },
+              "material": { "type": "string" }
+            }
+          }
+        },
+        "cameras": { "type": "array", "items": { "type": "object", "required": ["id"], "properties": { "id": { "type": "string" }, "position": { "$ref": "#/$defs/vec3" }, "target": { "$ref": "#/$defs/vec3" } } } },
+        "fluidPaths": { "type": "array", "items": { "type": "object", "properties": { "id": { "type": "string" }, "points": { "type": "array", "items": { "$ref": "#/$defs/vec3" } } } } }
+      }
+    },
+    "budget": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "targetBytes": { "type": "array", "items": { "type": "number" }, "minItems": 2, "maxItems": 2, "description": "Meta [mínimo, máximo] do arquivo final; acima gera WARN (BUDGET_TARGET)." },
+        "source": { "type": "string" }
+      }
+    },
+    "license": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "catalogIds": { "type": "array", "items": { "type": "string" }, "description": "Recursos de biblioteca-3d/catalogos/catalogo-consolidado.json dos quais o asset deriva." },
+        "declared": {
+          "type": "object",
+          "required": ["classificacao"],
+          "properties": {
+            "classificacao": { "type": "string" },
+            "origem": { "type": "string" },
+            "observacao": { "type": "string" }
+          }
+        }
+      }
+    },
+    "geometry": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "openMeshesAllowed": { "type": "array", "items": { "type": "string" }, "description": "Malhas abertas por projeto (chapas, juntas)." }
+      }
+    }
+  },
+  "$defs": {
+    "range01": { "type": "array", "items": { "type": "number", "minimum": 0, "maximum": 1 }, "minItems": 2, "maxItems": 2 },
+    "vec3": { "type": "array", "items": { "type": "number" }, "minItems": 3, "maxItems": 3 }
+  }
+}

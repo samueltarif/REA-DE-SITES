@@ -1,0 +1,22 @@
+{
+  "id": "CKP-0074",
+  "mission": "M-F3.7",
+  "agent": "Claude Code",
+  "at": "2026-12-18T15:40:39-03:00",
+  "kind": "MANUAL",
+  "step": "1/7 autorizacoes, commit F3.6 09063c3, ADR-0036",
+  "done": [],
+  "pending": [],
+  "tests": [],
+  "resumePoint": "Reescrever siteContent.ts (conteudo comercial) e depois refinamento 3D",
+  "notes": "",
+  "activeWork": [
+    "WRK-0020"
+  ],
+  "memoryRevision": 401,
+  "dataHash": "1abf29325002b901",
+  "files": [],
+  "rev": 1,
+  "updatedAt": "2026-12-18T15:40:39-03:00",
+  "updatedBy": "Claude Code"
+}

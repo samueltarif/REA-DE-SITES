@@ -1,0 +1,17 @@
+{
+  "id": "WRK-0016",
+  "agent": "Claude Code",
+  "mission": "M-F3.4",
+  "startedAt": "2026-12-18T07:48:03-03:00",
+  "authorizedPaths": [
+    "PROJECT-MEMORY/",
+    "docs/auditoria-f3-claude-code/"
+  ],
+  "responsibilities": "Auditoria independente F3.1-F3.4 (somente auditoria, sem alterar motor, GLBs, Blender, dependencias ou validador)",
+  "dependencies": [],
+  "status": "ATIVO",
+  "source": "registrado pela CLI",
+  "rev": 1,
+  "updatedAt": "2026-12-18T07:48:03-03:00",
+  "updatedBy": "Claude Code"
+}

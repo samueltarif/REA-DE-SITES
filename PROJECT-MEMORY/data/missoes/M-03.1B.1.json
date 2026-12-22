@@ -1,0 +1,51 @@
+{
+  "id": "M-03.1B.1",
+  "title": "Validador técnico de assets GLB",
+  "order": 3.21,
+  "state": "AGUARDANDO_REVISAO_HUMANA",
+  "objective": "Validador permanente de GLB com perfis, manifestos e relatórios.",
+  "agents": [
+    "Claude Code"
+  ],
+  "sourceLevel": "TESTE",
+  "historical": true,
+  "dependencies": [],
+  "evidence": [
+    "docs/missao-03-1b-1-validator/00-RESUMO-EXECUTIVO.md",
+    "docs/missao-03-1b-1-validator/04-TESTES-AUTOMATIZADOS.md",
+    "3d-toolchain/asset-validator"
+  ],
+  "technical": {
+    "completedAt": "2026-12-16",
+    "summary": "58 testes aprovados (informado); 5 GLBs reprovados, 9 P0 de normal maps pretos.",
+    "source": "declarado em relatório técnico (não é aprovação humana)"
+  },
+  "humanReview": {
+    "status": "NAO_REGISTRADA",
+    "note": "Nenhum registro de aprovação explícita de Samuel foi localizado."
+  },
+  "authorization": {
+    "status": "NAO_REGISTRADA",
+    "note": "Missão anterior à memória; texto do prompt original indisponível."
+  },
+  "conflicts": [],
+  "notes": "",
+  "preflightCategories": [
+    "validacao",
+    "pbr",
+    "otimizacao"
+  ],
+  "relatedErrors": [
+    "ERR-0001",
+    "ERR-0010"
+  ],
+  "approvalIds": [],
+  "rev": 2,
+  "updatedAt": "2026-12-17T08:20:15-03:00",
+  "updatedBy": "Claude Code",
+  "results": {
+    "declarado": "58 testes aprovados; 5 GLBs reprovados; 9 P0 de normal maps pretos.",
+    "verificado": "2026-12-17 (Claude Code): `node --test` 58/58 PASS reexecutado sem alterar arquivos (docs/missao-00-1a-sincronizacao-memoria/evidencias/asset-validator-npm-test.txt).",
+    "aprovado por Samuel": "NÃO REGISTRADO — nenhuma manifestação explícita de Samuel localizada."
+  }
+}

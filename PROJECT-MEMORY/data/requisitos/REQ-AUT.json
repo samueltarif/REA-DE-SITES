@@ -1,0 +1,125 @@
+{
+  "id": "REQ-AUT",
+  "title": "Escopo progressivo da automação",
+  "category": "AUT",
+  "source": "Prompt Missão 00.1 (Samuel Tarif, 2026-12-16) §9",
+  "items": [
+    {
+      "id": "REQ-AUT-01",
+      "text": "Recebimento de referências do cliente",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-AUT-02",
+      "text": "Interpretação de catálogos",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-AUT-03",
+      "text": "Interpretação de fotografias",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-AUT-04",
+      "text": "Pesquisa de modelos profissionais",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-AUT-05",
+      "text": "Aquisição autorizada de recursos gratuitos",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-AUT-06",
+      "text": "Processamento de CAD",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-AUT-07",
+      "text": "Modelagem complementar",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-AUT-08",
+      "text": "Preparação de materiais",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-AUT-09",
+      "text": "Iluminação",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-AUT-10",
+      "text": "Produção de renders",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-AUT-11",
+      "text": "Validação gráfica",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-AUT-12",
+      "text": "Otimização",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-AUT-13",
+      "text": "Montagem e desmontagem",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-AUT-14",
+      "text": "Desenvolvimento de VFX",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-AUT-15",
+      "text": "Desenvolvimento de interfaces",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-AUT-16",
+      "text": "Desenvolvimento de sites",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-AUT-17",
+      "text": "Testes",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-AUT-18",
+      "text": "Preparação para publicação",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-AUT-19",
+      "text": "Manutenção e evolução",
+      "mandatory": true,
+      "status": "PENDENTE"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:48-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

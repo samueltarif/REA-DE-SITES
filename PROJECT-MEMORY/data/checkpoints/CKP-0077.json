@@ -1,0 +1,22 @@
+{
+  "id": "CKP-0077",
+  "mission": "M-F3.7",
+  "agent": "Claude Code",
+  "at": "2026-12-18T19:36:09-03:00",
+  "kind": "MANUAL",
+  "step": "7/7 entrega: testes, videos, relatorio, VAL-0013",
+  "done": [],
+  "pending": [],
+  "tests": [],
+  "resumePoint": "aguardar revisao de Samuel; nao commitar F3.7 nem registrar aprovacao",
+  "notes": "",
+  "activeWork": [
+    "WRK-0020"
+  ],
+  "memoryRevision": 405,
+  "dataHash": "959b46300ceeee58",
+  "files": [],
+  "rev": 1,
+  "updatedAt": "2026-12-18T19:36:13-03:00",
+  "updatedBy": "Claude Code"
+}

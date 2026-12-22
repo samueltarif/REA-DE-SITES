@@ -1,0 +1,18 @@
+{
+  "id": "APR-0022",
+  "mission": "M-F3.3",
+  "scope": "INICIO",
+  "decision": "APROVADO",
+  "planVersion": null,
+  "date": "2026-12-17T14:49:09-03:00",
+  "approver": "Samuel Tarif",
+  "approvedScope": "Conversao Blender->GLB em 3 variantes, validacao com asset-validator, rota isolada /lab/vitaminas no premium-react-engine, comparativo Blender x WebGL e testes em 6 resolucoes. F3.4 permanece NAO autorizada.",
+  "evidence": "PRM-0019 (Samuel Tarif, 2026-12-17): 'Autorizo o inicio e a execucao da M-F3.3.'",
+  "caveats": "",
+  "pendingRequirements": "",
+  "recordedBy": "Antigravity",
+  "trustNote": "Registro local sem autenticação: válido somente com evidência rastreável da manifestação explícita de Samuel Tarif. Silêncio não é aprovação.",
+  "rev": 1,
+  "updatedAt": "2026-12-17T14:49:09-03:00",
+  "updatedBy": "Antigravity"
+}

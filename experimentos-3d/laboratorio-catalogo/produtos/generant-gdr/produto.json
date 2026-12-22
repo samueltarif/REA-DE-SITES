@@ -1,0 +1,109 @@
+{
+ "nome": "Regulador de pressão para gases",
+ "codigo": "4GDR-500B-V-C, ½\" NPT",
+ "fabricante": "Generant",
+ "unidadesPorMm": 0.001,
+ "alturaBase": 48.41,
+ "subirSeparado": 74,
+ "plaqueta": "Plaqueta_Codigo",
+ "vistas": [
+  {"id": "perspectiva", "titulo": "Perspectiva", "angulo": [32, 20]},
+  {"id": "frontal", "titulo": "Frontal", "angulo": [0, 8]},
+  {"id": "lateral", "titulo": "Lateral", "angulo": [90, 8]},
+  {"id": "superior", "titulo": "Superior", "angulo": [0, 89.9]}
+ ],
+ "pecas": [
+  {"id": "corpo", "titulo": "Corpo", "nos": ["Corpo"], "material": "Latão forjado, com faces usinadas", "origem": "refinada", "texto": "Recebe a entrada e a saída de ½\" NPT. A porta auxiliar frontal de ¼\" NPT fica aberta, com rosca interna; o fundo da porta é estimado."},
+  {"id": "camara", "titulo": "Câmara superior", "nos": ["Camara_Superior"], "material": "Latão forjado, com aba usinada", "origem": "refinada", "texto": "Abriga a mola de regulagem e traz as inscrições originais em relevo. A saliência lateral e o ressalto do topo seguem a foto do fabricante; o resto vem do CAD oficial.", "separa": [0, 114, 0]},
+  {"id": "parafuso-regulagem", "titulo": "Parafuso de regulagem", "nos": ["Parafuso_Regulagem"], "material": "Latão usinado", "origem": "cad", "texto": "Ao girar, comprime ou alivia a mola e muda a pressão de saída.", "separa": [0, 154, 0]},
+  {"id": "manopla", "titulo": "Manopla em T", "nos": ["Barra_T"], "material": "Aço inoxidável", "origem": "cad", "texto": "Barra que atravessa a cabeça do parafuso para girar com a mão.", "separa": [60, 154, 0]},
+  {"id": "porca", "titulo": "Porca de trava", "nos": ["Porca_Trava"], "material": "Aço zincado", "origem": "cad", "texto": "Prende o parafuso na posição regulada.", "separa": [0, 134, 0]},
+  {"id": "parafusos", "titulo": "Parafusos da flange", "nos": ["Parafuso_1", "Parafuso_2", "Parafuso_3", "Parafuso_4", "Parafuso_5", "Parafuso_6"], "material": "Aço inoxidável", "origem": "cad", "texto": "Seis parafusos de cabeça cilíndrica com sextavado interno. As roscas dentro do corpo são ilustrativas.", "separa": [0, 129, 0]},
+  {"id": "inserto", "titulo": "Bucha roscada", "nos": ["Inserto_Roscado"], "material": "Latão usinado", "origem": "ilustrativa", "texto": "Guia a rosca do parafuso de regulagem no topo da câmara.", "separa": [0, 126, 0]},
+  {"id": "prato-superior", "titulo": "Prato superior da mola", "nos": ["Prato_Superior"], "material": "Aço zincado", "origem": "ilustrativa", "texto": "Distribui a força do parafuso sobre a mola.", "separa": [0, 64, 0]},
+  {"id": "mola", "titulo": "Mola de regulagem", "nos": ["Mola_Regulagem"], "material": "Aço mola", "origem": "ilustrativa", "texto": "Define a força que abre o regulador.", "separa": [0, 60, 0]},
+  {"id": "prato-inferior", "titulo": "Prato inferior da mola", "nos": ["Prato_Inferior"], "material": "Aço zincado", "origem": "ilustrativa", "texto": "Apoia a mola sobre o diafragma.", "separa": [0, 50, 0]},
+  {"id": "diafragma", "titulo": "Diafragma", "nos": ["Diafragma"], "material": "Fluoroelastômero (código V)", "origem": "cad", "texto": "Separa a mola do gás e se move com a pressão de saída. A borda vem do CAD oficial; a parte interna é ilustrativa.", "separa": [0, 43, 0]},
+  {"id": "haste", "titulo": "Haste acionadora", "nos": ["Haste_Acionadora"], "material": "Aço inoxidável", "origem": "ilustrativa", "texto": "Leva o movimento do diafragma até o obturador.", "separa": [0, 38, 0]},
+  {"id": "bucha", "titulo": "Bucha guia", "nos": ["Bucha_Guia"], "material": "Latão usinado", "origem": "ilustrativa", "texto": "Mantém a haste alinhada com a sede.", "separa": [0, 12, 0]},
+  {"id": "sensor", "titulo": "Tubo sensor", "nos": ["Tubo_Sensor"], "material": "Aço inoxidável", "origem": "ilustrativa", "texto": "Leva a pressão de saída até a face do diafragma.", "separa": [0, 16, 0]},
+  {"id": "disco", "titulo": "Disco de vedação", "nos": ["Disco_Vedacao"], "material": "Fluoroelastômero (código V)", "origem": "ilustrativa", "texto": "Fecha a passagem contra a sede do corpo.", "separa": [0, -20, 0]},
+  {"id": "obturador", "titulo": "Obturador", "nos": ["Obturador"], "material": "Latão usinado", "origem": "ilustrativa", "texto": "Abre e fecha a passagem do gás.", "separa": [0, -28, 0]},
+  {"id": "anel-obturador", "titulo": "Anel do obturador", "nos": ["Anel_Obturador"], "material": "Fluoroelastômero (código V)", "origem": "ilustrativa", "texto": "Veda e amortece o movimento do obturador.", "separa": [0, -37, 0]},
+  {"id": "mola-obturador", "titulo": "Mola do obturador", "nos": ["Mola_Obturador"], "material": "Aço mola", "origem": "ilustrativa", "texto": "Empurra o obturador de volta para a sede.", "separa": [0, -50, 0]},
+  {"id": "anel-tampa", "titulo": "Anel da tampa", "nos": ["Anel_Tampa"], "material": "Fluoroelastômero (código V)", "origem": "ilustrativa", "texto": "Veda a rosca da tampa inferior.", "separa": [0, -63, 0]},
+  {"id": "tampa", "titulo": "Tampa inferior", "nos": ["Tampa_Inferior"], "material": "Latão usinado", "origem": "cad", "texto": "Guia o obturador e dá acesso à sede. O lado de fora vem do CAD oficial.", "separa": [0, -72, 0]},
+  {"id": "tampao", "titulo": "Tampão de ¼\" NPT", "nos": ["Tampao"], "material": "Latão usinado", "origem": "estimada", "texto": "Fecha a porta auxiliar de trás. O formato foi estimado, porque não há desenho publicado.", "separa": [0, 0, -30]}
+ ],
+ "corte": {"modo": "malha", "ocultar": ["Parafuso_3", "Parafuso_4", "Parafuso_5"]},
+ "referencias": [
+  {"id": "cad", "titulo": "CAD oficial", "tipo": "cad", "arquivo": "cad-oficial.glb", "unidadesPorMm": 0.001, "giroX": 90, "vista": [32, 20], "nota": "A saliência lateral, o ressalto do topo e a porta frontal foram refinados pela foto e diferem do CAD oficial."},
+  {"id": "foto", "titulo": "Foto da família", "tipo": "imagem", "imagem": "ref-foto.jpg", "vista": [44, 27], "nota": "Foto do fabricante para a família GDR. Mostra um corpo com oito parafusos e sem manopla em T; o CAD oficial da 500B tem seis parafusos e manopla."},
+  {"id": "desenho", "titulo": "Desenho em corte", "tipo": "imagem", "imagem": "ref-corte.jpg", "vista": [0, 0], "corte": true, "nota": "Desenho GDR-500 da ficha, com opções de painel e de escape canalizado que esta variante não tem."}
+ ],
+ "simulacao": {
+  "segundos": 18,
+  "etapas": [
+   {"ate": 0.25, "titulo": "Regulagem", "texto": "O parafuso comprime a mola, que empurra o diafragma e a haste para baixo."},
+   {"ate": 0.5, "titulo": "Abertura", "texto": "O obturador se afasta da sede e o gás passa da entrada para a saída."},
+   {"ate": 0.75, "titulo": "Equilíbrio", "texto": "A pressão de saída empurra o diafragma para cima e reduz a abertura."},
+   {"ate": 0.92, "titulo": "Fechamento", "texto": "Sem consumo na saída, o obturador encosta na sede e o gás para."},
+   {"ate": 1, "titulo": "Alívio", "texto": "O parafuso volta e a mola fica solta. Movimentos ampliados, só para ilustrar."}
+  ],
+  "curvas": {
+   "parafuso": [[0, 0], [0.25, 5], [0.92, 5], [1, 0]],
+   "obturador": [[0.08, 0], [0.25, 1.6], [0.5, 1.6], [0.68, 0.7], [0.76, 0.7], [0.86, 0]],
+   "vazao": [[0, 0.8], [0.06, 0.8], [0.07, 0], [0.2, 0], [0.27, 1], [0.5, 1], [0.68, 0.55], [0.76, 0.55], [0.86, 0]],
+   "alcance": [[0.17, 0], [0.4, 1]]
+  },
+  "movimentos": [
+   {"nos": ["Parafuso_Regulagem", "Barra_T"], "curva": "parafuso", "passo": 1.27},
+   {"nos": ["Prato_Superior"], "curva": "parafuso"},
+   {"nos": ["Prato_Inferior", "Haste_Acionadora", "Obturador", "Disco_Vedacao", "Anel_Obturador"], "curva": "obturador"}
+  ],
+  "molas": [
+   {"no": "Mola_Regulagem", "comprimento": 37.5, "topo": "parafuso", "base": "obturador"},
+   {"no": "Mola_Obturador", "comprimento": 14.1, "topo": "obturador", "base": "nenhuma"}
+  ],
+  "membranas": [{"no": "Diafragma", "curva": "obturador", "raioPlano": 19.5, "raioFixo": 28}],
+  "fluxo": {
+   "quantidade": 1500,
+   "tamanho": 3.4,
+   "velocidade": 0.16,
+   "corEntrada": "#0b57ff",
+   "corSaida": "#19c3ff",
+   "pontos": [
+    [-66, -15.9, -1, 7],
+    [-36, -15.9, -1, 7],
+    [-20, -15.9, -1, 6],
+    [-12.6, -18, -1, 4],
+    [-12.3, -25.5, -1, 2.5],
+    {"volta": 11.6, "y": -27.2},
+    {"volta": 9.4, "y": -25.9},
+    {"volta": 7.4, "y": -25.7, "sede": true},
+    {"volta": 4.4, "y": -23.6},
+    {"volta": 5, "y": -17.5},
+    [8, -15.9, -1, 5],
+    [20, -15.9, -1, 6],
+    [36, -15.9, -1, 7],
+    [66, -15.9, -1, 7]
+   ]
+  }
+ },
+ "medidas": [
+  {"titulo": "Documentadas pelo fabricante", "nota": "Ficha GDR e código de pedido.", "itens": [["Entrada e saída", "½\" NPT"], ["Portas auxiliares", "¼\" NPT"], ["Diâmetro da flange", "80,96 mm"], ["Largura entre bocas", "69,85 mm"], ["Eixo das bocas ao fundo", "32,54 mm"], ["Altura máxima", "147,64 mm"], ["Faixa de saída (código C)", "125 a 225 PSIG"], ["Vedações (código V)", "Fluoroelastômero GLT"]]},
+  {"titulo": "Medidas no CAD oficial", "nota": "Posição de regulagem do arquivo STEP.", "itens": [["Altura nesta posição", "139,75 mm"], ["Diâmetro da flange", "80,95 mm"], ["Círculo dos parafusos", "71,4 mm"], ["Barra da manopla", "57,1 mm"], ["Parafusos", "6"]]},
+  {"titulo": "Estimadas ou ilustrativas", "nota": "Lidas do desenho em corte ou escolhidas para a simulação. Não servem para fabricação, instalação ou segurança.", "itens": [["Curso do obturador", "1,6 mm"], ["Passo da regulagem", "1,27 mm"], ["Fio da mola", "4,8 mm"], ["Tampões", "forma estimada"]]},
+  {
+   "titulo": "Refinadas pela foto",
+   "nota": "Aproximações visuais, diferentes do CAD oficial.",
+   "itens": [
+    ["Altura da saliência sobre a flange", "18,1 mm (CAD: 30,7 mm)"],
+    ["Largura da saliência na face", "12,4 mm (CAD: 18,3 mm)"],
+    ["Distância do eixo à face da saliência", "25,8 mm (CAD: 30,5 mm)"],
+    ["Diâmetro do ressalto do topo", "19,3 mm, anel de 20,9 mm (CAD: 22,2 mm)"],
+    ["Porta frontal", "aberta, 18 fios por polegada"]
+   ]
+  }
+ ]
+}

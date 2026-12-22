@@ -1,0 +1,20 @@
+{
+  "id": "PRM-0011",
+  "mission": "M-00.1A",
+  "version": "1",
+  "date": "2026-12-17T08:06:07-03:00",
+  "agent": "Claude Code",
+  "author": "Samuel Tarif",
+  "objective": "Diretrizes de 2026-12-17 e Missão 00.1A (sincronização e roadmap).",
+  "textStatus": "ORIGINAL",
+  "textFile": "prompts/PRM-0011/texto-original.md",
+  "result": "ver M-00.1A",
+  "status": "EM_USO",
+  "changes": [],
+  "evidenceDocs": [
+    "docs/missao-00-1a-sincronizacao-memoria"
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T08:16:23-03:00",
+  "updatedBy": "Claude Code"
+}

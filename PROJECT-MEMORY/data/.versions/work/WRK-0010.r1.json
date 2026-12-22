@@ -1,0 +1,17 @@
+{
+  "id": "WRK-0010",
+  "agent": "Antigravity",
+  "mission": "M-F3.1",
+  "startedAt": "2026-12-17T11:11:12-03:00",
+  "authorizedPaths": [
+    "docs/missao-f3-1-direcao-artistica/",
+    "PROJECT-MEMORY/"
+  ],
+  "responsibilities": "",
+  "dependencies": [],
+  "status": "ATIVO",
+  "source": "registrado pela CLI",
+  "rev": 1,
+  "updatedAt": "2026-12-17T11:11:12-03:00",
+  "updatedBy": "Antigravity"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "TST-0003",
+  "title": "premium-web-lab Vitest (18 testes na M-03)",
+  "status": "EXISTENTE",
+  "command": "cd \"D:\\REA SITES\\premium-web-lab\"; npm run test:unit",
+  "errors": [],
+  "evidence": "docs/missao-03-assembly-vfx/00-RESUMO-EXECUTIVO.md",
+  "notes": "",
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:54-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

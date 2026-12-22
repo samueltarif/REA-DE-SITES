@@ -1,0 +1,27 @@
+{
+  "id": "ADR-0011",
+  "title": "Aprovação estética exclusivamente humana",
+  "topic": "aprovacao-estetica",
+  "date": "2026-12-16",
+  "problem": "Quando a estética está aprovada?",
+  "context": null,
+  "alternatives": null,
+  "criteria": null,
+  "decision": "Somente com inspeção visual real e aprovação de Samuel; testes e FPS não bastam.",
+  "rationale": "Regra AGENTS.md §3.",
+  "consequences": null,
+  "limitations": null,
+  "owner": "Samuel Tarif",
+  "status": "ACEITA",
+  "evidence": "AGENTS.md",
+  "supersedes": null,
+  "tags": [
+    "validacao",
+    "qualidade",
+    "ui-comercial"
+  ],
+  "sourceLevel": "SAMUEL",
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:50-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

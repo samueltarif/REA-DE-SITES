@@ -1,0 +1,22 @@
+{
+  "id": "CKP-0110",
+  "mission": "M-F5.1",
+  "agent": "Claude Code",
+  "at": "2026-12-22T10:06:39-03:00",
+  "kind": "MANUAL",
+  "step": "Backup feito; camera da foto da ficha alinhada (medir_foto.py)",
+  "done": [],
+  "pending": [],
+  "tests": [],
+  "resumePoint": "Gerar CAD revisado em experimentos-3d/f5-1-volante-herose e GLBs em public/models/s-tarif-industrial",
+  "notes": "",
+  "activeWork": [
+    "WRK-0030"
+  ],
+  "memoryRevision": 578,
+  "dataHash": "64fb479c8a55882e",
+  "files": [],
+  "rev": 1,
+  "updatedAt": "2026-12-22T10:06:39-03:00",
+  "updatedBy": "Claude Code"
+}

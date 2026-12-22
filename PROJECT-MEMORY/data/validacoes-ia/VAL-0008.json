@@ -1,0 +1,17 @@
+{
+  "id": "VAL-0008",
+  "mission": "M-F3.4",
+  "agent": "Antigravity",
+  "date": "2026-12-17T17:02:07-03:00",
+  "result": "PASS",
+  "evidence": [
+    "D:\\REA SITES\\docs\\missao-f3-4-organicos\\00-RESUMO-EXECUTIVO.md",
+    "D:\\REA SITES\\docs\\missao-f3-4-organicos\\01-DIAGNOSTICO-E-DESEMPENHO.md",
+    "D:\\REA SITES\\docs\\missao-f3-4-organicos\\desempenho_f3_4.json"
+  ],
+  "summary": "3 GLBs atualizados aprovados com ressalvas no asset-validator (exit 0, P0:0F P1:0F), 10 pontos dos testes humanos corrigidos, demonstracao animada em 8 etapas funcional em pt-BR, GPU Intel UHD D3D11 37-60 FPS e ADR-0025 10/10 PASS; aguarda revisao visual de Samuel Tarif.",
+  "isHumanApproval": false,
+  "rev": 1,
+  "updatedAt": "2026-12-17T17:02:07-03:00",
+  "updatedBy": "Antigravity"
+}

@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,600&family=DM+Sans:wght@400;500;700&family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,800&family=Syne:wght@700;800&display=swap');
+
+:root {
+  --d-bg: #FAF8FD;
+  --d-mist: #ECE3FA;
+  --d-orchid: #DFCEF7;
+  --d-ink: #250B4E;
+  --d-muted: #5A437E;
+  --d-prism: #140929;
+  --d-ruby: #C8123D;
+  --d-sage: #276454;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Plus Jakarta Sans', sans-serif; background: #EAE4F3; color: var(--d-ink); padding: 36px; display: flex; flex-direction: column; gap: 44px; }
+.scene-stage { position: relative; overflow: hidden; flex-shrink: 0; background: linear-gradient(172deg, #FCFBFD 0%, #EFE8FB 58%, #E1D4F6 100%); box-shadow: 0 24px 64px rgba(34, 12, 68, 0.14); }
+.s-1920 { width: 1920px; height: 1080px; }
+.s-1440 { width: 1440px; height: 900px; }
+.s-1366 { width: 1366px; height: 768px; }
+.s-390 { width: 390px; height: 844px; }
+.s-360 { width: 360px; height: 800px; }
+.water-plane { position: absolute; left: 0; right: 0; bottom: 0; background: linear-gradient(180deg, rgba(223,206,247,0.18) 0%, rgba(196,174,236,0.52) 45%, rgba(176,150,224,0.68) 100%); border-top: 1px solid rgba(255,255,255,0.72); pointer-events: none; }
+.prism-spot { background: radial-gradient(circle at 68% 44%, #3B1876 0%, #190B36 52%, #0E0620 100%); color: #F7F5FC; }
+.d-nav { position: absolute; top: 28px; left: 68px; right: 68px; display: flex; align-items: center; justify-content: space-between; z-index: 6; }
+.d-brand { display: flex; flex-direction: column; line-height: 1.05; }
+.d-brand strong { font-style: italic; font-weight: 800; font-size: 26px; letter-spacing: -0.02em; }
+.d-brand span { font-size: 11px; font-weight: 600; letter-spacing: 0.06em; opacity: 0.78; margin-top: 2px; }
+.d-h1 { font-family: 'Fraunces', serif; font-weight: 600; line-height: 0.98; letter-spacing: -0.02em; }
+.d-h1 em { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 500; }
+.d-cta { display: inline-flex; align-items: center; gap: 10px; padding: 15px 30px; border-radius: 999px; background: var(--d-ink); color: #FAF8FD; font-size: 13px; font-weight: 600; text-decoration: none; width: fit-content; box-shadow: 0 12px 28px rgba(37,11,78,0.22); }
+.jar-wrap { position: absolute; pointer-events: none; z-index: 4; }
+.berry { position: absolute; border-radius: 50%; background: radial-gradient(circle at 30% 28%, #FF7C98 0%, #CA0F3B 50%, #5B0418 100%); box-shadow: inset -5px -6px 12px rgba(45,0,12,0.4), 0 14px 28px rgba(175,16,52,0.26); z-index: 5; }
+.berry-cut { position: absolute; border-radius: 50%; background: radial-gradient(circle at center, #FFE4EA 0%, #F2577A 35%, #9B0A2B 82%, #590316 100%); border: 2px solid #D9204A; z-index: 5; }
+.leaf { position: absolute; border-radius: 3px 34px 3px 34px; background: linear-gradient(135deg, #3D8B74 0%, #205244 100%); box-shadow: 0 10px 20px rgba(32,82,68,0.22); z-index: 3; }
+.droplet { position: absolute; border-radius: 50%; background: radial-gradient(circle at 30% 28%, rgba(255,255,255,0.96) 0%, rgba(226,214,252,0.42) 56%, rgba(146,116,214,0.22) 100%); border: 1px solid rgba(255,255,255,0.88); box-shadow: 0 10px 22px rgba(34,12,68,0.12); z-index: 6; }
+.d-footer { position: absolute; left: 68px; right: 68px; bottom: 24px; padding-top: 14px; border-top: 1px solid rgba(37,11,78,0.14); display: flex; justify-content: space-between; font-size: 12px; z-index: 6; }
+.conceitual-tag { position: absolute; right: 22px; top: 18px; font-size: 10px; font-weight: 600; letter-spacing: 0.08em; opacity: 0.56; z-index: 8; }

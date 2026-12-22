@@ -1,0 +1,44 @@
+{
+  "id": "CKP-0088",
+  "mission": "M-F4",
+  "agent": "Antigravity",
+  "at": "2026-12-21T11:05:52-03:00",
+  "kind": "MANUAL",
+  "step": "2/8 FreeCAD B-Rep DN25 H370 concluido",
+  "done": [
+    "16 solidos FreeCAD validos (FF=115mm, H=370mm) + STEP + FCStd"
+  ],
+  "pending": [
+    "Texturas PBR + Blender GLBs",
+    "Validator",
+    "Lab criogenico + frost GLSL",
+    "Storyboard Figma"
+  ],
+  "tests": [],
+  "resumePoint": "Gerar texturas PBR CC0 + gravura S. Tarif e construir GLBs/renders no Blender.",
+  "notes": "",
+  "activeWork": [
+    "WRK-0024"
+  ],
+  "memoryRevision": 477,
+  "dataHash": "ca0c667911b09bc3",
+  "files": [
+    {
+      "path": "experimentos-3d/f4-criogenico/freecad/build_cryo_valve.py",
+      "exists": true,
+      "kind": "file",
+      "bytes": 19139,
+      "sha256": "53267b0f1dfa1e3fe68de9261d103f0f66e3844dad1046052e40c49d64685e74"
+    },
+    {
+      "path": "experimentos-3d/f4-criogenico/cad/cad_manifest.json",
+      "exists": true,
+      "kind": "file",
+      "bytes": 8782,
+      "sha256": "47b2060e3f49c8f404cd80f33095ae7d07f410fa3bfd970523b5a3bf99abff49"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-21T11:05:52-03:00",
+  "updatedBy": "Antigravity"
+}

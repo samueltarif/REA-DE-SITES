@@ -1,0 +1,18 @@
+{
+  "id": "VAL-0007",
+  "mission": "M-F3.3",
+  "agent": "Antigravity",
+  "date": "2026-12-17T15:35:27-03:00",
+  "result": "PASS",
+  "evidence": [
+    "D:\\REA SITES\\docs\\missao-f3-3-webgl\\00-RESUMO-EXECUTIVO.md",
+    "D:\\REA SITES\\docs\\missao-f3-3-webgl\\02-OTIMIZACAO-E-ASSET-VALIDATOR.md",
+    "D:\\REA SITES\\docs\\missao-f3-3-webgl\\03-COMPARATIVO-BLENDER-VS-WEBGL-E-DESEMPENHO.md",
+    "D:\\REA SITES\\docs\\missao-f3-3-webgl\\desempenho_browser.json"
+  ],
+  "summary": "3 GLBs validados no asset-validator (exit 0), rota /lab/vitaminas compilada e testada em 6 resolucoes com GPU Intel UHD D3D11 (39-60 FPS), 0 erros console/pagina e ADR-0025 10/10 PASS; aguardando revisao visual de Samuel Tarif.",
+  "isHumanApproval": false,
+  "rev": 1,
+  "updatedAt": "2026-12-17T15:35:27-03:00",
+  "updatedBy": "Antigravity"
+}

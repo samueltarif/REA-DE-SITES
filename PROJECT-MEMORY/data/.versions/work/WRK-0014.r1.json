@@ -1,0 +1,21 @@
+{
+  "id": "WRK-0014",
+  "agent": "Antigravity",
+  "mission": "M-F3.3",
+  "startedAt": "2026-12-17T14:49:12-03:00",
+  "authorizedPaths": [
+    "experimentos-3d/f3-3-webgl/",
+    "docs/missao-f3-3-webgl/",
+    "premium-react-engine/src/app/lab/vitaminas/",
+    "premium-react-engine/src/components/lab-vitaminas/",
+    "premium-react-engine/public/models/s-tarif/",
+    "PROJECT-MEMORY/"
+  ],
+  "responsibilities": "",
+  "dependencies": [],
+  "status": "ATIVO",
+  "source": "registrado pela CLI",
+  "rev": 1,
+  "updatedAt": "2026-12-17T14:49:12-03:00",
+  "updatedBy": "Antigravity"
+}

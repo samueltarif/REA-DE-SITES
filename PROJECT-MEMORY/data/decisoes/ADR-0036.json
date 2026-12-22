@@ -1,0 +1,37 @@
+{
+  "id": "ADR-0036",
+  "title": "Diretriz universal de conteudo comercial e direcao artistica dos sites demonstrativos",
+  "topic": "conteudo",
+  "date": "2026-12-18",
+  "problem": "Textos da F3.6 falavam de vidro, cromo, tampa, modelagem e do funcionamento do 3D/site, promovendo o desenvolvimento em vez do produto.",
+  "context": null,
+  "alternatives": null,
+  "criteria": null,
+  "decision": "Todo site futuro, de qualquer segmento: conteudo integral em pt-BR; produtos demonstrativos com a marca S. Tarif; assinatura 'Design e desenvolvimento por S. Tarif'; direcao artistica sofisticada, minimalista e autoral com liberdade criativa da IA; conteudo comercial coerente com o produto e o publico, para o visitante sentir que conhece uma marca profissional; evitar textos sobre desenvolvimento, programacao, tecnologias, modelagem, renderizacao e producao artistica; evitar descricoes da embalagem sem relevancia comercial; manter transparencia discreta sobre o carater demonstrativo (rodape e junto a simulacao de compra); nao inventar certificacoes, avaliacoes, resultados clinicos, dosagens ou beneficios medicos.",
+  "rationale": null,
+  "consequences": null,
+  "limitations": null,
+  "owner": "Samuel Tarif",
+  "status": "ACEITA",
+  "evidence": "PRM-0024 secao 2",
+  "supersedes": null,
+  "tags": [
+    "conteudo",
+    "universal",
+    "comercial",
+    "pt-BR",
+    "marca"
+  ],
+  "sourceLevel": "SAMUEL",
+  "rev": 2,
+  "updatedAt": "2026-12-18T15:40:33-03:00",
+  "updatedBy": "Claude Code",
+  "approvalId": "APR-0033",
+  "acceptedAt": "2026-12-18T15:40:33-03:00",
+  "previous": {
+    "status": "PROPOSTA",
+    "decision": "Todo site futuro, de qualquer segmento: conteudo integral em pt-BR; produtos demonstrativos com a marca S. Tarif; assinatura 'Design e desenvolvimento por S. Tarif'; direcao artistica sofisticada, minimalista e autoral com liberdade criativa da IA; conteudo comercial coerente com o produto e o publico, para o visitante sentir que conhece uma marca profissional; evitar textos sobre desenvolvimento, programacao, tecnologias, modelagem, renderizacao e producao artistica; evitar descricoes da embalagem sem relevancia comercial; manter transparencia discreta sobre o carater demonstrativo (rodape e junto a simulacao de compra); nao inventar certificacoes, avaliacoes, resultados clinicos, dosagens ou beneficios medicos.",
+    "title": "Diretriz universal de conteudo comercial e direcao artistica dos sites demonstrativos",
+    "owner": "Samuel Tarif"
+  }
+}

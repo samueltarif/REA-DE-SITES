@@ -1,0 +1,810 @@
+{
+  "blenderVersion": "5.3.1",
+  "sourceNormalStats": {
+    "mean": [
+      0.498,
+      0.498,
+      0.9927,
+      1.0
+    ],
+    "std": [
+      0.0519,
+      0.0494,
+      0.0054,
+      0.0
+    ],
+    "min": [
+      63,
+      103,
+      237,
+      255
+    ],
+    "max": [
+      191,
+      151,
+      254,
+      255
+    ],
+    "blackRgbPct": 0.0,
+    "distinctRgb": 1441
+  },
+  "sourceRoughStats": {
+    "mean": [
+      0.373,
+      0.373,
+      0.373,
+      1.0
+    ],
+    "std": [
+      0.0262,
+      0.0262,
+      0.0262,
+      0.0
+    ],
+    "min": [
+      82,
+      82,
+      82,
+      255
+    ],
+    "max": [
+      109,
+      109,
+      109,
+      255
+    ],
+    "blackRgbPct": 0.0,
+    "distinctRgb": 28
+  },
+  "current_pbr_metals_save_array_png_disk": {
+    "mean": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "std": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "min": [
+      0,
+      0,
+      0,
+      255
+    ],
+    "max": [
+      0,
+      0,
+      0,
+      255
+    ],
+    "blackRgbPct": 100.0,
+    "distinctRgb": 1
+  },
+  "current_pbr_metals_sha256": "9be4f963a866e9fc528b6a7cd765a92a66f6cc1dac97d3c22affdc52bea0e1bf",
+  "cases": [
+    {
+      "case": "noncolor_write_before_cs_alphaT",
+      "colorspace": "Non-Color",
+      "order": "before_colorspace",
+      "alpha": true,
+      "afterWrite": {
+        "mean": [
+          0.498,
+          0.498,
+          0.9927,
+          1.0
+        ],
+        "std": [
+          0.0519,
+          0.0494,
+          0.0054,
+          0.0
+        ],
+        "min": [
+          63,
+          103,
+          237,
+          255
+        ],
+        "max": [
+          191,
+          151,
+          254,
+          255
+        ],
+        "blackRgbPct": 0.0,
+        "distinctRgb": 1441
+      },
+      "afterColorspaceChange": {
+        "mean": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "std": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "min": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "max": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "blackRgbPct": 100.0,
+        "distinctRgb": 1
+      },
+      "reloadedFromPng": {
+        "mean": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "std": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "min": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "max": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "blackRgbPct": 100.0,
+        "distinctRgb": 1
+      },
+      "pngSha256": "9be4f963a866e9fc528b6a7cd765a92a66f6cc1dac97d3c22affdc52bea0e1bf",
+      "glbExtracted": {
+        "mean": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "std": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "min": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "max": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "blackRgbPct": 100.0,
+        "distinctRgb": 1
+      },
+      "glbImageSha256": "9be4f963a866e9fc528b6a7cd765a92a66f6cc1dac97d3c22affdc52bea0e1bf"
+    },
+    {
+      "case": "noncolor_write_after_cs_alphaT",
+      "colorspace": "Non-Color",
+      "order": "after_colorspace",
+      "alpha": true,
+      "afterWrite": {
+        "mean": [
+          0.498,
+          0.498,
+          0.9927,
+          1.0
+        ],
+        "std": [
+          0.0519,
+          0.0494,
+          0.0054,
+          0.0
+        ],
+        "min": [
+          63,
+          103,
+          237,
+          255
+        ],
+        "max": [
+          191,
+          151,
+          254,
+          255
+        ],
+        "blackRgbPct": 0.0,
+        "distinctRgb": 1441
+      },
+      "afterColorspaceChange": {
+        "mean": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "std": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "min": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "max": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "blackRgbPct": 100.0,
+        "distinctRgb": 1
+      },
+      "reloadedFromPng": {
+        "mean": [
+          0.498,
+          0.498,
+          0.9927,
+          1.0
+        ],
+        "std": [
+          0.0519,
+          0.0494,
+          0.0054,
+          0.0
+        ],
+        "min": [
+          63,
+          103,
+          237,
+          255
+        ],
+        "max": [
+          191,
+          151,
+          254,
+          255
+        ],
+        "blackRgbPct": 0.0,
+        "distinctRgb": 1441
+      },
+      "pngSha256": "fa41d8d826551fdf82491e77451e231a3c7788e2313634770c8984b25ccc29f2",
+      "glbExtracted": {
+        "mean": [
+          0.498,
+          0.498,
+          0.9927,
+          1.0
+        ],
+        "std": [
+          0.0519,
+          0.0494,
+          0.0054,
+          0.0
+        ],
+        "min": [
+          63,
+          103,
+          237,
+          255
+        ],
+        "max": [
+          191,
+          151,
+          254,
+          255
+        ],
+        "blackRgbPct": 0.0,
+        "distinctRgb": 1441
+      },
+      "glbImageSha256": "fa41d8d826551fdf82491e77451e231a3c7788e2313634770c8984b25ccc29f2"
+    },
+    {
+      "case": "noncolor_write_after_cs_alphaF",
+      "colorspace": "Non-Color",
+      "order": "after_colorspace",
+      "alpha": false,
+      "afterWrite": {
+        "mean": [
+          0.498,
+          0.498,
+          0.9927,
+          1.0
+        ],
+        "std": [
+          0.0519,
+          0.0494,
+          0.0054,
+          0.0
+        ],
+        "min": [
+          63,
+          103,
+          237,
+          255
+        ],
+        "max": [
+          191,
+          151,
+          254,
+          255
+        ],
+        "blackRgbPct": 0.0,
+        "distinctRgb": 1441
+      },
+      "afterColorspaceChange": {
+        "mean": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "std": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "min": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "max": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "blackRgbPct": 100.0,
+        "distinctRgb": 1
+      },
+      "reloadedFromPng": {
+        "mean": [
+          0.498,
+          0.498,
+          0.9927,
+          1.0
+        ],
+        "std": [
+          0.0519,
+          0.0494,
+          0.0054,
+          0.0
+        ],
+        "min": [
+          63,
+          103,
+          237,
+          255
+        ],
+        "max": [
+          191,
+          151,
+          254,
+          255
+        ],
+        "blackRgbPct": 0.0,
+        "distinctRgb": 1441
+      },
+      "pngSha256": "4da9f64a6a5d68d1e44ccb952273e67ac7c179bb2d3127631dfe9add77c27ba1",
+      "glbExtracted": {
+        "mean": [
+          0.498,
+          0.498,
+          0.9927,
+          1.0
+        ],
+        "std": [
+          0.0519,
+          0.0494,
+          0.0054,
+          0.0
+        ],
+        "min": [
+          63,
+          103,
+          237,
+          255
+        ],
+        "max": [
+          191,
+          151,
+          254,
+          255
+        ],
+        "blackRgbPct": 0.0,
+        "distinctRgb": 1441
+      },
+      "glbImageSha256": "4da9f64a6a5d68d1e44ccb952273e67ac7c179bb2d3127631dfe9add77c27ba1"
+    },
+    {
+      "case": "srgb_write_before_cs_alphaT",
+      "colorspace": "sRGB",
+      "order": "before_colorspace",
+      "alpha": true,
+      "afterWrite": {
+        "mean": [
+          0.373,
+          0.373,
+          0.373,
+          1.0
+        ],
+        "std": [
+          0.0262,
+          0.0262,
+          0.0262,
+          0.0
+        ],
+        "min": [
+          82,
+          82,
+          82,
+          255
+        ],
+        "max": [
+          109,
+          109,
+          109,
+          255
+        ],
+        "blackRgbPct": 0.0,
+        "distinctRgb": 28
+      },
+      "afterColorspaceChange": {
+        "mean": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "std": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "min": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "max": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "blackRgbPct": 100.0,
+        "distinctRgb": 1
+      },
+      "reloadedFromPng": {
+        "mean": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "std": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "min": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "max": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "blackRgbPct": 100.0,
+        "distinctRgb": 1
+      },
+      "pngSha256": "07453a08bb9f2bd91888cda1ff22762471339d35551df4e54db6fdbf82b97a27",
+      "glbExtracted": {
+        "mean": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "std": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "min": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "max": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "blackRgbPct": 100.0,
+        "distinctRgb": 1
+      },
+      "glbImageSha256": "07453a08bb9f2bd91888cda1ff22762471339d35551df4e54db6fdbf82b97a27"
+    },
+    {
+      "case": "srgb_write_after_cs_alphaT",
+      "colorspace": "sRGB",
+      "order": "after_colorspace",
+      "alpha": true,
+      "afterWrite": {
+        "mean": [
+          0.373,
+          0.373,
+          0.373,
+          1.0
+        ],
+        "std": [
+          0.0262,
+          0.0262,
+          0.0262,
+          0.0
+        ],
+        "min": [
+          82,
+          82,
+          82,
+          255
+        ],
+        "max": [
+          109,
+          109,
+          109,
+          255
+        ],
+        "blackRgbPct": 0.0,
+        "distinctRgb": 28
+      },
+      "afterColorspaceChange": {
+        "mean": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "std": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "min": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "max": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "blackRgbPct": 100.0,
+        "distinctRgb": 1
+      },
+      "reloadedFromPng": {
+        "mean": [
+          0.373,
+          0.373,
+          0.373,
+          1.0
+        ],
+        "std": [
+          0.0262,
+          0.0262,
+          0.0262,
+          0.0
+        ],
+        "min": [
+          82,
+          82,
+          82,
+          255
+        ],
+        "max": [
+          109,
+          109,
+          109,
+          255
+        ],
+        "blackRgbPct": 0.0,
+        "distinctRgb": 28
+      },
+      "pngSha256": "b3ad8ef9a2922096e06cc41120162bf74bfd837499baaa552f48a162af5abb9c",
+      "glbExtracted": {
+        "mean": [
+          0.373,
+          0.373,
+          0.373,
+          1.0
+        ],
+        "std": [
+          0.0262,
+          0.0262,
+          0.0262,
+          0.0
+        ],
+        "min": [
+          82,
+          82,
+          82,
+          255
+        ],
+        "max": [
+          109,
+          109,
+          109,
+          255
+        ],
+        "blackRgbPct": 0.0,
+        "distinctRgb": 28
+      },
+      "glbImageSha256": "b3ad8ef9a2922096e06cc41120162bf74bfd837499baaa552f48a162af5abb9c"
+    },
+    {
+      "case": "roughness_noncolor_after_cs_alphaF",
+      "colorspace": "Non-Color",
+      "order": "after_colorspace",
+      "alpha": false,
+      "afterWrite": {
+        "mean": [
+          0.373,
+          0.373,
+          0.373,
+          1.0
+        ],
+        "std": [
+          0.0262,
+          0.0262,
+          0.0262,
+          0.0
+        ],
+        "min": [
+          82,
+          82,
+          82,
+          255
+        ],
+        "max": [
+          109,
+          109,
+          109,
+          255
+        ],
+        "blackRgbPct": 0.0,
+        "distinctRgb": 28
+      },
+      "afterColorspaceChange": {
+        "mean": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "std": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "min": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "max": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "blackRgbPct": 100.0,
+        "distinctRgb": 1
+      },
+      "reloadedFromPng": {
+        "mean": [
+          0.373,
+          0.373,
+          0.373,
+          1.0
+        ],
+        "std": [
+          0.0262,
+          0.0262,
+          0.0262,
+          0.0
+        ],
+        "min": [
+          82,
+          82,
+          82,
+          255
+        ],
+        "max": [
+          109,
+          109,
+          109,
+          255
+        ],
+        "blackRgbPct": 0.0,
+        "distinctRgb": 28
+      },
+      "pngSha256": "d5bd6530a293b3858d3acd67841989b6a91a412f9bb8dcee5a7d86557d7f7e8d",
+      "glbExtracted": {
+        "mean": [
+          0.373,
+          0.373,
+          0.373,
+          1.0
+        ],
+        "std": [
+          0.0262,
+          0.0262,
+          0.0262,
+          0.0
+        ],
+        "min": [
+          82,
+          82,
+          82,
+          255
+        ],
+        "max": [
+          109,
+          109,
+          109,
+          255
+        ],
+        "blackRgbPct": 0.0,
+        "distinctRgb": 28
+      },
+      "glbImageSha256": "d5bd6530a293b3858d3acd67841989b6a91a412f9bb8dcee5a7d86557d7f7e8d"
+    }
+  ]
+}

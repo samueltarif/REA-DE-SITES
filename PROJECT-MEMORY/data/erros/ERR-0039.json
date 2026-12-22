@@ -1,0 +1,59 @@
+{
+  "subcategory": null,
+  "tags": [
+    "seguranca",
+    "dependencias",
+    "fizzi"
+  ],
+  "discoveredAt": "2026-12-17",
+  "originMission": "M-03.1C",
+  "identifiedInMission": "M-00.1A",
+  "discoveredBy": "Claude Code",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": "totais do relatório; separação runtime×dev preliminar",
+  "reproduction": null,
+  "proposedFix": "Após aprovação visual dos protótipos e antes de comercializar/publicar: atualização controlada (Next 15+, React 19, R3F 9, Drei 10), remover cadeia slice-machine se o Prismic não for usado, meta `npm audit --omit=dev` sem críticas/altas. Até lá: só 127.0.0.1, sem credenciais de produção nem dados reais.",
+  "appliedFix": null,
+  "fixedAt": null,
+  "fixedBy": null,
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": null,
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-17T08:20:16-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial"
+    }
+  ],
+  "fixEvidence": [],
+  "sourceLevel": "RELATORIO",
+  "id": "ERR-0039",
+  "title": "53 vulnerabilidades npm audit no premium-react-engine (4 críticas, 23 altas)",
+  "category": "seguranca",
+  "classification": "RISCO",
+  "status": "ABERTO",
+  "severity": "P1",
+  "symptoms": "npm audit da M-03.1C: 53 (4 low, 22 moderate, 23 high, 4 critical). Separação preliminar pelo lockfile: 9 na cadeia de execução (críticas: next, cross-spawn; altas: nanoid, postcss, source-map-js) e 44 somente de desenvolvimento (slice-machine, eslint, express...). Bloqueante (P0) antes de qualquer publicação. NÃO encerrar até a missão de segurança.",
+  "evidence": [
+    "docs/missao-03-1c-fizzi-engine/metricas/npm-audit.json",
+    "docs/missao-03-1c-fizzi-engine/02-INVENTARIO-DE-DEPENDENCIAS.md",
+    "docs/missao-00-1a-sincronizacao-memoria/evidencias/npm-audit-runtime-x-dev.md"
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T08:20:16-03:00",
+  "updatedBy": "Claude Code"
+}

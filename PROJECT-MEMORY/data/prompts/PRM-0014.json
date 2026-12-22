@@ -1,0 +1,20 @@
+{
+  "id": "PRM-0014",
+  "mission": "M-F1",
+  "version": "1",
+  "date": "2026-12-17T10:32:13-03:00",
+  "agent": "Claude Code",
+  "author": "Samuel Tarif",
+  "objective": "Auditoria independente da M-F1 (achados A–F) e atualização estratégica: F3 vitaminas em gomas, marca única S. Tarif, direção artística universal, objetivos do Site 01 e status do Figma MCP.",
+  "textStatus": "ORIGINAL",
+  "textFile": "prompts/PRM-0014/texto-original.md",
+  "result": "ver docs/auditoria-f1-claude-code/",
+  "status": "EM_USO",
+  "changes": [],
+  "evidenceDocs": [
+    "docs/auditoria-f1-claude-code"
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T11:05:00-03:00",
+  "updatedBy": "Claude Code"
+}

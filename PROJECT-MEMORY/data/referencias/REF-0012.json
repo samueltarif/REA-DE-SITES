@@ -1,0 +1,11 @@
+{
+  "id": "REF-0012",
+  "name": "Válvula HEROSE 01321.2533.002 do Site 02 (M-F5.1)",
+  "url": "n/a",
+  "status": "APROVADA_PELO_USUARIO",
+  "evidence": "APR-0052: APR-0052 (PRM-0029, item 6); docs/missao-f5-1-volante/RELATORIO-M-F5.1.md; commit 5bef055",
+  "focus": "Referência de qualidade visual para os próximos modelos industriais: proporções medidas em foto com câmera calibrada, acabamento e relevo. Modelo em premium-react-engine/public/models/s-tarif-industrial; comparativos em docs/missao-f5-1-volante. Não vale como especificação oficial: há medidas estimadas.",
+  "rev": 1,
+  "updatedAt": "2026-12-22T11:02:20-03:00",
+  "updatedBy": "Claude Code"
+}

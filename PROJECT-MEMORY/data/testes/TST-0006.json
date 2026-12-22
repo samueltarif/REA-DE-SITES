@@ -1,0 +1,14 @@
+{
+  "id": "TST-0006",
+  "title": "Regressão de geração PBR (canais de normal/roughness preservados)",
+  "status": "EXISTENTE",
+  "command": "python -m unittest \"D:\\REA SITES\\3d-toolchain\\tests\\test_pbr_texture_generation.py\"",
+  "errors": [
+    "ERR-0001"
+  ],
+  "evidence": "docs/missao-03-1b-2-pbr-fix/testes/regressao-depois-sucesso.txt",
+  "notes": "Criado na M-03.1B.2 (em andamento).",
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:54-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

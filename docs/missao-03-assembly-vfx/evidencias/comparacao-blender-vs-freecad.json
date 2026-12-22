@@ -1,0 +1,101 @@
+{
+  "blenderOnlyRef": {
+    "glbBytes": 960464,
+    "stats": {
+      "meshCount": 9,
+      "primitiveCount": 9,
+      "vertexCount": 16304,
+      "triangleCount": 21566,
+      "materialNames": [
+        "Mat_Valve_GripRubber",
+        "Mat_Valve_CastBronze",
+        "Mat_Valve_MachinedBrass",
+        "Mat_Inox_Polido",
+        "Mat_Inox_Escovado",
+        "Mat_Valve_Elastomer"
+      ],
+      "nodeNames": [
+        "Valve_ActuatorWheel",
+        "Valve_BodyCore",
+        "Valve_BonnetGland",
+        "Valve_ControlBall",
+        "Valve_ControlStem",
+        "Valve_CutawayCap",
+        "Valve_InletFlange",
+        "Valve_OutletFlange",
+        "Valve_SeatSeal",
+        "Valve_Demo_Assembly"
+      ],
+      "imageCount": 2,
+      "boundsM": {
+        "widthM": 0.162,
+        "heightM": 0.111,
+        "depthM": 0.096
+      },
+      "boundsMm": {
+        "widthMm": 162.0,
+        "heightMm": 111.0,
+        "depthMm": 96.0
+      }
+    }
+  },
+  "freecadToBlender": {
+    "glbBytes": 3812800,
+    "stats": {
+      "meshCount": 9,
+      "primitiveCount": 9,
+      "vertexCount": 64489,
+      "triangleCount": 80068,
+      "materialNames": [
+        "Mat_Valve_GripRubber",
+        "Mat_Valve_CastBronze",
+        "Mat_Valve_MachinedBrass",
+        "Mat_Inox_Polido",
+        "Mat_Inox_Escovado",
+        "Mat_Valve_Elastomer"
+      ],
+      "nodeNames": [
+        "Valve_ActuatorWheel",
+        "Valve_BodyCore",
+        "Valve_BonnetGland",
+        "Valve_ControlBall",
+        "Valve_ControlStem",
+        "Valve_CutawayCap",
+        "Valve_InletFlange",
+        "Valve_OutletFlange",
+        "Valve_SeatSeal",
+        "Valve_Demo_Assembly"
+      ],
+      "imageCount": 12,
+      "boundsM": {
+        "widthM": 0.227,
+        "heightM": 0.17,
+        "depthM": 0.104
+      },
+      "boundsMm": {
+        "widthMm": 227.0,
+        "heightMm": 170.0,
+        "depthMm": 104.0
+      }
+    },
+    "dimensionalValidation": {
+      "dimensionalParityOk": true,
+      "materialsOk": true,
+      "nodesOk": true,
+      "hasEmbeddedTextures": true,
+      "publicGlbSyncedOk": true
+    },
+    "diffsMm": {
+      "widthDiffMm": 0.0,
+      "heightDiffMm": 0.0,
+      "depthDiffMm": 0.0
+    }
+  },
+  "explosionAudit": {
+    "stepsCheckedForwardAndReverse": 21,
+    "finalExplodedOverlaps": [],
+    "nonMatedTrajectoryCollisions": [],
+    "collisionFreeAtFinal": true,
+    "collisionFreeTrajectory": true
+  }
+}

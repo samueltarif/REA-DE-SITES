@@ -1,0 +1,15 @@
+{
+ "ressaltoX": 42.56,
+ "ressaltoRaio": 20.88,
+ "bojo": {
+  "meiaLargura": 29.56,
+  "fundo": 29.84,
+  "expoente": 2.16,
+  "concordancia": 1.59,
+  "meioComprimento": 41.84
+ },
+ "erroContornoPx": {
+  "medio": 0.64,
+  "max": 1.77
+ }
+}

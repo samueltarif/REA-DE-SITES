@@ -1,0 +1,53 @@
+{
+  "subcategory": null,
+  "tags": [],
+  "discoveredAt": "2026-12-21",
+  "originMission": null,
+  "identifiedInMission": "M-F4.1",
+  "discoveredBy": "Claude Code",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": null,
+  "fixedAt": null,
+  "fixedBy": null,
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": null,
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-21T14:30:44-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial"
+    }
+  ],
+  "fixEvidence": [],
+  "sourceLevel": null,
+  "id": "ERR-0086",
+  "title": "Vista explodida cortada no topo e explosão manual instantânea",
+  "category": "camera",
+  "classification": "DEFEITO",
+  "status": "ABERTO",
+  "severity": "P1",
+  "symptoms": "Enquadramento fixo; alternância 0/1 sem transição; corrigido com ajuste à caixa e sequência suavizada",
+  "evidence": [
+    "docs/missao-f4-1-refinamento-criogenico/comparativos/14-vista-explodida.jpg"
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-21T14:30:44-03:00",
+  "updatedBy": "Claude Code"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "PRM-0025",
+  "mission": "M-F3.7A",
+  "version": "1",
+  "date": "2026-12-21T08:06:15-03:00",
+  "agent": "Antigravity",
+  "author": "Samuel Tarif",
+  "objective": "Refinar transicoes visuais entre secoes, rodape e indicador lateral de /vitaminas e realizar auditoria independente da M-F3.7 e da reutilizacao do motor.",
+  "textStatus": "ORIGINAL",
+  "textFile": "prompts/PRM-0025/texto-original.md",
+  "result": "Em execucao",
+  "status": "EM_USO",
+  "changes": [],
+  "evidenceDocs": [],
+  "rev": 1,
+  "updatedAt": "2026-12-21T08:06:15-03:00",
+  "updatedBy": "Antigravity"
+}

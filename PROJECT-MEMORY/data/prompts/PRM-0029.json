@@ -1,0 +1,20 @@
+{
+  "version": "1",
+  "author": "Samuel Tarif",
+  "textStatus": "ORIGINAL",
+  "id": "PRM-0029",
+  "mission": "M-F5.1",
+  "date": "2026-12-22T14:01:05Z",
+  "agent": "Claude Code",
+  "textFile": "prompts/PRM-0029/texto-original.md",
+  "objective": "Aprovacao visual com ressalvas da M-F5 e da M-F5.1, regularizacao da memoria, commit local e referencia de qualidade.",
+  "result": "Aprovacoes APR-0049 a APR-0052, pendencias ERR-0093 e ERR-0094, referencia de qualidade e commit local 5bef055.",
+  "status": "EM_USO",
+  "changes": [],
+  "evidenceDocs": [
+    "D:/REA SITES/docs/missao-f5-1-volante/RELATORIO-M-F5.1.md"
+  ],
+  "rev": 2,
+  "updatedAt": "2026-12-22T11:02:21-03:00",
+  "updatedBy": "Claude Code"
+}

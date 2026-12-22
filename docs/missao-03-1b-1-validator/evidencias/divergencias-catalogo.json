@@ -1,0 +1,487 @@
+{
+  "geradoEm": "2026-12-16T17:37:28.792Z",
+  "aviso": "Somente leitura; o catálogo original não é alterado. Não constitui parecer jurídico.",
+  "total": 45,
+  "comDivergencias": 45,
+  "recursos": [
+    {
+      "id": "cad-generant-4gdr-500b-step",
+      "formato": "STEP",
+      "classificacao": "SOMENTE_ESTUDO",
+      "arquivoExiste": true,
+      "hashConfere": true,
+      "divergencias": [
+        "estado_validacao = BAIXADO"
+      ]
+    },
+    {
+      "id": "cad-generant-4gdr-500b-glb",
+      "formato": "GLB",
+      "classificacao": "SOMENTE_ESTUDO",
+      "arquivoExiste": true,
+      "hashConfere": true,
+      "divergencias": [
+        "estado_validacao = BAIXADO",
+        "polígonos não preenchidos"
+      ]
+    },
+    {
+      "id": "cad-generant-4gdr-1000b-step",
+      "formato": "STEP",
+      "classificacao": "SOMENTE_ESTUDO",
+      "arquivoExiste": true,
+      "hashConfere": true,
+      "divergencias": [
+        "estado_validacao = BAIXADO"
+      ]
+    },
+    {
+      "id": "cad-generant-4gdr-1000b-glb",
+      "formato": "GLB",
+      "classificacao": "SOMENTE_ESTUDO",
+      "arquivoExiste": true,
+      "hashConfere": true,
+      "divergencias": [
+        "estado_validacao = BAIXADO",
+        "polígonos não preenchidos"
+      ]
+    },
+    {
+      "id": "cad-generant-crv-500b-step",
+      "formato": "STEP",
+      "classificacao": "SOMENTE_ESTUDO",
+      "arquivoExiste": true,
+      "hashConfere": true,
+      "divergencias": [
+        "estado_validacao = BAIXADO"
+      ]
+    },
+    {
+      "id": "cad-generant-crv-500b-glb",
+      "formato": "GLB",
+      "classificacao": "SOMENTE_ESTUDO",
+      "arquivoExiste": true,
+      "hashConfere": true,
+      "divergencias": [
+        "estado_validacao = BAIXADO",
+        "polígonos não preenchidos"
+      ]
+    },
+    {
+      "id": "cad-generant-crv-4-step",
+      "formato": "STEP",
+      "classificacao": "SOMENTE_ESTUDO",
+      "arquivoExiste": true,
+      "hashConfere": true,
+      "divergencias": [
+        "estado_validacao = BAIXADO"
+      ]
+    },
+    {
+      "id": "cad-generant-crv-4-glb",
+      "formato": "GLB",
+      "classificacao": "SOMENTE_ESTUDO",
+      "arquivoExiste": true,
+      "hashConfere": true,
+      "divergencias": [
+        "estado_validacao = BAIXADO",
+        "polígonos não preenchidos"
+      ]
+    },
+    {
+      "id": "cad-generant-pmv-2f-step",
+      "formato": "STEP",
+      "classificacao": "SOMENTE_ESTUDO",
+      "arquivoExiste": true,
+      "hashConfere": true,
+      "divergencias": [
+        "estado_validacao = BAIXADO"
+      ]
+    },
+    {
+      "id": "cad-generant-pmv-2f-glb",
+      "formato": "GLB",
+      "classificacao": "SOMENTE_ESTUDO",
+      "arquivoExiste": true,
+      "hashConfere": true,
+      "divergencias": [
+        "estado_validacao = BAIXADO",
+        "polígonos não preenchidos"
+      ]
+    },
+    {
+      "id": "cad-generant-cv-375-step",
+      "formato": "STEP",
+      "classificacao": "SOMENTE_ESTUDO",
+      "arquivoExiste": true,
+      "hashConfere": true,
+      "divergencias": [
+        "estado_validacao = BAIXADO"
+      ]
+    },
+    {
+      "id": "cad-generant-cv-375-glb",
+      "formato": "GLB",
+      "classificacao": "SOMENTE_ESTUDO",
+      "arquivoExiste": true,
+      "hashConfere": true,
+      "divergencias": [
+        "estado_validacao = BAIXADO",
+        "polígonos não preenchidos"
+      ]
+    },
+    {
+      "id": "art-ph-camera_01-blend",
+      "formato": "BLEND",
+      "classificacao": "COMERCIAL_WEB_APROVADO",
+      "arquivoExiste": true,
+      "hashConfere": true,
+      "divergencias": [
+        "estado_validacao = BAIXADO"
+      ]
+    },
+    {
+      "id": "art-ph-camera_01-gltf",
+      "formato": "GLTF",
+      "classificacao": "COMERCIAL_WEB_APROVADO",
+      "arquivoExiste": true,
+      "hashConfere": true,
+      "divergencias": [
+        "estado_validacao = BAIXADO",
+        "polígonos não preenchidos"
+      ]
+    },
+    {
+      "id": "art-ph-brass_blowtorch-blend",
+      "formato": "BLEND",
+      "classificacao": "COMERCIAL_WEB_APROVADO",
+      "arquivoExiste": true,
+      "hashConfere": true,
+      "divergencias": [
+        "estado_validacao = BAIXADO"
+      ]
+    },
+    {
+      "id": "art-ph-brass_blowtorch-gltf",
+      "formato": "GLTF",
+      "classificacao": "COMERCIAL_WEB_APROVADO",
+      "arquivoExiste": true,
+      "hashConfere": true,
+      "divergencias": [
+        "estado_validacao = BAIXADO",
+        "polígonos não preenchidos"
+      ]
+    },
+    {
+      "id": "art-ph-bench_vice_01-blend",
+      "formato": "BLEND",
+      "classificacao": "COMERCIAL_WEB_APROVADO",
+      "arquivoExiste": true,
+      "hashConfere": true,
+      "divergencias": [
+        "estado_validacao = BAIXADO"
+      ]
+    },
+    {
+      "id": "art-ph-bench_vice_01-gltf",
+      "formato": "GLTF",
+      "classificacao": "COMERCIAL_WEB_APROVADO",
+      "arquivoExiste": true,
+      "hashConfere": true,
+      "divergencias": [
+        "estado_validacao = BAIXADO",
+        "polígonos não preenchidos"
+      ]
+    },
+    {
+      "id": "art-ph-alarm_clock_01-blend",
+      "formato": "BLEND",
+      "classificacao": "COMERCIAL_WEB_APROVADO",
+      "arquivoExiste": true,
+      "hashConfere": true,
+      "divergencias": [
+        "estado_validacao = BAIXADO"
+      ]
+    },
+    {
+      "id": "art-ph-alarm_clock_01-gltf",
+      "formato": "GLTF",
+      "classificacao": "COMERCIAL_WEB_APROVADO",
+      "arquivoExiste": true,
+      "hashConfere": true,
+      "divergencias": [
+        "estado_validacao = BAIXADO",
+        "polígonos não preenchidos"
+      ]
+    },
+    {
+      "id": "hdri-ph-studio_small_09",
+      "formato": "HDR",
+      "classificacao": "COMERCIAL_WEB_APROVADO",
+      "arquivoExiste": true,
+      "hashConfere": true,
+      "divergencias": [
+        "estado_validacao = BAIXADO"
+      ]
+    },
+    {
+      "id": "hdri-ph-studio_small_08",
+      "formato": "HDR",
+      "classificacao": "COMERCIAL_WEB_APROVADO",
+      "arquivoExiste": true,
+      "hashConfere": true,
+      "divergencias": [
+        "estado_validacao = BAIXADO"
+      ]
+    },
+    {
+      "id": "hdri-ph-brown_photostudio_02",
+      "formato": "HDR",
+      "classificacao": "COMERCIAL_WEB_APROVADO",
+      "arquivoExiste": true,
+      "hashConfere": true,
+      "divergencias": [
+        "estado_validacao = BAIXADO"
+      ]
+    },
+    {
+      "id": "hdri-ph-photo_studio_01",
+      "formato": "HDR",
+      "classificacao": "COMERCIAL_WEB_APROVADO",
+      "arquivoExiste": true,
+      "hashConfere": true,
+      "divergencias": [
+        "estado_validacao = BAIXADO"
+      ]
+    },
+    {
+      "id": "hdri-ph-cayley_interior",
+      "formato": "HDR",
+      "classificacao": "COMERCIAL_WEB_APROVADO",
+      "arquivoExiste": true,
+      "hashConfere": true,
+      "divergencias": [
+        "estado_validacao = BAIXADO"
+      ]
+    },
+    {
+      "id": "hdri-ph-studio_small_03",
+      "formato": "HDR",
+      "classificacao": "COMERCIAL_WEB_APROVADO",
+      "arquivoExiste": true,
+      "hashConfere": true,
+      "divergencias": [
+        "estado_validacao = BAIXADO"
+      ]
+    },
+    {
+      "id": "acg-metal049a",
+      "formato": "ZIP/2K-JPG",
+      "classificacao": "COMERCIAL_WEB_APROVADO",
+      "arquivoExiste": true,
+      "hashConfere": null,
+      "divergencias": [
+        "caminho_local aponta para uma pasta: hash não verificável",
+        "estado_validacao = BAIXADO"
+      ]
+    },
+    {
+      "id": "acg-metal032",
+      "formato": "ZIP/2K-JPG",
+      "classificacao": "COMERCIAL_WEB_APROVADO",
+      "arquivoExiste": true,
+      "hashConfere": null,
+      "divergencias": [
+        "caminho_local aponta para uma pasta: hash não verificável",
+        "estado_validacao = BAIXADO"
+      ]
+    },
+    {
+      "id": "acg-metal009",
+      "formato": "ZIP/2K-JPG",
+      "classificacao": "COMERCIAL_WEB_APROVADO",
+      "arquivoExiste": true,
+      "hashConfere": null,
+      "divergencias": [
+        "caminho_local aponta para uma pasta: hash não verificável",
+        "estado_validacao = BAIXADO"
+      ]
+    },
+    {
+      "id": "acg-metal038",
+      "formato": "ZIP/2K-JPG",
+      "classificacao": "COMERCIAL_WEB_APROVADO",
+      "arquivoExiste": true,
+      "hashConfere": null,
+      "divergencias": [
+        "caminho_local aponta para uma pasta: hash não verificável",
+        "estado_validacao = BAIXADO"
+      ]
+    },
+    {
+      "id": "acg-metal007",
+      "formato": "ZIP/2K-JPG",
+      "classificacao": "COMERCIAL_WEB_APROVADO",
+      "arquivoExiste": true,
+      "hashConfere": null,
+      "divergencias": [
+        "caminho_local aponta para uma pasta: hash não verificável",
+        "estado_validacao = BAIXADO"
+      ]
+    },
+    {
+      "id": "acg-metal048a",
+      "formato": "ZIP/2K-JPG",
+      "classificacao": "COMERCIAL_WEB_APROVADO",
+      "arquivoExiste": true,
+      "hashConfere": null,
+      "divergencias": [
+        "caminho_local aponta para uma pasta: hash não verificável",
+        "estado_validacao = BAIXADO"
+      ]
+    },
+    {
+      "id": "acg-metal008",
+      "formato": "ZIP/2K-JPG",
+      "classificacao": "COMERCIAL_WEB_APROVADO",
+      "arquivoExiste": true,
+      "hashConfere": null,
+      "divergencias": [
+        "caminho_local aponta para uma pasta: hash não verificável",
+        "estado_validacao = BAIXADO"
+      ]
+    },
+    {
+      "id": "acg-metal047b",
+      "formato": "ZIP/2K-JPG",
+      "classificacao": "COMERCIAL_WEB_APROVADO",
+      "arquivoExiste": true,
+      "hashConfere": null,
+      "divergencias": [
+        "caminho_local aponta para uma pasta: hash não verificável",
+        "estado_validacao = BAIXADO"
+      ]
+    },
+    {
+      "id": "acg-metal055a",
+      "formato": "ZIP/2K-JPG",
+      "classificacao": "COMERCIAL_WEB_APROVADO",
+      "arquivoExiste": true,
+      "hashConfere": null,
+      "divergencias": [
+        "caminho_local aponta para uma pasta: hash não verificável",
+        "estado_validacao = BAIXADO"
+      ]
+    },
+    {
+      "id": "acg-metal012",
+      "formato": "ZIP/2K-JPG",
+      "classificacao": "COMERCIAL_WEB_APROVADO",
+      "arquivoExiste": true,
+      "hashConfere": null,
+      "divergencias": [
+        "caminho_local aponta para uma pasta: hash não verificável",
+        "estado_validacao = BAIXADO"
+      ]
+    },
+    {
+      "id": "acg-paintedmetal004",
+      "formato": "ZIP/2K-JPG",
+      "classificacao": "COMERCIAL_WEB_APROVADO",
+      "arquivoExiste": true,
+      "hashConfere": null,
+      "divergencias": [
+        "caminho_local aponta para uma pasta: hash não verificável",
+        "estado_validacao = BAIXADO"
+      ]
+    },
+    {
+      "id": "acg-metal027",
+      "formato": "ZIP/2K-JPG",
+      "classificacao": "COMERCIAL_WEB_APROVADO",
+      "arquivoExiste": true,
+      "hashConfere": null,
+      "divergencias": [
+        "caminho_local aponta para uma pasta: hash não verificável",
+        "estado_validacao = BAIXADO"
+      ]
+    },
+    {
+      "id": "acg-rubber004",
+      "formato": "ZIP/2K-JPG",
+      "classificacao": "COMERCIAL_WEB_APROVADO",
+      "arquivoExiste": true,
+      "hashConfere": null,
+      "divergencias": [
+        "caminho_local aponta para uma pasta: hash não verificável",
+        "estado_validacao = BAIXADO"
+      ]
+    },
+    {
+      "id": "acg-rubber001",
+      "formato": "ZIP/2K-JPG",
+      "classificacao": "COMERCIAL_WEB_APROVADO",
+      "arquivoExiste": true,
+      "hashConfere": null,
+      "divergencias": [
+        "caminho_local aponta para uma pasta: hash não verificável",
+        "estado_validacao = BAIXADO"
+      ]
+    },
+    {
+      "id": "acg-plastic013a",
+      "formato": "ZIP/2K-JPG",
+      "classificacao": "COMERCIAL_WEB_APROVADO",
+      "arquivoExiste": true,
+      "hashConfere": null,
+      "divergencias": [
+        "caminho_local aponta para uma pasta: hash não verificável",
+        "estado_validacao = BAIXADO"
+      ]
+    },
+    {
+      "id": "acg-plastic010",
+      "formato": "ZIP/2K-JPG",
+      "classificacao": "COMERCIAL_WEB_APROVADO",
+      "arquivoExiste": true,
+      "hashConfere": null,
+      "divergencias": [
+        "caminho_local aponta para uma pasta: hash não verificável",
+        "estado_validacao = BAIXADO"
+      ]
+    },
+    {
+      "id": "acg-ice003",
+      "formato": "ZIP/2K-JPG",
+      "classificacao": "COMERCIAL_WEB_APROVADO",
+      "arquivoExiste": true,
+      "hashConfere": null,
+      "divergencias": [
+        "caminho_local aponta para uma pasta: hash não verificável",
+        "estado_validacao = BAIXADO"
+      ]
+    },
+    {
+      "id": "acg-ice002",
+      "formato": "ZIP/2K-JPG",
+      "classificacao": "COMERCIAL_WEB_APROVADO",
+      "arquivoExiste": true,
+      "hashConfere": null,
+      "divergencias": [
+        "caminho_local aponta para uma pasta: hash não verificável",
+        "estado_validacao = BAIXADO"
+      ]
+    },
+    {
+      "id": "acg-snow014",
+      "formato": "ZIP/2K-JPG",
+      "classificacao": "COMERCIAL_WEB_APROVADO",
+      "arquivoExiste": true,
+      "hashConfere": null,
+      "divergencias": [
+        "caminho_local aponta para uma pasta: hash não verificável",
+        "estado_validacao = BAIXADO"
+      ]
+    }
+  ]
+}

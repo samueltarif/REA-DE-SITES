@@ -1,0 +1,78 @@
+{
+  "subcategory": null,
+  "tags": [
+    "pbr",
+    "gltf",
+    "baking",
+    "cor"
+  ],
+  "discoveredAt": "2026-12-16",
+  "originMission": "M-03.1A",
+  "identifiedInMission": "M-03.1A",
+  "discoveredBy": "Antigravity (Mix) / Claude Code (MapRange, BOX, tone mapping)",
+  "files": [
+    "3d-toolchain/scripts/experiments/pbr_library_loader.py"
+  ],
+  "functions": [
+    "build_cc0_pbr_material"
+  ],
+  "toolVersions": null,
+  "rootCause": "O exportador glTF não converte esses nós.",
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": "Bake de Base Color/roughness ou baseColorFactor; validar ΔE2000 < 5.",
+  "appliedFix": null,
+  "fixedAt": null,
+  "fixedBy": null,
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": "REG-0001",
+  "regressionTests": [
+    "TST-0101"
+  ],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [
+    "CR-01",
+    "CR-02",
+    "CR-12",
+    "MATERIAL_COLOR"
+  ],
+  "occurrences": [
+    {
+      "at": "2026-12-16T18:30:00-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial a partir da documentação histórica"
+    }
+  ],
+  "fixEvidence": [],
+  "sourceLevel": "TESTE",
+  "id": "ERR-0007",
+  "title": "Propriedades procedurais perdidas na exportação glTF (ShaderNodeMix, MapRange, projeção BOX)",
+  "category": "materiais",
+  "classification": "DEFEITO",
+  "status": "ABERTO",
+  "severity": "P1",
+  "symptoms": "Alavanca vermelha exportada branca; regulador dourado exportado rosado; roughness e escala diferentes.",
+  "evidence": [
+    "docs/auditoria-claude-03-1b/08-CAUSAS-RAIZ.md",
+    "docs/auditoria-claude-03-1b/04-AUDITORIA-MATERIAIS-PBR.md",
+    "docs/missao-03-1b-1-validator/00-RESUMO-EXECUTIVO.md"
+  ],
+  "samuelItems": [
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:44-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

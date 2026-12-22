@@ -1,0 +1,65 @@
+{
+  "subcategory": null,
+  "tags": [
+    "geometria",
+    "normais"
+  ],
+  "discoveredAt": "2026-12-16",
+  "originMission": null,
+  "identifiedInMission": "M-03.1B.1",
+  "discoveredBy": null,
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": null,
+  "fixedAt": null,
+  "fixedBy": null,
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": "REG-0005",
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [
+    "ERR-0009"
+  ],
+  "dependencies": [],
+  "historicalIds": [
+    "SHADING_FRAGMENTATION",
+    "CR-04"
+  ],
+  "occurrences": [
+    {
+      "at": "2026-12-16T18:30:00-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial a partir da documentação histórica"
+    }
+  ],
+  "fixEvidence": [],
+  "sourceLevel": "TESTE",
+  "id": "ERR-0008",
+  "title": "Normais de shading divididas em ângulos rasos (Generant)",
+  "category": "geometria",
+  "classification": "DEFEITO",
+  "status": "ABERTO",
+  "severity": "P1",
+  "symptoms": "48,42% das posições com normais divididas; reflexos fragmentados.",
+  "evidence": [
+    "docs/missao-03-1b-1-validator/00-RESUMO-EXECUTIVO.md"
+  ],
+  "samuelItems": [
+    18
+  ],
+  "notes": "Divergência: auditoria 03.1B.0 apontou fragmentação topológica; o validador mostrou que no GLB é de shading.",
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:44-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

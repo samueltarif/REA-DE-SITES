@@ -1,0 +1,18 @@
+{
+  "id": "APR-0030",
+  "mission": "M-F3.6",
+  "scope": "INICIO",
+  "decision": "APROVADO",
+  "planVersion": null,
+  "date": "2026-12-18T13:27:44-03:00",
+  "approver": "Samuel Tarif",
+  "approvedScope": "Execucao da M-F3.6 (primeiro site completo S. Tarif - Vitaminas em Gomas) pelo Claude Code, com testes, capturas e video. Sem push/deploy. F3.7 NAO autorizada; aprovacao da F3.6 reservada a Samuel.",
+  "evidence": "PRM-0023 (Samuel Tarif, 2026-12-18T13:27:44-03:00): 'Inicio e execucao da F3.6.'",
+  "caveats": "",
+  "pendingRequirements": "",
+  "recordedBy": "Claude Code",
+  "trustNote": "Registro local sem autenticação: válido somente com evidência rastreável da manifestação explícita de Samuel Tarif. Silêncio não é aprovação.",
+  "rev": 1,
+  "updatedAt": "2026-12-18T13:28:59-03:00",
+  "updatedBy": "Claude Code"
+}

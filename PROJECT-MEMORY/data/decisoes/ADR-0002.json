@@ -1,0 +1,26 @@
+{
+  "id": "ADR-0002",
+  "title": "Three.js + WebGL2 como renderizador; WebGPU apenas em avaliação futura",
+  "topic": "renderer",
+  "date": "2026-12-15",
+  "problem": "Qual tecnologia de renderização?",
+  "context": null,
+  "alternatives": null,
+  "criteria": null,
+  "decision": "Three.js 0.186 sobre WebGL2.",
+  "rationale": "As 6 referências analisadas usam WebGL2 + Three.js (auditoria M-01).",
+  "consequences": null,
+  "limitations": null,
+  "owner": "Samuel Tarif",
+  "status": "ACEITA",
+  "evidence": "docs/auditoria-3d/00-RESUMO-EXECUTIVO.md",
+  "supersedes": null,
+  "tags": [
+    "engine",
+    "qualidade"
+  ],
+  "sourceLevel": "RELATORIO",
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:50-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

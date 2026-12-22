@@ -1,0 +1,699 @@
+{
+  "name": "REA SITES — Premium 3D Studio",
+  "owner": "Samuel Tarif",
+  "workspace": "D:\\REA SITES",
+  "identity": "REA SITES — Premium 3D Studio, workspace D:\\REA SITES. Responsável humano, proprietário das decisões e aprovador final: Samuel Tarif. Agentes: Claude Code, Antigravity e ChatGPT. Orçamento adicional: R$ 0,00.",
+  "vision": {
+    "paragraphs": [
+      "O projeto REA SITES pretende construir uma infraestrutura profissional e reutilizável para desenvolvimento de sites comerciais tridimensionais premium.",
+      "O objetivo comercial de Samuel Tarif é desenvolver e vender sites, sistemas e serviços tecnológicos utilizando IA, reduzindo a dependência de programação e modelagem manual avançada.",
+      "O usuário possui conhecimento limitado de programação profissional e deseja operar a infraestrutura principalmente por meio de prompts e aprovação visual.",
+      "O usuário deseja utilizar essa infraestrutura em diversos clientes e segmentos. O projeto não deverá ficar limitado à instrumentação industrial."
+    ],
+    "automationScope": [
+      "Recebimento de referências do cliente",
+      "Interpretação de catálogos",
+      "Interpretação de fotografias",
+      "Pesquisa de modelos profissionais",
+      "Aquisição autorizada de recursos gratuitos",
+      "Processamento de CAD",
+      "Modelagem complementar",
+      "Preparação de materiais",
+      "Iluminação",
+      "Produção de renders",
+      "Validação gráfica",
+      "Otimização",
+      "Montagem e desmontagem",
+      "Desenvolvimento de VFX",
+      "Desenvolvimento de interfaces",
+      "Desenvolvimento de sites",
+      "Testes",
+      "Preparação para publicação",
+      "Manutenção e evolução"
+    ],
+    "segments": [
+      "Instrumentação industrial",
+      "Válvulas",
+      "Reguladores",
+      "Manômetros",
+      "Máquinas industriais",
+      "Relojoaria",
+      "Cosméticos",
+      "Perfumes",
+      "Alimentos",
+      "Açaí",
+      "Sorvetes",
+      "Bebidas",
+      "Embalagens",
+      "Eletrônicos",
+      "Câmeras",
+      "Equipamentos tecnológicos",
+      "Produtos automotivos",
+      "Outros segmentos comercialmente relevantes"
+    ],
+    "demos": [
+      {
+        "title": "1. Câmera fotográfica ou produto artístico profissional",
+        "objectives": "Demonstrar realismo de materiais, microdetalhe e direção cinematográfica.",
+        "dependencies": "M-03.1B (pipeline de materiais e otimização), M-04, M-07.",
+        "resources": "Modelo CC0 (ex.: Camera_01, 35,62 MB, exige otimização) ou modelagem própria.",
+        "limitations": "Licença comercial e orçamento de tamanho a confirmar.",
+        "acceptance": "Validador técnico aprovado + aprovação visual e comercial de Samuel."
+      },
+      {
+        "title": "2. Experiência industrial com produtos adequados ao portfólio da Qualitec",
+        "objectives": "Montagem/desmontagem, cortes e VFX coerentes de válvula/regulador/manômetro.",
+        "dependencies": "M-03.1B completa, CAD oficial autorizado ou desenhos do cliente, M-05.",
+        "resources": "CAD do fabricante/cliente com autorização; pipeline FreeCAD -> Blender -> GLB.",
+        "limitations": "CAD oficial costuma vir sem internos separados (ERR-0028); Generant é SOMENTE_ESTUDO.",
+        "acceptance": "Paridade dimensional, VFX coerente com estado mecânico, aprovação humana."
+      },
+      {
+        "title": "3. Experiência de açaí, alimentos ou perfume",
+        "objectives": "Experiência publicitária com ingredientes 3D e fluidos viscosos (ver M-05.2).",
+        "dependencies": "M-05, M-05.1, M-05.2.",
+        "resources": "Recursos gratuitos ou produzidos internamente.",
+        "limitations": "Fluidos viscosos em tempo real exigem pré-cálculo/VAT; a investigar.",
+        "acceptance": "Checklist REQ-ACAI integral, comparação com Sola, aprovação humana."
+      }
+    ]
+  },
+  "visualDirection": [
+    "Apresentação publicitária de alto padrão",
+    "Objetos tridimensionais protagonistas",
+    "Realismo de materiais",
+    "Microdetalhamento",
+    "Composição cinematográfica",
+    "Tipografia editorial",
+    "Navegação fluida",
+    "Minimalismo",
+    "Interações sofisticadas",
+    "Narrativa visual controlada pelo scroll",
+    "Movimentação reversível",
+    "Transições contínuas",
+    "Experiências desktop e mobile"
+  ],
+  "permanentRules": [
+    "Orçamento adicional R$ 0,00; nada pago, nenhuma compra.",
+    "Lógica ≤ 200 linhas por arquivo; demais ≤ 500 (auditorias isentas).",
+    "Não modificar nem executar o ERP legado (legado/erp-qualitec); não ler .env nem credenciais.",
+    "Sem commits automáticos e sem Git destrutivo.",
+    "Aprovação estética, comercial e de publicação é exclusiva de Samuel; silêncio não é aprovação.",
+    "Missões futuras não estão autorizadas; ao alcançar uma, pedir autorização para revisar o plano.",
+    "Antes de alterar código: rodar o preflight e consultar o banco de erros.",
+    "3D real interativo é a experiência principal (não vídeo de IA nem sequência de imagens).",
+    "Não declarar resultados sem evidências.",
+    "Todo site integralmente em português brasileiro (pt-BR), com <html lang=\"pt-BR\"> (REQ-IDI, ADR-0025).",
+    "Todo site exibe no rodapé \"Design e desenvolvimento por S. Tarif\", visível em computador e celular (REQ-ASS, ADR-0025).",
+    "Toda IA, de qualquer fornecedor, consulta a memória (PROJECT-MEMORY) antes de desenvolver.",
+    "Usar os MCPs pertinentes e disponíveis (Context7, Fetch, Playwright, Blender, shadcn/ui, Supabase) quando aplicáveis."
+  ],
+  "architectureSummary": [
+    "premium-react-engine/ (M-03.1C; referência tecnológica principal por decisão de Samuel, ADR-0019): Next.js 14.2.35 + React 18.3.1 + TypeScript + Three.js 0.167.1 + React Three Fiber 8.17.6 + Drei 9.111.3 + GSAP 3.12.5/ScrollTrigger + Zustand 4.5.5 + Tailwind CSS 3.4.10; núcleo reutilizável em src/engine/; rotas /, /lab/product, /lab/rendering; preview local 127.0.0.1:3100. Aguarda revisão visual.",
+    "premium-web-lab/: Nuxt 4.7 + Vue 3.5 + TypeScript + Three.js 0.186 (WebGL2) + Lenis; engine em app/three/ desacoplada do Vue. Preservado como patrimônio técnico reutilizável (não substituído).",
+    "Rotas do premium-web-lab: / , /lab/lighting, /lab/material, /lab/geometry, /lab/cad-showcase, /experience/valvula-pro.",
+    "3d-toolchain/: scripts FreeCAD e Blender (Python), pipeline run_pipeline.py, asset-validator (Node puro, 58 testes).",
+    "Pipeline de produto proposto pela M-03.1C: FreeCAD/Blender -> GLB -> gltfjsx --types -> componente R3F + materialRegistry.",
+    "biblioteca-3d/: modelos, texturas, materiais, HDRIs e catálogo SHA-256; GLBs corrigidos da M-03.1B.2 só em staging.",
+    "referencias/: clones oficiais intactos de Fizzi (0f55a83, Apache-2.0) e Suburbia (4a09e67).",
+    "Blender 5.3.1 e FreeCAD 26.3.0 instalados na raiz de D:\\REA SITES (workspace.config.json).",
+    "Git: premium-web-lab (último checkpoint 78d4707); premium-react-engine com git init SEM commits (ERR-0046); a raiz não é repositório Git.",
+    "PROJECT-MEMORY/: memória permanente (dados JSON + documentos gerados + CLI Python stdlib), com contexto universal para qualquer IA e checkpoints de execução (M-00.1A)."
+  ],
+  "recentResults": [
+    "M-03.1B.0 (Claude Code): auditoria com P0 de texturas pretas e plano em 9 etapas.",
+    "M-03.1B.1 (Claude Code): validador de GLB; 58/58 testes reexecutados pelo Claude Code em 2026-12-17.",
+    "M-03.1B.2 (Antigravity, relatório final em 2026-12-16 15:40): staging sem P0; GLBs públicos não promovidos; valve-demo 21,86 MB (ERR-0038).",
+    "M-03.1C (Antigravity, 2026-12-16, fora do roadmap): base R3F do Fizzi em premium-react-engine; 29 PASS declarados; check:lines e test:unit reexecutados (PASS); aguarda revisão visual.",
+    "M-00.1 (Claude Code): memória permanente implementada; APROVADA por Samuel em 2026-12-17.",
+    "M-00.1A (Claude Code): diretrizes de 2026-12-17, memória universal, checkpoints e roadmap proposto. APROVADA por Samuel em 2026-12-17.",
+    "M-00.1B (Claude Code): aprovações de Samuel registradas (M-00.1, M-00.1A, ADR-0023, ADR-0024), requisitos universais pt-BR e assinatura com verificações preventivas, decisões complementares (ADR-0026) e commit local inicial do premium-react-engine."
+  ],
+  "checkpoints": [
+    {
+      "repo": "premium-web-lab",
+      "hash": "a09a220",
+      "label": "baseline antes da reorganização",
+      "source": "git log"
+    },
+    {
+      "repo": "premium-web-lab",
+      "hash": "1a135d9",
+      "label": "pre-missao-03-assembly-vfx",
+      "source": "git log"
+    },
+    {
+      "repo": "premium-web-lab",
+      "hash": "7173271",
+      "label": "fase-a-correcoes-esteticas-materiais",
+      "source": "git log"
+    },
+    {
+      "repo": "premium-web-lab",
+      "hash": "78d4707",
+      "label": "missao-03-completa (HEAD em 2026-12-17)",
+      "source": "git log"
+    },
+    {
+      "repo": "premium-react-engine",
+      "hash": "(nenhum)",
+      "label": "git init sem commits: sem checkpoint recuperável (ERR-0046)",
+      "source": "git log 2026-12-17"
+    },
+    {
+      "repo": "referencias/fizzi/original",
+      "hash": "0f55a83",
+      "label": "clone oficial do Fizzi (não é checkpoint do projeto)",
+      "source": "relatório M-03.1C"
+    },
+    {
+      "repo": "referencias/suburbia/original",
+      "hash": "4a09e67",
+      "label": "clone oficial do Suburbia (não é checkpoint do projeto)",
+      "source": "relatório M-03.1C"
+    }
+  ],
+  "audits": [
+    "docs/auditoria-3d/ (M-01, Antigravity)",
+    "docs/auditoria-3d/missao-02/ (M-02, Antigravity)",
+    "docs/organizacao-workspace/ (M-ORG, Antigravity)",
+    "docs/missao-02-5/ (M-02.5, Antigravity)",
+    "docs/missao-03-assembly-vfx/ (M-03, Antigravity)",
+    "docs/missao-03-1a-asset-research/ (M-03.1A, Antigravity)",
+    "docs/auditoria-claude-03-1b/ (M-03.1B.0, Claude Code)",
+    "docs/missao-03-1b-1-validator/ (M-03.1B.1, relatórios do validador)",
+    "docs/missao-03-1b-2-pbr-fix/ (M-03.1B.2, Antigravity)",
+    "docs/missao-03-1c-fizzi-engine/ (M-03.1C, Antigravity)",
+    "docs/missao-00-1-project-memory/ (M-00.1, Claude Code)",
+    "docs/missao-00-1a-sincronizacao-memoria/ (M-00.1A, Claude Code)"
+  ],
+  "tools": [
+    "Blender 5.3.1",
+    "FreeCAD 26.3.0",
+    "Node 24",
+    "Python 3.14 (sistema)",
+    "REA MCP",
+    "Playwright",
+    "Context7",
+    "Blender MCP",
+    "Next.js 14",
+    "React 18",
+    "React Three Fiber 8",
+    "Drei 9",
+    "GSAP 3 + ScrollTrigger",
+    "Zustand 4",
+    "Tailwind CSS 3",
+    "gltfjsx 6.5.3",
+    "Asset Validator"
+  ],
+  "nextAction": "Samuel revisar a M-00.1B e decidir se autoriza a F1 (Estabilização local do motor Fizzi). Roadmap (ADR-0024) e portfólio (ADR-0023) aprovados; nenhuma fase autorizada.",
+  "declaredNextMission": "M-03.1B.3",
+  "nextAuthorizedStep": "Nenhuma fase ou missão está autorizada. Concluída a M-00.1B, o único passo autorizado é aguardar a revisão de Samuel. A próxima fase do roadmap aprovado é a F1 e depende de autorização explícita (approval record INICIO); a aprovação do planejamento não autoriza iniciar fases.",
+  "priorities": [
+    "Objetivo imediato: produzir de três a quatro sites demonstrativos com qualidade artística e comercial premium.",
+    "Revisão completa de segurança, atualização de dependências e tratamento de vulnerabilidades: depois da aprovação visual dos protótipos e antes de comercializar ou publicar.",
+    "Vulnerabilidades identificadas continuam pendências abertas: não encerrar, apagar nem classificar como resolvidas (ERR-0039).",
+    "Todos os produtos dos sites demonstrativos devem ter identidade visual original.",
+    "A experiência original de açaí é prova de conceito obrigatória da evolução artística (REQ-ACAI, 28 itens).",
+    "Requisitos universais em todos os sites: pt-BR integral e assinatura \"Design e desenvolvimento por S. Tarif\" no rodapé (ADR-0025)."
+  ],
+  "prototypingRules": [
+    "Prototipagem: execução local isolada (127.0.0.1); não expor servidores publicamente.",
+    "Prototipagem: não usar credenciais de produção nem dados reais de clientes.",
+    "Prototipagem: corrigir só os problemas indispensáveis à execução local segura.",
+    "Sem deploy, sem promover assets de staging e sem commits sem pedido explícito de Samuel.",
+    "Decisões complementares (ADR-0026): Prismic opcional; GLBs industriais corrigidos em staging, sem promover modelos públicos; Nuxt preservado como laboratório; validador de assets preservado; vulnerabilidades preservadas até a F8."
+  ],
+  "artisticObjectives": [
+    "Sites comerciais premium 3D.",
+    "Direção artística original.",
+    "Experiências inspiradas na qualidade dos projetos Lumette (Sola, Calibre, Copper & Main, Nadir), sem copiar código, marcas ou recursos.",
+    "Modelagem industrial e orgânica.",
+    "Materiais PBR realistas.",
+    "Animações cinematográficas.",
+    "Montagem e desmontagem.",
+    "Animações sincronizadas ao scroll.",
+    "Líquidos, gases, vapor e partículas.",
+    "Fluidos viscosos.",
+    "Frutas e alimentos tridimensionais.",
+    "Embalagens e identidade visual.",
+    "Configuradores interativos.",
+    "Otimização para computadores e celulares.",
+    "Recursos gratuitos, produzidos internamente ou devidamente licenciados.",
+    "Os 28 requisitos da Missão 05.2 (REQ-ACAI) preservados integralmente.",
+    "A experiência original de açaí permanece prova de conceito obrigatória da evolução artística."
+  ],
+  "techDirection": {
+    "summary": "Arquitetura do projeto Fizzi como referência tecnológica principal dos sites comerciais 3D",
+    "status": "ACEITA (decisão de Samuel)",
+    "decidedBy": "Samuel Tarif",
+    "date": "2026-12-17",
+    "evidence": "PRM-0011 §3; ADR-0019",
+    "stack": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Three.js",
+      "React Three Fiber",
+      "Drei",
+      "GSAP",
+      "ScrollTrigger",
+      "Zustand",
+      "Tailwind CSS",
+      "Blender",
+      "FreeCAD",
+      "GLSL",
+      "gltfjsx",
+      "Asset Validator"
+    ],
+    "base": "premium-react-engine/ (M-03.1C; aguarda revisão visual de Samuel).",
+    "preserved": [
+      "premium-web-lab/ (Nuxt) e seus laboratórios: patrimônio técnico reutilizável.",
+      "3d-toolchain/ e asset-validator, biblioteca-3d/, ferramentas/ e skills/."
+    ],
+    "limits": [
+      "A adoção não autoriza migrações, publicação nem substituição dos projetos anteriores.",
+      "Nenhuma tecnologia, ferramenta ou projeto existente é excluído."
+    ]
+  },
+  "portfolioProposal": {
+    "status": "APROVADO",
+    "source": "Samuel Tarif, 2026-12-17 (PRM-0012 §1; APR-0007; ADR-0023 ACEITA)",
+    "note": "Planejamento aprovado por Samuel; não autoriza iniciar nenhum site. Identidade visual original em todos; REQ-ACAI (28 itens) preservado integralmente; todos em pt-BR e com a assinatura (ADR-0025).",
+    "sites": [
+      {
+        "id": "Site 01",
+        "segment": "Bebida",
+        "inspiration": "Referência estética Fizzi (REF-0011), com produto e marca originais",
+        "focus": "Lata ou garrafa autoral, rótulos, bolhas e partículas, scroll cinematográfico"
+      },
+      {
+        "id": "Site 02",
+        "segment": "Industrial",
+        "inspiration": "Referência estética Lumette Calibre (REF-0001)",
+        "focus": "Montagem e desmontagem, metais, líquidos e gases coerentes com o estado mecânico"
+      },
+      {
+        "id": "Site 03",
+        "segment": "Perfumes e cosméticos",
+        "inspiration": "Referências estéticas Copper & Main (REF-0005) e Nadir (REF-0006)",
+        "focus": "Vidro, transparência, refração e iluminação cinematográfica"
+      },
+      {
+        "id": "Site 04",
+        "segment": "Açaí",
+        "inspiration": "Referência estética Lumette Sola (REF-0002)",
+        "focus": "REQ-ACAI integral (28 itens), fluidos viscosos, frutas e ingredientes 3D"
+      }
+    ]
+  },
+  "roadmapProposal": {
+    "status": "APROVADO_PLANEJAMENTO",
+    "version": "1",
+    "date": "2026-12-17",
+    "author": "Claude Code (M-00.1A), a partir das diretrizes de Samuel",
+    "note": "Aprovado por Samuel na ordem de execução F0 → F1 → F3 → F4 → F2 → F5 → F6 → F7 → F8 → F9. Identificadores históricos preservados. A aprovação do planejamento NÃO autoriza iniciar fases.",
+    "phases": [
+      {
+        "id": "F0",
+        "title": "Governança e memória",
+        "goal": "Memória fiel ao estado real e continuidade entre agentes.",
+        "existing": [
+          "M-00.1",
+          "M-00.1A"
+        ],
+        "new": [],
+        "deliverable": "Memória sincronizada, contexto universal, checkpoints.",
+        "gate": "Revisão de Samuel da M-00.1 e da M-00.1A."
+      },
+      {
+        "id": "F1",
+        "title": "Estabilização local do motor Fizzi",
+        "goal": "Base R3F confiável para prototipar, sem expor nada publicamente.",
+        "existing": [
+          "M-03.1C"
+        ],
+        "new": [
+          "Checkpoint Git inicial do premium-react-engine: FEITO na M-00.1B (commit LOCAL autorizado por Samuel, ADR-0027)",
+          "Medição de FPS da página / em GPU física e em celular real (ERR-0041, ERR-0042)",
+          "Verificação da hipótese de cor ao voltar ao topo (ERR-0040)",
+          "Inventário de licenças dos recursos do Fizzi (ERR-0044)",
+          "Somente correções indispensáveis à execução local segura (sem atualização ampla de dependências)"
+        ],
+        "deliverable": "Base R3F estável, medida e com checkpoint.",
+        "gate": "Aprovação visual de Samuel da base R3F."
+      },
+      {
+        "id": "F3",
+        "title": "Site 01 — Primeiro site autoral de bebida",
+        "goal": "Primeiro site demonstrativo completo, com marca e produto originais.",
+        "existing": [
+          "M-PILOTO",
+          "M-07"
+        ],
+        "new": [
+          "Lata ou garrafa e marca autorais modeladas no Blender",
+          "Início da biblioteca de materiais (alumínio, rótulo, vidro, líquido)"
+        ],
+        "deliverable": "Site 01 local navegável em desktop e celular.",
+        "gate": "Aprovação visual e comercial de Samuel."
+      },
+      {
+        "id": "F4",
+        "title": "Blender avançado, materiais e animações",
+        "goal": "Qualidade Lumette repetível entre sites.",
+        "existing": [
+          "M-06",
+          "M-04",
+          "M-07"
+        ],
+        "new": [
+          "Produção artística avançada no Blender (modelagem, UV, baking)",
+          "Biblioteca reutilizável de materiais PBR",
+          "Sistema de animações cinematográficas e de scroll (GSAP/ScrollTrigger + R3F)"
+        ],
+        "deliverable": "Componentes, materiais e animações reaproveitáveis.",
+        "gate": "Revisão técnica independente + aprovação de Samuel."
+      },
+      {
+        "id": "F2",
+        "title": "Validação dos modelos industriais corrigidos",
+        "goal": "GLBs industriais aprovados tecnicamente e visualmente.",
+        "existing": [
+          "M-03.1B.3",
+          "M-03.1B.4",
+          "M-03.1B.5",
+          "M-03.1B.6",
+          "M-03.1B.7",
+          "M-03.1B.8"
+        ],
+        "new": [
+          "Aplicar as correções da engine (M-03.1B.7) também ao motor R3F"
+        ],
+        "deliverable": "GLBs no orçamento COMMERCIAL_WEB (inclui ERR-0038) e comparação Blender × WebGL válida.",
+        "gate": "Samuel decide a promoção dos GLBs."
+      },
+      {
+        "id": "F5",
+        "title": "Site 02 — Segundo site industrial",
+        "goal": "Montagem, desmontagem, metais, líquidos e gases.",
+        "existing": [
+          "M-03",
+          "M-04",
+          "M-05",
+          "M-03.2"
+        ],
+        "new": [],
+        "deliverable": "Site 02 local com VFX coerente com o estado mecânico.",
+        "gate": "Aprovação visual e comercial de Samuel."
+      },
+      {
+        "id": "F6",
+        "title": "Site 03 — Terceiro site de perfumes e cosméticos",
+        "goal": "Vidro, transparência, refração e iluminação cinematográfica.",
+        "existing": [
+          "M-09"
+        ],
+        "new": [
+          "Laboratório de vidro, transmissão e refração"
+        ],
+        "deliverable": "Site 03 local.",
+        "gate": "Aprovação visual e comercial de Samuel."
+      },
+      {
+        "id": "F7",
+        "title": "Site 04 — Quarto site de açaí (modelagem orgânica, alimentos e fluidos viscosos)",
+        "goal": "Prova de conceito artística obrigatória com a qualidade estética do Sola.",
+        "existing": [
+          "M-05.1",
+          "M-05.2"
+        ],
+        "new": [],
+        "deliverable": "Site 04 cumprindo os 28 itens do REQ-ACAI.",
+        "gate": "Checklist REQ-ACAI integral + aprovação de Samuel."
+      },
+      {
+        "id": "F8",
+        "title": "Segurança e dependências",
+        "goal": "Nada vai a público com vulnerabilidades críticas ou altas na execução.",
+        "existing": [],
+        "new": [
+          "Revisão completa de segurança",
+          "Atualização controlada da pilha (Next 15+, React 19, R3F 9, Drei 10)",
+          "npm audit da cadeia de execução sem críticas/altas (ERR-0039)",
+          "Licenças confirmadas (ERR-0031, ERR-0044)"
+        ],
+        "deliverable": "Relatório de segurança e dependências.",
+        "gate": "Obrigatório antes de qualquer publicação ou venda."
+      },
+      {
+        "id": "F9",
+        "title": "Templates e automação",
+        "goal": "Produzir sites para clientes a partir dos demonstrativos.",
+        "existing": [
+          "M-08",
+          "M-09",
+          "M-10"
+        ],
+        "new": [],
+        "deliverable": "Templates, skills e automação da produção.",
+        "gate": "Aprovação de Samuel por etapa."
+      }
+    ],
+    "matrix": [
+      {
+        "mission": "M-00.1",
+        "phase": "F0",
+        "change": "Aprovada por Samuel em 2026-12-17 (PRM-0012)."
+      },
+      {
+        "mission": "M-00.1A",
+        "phase": "F0",
+        "change": "Aprovada por Samuel em 2026-12-17 (PRM-0012)."
+      },
+      {
+        "mission": "M-00.1B",
+        "phase": "F0",
+        "change": "Nova: registro das aprovações, requisitos universais e commit local inicial (PRM-0012)."
+      },
+      {
+        "mission": "M-01",
+        "phase": "—",
+        "change": "Histórica; mantida."
+      },
+      {
+        "mission": "M-02",
+        "phase": "—",
+        "change": "Histórica; mantida."
+      },
+      {
+        "mission": "M-ORG",
+        "phase": "—",
+        "change": "Histórica; mantida (sem número oficial)."
+      },
+      {
+        "mission": "M-02.5",
+        "phase": "—",
+        "change": "Histórica; mantida."
+      },
+      {
+        "mission": "M-03",
+        "phase": "F5",
+        "change": "Histórica; base do Site 02."
+      },
+      {
+        "mission": "M-03.1A",
+        "phase": "—",
+        "change": "Histórica; mantida (biblioteca de recursos reutilizada nas fases F3–F7)."
+      },
+      {
+        "mission": "M-03.1B.0",
+        "phase": "—",
+        "change": "Histórica; mantida."
+      },
+      {
+        "mission": "M-03.1B.1",
+        "phase": "F2",
+        "change": "Histórica; o validador é portão de todas as fases."
+      },
+      {
+        "mission": "M-03.1B.2",
+        "phase": "F2",
+        "change": "Histórica; promoção dos GLBs depende de Samuel."
+      },
+      {
+        "mission": "M-03.1C",
+        "phase": "F1",
+        "change": "Histórica fora do roadmap; vira a base da F1."
+      },
+      {
+        "mission": "M-03.1B.3",
+        "phase": "F2",
+        "change": "Mantida e na mesma ordem; não bloqueia mais o Site 01."
+      },
+      {
+        "mission": "M-03.1B.4",
+        "phase": "F2",
+        "change": "Mantida."
+      },
+      {
+        "mission": "M-03.1B.5",
+        "phase": "F2",
+        "change": "Mantida."
+      },
+      {
+        "mission": "M-03.1B.6",
+        "phase": "F2",
+        "change": "Mantida; inclui o tamanho de 21,86 MB (ERR-0038)."
+      },
+      {
+        "mission": "M-03.1B.7",
+        "phase": "F2",
+        "change": "Ampliada: correções também no motor R3F."
+      },
+      {
+        "mission": "M-03.1B.8",
+        "phase": "F2",
+        "change": "Mantida."
+      },
+      {
+        "mission": "M-PILOTO",
+        "phase": "F3",
+        "change": "Reorientada: passa a ser o Site 01 (Bebida); dependência da M-03.1B.8 trocada pela F1."
+      },
+      {
+        "mission": "M-03.2",
+        "phase": "F5",
+        "change": "Mantida; opcional para o Site 02."
+      },
+      {
+        "mission": "M-04",
+        "phase": "F4/F5",
+        "change": "Mantida; ganha sistema de animações reutilizável."
+      },
+      {
+        "mission": "M-05",
+        "phase": "F5",
+        "change": "Mantida (líquidos e gases do Site 02)."
+      },
+      {
+        "mission": "M-05.1",
+        "phase": "F7",
+        "change": "Mantida (congelamento e condensação no açaí)."
+      },
+      {
+        "mission": "M-05.2",
+        "phase": "F7",
+        "change": "Mantida integralmente (28 requisitos); vira o Site 04."
+      },
+      {
+        "mission": "M-06",
+        "phase": "F4",
+        "change": "Ampliada: engine compartilhada passa a ser o núcleo R3F (src/engine)."
+      },
+      {
+        "mission": "M-07",
+        "phase": "F3/F4",
+        "change": "Mantida; direção artística original por site."
+      },
+      {
+        "mission": "M-08",
+        "phase": "F9",
+        "change": "Mantida."
+      },
+      {
+        "mission": "M-09",
+        "phase": "F6/F9",
+        "change": "Alterada na proposta: de 3 para 3–4 projetos demonstrativos (Sites 01–04)."
+      },
+      {
+        "mission": "M-10",
+        "phase": "F9",
+        "change": "Mantida."
+      }
+    ],
+    "approval": "APR-0008, ADR-0024 ACEITA (Samuel Tarif, 2026-12-17, PRM-0012 §2)",
+    "executionOrder": [
+      "F0",
+      "F1",
+      "F3",
+      "F4",
+      "F2",
+      "F5",
+      "F6",
+      "F7",
+      "F8",
+      "F9"
+    ]
+  },
+  "pendingSamuelDecisions": [
+    "Revisar a M-00.1B (registros de aprovação, requisitos universais, verificações preventivas e commit local).",
+    "Revisão visual da M-03.1C (base R3F do Fizzi) e da M-03.1B.2.",
+    "Autorizar (ou não) o início da F1 — nenhuma fase está autorizada.",
+    "Tratamento dos 21,86 MB do valve-demo (ERR-0038) na F2; GLBs seguem em staging (ADR-0026).",
+    "Endereço do portfólio para o link futuro da assinatura (REQ-ASS-06), quando Samuel decidir."
+  ],
+  "aiProtocol": {
+    "start": [
+      "Consultar a memória antes de desenvolver, qualquer que seja o fornecedor da IA (Claude, Antigravity, ChatGPT ou outro).",
+      "Ler D:\\REA SITES\\AGENTS.md, PROJECT-MEMORY/CONTEXTO-UNIVERSAL-IA.md e CHECKPOINT-ATUAL.md (ou o contexto do seu agente).",
+      "Rodar `memoria status` e conferir a revisão e o hash com o cabeçalho do contexto lido.",
+      "Rodar `memoria validate` (sem FAIL) e `memoria agents` (trabalho de outro agente no mesmo escopo?).",
+      "Rodar `memoria checkpoint resume`: se houver missão interrompida, retomar do ponto registrado.",
+      "Confirmar a autorização da missão (`memoria mission show <ID>`); sem autorização registrada, não executar.",
+      "Rodar `memoria preflight --mission <ID>` e ler os erros históricos aplicáveis (`memoria errors --open`, `memoria search`).",
+      "Declarar o escopo: `memoria work start --mission <ID> --paths <pastas> --agent \"<agente>\"` (cria checkpoint automático)."
+    ],
+    "during": [
+      "Preservar decisões ACEITAS e requisitos obrigatórios (não remover sem aprovação ALTERACAO_REQUISITO).",
+      "A cada etapa concluída: `memoria checkpoint save --mission <ID> --step \"...\" --resume \"próxima ação exata\" --done ... --pending ... --tests ... --files ...`.",
+      "Registrar checkpoint também antes de operações longas ou arriscadas e quando o consumo de tokens estiver alto.",
+      "Missão executada fora do roadmap deve ser registrada na hora (`memoria mission register ... --historical`), nunca só no relatório.",
+      "Todo site: conteúdo integral em pt-BR (<html lang=\"pt-BR\">) e assinatura \"Design e desenvolvimento por S. Tarif\" no rodapé; não remover nem traduzir a assinatura."
+    ],
+    "onError": [
+      "Pesquisar ocorrências anteriores (`memoria search`, `memoria error show`).",
+      "Mesmo erro: `memoria error occurrence`; erro novo: `memoria error add` com evidência e classe correta (hipótese não é defeito).",
+      "Solução aplicada só com evidência (`memoria error solve`); solução só proposta: `memoria error propose`."
+    ],
+    "finish": [
+      "Site entregue: anexar a saída de ferramentas/verificar-requisitos-site (estático e em execução) antes de pedir aprovação; sem pt-BR e assinatura, não pedir aprovação.",
+      "Registrar resultados distinguindo declarado, verificado e aprovado por Samuel.",
+      "`memoria mission finish <ID> --evidence ... --summary ...` (cria checkpoint e pedido de revisão).",
+      "`memoria work finish <WRK>`; `memoria build`; `memoria validate`; `memoria backup`.",
+      "Pedir revisão humana a Samuel e NÃO iniciar a missão seguinte."
+    ],
+    "interrupted": [
+      "Ler CHECKPOINT-ATUAL.md e rodar `memoria checkpoint resume [--mission <ID>]`.",
+      "Conferir os arquivos alterados depois do checkpoint antes de continuar (podem estar incompletos).",
+      "Se houver temporários (*.tmp) ou trava órfã, rodar `memoria validate`; a próxima escrita remove travas vencidas.",
+      "Registrar um novo checkpoint dizendo o que foi recuperado e continuar do ponto de retomada."
+    ],
+    "never": [
+      "Registrar aprovação humana sem manifestação explícita de Samuel (texto literal + origem).",
+      "Tratar validação técnica de IA como aprovação de Samuel; tratar silêncio como aprovação.",
+      "Iniciar missão futura, fazer commit, deploy ou promover assets sem pedido explícito.",
+      "Editar à mão arquivos marcados GERADO AUTOMATICAMENTE (alterar data/ pela CLI e rodar build).",
+      "Ler .env/credenciais, executar o ERP legado ou gastar dinheiro (orçamento R$ 0,00).",
+      "Remover, traduzir ou esconder a assinatura \"Design e desenvolvimento por S. Tarif\" ou publicar texto fora de pt-BR sem exceção justificada."
+    ]
+  },
+  "universalSiteRequirements": {
+    "language": "pt-BR",
+    "languageRule": "todo site integralmente em português brasileiro: títulos, descrições, menus, navegação, botões, CTAs, formulários, validações, mensagens de erro, animações, interfaces 3D, carregamento, SEO, metadados, acessibilidade, alt, datas/moedas/números no formato brasileiro e embalagens/rótulos das marcas autorais; documento com <html lang=\"pt-BR\">. Exceções só para nomes próprios, marcas e termos técnicos quando necessários.",
+    "signature": "Design e desenvolvimento por S. Tarif",
+    "signatureRule": "obrigatória em todo site (inclusive demonstrativos), no rodapé, visível em computador e celular, legível e acessível, discreta, elegante, na identidade visual do projeto e preparada para um link futuro ao portfólio de Samuel.",
+    "approvalCriteria": [
+      "Critério de aprovação: nenhum site é apresentado a Samuel para aprovação sem pt-BR integral e sem a assinatura verificados (verificador estático + em execução em 1440×900 e 390×844).",
+      "Remover ou alterar REQ-IDI/REQ-ASS exige aprovação ALTERACAO_REQUISITO de Samuel; `memoria validate` acusa FAIL se sumirem da memória, dos contextos, das regras ou das instruções dos agentes."
+    ],
+    "groups": [
+      "REQ-IDI",
+      "REQ-ASS"
+    ],
+    "decision": "ADR-0025",
+    "checker": "ferramentas/verificar-requisitos-site/ (verificar_estatico.py e verificar_execucao.mjs)",
+    "evidence": "PRM-0012 §3 (Samuel Tarif, 2026-12-17)"
+  },
+  "nextPhase": "F1 — Estabilização local do motor Fizzi"
+}

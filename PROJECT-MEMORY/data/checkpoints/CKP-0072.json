@@ -1,0 +1,20 @@
+{
+  "id": "CKP-0072",
+  "mission": "M-F3.6",
+  "agent": "Claude Code",
+  "at": "2026-12-18T14:57:19-03:00",
+  "kind": "MANUAL",
+  "step": "6/6 conclusao tecnica",
+  "done": [],
+  "pending": [],
+  "tests": [],
+  "resumePoint": "Aguardar revisao de Samuel em docs/missao-f3-6-site-completo. Nao commitar F3.6 nem iniciar F3.7 sem pedido.",
+  "notes": "",
+  "activeWork": [],
+  "memoryRevision": 388,
+  "dataHash": "cf24f6178f44f816",
+  "files": [],
+  "rev": 1,
+  "updatedAt": "2026-12-18T14:57:20-03:00",
+  "updatedBy": "Claude Code"
+}

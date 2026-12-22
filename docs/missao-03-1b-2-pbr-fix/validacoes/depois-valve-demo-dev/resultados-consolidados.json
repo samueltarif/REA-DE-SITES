@@ -1,0 +1,3256 @@
+{
+  "ferramenta": {
+    "nome": "rea-asset-validator",
+    "versao": "0.1.0"
+  },
+  "geradoEm": "2026-12-16T18:03:48.834Z",
+  "perfil": "DEVELOPMENT",
+  "comando": "node cli/index.mjs validate D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\staging\\valve-demo\\valve-demo.glb --manifest D:\\REA SITES\\3d-toolchain\\asset-validator\\manifests\\valve-demo.json --profile DEVELOPMENT --out-dir D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\validacoes\\depois-valve-demo-dev",
+  "totalAssets": 1,
+  "vereditos": {
+    "Aprovado com ressalvas": 1
+  },
+  "achadosPorSeveridade": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 2,
+    "P3": 1
+  },
+  "aprovacaoVisual": "Nenhum modelo é aprovado visualmente por este validador: aprovação artística é humana.",
+  "assets": [
+    {
+      "ferramenta": {
+        "nome": "rea-asset-validator",
+        "versao": "0.1.0"
+      },
+      "geradoEm": "2026-12-16T18:03:48.830Z",
+      "arquivo": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\staging\\valve-demo\\valve-demo.glb",
+      "nome": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\staging\\valve-demo\\valve-demo.glb",
+      "sha256": "f1d31c71b786760a32743ee8b4c1817041df9a920b8b530476c2826cdb6314cd",
+      "bytes": 21863652,
+      "perfil": "DEVELOPMENT",
+      "manifestos": [
+        "D:\\REA SITES\\3d-toolchain\\asset-validator\\manifests\\valve-demo.json"
+      ],
+      "veredito": {
+        "codigo": "APROVADO_COM_RESSALVAS",
+        "rotulo": "Aprovado com ressalvas",
+        "bloqueioComercial": false,
+        "aprovacaoVisual": "PENDENTE — aprovação artística é humana"
+      },
+      "categorias": {
+        "estrutura": {
+          "status": "PASS",
+          "verificacoes": 18,
+          "falhas": 0,
+          "avisos": 0,
+          "naoVerificadas": 0,
+          "piorSeveridade": null
+        },
+        "geometria": {
+          "status": "PASS",
+          "verificacoes": 12,
+          "falhas": 0,
+          "avisos": 0,
+          "naoVerificadas": 0,
+          "piorSeveridade": null
+        },
+        "materiais": {
+          "status": "PASS",
+          "verificacoes": 24,
+          "falhas": 0,
+          "avisos": 0,
+          "naoVerificadas": 0,
+          "piorSeveridade": null
+        },
+        "texturas": {
+          "status": "PASS",
+          "verificacoes": 25,
+          "falhas": 0,
+          "avisos": 0,
+          "naoVerificadas": 0,
+          "piorSeveridade": null
+        },
+        "animacoes": {
+          "status": "PASS",
+          "verificacoes": 3,
+          "falhas": 0,
+          "avisos": 0,
+          "naoVerificadas": 0,
+          "piorSeveridade": null
+        },
+        "performance": {
+          "status": "WARN",
+          "verificacoes": 8,
+          "falhas": 0,
+          "avisos": 3,
+          "naoVerificadas": 0,
+          "piorSeveridade": "P2"
+        },
+        "licenciamento": {
+          "status": "PASS",
+          "verificacoes": 1,
+          "falhas": 0,
+          "avisos": 0,
+          "naoVerificadas": 0,
+          "piorSeveridade": null
+        },
+        "metadados": {
+          "status": "SKIPPED",
+          "verificacoes": 0,
+          "falhas": 0,
+          "avisos": 0,
+          "naoVerificadas": 0,
+          "piorSeveridade": null
+        },
+        "compatibilidade": {
+          "status": "PASS",
+          "verificacoes": 1,
+          "falhas": 0,
+          "avisos": 0,
+          "naoVerificadas": 0,
+          "piorSeveridade": null
+        }
+      },
+      "porSeveridade": {
+        "P0": {
+          "FAIL": 0,
+          "WARN": 0
+        },
+        "P1": {
+          "FAIL": 0,
+          "WARN": 0
+        },
+        "P2": {
+          "FAIL": 0,
+          "WARN": 2
+        },
+        "P3": {
+          "FAIL": 0,
+          "WARN": 1
+        }
+      },
+      "exitCode": 0,
+      "obrigatoriasNaoExecutadas": [],
+      "verificacoes": [
+        {
+          "id": "GLB_MAGIC",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "Magic bytes \"glTF\" presentes."
+        },
+        {
+          "id": "GLB_VERSION",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "Contêiner GLB versão 2."
+        },
+        {
+          "id": "GLB_LENGTH",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "Comprimento declarado = real (21863652 bytes)."
+        },
+        {
+          "id": "GLB_ALIGNMENT",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "Chunks alinhados a 4 bytes (JSON, BIN)."
+        },
+        {
+          "id": "GLB_JSON_PARSE",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "Chunk JSON legível."
+        },
+        {
+          "id": "GLB_BIN",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "Chunk BIN compatível com buffers[0] (21848972 bytes)."
+        },
+        {
+          "id": "ASSET_VERSION",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "asset.version 2.0."
+        },
+        {
+          "id": "REFERENCES",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "224 referências entre objetos válidas."
+        },
+        {
+          "id": "NODE_HIERARCHY",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "Hierarquia de 10 nodes acíclica, um pai por node."
+        },
+        {
+          "id": "SCENES",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "1 cena(s); cena padrão 0."
+        },
+        {
+          "id": "BUFFERS",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "1 buffer(s) disponível(is) com o tamanho declarado."
+        },
+        {
+          "id": "BUFFER_VIEWS",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "57 bufferViews dentro dos limites."
+        },
+        {
+          "id": "ACCESSORS",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "45 accessors dentro dos limites."
+        },
+        {
+          "id": "ACCESSOR_ALIGNMENT",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "Offsets de accessors alinhados ao tamanho do componente."
+        },
+        {
+          "id": "EXT_SUPPORT",
+          "category": "compatibilidade",
+          "status": "PASS",
+          "message": "Extensões suportadas: KHR_materials_specular, KHR_materials_anisotropy, KHR_texture_transform."
+        },
+        {
+          "id": "NAN_INF",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "Nenhum NaN ou infinito nos accessors de malha e animação lidos."
+        },
+        {
+          "id": "INDEX_RANGE",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "Todos os índices dentro do número de vértices."
+        },
+        {
+          "id": "POSITION_MINMAX",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "min/max de POSITION coerentes com os dados."
+        },
+        {
+          "id": "EMPTY_GEOMETRY",
+          "category": "geometria",
+          "status": "PASS",
+          "message": "9 primitiva(s), 80068 triângulo(s)."
+        },
+        {
+          "id": "KHRONOS",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "Khronos glTF Validator 2.0.0-dev.3.10: 0 erros, 0 avisos (0 infos)."
+        },
+        {
+          "id": "NORMAL_MAP_VALID",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Normal map com vetores válidos (0% inválidos).",
+          "target": "imagem[0] grip_rubber_normal → Mat_Valve_GripRubber",
+          "evidence": {
+            "mediaRGB": [
+              127,
+              127,
+              252.777
+            ],
+            "invalidosPct": 0,
+            "comprimentoMedio": 0.9958,
+            "vetorMedio": [
+              -0.0039,
+              -0.0039,
+              0.9826
+            ],
+            "pretosPct": 0
+          }
+        },
+        {
+          "id": "NORMAL_MAP_CONVENTION",
+          "category": "texturas",
+          "status": "NOT_VERIFIED",
+          "message": "Convenção do canal verde (OpenGL × DirectX) não é determinável apenas pelos pixels.",
+          "target": "imagem[0] grip_rubber_normal → Mat_Valve_GripRubber",
+          "nature": "INFORMATIVO"
+        },
+        {
+          "id": "MR_ROUGHNESS",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Rugosidade efetiva média 0.698 (faixa 0.6549–0.749).",
+          "target": "imagem[1] grip_rubber_roughness → Mat_Valve_GripRubber",
+          "evidence": {
+            "rugosidadeEfetiva": {
+              "media": 0.698,
+              "min": 0.6549,
+              "max": 0.749
+            },
+            "metalicidadeEfetiva": {
+              "media": 0,
+              "min": 0,
+              "max": 0
+            },
+            "fatores": {
+              "roughnessFactor": 1,
+              "metallicFactor": 0
+            },
+            "imagemTodaPreta": false
+          }
+        },
+        {
+          "id": "MR_METALLIC_UNIFORM",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Metalicidade uniforme 0 (dielétrico): escolha válida.",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "imagem[1] grip_rubber_roughness → Mat_Valve_GripRubber"
+        },
+        {
+          "id": "NORMAL_MAP_VALID",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Normal map com vetores válidos (0% inválidos).",
+          "target": "imagem[2] cast_bronze_normal → Mat_Valve_CastBronze",
+          "evidence": {
+            "mediaRGB": [
+              126.999,
+              126.999,
+              249.198
+            ],
+            "invalidosPct": 0,
+            "comprimentoMedio": 0.9962,
+            "vetorMedio": [
+              -0.0039,
+              -0.0039,
+              0.9545
+            ],
+            "pretosPct": 0
+          }
+        },
+        {
+          "id": "NORMAL_MAP_CONVENTION",
+          "category": "texturas",
+          "status": "NOT_VERIFIED",
+          "message": "Convenção do canal verde (OpenGL × DirectX) não é determinável apenas pelos pixels.",
+          "target": "imagem[2] cast_bronze_normal → Mat_Valve_CastBronze",
+          "nature": "INFORMATIVO"
+        },
+        {
+          "id": "MR_ROUGHNESS",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Rugosidade efetiva média 0.4081 (faixa 0.349–0.4667).",
+          "target": "imagem[3] cast_bronze_roughness → Mat_Valve_CastBronze",
+          "evidence": {
+            "rugosidadeEfetiva": {
+              "media": 0.4081,
+              "min": 0.349,
+              "max": 0.4667
+            },
+            "metalicidadeEfetiva": {
+              "media": 0.92,
+              "min": 0.92,
+              "max": 0.92
+            },
+            "fatores": {
+              "roughnessFactor": 1,
+              "metallicFactor": 0.9200000166893005
+            },
+            "imagemTodaPreta": false
+          }
+        },
+        {
+          "id": "MR_METALLIC_UNIFORM",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Metalicidade uniforme 0.92 (metal): escolha válida.",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "imagem[3] cast_bronze_roughness → Mat_Valve_CastBronze"
+        },
+        {
+          "id": "NORMAL_MAP_VALID",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Normal map com vetores válidos (0% inválidos).",
+          "target": "imagem[4] machined_brass_normal → Mat_Valve_MachinedBrass",
+          "evidence": {
+            "mediaRGB": [
+              127,
+              127,
+              249.911
+            ],
+            "invalidosPct": 0,
+            "comprimentoMedio": 0.9961,
+            "vetorMedio": [
+              -0.0039,
+              -0.0039,
+              0.9601
+            ],
+            "pretosPct": 0
+          }
+        },
+        {
+          "id": "NORMAL_MAP_CONVENTION",
+          "category": "texturas",
+          "status": "NOT_VERIFIED",
+          "message": "Convenção do canal verde (OpenGL × DirectX) não é determinável apenas pelos pixels.",
+          "target": "imagem[4] machined_brass_normal → Mat_Valve_MachinedBrass",
+          "nature": "INFORMATIVO"
+        },
+        {
+          "id": "MR_ROUGHNESS",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Rugosidade efetiva média 0.278 (faixa 0.2392–0.3216).",
+          "target": "imagem[5] machined_brass_roughness → Mat_Valve_MachinedBrass",
+          "evidence": {
+            "rugosidadeEfetiva": {
+              "media": 0.278,
+              "min": 0.2392,
+              "max": 0.3216
+            },
+            "metalicidadeEfetiva": {
+              "media": 1,
+              "min": 1,
+              "max": 1
+            },
+            "fatores": {
+              "roughnessFactor": 1,
+              "metallicFactor": 1
+            },
+            "imagemTodaPreta": false
+          }
+        },
+        {
+          "id": "MR_METALLIC_UNIFORM",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Metalicidade uniforme 1 (metal): escolha válida.",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "imagem[5] machined_brass_roughness → Mat_Valve_MachinedBrass"
+        },
+        {
+          "id": "NORMAL_MAP_VALID",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Normal map com vetores válidos (0% inválidos).",
+          "target": "imagem[6] inox_polido_normal → Mat_Inox_Polido",
+          "evidence": {
+            "mediaRGB": [
+              127.001,
+              127.001,
+              253.876
+            ],
+            "invalidosPct": 0,
+            "comprimentoMedio": 0.9942,
+            "vetorMedio": [
+              -0.0039,
+              -0.0039,
+              0.9912
+            ],
+            "pretosPct": 0
+          }
+        },
+        {
+          "id": "NORMAL_MAP_CONVENTION",
+          "category": "texturas",
+          "status": "NOT_VERIFIED",
+          "message": "Convenção do canal verde (OpenGL × DirectX) não é determinável apenas pelos pixels.",
+          "target": "imagem[6] inox_polido_normal → Mat_Inox_Polido",
+          "nature": "INFORMATIVO"
+        },
+        {
+          "id": "MR_ROUGHNESS",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Rugosidade efetiva média 0.1779 (faixa 0.1529–0.2039).",
+          "target": "imagem[7] inox_polido_roughness → Mat_Inox_Polido",
+          "evidence": {
+            "rugosidadeEfetiva": {
+              "media": 0.1779,
+              "min": 0.1529,
+              "max": 0.2039
+            },
+            "metalicidadeEfetiva": {
+              "media": 1,
+              "min": 1,
+              "max": 1
+            },
+            "fatores": {
+              "roughnessFactor": 1,
+              "metallicFactor": 1
+            },
+            "imagemTodaPreta": false
+          }
+        },
+        {
+          "id": "MR_METALLIC_UNIFORM",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Metalicidade uniforme 1 (metal): escolha válida.",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "imagem[7] inox_polido_roughness → Mat_Inox_Polido"
+        },
+        {
+          "id": "NORMAL_MAP_VALID",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Normal map com vetores válidos (0% inválidos).",
+          "target": "imagem[8] inox_escovado_normal → Mat_Inox_Escovado",
+          "evidence": {
+            "mediaRGB": [
+              127,
+              127.073,
+              249.613
+            ],
+            "invalidosPct": 0,
+            "comprimentoMedio": 0.9958,
+            "vetorMedio": [
+              -0.0039,
+              -0.0033,
+              0.9578
+            ],
+            "pretosPct": 0
+          }
+        },
+        {
+          "id": "NORMAL_MAP_CONVENTION",
+          "category": "texturas",
+          "status": "NOT_VERIFIED",
+          "message": "Convenção do canal verde (OpenGL × DirectX) não é determinável apenas pelos pixels.",
+          "target": "imagem[8] inox_escovado_normal → Mat_Inox_Escovado",
+          "nature": "INFORMATIVO"
+        },
+        {
+          "id": "MR_ROUGHNESS",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Rugosidade efetiva média 0.2865 (faixa 0.2039–0.3647).",
+          "target": "imagem[9] inox_escovado_roughness → Mat_Inox_Escovado",
+          "evidence": {
+            "rugosidadeEfetiva": {
+              "media": 0.2865,
+              "min": 0.2039,
+              "max": 0.3647
+            },
+            "metalicidadeEfetiva": {
+              "media": 1,
+              "min": 1,
+              "max": 1
+            },
+            "fatores": {
+              "roughnessFactor": 1,
+              "metallicFactor": 1
+            },
+            "imagemTodaPreta": false
+          }
+        },
+        {
+          "id": "MR_METALLIC_UNIFORM",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Metalicidade uniforme 1 (metal): escolha válida.",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "imagem[9] inox_escovado_roughness → Mat_Inox_Escovado"
+        },
+        {
+          "id": "NORMAL_MAP_VALID",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Normal map com vetores válidos (0% inválidos).",
+          "target": "imagem[10] epdm_seal_normal → Mat_Valve_Elastomer",
+          "evidence": {
+            "mediaRGB": [
+              127,
+              126.999,
+              251.825
+            ],
+            "invalidosPct": 0,
+            "comprimentoMedio": 0.996,
+            "vetorMedio": [
+              -0.0039,
+              -0.0039,
+              0.9751
+            ],
+            "pretosPct": 0
+          }
+        },
+        {
+          "id": "NORMAL_MAP_CONVENTION",
+          "category": "texturas",
+          "status": "NOT_VERIFIED",
+          "message": "Convenção do canal verde (OpenGL × DirectX) não é determinável apenas pelos pixels.",
+          "target": "imagem[10] epdm_seal_normal → Mat_Valve_Elastomer",
+          "nature": "INFORMATIVO"
+        },
+        {
+          "id": "MR_ROUGHNESS",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Rugosidade efetiva média 0.878 (faixa 0.8275–0.9255).",
+          "target": "imagem[11] epdm_seal_roughness → Mat_Valve_Elastomer",
+          "evidence": {
+            "rugosidadeEfetiva": {
+              "media": 0.878,
+              "min": 0.8275,
+              "max": 0.9255
+            },
+            "metalicidadeEfetiva": {
+              "media": 0,
+              "min": 0,
+              "max": 0
+            },
+            "fatores": {
+              "roughnessFactor": 1,
+              "metallicFactor": 0
+            },
+            "imagemTodaPreta": false
+          }
+        },
+        {
+          "id": "MR_METALLIC_UNIFORM",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Metalicidade uniforme 0 (dielétrico): escolha válida.",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "imagem[11] epdm_seal_roughness → Mat_Valve_Elastomer"
+        },
+        {
+          "id": "TEXTURE_DUPLICATE",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Nenhuma imagem com pixels duplicados."
+        },
+        {
+          "id": "MATERIAL_PARAMS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Valve_GripRubber: base #652b27, metallic 0, roughness 0.698 (efetivos).",
+          "target": "Mat_Valve_GripRubber",
+          "evidence": {
+            "baseColorLinear": [
+              0.13,
+              0.024,
+              0.02
+            ],
+            "roughness": {
+              "media": 0.698,
+              "min": 0.6549,
+              "max": 0.749
+            },
+            "metallic": {
+              "media": 0,
+              "min": 0,
+              "max": 0
+            }
+          }
+        },
+        {
+          "id": "MATERIAL_ROUGHNESS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Valve_GripRubber: roughness efetivo 0.698 dentro de [0.64,0.76].",
+          "target": "Mat_Valve_GripRubber"
+        },
+        {
+          "id": "MATERIAL_METALLIC",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Valve_GripRubber: metallic efetivo 0 dentro de [0,0.05].",
+          "target": "Mat_Valve_GripRubber"
+        },
+        {
+          "id": "MATERIAL_COLOR",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Valve_GripRubber: cor exportada #652b27 corresponde à esperada (ΔE 0.16).",
+          "target": "Mat_Valve_GripRubber",
+          "evidence": {
+            "exportado": "#652b27",
+            "esperado": "#652b27",
+            "deltaE76": 0.16,
+            "fonte": "biblioteca-3d/materiais/metais/valve-materials.json (gerado por valve_materials.py) + inspeção Blender"
+          }
+        },
+        {
+          "id": "MATERIAL_PARAMS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Valve_CastBronze: base #b8a07e, metallic 0.92, roughness 0.4081 (efetivos).",
+          "target": "Mat_Valve_CastBronze",
+          "evidence": {
+            "baseColorLinear": [
+              0.48,
+              0.35,
+              0.21
+            ],
+            "roughness": {
+              "media": 0.4081,
+              "min": 0.349,
+              "max": 0.4667
+            },
+            "metallic": {
+              "media": 0.92,
+              "min": 0.92,
+              "max": 0.92
+            }
+          }
+        },
+        {
+          "id": "MATERIAL_ROUGHNESS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Valve_CastBronze: roughness efetivo 0.4081 dentro de [0.35,0.47].",
+          "target": "Mat_Valve_CastBronze"
+        },
+        {
+          "id": "MATERIAL_METALLIC",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Valve_CastBronze: metallic efetivo 0.92 dentro de [0.87,0.97].",
+          "target": "Mat_Valve_CastBronze"
+        },
+        {
+          "id": "MATERIAL_COLOR",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Valve_CastBronze: cor exportada #b8a07e corresponde à esperada (ΔE 0.4).",
+          "target": "Mat_Valve_CastBronze",
+          "evidence": {
+            "exportado": "#b8a07e",
+            "esperado": "#b8a07e",
+            "deltaE76": 0.4,
+            "fonte": "biblioteca-3d/materiais/metais/valve-materials.json (gerado por valve_materials.py) + inspeção Blender"
+          }
+        },
+        {
+          "id": "MATERIAL_PARAMS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Valve_MachinedBrass: base #dfc58e, metallic 1, roughness 0.278 (efetivos).",
+          "target": "Mat_Valve_MachinedBrass",
+          "evidence": {
+            "baseColorLinear": [
+              0.74,
+              0.56,
+              0.27
+            ],
+            "roughness": {
+              "media": 0.278,
+              "min": 0.2392,
+              "max": 0.3216
+            },
+            "metallic": {
+              "media": 1,
+              "min": 1,
+              "max": 1
+            }
+          }
+        },
+        {
+          "id": "MATERIAL_ROUGHNESS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Valve_MachinedBrass: roughness efetivo 0.278 dentro de [0.23,0.34].",
+          "target": "Mat_Valve_MachinedBrass"
+        },
+        {
+          "id": "MATERIAL_METALLIC",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Valve_MachinedBrass: metallic efetivo 1 dentro de [0.95,1].",
+          "target": "Mat_Valve_MachinedBrass"
+        },
+        {
+          "id": "MATERIAL_COLOR",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Valve_MachinedBrass: cor exportada #dfc58e corresponde à esperada (ΔE 0.21).",
+          "target": "Mat_Valve_MachinedBrass",
+          "evidence": {
+            "exportado": "#dfc58e",
+            "esperado": "#dfc58e",
+            "deltaE76": 0.21,
+            "fonte": "biblioteca-3d/materiais/metais/valve-materials.json (gerado por valve_materials.py) + inspeção Blender"
+          }
+        },
+        {
+          "id": "MATERIAL_PARAMS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Inox_Polido: base #e2e5ea, metallic 1, roughness 0.1779 (efetivos).",
+          "target": "Mat_Inox_Polido",
+          "evidence": {
+            "baseColorLinear": [
+              0.76,
+              0.78,
+              0.82
+            ],
+            "roughness": {
+              "media": 0.1779,
+              "min": 0.1529,
+              "max": 0.2039
+            },
+            "metallic": {
+              "media": 1,
+              "min": 1,
+              "max": 1
+            }
+          }
+        },
+        {
+          "id": "MATERIAL_ROUGHNESS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Inox_Polido: roughness efetivo 0.1779 dentro de [0.14,0.22].",
+          "target": "Mat_Inox_Polido"
+        },
+        {
+          "id": "MATERIAL_METALLIC",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Inox_Polido: metallic efetivo 1 dentro de [0.95,1].",
+          "target": "Mat_Inox_Polido"
+        },
+        {
+          "id": "MATERIAL_COLOR",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Inox_Polido: cor exportada #e2e5ea corresponde à esperada (ΔE 0.2).",
+          "target": "Mat_Inox_Polido",
+          "evidence": {
+            "exportado": "#e2e5ea",
+            "esperado": "#e2e5ea",
+            "deltaE76": 0.2,
+            "fonte": "biblioteca-3d/materiais/metais/valve-materials.json (gerado por valve_materials.py) + inspeção Blender"
+          }
+        },
+        {
+          "id": "MATERIAL_PARAMS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Inox_Escovado: base #ced3d8, metallic 1, roughness 0.2865 (efetivos).",
+          "target": "Mat_Inox_Escovado",
+          "evidence": {
+            "baseColorLinear": [
+              0.62,
+              0.65,
+              0.69
+            ],
+            "roughness": {
+              "media": 0.2865,
+              "min": 0.2039,
+              "max": 0.3647
+            },
+            "metallic": {
+              "media": 1,
+              "min": 1,
+              "max": 1
+            }
+          }
+        },
+        {
+          "id": "MATERIAL_ROUGHNESS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Inox_Escovado: roughness efetivo 0.2865 dentro de [0.2,0.42].",
+          "target": "Mat_Inox_Escovado"
+        },
+        {
+          "id": "MATERIAL_METALLIC",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Inox_Escovado: metallic efetivo 1 dentro de [0.95,1].",
+          "target": "Mat_Inox_Escovado"
+        },
+        {
+          "id": "MATERIAL_COLOR",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Inox_Escovado: cor exportada #ced3d8 corresponde à esperada (ΔE 0.42).",
+          "target": "Mat_Inox_Escovado",
+          "evidence": {
+            "exportado": "#ced3d8",
+            "esperado": "#ced3d8",
+            "deltaE76": 0.42,
+            "fonte": "biblioteca-3d/materiais/metais/inox-escovado.json + inspeção Blender"
+          }
+        },
+        {
+          "id": "MATERIAL_PARAMS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Valve_Elastomer: base #383c42, metallic 0, roughness 0.878 (efetivos).",
+          "target": "Mat_Valve_Elastomer",
+          "evidence": {
+            "baseColorLinear": [
+              0.04,
+              0.045,
+              0.055
+            ],
+            "roughness": {
+              "media": 0.878,
+              "min": 0.8275,
+              "max": 0.9255
+            },
+            "metallic": {
+              "media": 0,
+              "min": 0,
+              "max": 0
+            }
+          }
+        },
+        {
+          "id": "MATERIAL_ROUGHNESS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Valve_Elastomer: roughness efetivo 0.878 dentro de [0.83,0.93].",
+          "target": "Mat_Valve_Elastomer"
+        },
+        {
+          "id": "MATERIAL_METALLIC",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Valve_Elastomer: metallic efetivo 0 dentro de [0,0.05].",
+          "target": "Mat_Valve_Elastomer"
+        },
+        {
+          "id": "MATERIAL_COLOR",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Valve_Elastomer: cor exportada #383c42 corresponde à esperada (ΔE 0.36).",
+          "target": "Mat_Valve_Elastomer",
+          "evidence": {
+            "exportado": "#383c42",
+            "esperado": "#383c42",
+            "deltaE76": 0.36,
+            "fonte": "biblioteca-3d/materiais/metais/valve-materials.json (gerado por valve_materials.py) + inspeção Blender"
+          }
+        },
+        {
+          "id": "HARD_EDGES",
+          "category": "geometria",
+          "status": "PASS",
+          "message": "Valve_ActuatorWheel_Mesh#0: 77.47% das posições com arestas duras, quase todas em ângulo ≥ 20° (intencionais).",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "Valve_ActuatorWheel_Mesh#0"
+        },
+        {
+          "id": "HARD_EDGES",
+          "category": "geometria",
+          "status": "PASS",
+          "message": "Valve_BodyCore_Mesh#0: 86.7% das posições com arestas duras, quase todas em ângulo ≥ 20° (intencionais).",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "Valve_BodyCore_Mesh#0"
+        },
+        {
+          "id": "HARD_EDGES",
+          "category": "geometria",
+          "status": "PASS",
+          "message": "Valve_BonnetGland_Mesh#0: 84.28% das posições com arestas duras, quase todas em ângulo ≥ 20° (intencionais).",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "Valve_BonnetGland_Mesh#0"
+        },
+        {
+          "id": "HARD_EDGES",
+          "category": "geometria",
+          "status": "PASS",
+          "message": "Valve_ControlBall_Mesh#0: 3.75% das posições com arestas duras, quase todas em ângulo ≥ 20° (intencionais).",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "Valve_ControlBall_Mesh#0"
+        },
+        {
+          "id": "HARD_EDGES",
+          "category": "geometria",
+          "status": "PASS",
+          "message": "Valve_ControlStem_Mesh#0: 100% das posições com arestas duras, quase todas em ângulo ≥ 20° (intencionais).",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "Valve_ControlStem_Mesh#0"
+        },
+        {
+          "id": "HARD_EDGES",
+          "category": "geometria",
+          "status": "PASS",
+          "message": "Valve_CutawayCap_Mesh#0: 100% das posições com arestas duras, quase todas em ângulo ≥ 20° (intencionais).",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "Valve_CutawayCap_Mesh#0"
+        },
+        {
+          "id": "HARD_EDGES",
+          "category": "geometria",
+          "status": "PASS",
+          "message": "Valve_InletFlange_Mesh#0: 100% das posições com arestas duras, quase todas em ângulo ≥ 20° (intencionais).",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "Valve_InletFlange_Mesh#0"
+        },
+        {
+          "id": "HARD_EDGES",
+          "category": "geometria",
+          "status": "PASS",
+          "message": "Valve_OutletFlange_Mesh#0: 100% das posições com arestas duras, quase todas em ângulo ≥ 20° (intencionais).",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "Valve_OutletFlange_Mesh#0"
+        },
+        {
+          "id": "HARD_EDGES",
+          "category": "geometria",
+          "status": "PASS",
+          "message": "Valve_SeatSeal_Mesh#0: 100% das posições com arestas duras, quase todas em ângulo ≥ 20° (intencionais).",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "Valve_SeatSeal_Mesh#0"
+        },
+        {
+          "id": "SCENE_SCALE",
+          "category": "geometria",
+          "status": "PASS",
+          "message": "Dimensões da cena 0.227 × 0.170 × 0.104 m."
+        },
+        {
+          "id": "GEOMETRY",
+          "category": "geometria",
+          "status": "PASS",
+          "message": "9 primitiva(s) sem defeitos geométricos detectados."
+        },
+        {
+          "id": "ANIMATIONS",
+          "category": "animacoes",
+          "status": "SKIPPED",
+          "message": "Modelo estático: nenhuma animação (não é falha)."
+        },
+        {
+          "id": "NODE_NAMES",
+          "category": "animacoes",
+          "status": "PASS",
+          "message": "10 nodes nomeados, sem duplicatas."
+        },
+        {
+          "id": "ASSEMBLY",
+          "category": "animacoes",
+          "status": "SKIPPED",
+          "message": "Sem manifesto de montagem: modelo tratado como estático (não exigido)."
+        },
+        {
+          "id": "BUDGET_maxFileBytes",
+          "category": "performance",
+          "status": "PASS",
+          "message": "Tamanho do arquivo: 21.86 MB dentro do orçamento DEVELOPMENT."
+        },
+        {
+          "id": "BUDGET_maxTextureVramBytes",
+          "category": "performance",
+          "status": "PASS",
+          "message": "Memória estimada de texturas (com mipmaps): 67.11 MB dentro do orçamento DEVELOPMENT."
+        },
+        {
+          "id": "BUDGET_maxTriangles",
+          "category": "performance",
+          "status": "PASS",
+          "message": "Triângulos: 80.1 kB dentro do orçamento DEVELOPMENT."
+        },
+        {
+          "id": "BUDGET_maxDrawCalls",
+          "category": "performance",
+          "status": "PASS",
+          "message": "Draw calls mínimas: 9 dentro do orçamento DEVELOPMENT."
+        },
+        {
+          "id": "BUDGET_TARGET",
+          "category": "performance",
+          "status": "WARN",
+          "message": "Tamanho 21.86 MB acima da meta do projeto (6.00 MB–10.00 MB).",
+          "nature": "ANOMALIA_PROVAVEL",
+          "evidence": {
+            "meta": [
+              6000000,
+              10000000
+            ],
+            "fonte": "Meta de investigação \"Válvula 6–10 MB\" (missão 03.1B)."
+          },
+          "severity": "P2"
+        },
+        {
+          "id": "TEXTURE_COMPRESSION_OPPORTUNITY",
+          "category": "performance",
+          "status": "WARN",
+          "message": "Texturas são 83.58% do arquivo (18.27 MB) em image/png: principal oportunidade de redução (WebP/KTX2, resolução).",
+          "nature": "ANOMALIA_PROVAVEL",
+          "recommendation": "Converter cor/ORM para WebP ou KTX2 ETC1S e normais para KTX2 UASTC; KTX2 também reduz memória de GPU.",
+          "severity": "P2"
+        },
+        {
+          "id": "GEOMETRY_UNCOMPRESSED",
+          "category": "performance",
+          "status": "WARN",
+          "message": "Geometria sem compressão (3.58 MB); Meshopt é suportado pelo runtime.",
+          "nature": "INFORMATIVO",
+          "severity": "P3"
+        },
+        {
+          "id": "RUNTIME_METRICS",
+          "category": "performance",
+          "status": "NOT_VERIFIED",
+          "message": "Métricas somente de runtime não medidas: FPS, tempo de carregamento, memória de GPU real, tempo de decodificação, custo de shader.",
+          "nature": "INFORMATIVO"
+        },
+        {
+          "id": "LICENSE_COMMERCIAL",
+          "category": "licenciamento",
+          "status": "PASS",
+          "message": "Licença(s) INTERNO sem restrição comercial catalogada.",
+          "evidence": {
+            "recursos": [
+              {
+                "id": "(manifesto)",
+                "via": "declarado no manifesto",
+                "classificacao": "INTERNO",
+                "origem": "Geometria gerada pelos scripts do workspace (3d-toolchain/scripts/blender/valve_parts_builder.py, valve_materials.py).",
+                "observacao": "Declaração de procedência do manifesto do validador; não catalogado em biblioteca-3d/catalogos. Confirmar com o responsável."
+              }
+            ],
+            "aviso": "Verificação documental do catálogo; não substitui análise jurídica."
+          }
+        }
+      ],
+      "texturas": [
+        {
+          "index": 0,
+          "name": "grip_rubber_normal",
+          "usages": [
+            {
+              "material": "Mat_Valve_GripRubber",
+              "slot": "normalTexture",
+              "role": "normal"
+            }
+          ],
+          "external": false,
+          "mimeDeclared": "image/png",
+          "mime": "image/png",
+          "bytes": 2376482,
+          "sha256": "7de55bce3b58bff656117f1b81ffd4ce4d391c96d2a2db4fcd444383b20dcd3d",
+          "stats": {
+            "width": 1024,
+            "height": 1024,
+            "channels": 3,
+            "porCanal": [
+              {
+                "mean": 127,
+                "stdev": 14.572,
+                "min": 66,
+                "max": 189
+              },
+              {
+                "mean": 127,
+                "stdev": 14.483,
+                "min": 66,
+                "max": 189
+              },
+              {
+                "mean": 252.777,
+                "stdev": 1.591,
+                "min": 237,
+                "max": 255
+              }
+            ],
+            "linearMeanRGB": [
+              0.21604,
+              0.21599,
+              0.98034
+            ],
+            "blackPct": 0,
+            "whitePct": 0,
+            "maxStdev": 14.572,
+            "entropy": 5.4789,
+            "alpha": {
+              "present": false
+            },
+            "pixelHash": "ce414651c0e374fad61bf6c15c2bcf94fae5762b705926e3878ffa7ae3495142",
+            "normal": {
+              "invalidPct": 0,
+              "meanLength": 0.9958,
+              "meanVector": [
+                -0.0039,
+                -0.0039,
+                0.9826
+              ]
+            }
+          },
+          "decode": "sharp",
+          "header": {
+            "mime": "image/png",
+            "width": 1024,
+            "height": 1024,
+            "bitDepth": 8,
+            "channels": 3
+          },
+          "bitDepth": 8
+        },
+        {
+          "index": 1,
+          "name": "grip_rubber_roughness",
+          "usages": [
+            {
+              "material": "Mat_Valve_GripRubber",
+              "slot": "metallicRoughnessTexture",
+              "role": "metallicRoughness"
+            }
+          ],
+          "external": false,
+          "mimeDeclared": "image/png",
+          "mime": "image/png",
+          "bytes": 893639,
+          "sha256": "2baa101ca873308ad3e1e5d588beed912c2c474cf02f9556f0656cb38c53c060",
+          "stats": {
+            "width": 1024,
+            "height": 1024,
+            "channels": 3,
+            "porCanal": [
+              {
+                "mean": 255,
+                "stdev": 0,
+                "min": 255,
+                "max": 255
+              },
+              {
+                "mean": 178.001,
+                "stdev": 2.605,
+                "min": 167,
+                "max": 191
+              },
+              {
+                "mean": 255,
+                "stdev": 0,
+                "min": 255,
+                "max": 255
+              }
+            ],
+            "linearMeanRGB": [
+              1,
+              0.44534,
+              1
+            ],
+            "blackPct": 0,
+            "whitePct": 0,
+            "maxStdev": 2.605,
+            "entropy": 2.8756,
+            "alpha": {
+              "present": false
+            },
+            "pixelHash": "26fa0aba6a066a3bc54611d0f6a5b8270ba5c03083f6693eeba42b26009d0d38"
+          },
+          "decode": "sharp",
+          "header": {
+            "mime": "image/png",
+            "width": 1024,
+            "height": 1024,
+            "bitDepth": 8,
+            "channels": 3
+          },
+          "bitDepth": 8
+        },
+        {
+          "index": 2,
+          "name": "cast_bronze_normal",
+          "usages": [
+            {
+              "material": "Mat_Valve_CastBronze",
+              "slot": "normalTexture",
+              "role": "normal"
+            }
+          ],
+          "external": false,
+          "mimeDeclared": "image/png",
+          "mime": "image/png",
+          "bytes": 2649235,
+          "sha256": "2e4e1cab3caba67fa37094383891f5137fbb29537c80af62df859873651547dd",
+          "stats": {
+            "width": 1024,
+            "height": 1024,
+            "channels": 3,
+            "porCanal": [
+              {
+                "mean": 126.999,
+                "stdev": 25.468,
+                "min": 38,
+                "max": 218
+              },
+              {
+                "mean": 126.999,
+                "stdev": 25.492,
+                "min": 37,
+                "max": 221
+              },
+              {
+                "mean": 249.198,
+                "stdev": 4.709,
+                "min": 211,
+                "max": 255
+              }
+            ],
+            "linearMeanRGB": [
+              0.22383,
+              0.22386,
+              0.94953
+            ],
+            "blackPct": 0,
+            "whitePct": 0,
+            "maxStdev": 25.492,
+            "entropy": 6.2879,
+            "alpha": {
+              "present": false
+            },
+            "pixelHash": "a850b2352973142d6a9920c06c6f96548643633c8822e484be461bc1003ff13d",
+            "normal": {
+              "invalidPct": 0,
+              "meanLength": 0.9962,
+              "meanVector": [
+                -0.0039,
+                -0.0039,
+                0.9545
+              ]
+            }
+          },
+          "decode": "sharp",
+          "header": {
+            "mime": "image/png",
+            "width": 1024,
+            "height": 1024,
+            "bitDepth": 8,
+            "channels": 3
+          },
+          "bitDepth": 8
+        },
+        {
+          "index": 3,
+          "name": "cast_bronze_roughness",
+          "usages": [
+            {
+              "material": "Mat_Valve_CastBronze",
+              "slot": "metallicRoughnessTexture",
+              "role": "metallicRoughness"
+            }
+          ],
+          "external": false,
+          "mimeDeclared": "image/png",
+          "mime": "image/png",
+          "bytes": 973654,
+          "sha256": "6e0022f398d6a968daf5f77ec6d6d30fcfa22d2b411e93e38172b31cb99d7809",
+          "stats": {
+            "width": 1024,
+            "height": 1024,
+            "channels": 3,
+            "porCanal": [
+              {
+                "mean": 255,
+                "stdev": 0,
+                "min": 255,
+                "max": 255
+              },
+              {
+                "mean": 104.053,
+                "stdev": 3.717,
+                "min": 89,
+                "max": 119
+              },
+              {
+                "mean": 255,
+                "stdev": 0,
+                "min": 255,
+                "max": 255
+              }
+            ],
+            "linearMeanRGB": [
+              1,
+              0.13881,
+              1
+            ],
+            "blackPct": 0,
+            "whitePct": 0,
+            "maxStdev": 3.717,
+            "entropy": 3.3773,
+            "alpha": {
+              "present": false
+            },
+            "pixelHash": "0f1ca9f2f74907c1c92b87a6563f16a814157ac041a28d86c91c290ab034f69f"
+          },
+          "decode": "sharp",
+          "header": {
+            "mime": "image/png",
+            "width": 1024,
+            "height": 1024,
+            "bitDepth": 8,
+            "channels": 3
+          },
+          "bitDepth": 8
+        },
+        {
+          "index": 4,
+          "name": "machined_brass_normal",
+          "usages": [
+            {
+              "material": "Mat_Valve_MachinedBrass",
+              "slot": "normalTexture",
+              "role": "normal"
+            }
+          ],
+          "external": false,
+          "mimeDeclared": "image/png",
+          "mime": "image/png",
+          "bytes": 2456895,
+          "sha256": "c01ab62bbbb7d3756da7aa42632b985d65b4996f0e8037b1fddc240525a7e83f",
+          "stats": {
+            "width": 1024,
+            "height": 1024,
+            "channels": 3,
+            "porCanal": [
+              {
+                "mean": 127,
+                "stdev": 23.794,
+                "min": 60,
+                "max": 198
+              },
+              {
+                "mean": 127,
+                "stdev": 23.793,
+                "min": 59,
+                "max": 194
+              },
+              {
+                "mean": 249.911,
+                "stdev": 3.499,
+                "min": 229,
+                "max": 255
+              }
+            ],
+            "linearMeanRGB": [
+              0.22237,
+              0.22237,
+              0.95548
+            ],
+            "blackPct": 0,
+            "whitePct": 0,
+            "maxStdev": 23.794,
+            "entropy": 6.1579,
+            "alpha": {
+              "present": false
+            },
+            "pixelHash": "7216928c9cc8fc647cded0cfd91cbf4ece7dca25b6a96860912aff49e7ad41c3",
+            "normal": {
+              "invalidPct": 0,
+              "meanLength": 0.9961,
+              "meanVector": [
+                -0.0039,
+                -0.0039,
+                0.9601
+              ]
+            }
+          },
+          "decode": "sharp",
+          "header": {
+            "mime": "image/png",
+            "width": 1024,
+            "height": 1024,
+            "bitDepth": 8,
+            "channels": 3
+          },
+          "bitDepth": 8
+        },
+        {
+          "index": 5,
+          "name": "machined_brass_roughness",
+          "usages": [
+            {
+              "material": "Mat_Valve_MachinedBrass",
+              "slot": "metallicRoughnessTexture",
+              "role": "metallicRoughness"
+            }
+          ],
+          "external": false,
+          "mimeDeclared": "image/png",
+          "mime": "image/png",
+          "bytes": 861439,
+          "sha256": "b47b5d44a532cead5dd5586442911fc6be600014f04ce66dcf085c24376a5789",
+          "stats": {
+            "width": 1024,
+            "height": 1024,
+            "channels": 3,
+            "porCanal": [
+              {
+                "mean": 255,
+                "stdev": 0,
+                "min": 255,
+                "max": 255
+              },
+              {
+                "mean": 70.9,
+                "stdev": 3.361,
+                "min": 61,
+                "max": 82
+              },
+              {
+                "mean": 255,
+                "stdev": 0,
+                "min": 255,
+                "max": 255
+              }
+            ],
+            "linearMeanRGB": [
+              1,
+              0.063,
+              1
+            ],
+            "blackPct": 0,
+            "whitePct": 0,
+            "maxStdev": 3.361,
+            "entropy": 3.2017,
+            "alpha": {
+              "present": false
+            },
+            "pixelHash": "fbef7776fc39718489353f97649e54964d54152bc598096c1d0585239deac78b"
+          },
+          "decode": "sharp",
+          "header": {
+            "mime": "image/png",
+            "width": 1024,
+            "height": 1024,
+            "bitDepth": 8,
+            "channels": 3
+          },
+          "bitDepth": 8
+        },
+        {
+          "index": 6,
+          "name": "inox_polido_normal",
+          "usages": [
+            {
+              "material": "Mat_Inox_Polido",
+              "slot": "normalTexture",
+              "role": "normal"
+            }
+          ],
+          "external": false,
+          "mimeDeclared": "image/png",
+          "mime": "image/png",
+          "bytes": 1683821,
+          "sha256": "50d3441fe8777cb5c828ae75e1a693f40b3aeeb6a8593e3025d9b03f9e9bd38e",
+          "stats": {
+            "width": 1024,
+            "height": 1024,
+            "channels": 3,
+            "porCanal": [
+              {
+                "mean": 127.001,
+                "stdev": 9.36,
+                "min": 89,
+                "max": 166
+              },
+              {
+                "mean": 127.001,
+                "stdev": 3.247,
+                "min": 112,
+                "max": 143
+              },
+              {
+                "mean": 253.876,
+                "stdev": 0.42,
+                "min": 248,
+                "max": 255
+              }
+            ],
+            "linearMeanRGB": [
+              0.2138,
+              0.21242,
+              0.99001
+            ],
+            "blackPct": 0,
+            "whitePct": 0,
+            "maxStdev": 9.36,
+            "entropy": 3.6615,
+            "alpha": {
+              "present": false
+            },
+            "pixelHash": "93c8e290857e29c41e12dc967883931306743e3b3b1dc4aac199f5e65fb4e628",
+            "normal": {
+              "invalidPct": 0,
+              "meanLength": 0.9942,
+              "meanVector": [
+                -0.0039,
+                -0.0039,
+                0.9912
+              ]
+            }
+          },
+          "decode": "sharp",
+          "header": {
+            "mime": "image/png",
+            "width": 1024,
+            "height": 1024,
+            "bitDepth": 8,
+            "channels": 3
+          },
+          "bitDepth": 8
+        },
+        {
+          "index": 7,
+          "name": "inox_polido_roughness",
+          "usages": [
+            {
+              "material": "Mat_Inox_Polido",
+              "slot": "metallicRoughnessTexture",
+              "role": "metallicRoughness"
+            }
+          ],
+          "external": false,
+          "mimeDeclared": "image/png",
+          "mime": "image/png",
+          "bytes": 564322,
+          "sha256": "f3f248b1587693072f3045690af871465fd6fe817ad8011db3f0e2f2212e974a",
+          "stats": {
+            "width": 1024,
+            "height": 1024,
+            "channels": 3,
+            "porCanal": [
+              {
+                "mean": 255,
+                "stdev": 0,
+                "min": 255,
+                "max": 255
+              },
+              {
+                "mean": 45.371,
+                "stdev": 1.514,
+                "min": 39,
+                "max": 52
+              },
+              {
+                "mean": 255,
+                "stdev": 0,
+                "min": 255,
+                "max": 255
+              }
+            ],
+            "linearMeanRGB": [
+              1,
+              0.02667,
+              1
+            ],
+            "blackPct": 0,
+            "whitePct": 0,
+            "maxStdev": 1.514,
+            "entropy": 2.1655,
+            "alpha": {
+              "present": false
+            },
+            "pixelHash": "e7b81c677d6aaf41d963071091d800f0ccd590dda61c43ec34394fa19c7ac6a8"
+          },
+          "decode": "sharp",
+          "header": {
+            "mime": "image/png",
+            "width": 1024,
+            "height": 1024,
+            "bitDepth": 8,
+            "channels": 3
+          },
+          "bitDepth": 8
+        },
+        {
+          "index": 8,
+          "name": "inox_escovado_normal",
+          "usages": [
+            {
+              "material": "Mat_Inox_Escovado",
+              "slot": "normalTexture",
+              "role": "normal"
+            }
+          ],
+          "external": false,
+          "mimeDeclared": "image/png",
+          "mime": "image/png",
+          "bytes": 1804134,
+          "sha256": "7dad9b9f15bcb61680ce2715e371635b638ce3e06f8e8821847a06517b6dd9cf",
+          "stats": {
+            "width": 1024,
+            "height": 1024,
+            "channels": 3,
+            "porCanal": [
+              {
+                "mean": 127,
+                "stdev": 3.657,
+                "min": 108,
+                "max": 145
+              },
+              {
+                "mean": 127.073,
+                "stdev": 34.112,
+                "min": 36,
+                "max": 215
+              },
+              {
+                "mean": 249.613,
+                "stdev": 5.582,
+                "min": 216,
+                "max": 255
+              }
+            ],
+            "linearMeanRGB": [
+              0.21247,
+              0.23327,
+              0.95333
+            ],
+            "blackPct": 0,
+            "whitePct": 0,
+            "maxStdev": 34.112,
+            "entropy": 6.6167,
+            "alpha": {
+              "present": false
+            },
+            "pixelHash": "a4a97fb87ef9c6137eb3420db6a737b4b18365c710ecfd567ecb6bb437f84e59",
+            "normal": {
+              "invalidPct": 0,
+              "meanLength": 0.9958,
+              "meanVector": [
+                -0.0039,
+                -0.0033,
+                0.9578
+              ]
+            }
+          },
+          "decode": "sharp",
+          "header": {
+            "mime": "image/png",
+            "width": 1024,
+            "height": 1024,
+            "bitDepth": 8,
+            "channels": 3
+          },
+          "bitDepth": 8
+        },
+        {
+          "index": 9,
+          "name": "inox_escovado_roughness",
+          "usages": [
+            {
+              "material": "Mat_Inox_Escovado",
+              "slot": "metallicRoughnessTexture",
+              "role": "metallicRoughness"
+            }
+          ],
+          "external": false,
+          "mimeDeclared": "image/png",
+          "mime": "image/png",
+          "bytes": 586266,
+          "sha256": "ed19c4a7ab959794744ba826d45306e4ac54659d42adf5542a43629dec3a2e6f",
+          "stats": {
+            "width": 1024,
+            "height": 1024,
+            "channels": 3,
+            "porCanal": [
+              {
+                "mean": 255,
+                "stdev": 0,
+                "min": 255,
+                "max": 255
+              },
+              {
+                "mean": 73.068,
+                "stdev": 5.855,
+                "min": 52,
+                "max": 93
+              },
+              {
+                "mean": 255,
+                "stdev": 0,
+                "min": 255,
+                "max": 255
+              }
+            ],
+            "linearMeanRGB": [
+              1,
+              0.06726,
+              1
+            ],
+            "blackPct": 0,
+            "whitePct": 0,
+            "maxStdev": 5.855,
+            "entropy": 4.0322,
+            "alpha": {
+              "present": false
+            },
+            "pixelHash": "dab8eb934b5ce0dc2f892b558469f8a2ddcfd41503cf818d2a48bd8d5223acbf"
+          },
+          "decode": "sharp",
+          "header": {
+            "mime": "image/png",
+            "width": 1024,
+            "height": 1024,
+            "bitDepth": 8,
+            "channels": 3
+          },
+          "bitDepth": 8
+        },
+        {
+          "index": 10,
+          "name": "epdm_seal_normal",
+          "usages": [
+            {
+              "material": "Mat_Valve_Elastomer",
+              "slot": "normalTexture",
+              "role": "normal"
+            }
+          ],
+          "external": false,
+          "mimeDeclared": "image/png",
+          "mime": "image/png",
+          "bytes": 2498091,
+          "sha256": "d07b2d97816f79a9de1f4b60991cf23e4e92287c742d9a309e641eeef818e8b9",
+          "stats": {
+            "width": 1024,
+            "height": 1024,
+            "channels": 3,
+            "porCanal": [
+              {
+                "mean": 127,
+                "stdev": 18.187,
+                "min": 54,
+                "max": 201
+              },
+              {
+                "mean": 126.999,
+                "stdev": 18.189,
+                "min": 50,
+                "max": 198
+              },
+              {
+                "mean": 251.825,
+                "stdev": 2.484,
+                "min": 226,
+                "max": 255
+              }
+            ],
+            "linearMeanRGB": [
+              0.21815,
+              0.21815,
+              0.97205
+            ],
+            "blackPct": 0,
+            "whitePct": 0,
+            "maxStdev": 18.189,
+            "entropy": 5.806,
+            "alpha": {
+              "present": false
+            },
+            "pixelHash": "a2c8ee96c2e85fa193102fb3d9d0a4cbec24826ad1c2bea02d34fe0aee7cd5d2",
+            "normal": {
+              "invalidPct": 0,
+              "meanLength": 0.996,
+              "meanVector": [
+                -0.0039,
+                -0.0039,
+                0.9751
+              ]
+            }
+          },
+          "decode": "sharp",
+          "header": {
+            "mime": "image/png",
+            "width": 1024,
+            "height": 1024,
+            "bitDepth": 8,
+            "channels": 3
+          },
+          "bitDepth": 8
+        },
+        {
+          "index": 11,
+          "name": "epdm_seal_roughness",
+          "usages": [
+            {
+              "material": "Mat_Valve_Elastomer",
+              "slot": "metallicRoughnessTexture",
+              "role": "metallicRoughness"
+            }
+          ],
+          "external": false,
+          "mimeDeclared": "image/png",
+          "mime": "image/png",
+          "bytes": 925094,
+          "sha256": "37e62e488deae2ce3b5907423c903e6866078acfca5cce022f0bc14f6842fcfe",
+          "stats": {
+            "width": 1024,
+            "height": 1024,
+            "channels": 3,
+            "porCanal": [
+              {
+                "mean": 255,
+                "stdev": 0,
+                "min": 255,
+                "max": 255
+              },
+              {
+                "mean": 223.893,
+                "stdev": 2.695,
+                "min": 211,
+                "max": 236
+              },
+              {
+                "mean": 255,
+                "stdev": 0,
+                "min": 255,
+                "max": 255
+              }
+            ],
+            "linearMeanRGB": [
+              1,
+              0.74476,
+              1
+            ],
+            "blackPct": 0,
+            "whitePct": 0,
+            "maxStdev": 2.695,
+            "entropy": 2.9124,
+            "alpha": {
+              "present": false
+            },
+            "pixelHash": "d986824d3a54e6ecb61b2c66584f94672891066f3d2ea7594d355fb00b2c32b0"
+          },
+          "decode": "sharp",
+          "header": {
+            "mime": "image/png",
+            "width": 1024,
+            "height": 1024,
+            "bitDepth": 8,
+            "channels": 3
+          },
+          "bitDepth": 8
+        }
+      ],
+      "materiais": [
+        {
+          "name": "Mat_Valve_GripRubber",
+          "index": 0,
+          "verificavel": true,
+          "baseColorLinear": [
+            0.13,
+            0.024,
+            0.02
+          ],
+          "baseColorHex": "#652b27",
+          "alpha": 1,
+          "roughness": {
+            "media": 0.698,
+            "min": 0.6549,
+            "max": 0.749
+          },
+          "metallic": {
+            "media": 0,
+            "min": 0,
+            "max": 0
+          },
+          "transmission": 0,
+          "ior": 1.5,
+          "fatores": {
+            "baseColorFactor": [
+              0.12999999523162842,
+              0.024000000208616257,
+              0.019999999552965164,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 1,
+            "emissiveFactor": [
+              0,
+              0,
+              0
+            ]
+          },
+          "texturas": {
+            "baseColor": false,
+            "metallicRoughness": true,
+            "normal": true,
+            "normalScale": 0.1599999964237213,
+            "occlusion": false,
+            "emissive": false
+          },
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "extensoes": [
+            "KHR_materials_specular"
+          ],
+          "textureTransform": {
+            "metallicRoughness": {
+              "offset": [
+                0,
+                -7
+              ],
+              "scale": [
+                8,
+                8
+              ]
+            },
+            "normal": {
+              "offset": [
+                0,
+                -7
+              ],
+              "scale": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "name": "Mat_Valve_CastBronze",
+          "index": 1,
+          "verificavel": true,
+          "baseColorLinear": [
+            0.48,
+            0.35,
+            0.21
+          ],
+          "baseColorHex": "#b8a07e",
+          "alpha": 1,
+          "roughness": {
+            "media": 0.4081,
+            "min": 0.349,
+            "max": 0.4667
+          },
+          "metallic": {
+            "media": 0.92,
+            "min": 0.92,
+            "max": 0.92
+          },
+          "transmission": 0,
+          "ior": 1.5,
+          "fatores": {
+            "baseColorFactor": [
+              0.47999998927116394,
+              0.3499999940395355,
+              0.20999999344348907,
+              1
+            ],
+            "metallicFactor": 0.9200000166893005,
+            "roughnessFactor": 1,
+            "emissiveFactor": [
+              0,
+              0,
+              0
+            ]
+          },
+          "texturas": {
+            "baseColor": false,
+            "metallicRoughness": true,
+            "normal": true,
+            "normalScale": 0.23999999463558197,
+            "occlusion": false,
+            "emissive": false
+          },
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "extensoes": [
+            "KHR_materials_specular",
+            "KHR_materials_anisotropy"
+          ],
+          "anisotropy": {
+            "strength": 0.07999999821186066,
+            "rotation": 0
+          },
+          "textureTransform": {
+            "metallicRoughness": {
+              "offset": [
+                0,
+                -9
+              ],
+              "scale": [
+                10,
+                10
+              ]
+            },
+            "normal": {
+              "offset": [
+                0,
+                -9
+              ],
+              "scale": [
+                10,
+                10
+              ]
+            }
+          }
+        },
+        {
+          "name": "Mat_Valve_MachinedBrass",
+          "index": 2,
+          "verificavel": true,
+          "baseColorLinear": [
+            0.74,
+            0.56,
+            0.27
+          ],
+          "baseColorHex": "#dfc58e",
+          "alpha": 1,
+          "roughness": {
+            "media": 0.278,
+            "min": 0.2392,
+            "max": 0.3216
+          },
+          "metallic": {
+            "media": 1,
+            "min": 1,
+            "max": 1
+          },
+          "transmission": 0,
+          "ior": 1.5,
+          "fatores": {
+            "baseColorFactor": [
+              0.7400000095367432,
+              0.5600000023841858,
+              0.27000001072883606,
+              1
+            ],
+            "metallicFactor": 1,
+            "roughnessFactor": 1,
+            "emissiveFactor": [
+              0,
+              0,
+              0
+            ]
+          },
+          "texturas": {
+            "baseColor": false,
+            "metallicRoughness": true,
+            "normal": true,
+            "normalScale": 0.18000000715255737,
+            "occlusion": false,
+            "emissive": false
+          },
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "extensoes": [
+            "KHR_materials_specular",
+            "KHR_materials_anisotropy"
+          ],
+          "anisotropy": {
+            "strength": 0.3499999940395355,
+            "rotation": 0
+          },
+          "textureTransform": {
+            "metallicRoughness": {
+              "offset": [
+                0,
+                -9
+              ],
+              "scale": [
+                10,
+                10
+              ]
+            },
+            "normal": {
+              "offset": [
+                0,
+                -9
+              ],
+              "scale": [
+                10,
+                10
+              ]
+            }
+          }
+        },
+        {
+          "name": "Mat_Inox_Polido",
+          "index": 3,
+          "verificavel": true,
+          "baseColorLinear": [
+            0.76,
+            0.78,
+            0.82
+          ],
+          "baseColorHex": "#e2e5ea",
+          "alpha": 1,
+          "roughness": {
+            "media": 0.1779,
+            "min": 0.1529,
+            "max": 0.2039
+          },
+          "metallic": {
+            "media": 1,
+            "min": 1,
+            "max": 1
+          },
+          "transmission": 0,
+          "ior": 1.5,
+          "fatores": {
+            "baseColorFactor": [
+              0.7599999904632568,
+              0.7799999713897705,
+              0.8199999928474426,
+              1
+            ],
+            "metallicFactor": 1,
+            "roughnessFactor": 1,
+            "emissiveFactor": [
+              0,
+              0,
+              0
+            ]
+          },
+          "texturas": {
+            "baseColor": false,
+            "metallicRoughness": true,
+            "normal": true,
+            "normalScale": 0.10000000149011612,
+            "occlusion": false,
+            "emissive": false
+          },
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "extensoes": [
+            "KHR_materials_specular",
+            "KHR_materials_anisotropy"
+          ],
+          "anisotropy": {
+            "strength": 0.2199999988079071,
+            "rotation": 0
+          },
+          "textureTransform": {
+            "metallicRoughness": {
+              "offset": [
+                0,
+                -7
+              ],
+              "scale": [
+                8,
+                8
+              ]
+            },
+            "normal": {
+              "offset": [
+                0,
+                -7
+              ],
+              "scale": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "name": "Mat_Inox_Escovado",
+          "index": 4,
+          "verificavel": true,
+          "baseColorLinear": [
+            0.62,
+            0.65,
+            0.69
+          ],
+          "baseColorHex": "#ced3d8",
+          "alpha": 1,
+          "roughness": {
+            "media": 0.2865,
+            "min": 0.2039,
+            "max": 0.3647
+          },
+          "metallic": {
+            "media": 1,
+            "min": 1,
+            "max": 1
+          },
+          "transmission": 0,
+          "ior": 1.5,
+          "fatores": {
+            "baseColorFactor": [
+              0.6200000047683716,
+              0.6499999761581421,
+              0.6899999976158142,
+              1
+            ],
+            "metallicFactor": 1,
+            "roughnessFactor": 1,
+            "emissiveFactor": [
+              0,
+              0,
+              0
+            ]
+          },
+          "texturas": {
+            "baseColor": false,
+            "metallicRoughness": true,
+            "normal": true,
+            "normalScale": 0.25999999046325684,
+            "occlusion": false,
+            "emissive": false
+          },
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "extensoes": [
+            "KHR_materials_specular",
+            "KHR_materials_anisotropy"
+          ],
+          "anisotropy": {
+            "strength": 0.550000011920929,
+            "rotation": 0
+          },
+          "textureTransform": {
+            "metallicRoughness": {
+              "offset": [
+                0,
+                -11
+              ],
+              "scale": [
+                12,
+                12
+              ]
+            },
+            "normal": {
+              "offset": [
+                0,
+                -11
+              ],
+              "scale": [
+                12,
+                12
+              ]
+            }
+          }
+        },
+        {
+          "name": "Mat_Valve_Elastomer",
+          "index": 5,
+          "verificavel": true,
+          "baseColorLinear": [
+            0.04,
+            0.045,
+            0.055
+          ],
+          "baseColorHex": "#383c42",
+          "alpha": 1,
+          "roughness": {
+            "media": 0.878,
+            "min": 0.8275,
+            "max": 0.9255
+          },
+          "metallic": {
+            "media": 0,
+            "min": 0,
+            "max": 0
+          },
+          "transmission": 0,
+          "ior": 1.5,
+          "fatores": {
+            "baseColorFactor": [
+              0.03999999910593033,
+              0.04500000178813934,
+              0.054999999701976776,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 1,
+            "emissiveFactor": [
+              0,
+              0,
+              0
+            ]
+          },
+          "texturas": {
+            "baseColor": false,
+            "metallicRoughness": true,
+            "normal": true,
+            "normalScale": 0.1599999964237213,
+            "occlusion": false,
+            "emissive": false
+          },
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "extensoes": [
+            "KHR_materials_specular"
+          ],
+          "textureTransform": {
+            "metallicRoughness": {
+              "offset": [
+                0,
+                -7
+              ],
+              "scale": [
+                8,
+                8
+              ]
+            },
+            "normal": {
+              "offset": [
+                0,
+                -7
+              ],
+              "scale": [
+                8,
+                8
+              ]
+            }
+          }
+        }
+      ],
+      "geometria": {
+        "totais": {
+          "malhas": 9,
+          "primitivas": 9,
+          "materiais": 6,
+          "vertices": 64489,
+          "posicoesUnicas": 40040,
+          "triangulos": 80068,
+          "degenerados": 0,
+          "ilhas": 10,
+          "arestasBorda": 0,
+          "arestasNaoManifold": 0,
+          "tangentesNulas": 0,
+          "normaisNulas": 0,
+          "bboxMundo": {
+            "min": [
+              -0.10500000417232513,
+              -0.052000001072883606,
+              -0.052000001072883606
+            ],
+            "max": [
+              0.12200000882148743,
+              0.11800000816583633,
+              0.052000001072883606
+            ],
+            "dimensoes": [
+              0.227,
+              0.17,
+              0.104
+            ]
+          }
+        },
+        "primitivas": [
+          {
+            "label": "Valve_ActuatorWheel_Mesh#0",
+            "mesh": 0,
+            "primitive": 0,
+            "material": "Mat_Valve_GripRubber",
+            "needsUv": true,
+            "vertices": 2206,
+            "uniquePositions": 1234,
+            "duplicationRatio": 1.788,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 2464,
+            "bbox": {
+              "min": [
+                -0.015500000678002834,
+                0.10400000214576721,
+                -0.015500000678002834
+              ],
+              "max": [
+                0.12200000882148743,
+                0.11800000816583633,
+                0.015500000678002834
+              ]
+            },
+            "diagonal": 0.141645,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 3696,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 1,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 2206,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 956,
+              "posicoesDivididasPct": 77.47,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": {
+              "count": 2206,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0,
+              "wInvalido": 0
+            },
+            "uv": {
+              "degenerados": 0,
+              "degeneradosPct": 0,
+              "faixa": {
+                "u": [
+                  0.004143604077398777,
+                  0.9786628484725952
+                ],
+                "v": [
+                  0.00414353609085083,
+                  0.9958564639091492
+                ]
+              }
+            }
+          },
+          {
+            "label": "Valve_BodyCore_Mesh#0",
+            "mesh": 1,
+            "primitive": 0,
+            "material": "Mat_Valve_CastBronze",
+            "needsUv": true,
+            "vertices": 8248,
+            "uniquePositions": 4217,
+            "duplicationRatio": 1.956,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 8434,
+            "bbox": {
+              "min": [
+                -0.0820000022649765,
+                -0.04800000041723251,
+                -0.04400000348687172
+              ],
+              "max": [
+                0.0820000022649765,
+                0.06000000238418579,
+                0.024000000208616257
+              ]
+            },
+            "diagonal": 0.207808,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 12651,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 1,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 8248,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 3656,
+              "posicoesDivididasPct": 86.7,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": {
+              "count": 8248,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0,
+              "wInvalido": 0
+            },
+            "uv": {
+              "degenerados": 0,
+              "degeneradosPct": 0,
+              "faixa": {
+                "u": [
+                  0.007972020655870438,
+                  0.9920278191566467
+                ],
+                "v": [
+                  0.010448575019836426,
+                  0.992027997970581
+                ]
+              }
+            }
+          },
+          {
+            "label": "Valve_BonnetGland_Mesh#0",
+            "mesh": 2,
+            "primitive": 0,
+            "material": "Mat_Valve_MachinedBrass",
+            "needsUv": true,
+            "vertices": 5232,
+            "uniquePositions": 2672,
+            "duplicationRatio": 1.958,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 5344,
+            "bbox": {
+              "min": [
+                -0.027000000700354576,
+                0.0560000017285347,
+                -0.02338268794119358
+              ],
+              "max": [
+                0.027000000700354576,
+                0.08800000697374344,
+                0.02338268794119358
+              ]
+            },
+            "diagonal": 0.078275,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 8016,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 1,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 5232,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 2252,
+              "posicoesDivididasPct": 84.28,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": {
+              "count": 5232,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0,
+              "wInvalido": 0
+            },
+            "uv": {
+              "degenerados": 0,
+              "degeneradosPct": 0,
+              "faixa": {
+                "u": [
+                  0.00634759571403265,
+                  0.9526258111000061
+                ],
+                "v": [
+                  0.006347477436065674,
+                  0.9936524629592896
+                ]
+              }
+            }
+          },
+          {
+            "label": "Valve_ControlBall_Mesh#0",
+            "mesh": 3,
+            "primitive": 0,
+            "material": "Mat_Inox_Polido",
+            "needsUv": true,
+            "vertices": 17947,
+            "uniquePositions": 16685,
+            "duplicationRatio": 1.076,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 33370,
+            "bbox": {
+              "min": [
+                -0.0191245935857296,
+                -0.024000000208616257,
+                -0.024000000208616257
+              ],
+              "max": [
+                0.0191245935857296,
+                0.023810286074876785,
+                0.024000000208616257
+              ]
+            },
+            "diagonal": 0.0778,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 50055,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 1,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 17947,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 626,
+              "posicoesDivididasPct": 3.75,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": {
+              "count": 17947,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0,
+              "wInvalido": 0
+            },
+            "uv": {
+              "degenerados": 0,
+              "degeneradosPct": 0,
+              "faixa": {
+                "u": [
+                  0.004609367810189724,
+                  0.9953906536102295
+                ],
+                "v": [
+                  0.02914506196975708,
+                  0.9953906536102295
+                ]
+              }
+            }
+          },
+          {
+            "label": "Valve_ControlStem_Mesh#0",
+            "mesh": 4,
+            "primitive": 0,
+            "material": "Mat_Inox_Polido",
+            "needsUv": true,
+            "vertices": 3408,
+            "uniquePositions": 1688,
+            "duplicationRatio": 2.019,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 3372,
+            "bbox": {
+              "min": [
+                -0.01100000087171793,
+                0.019500000402331352,
+                -0.01100000087171793
+              ],
+              "max": [
+                0.01100000087171793,
+                0.10400000214576721,
+                0.01100000087171793
+              ]
+            },
+            "diagonal": 0.090046,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 5058,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 1,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 3408,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 1688,
+              "posicoesDivididasPct": 100,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": {
+              "count": 3408,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0,
+              "wInvalido": 0
+            },
+            "uv": {
+              "degenerados": 0,
+              "degeneradosPct": 0,
+              "faixa": {
+                "u": [
+                  0.0052176062017679214,
+                  0.9947823882102966
+                ],
+                "v": [
+                  0.029109060764312744,
+                  0.9947824478149414
+                ]
+              }
+            }
+          },
+          {
+            "label": "Valve_CutawayCap_Mesh#0",
+            "mesh": 5,
+            "primitive": 0,
+            "material": "Mat_Valve_CastBronze",
+            "needsUv": true,
+            "vertices": 4552,
+            "uniquePositions": 2248,
+            "duplicationRatio": 2.025,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 4492,
+            "bbox": {
+              "min": [
+                -0.0820000022649765,
+                -0.04400000348687172,
+                0
+              ],
+              "max": [
+                0.0820000022649765,
+                0.04400000348687172,
+                0.04400000348687172
+              ]
+            },
+            "diagonal": 0.191249,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 6738,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 1,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 4552,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 2248,
+              "posicoesDivididasPct": 100,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": {
+              "count": 4552,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0,
+              "wInvalido": 0
+            },
+            "uv": {
+              "degenerados": 0,
+              "degeneradosPct": 0,
+              "faixa": {
+                "u": [
+                  0.006579333450645208,
+                  0.9934206008911133
+                ],
+                "v": [
+                  0.013237357139587402,
+                  0.9934207201004028
+                ]
+              }
+            }
+          },
+          {
+            "label": "Valve_InletFlange_Mesh#0",
+            "mesh": 6,
+            "primitive": 0,
+            "material": "Mat_Inox_Escovado",
+            "needsUv": true,
+            "vertices": 9192,
+            "uniquePositions": 4528,
+            "duplicationRatio": 2.03,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 9056,
+            "bbox": {
+              "min": [
+                -0.10500000417232513,
+                -0.052000001072883606,
+                -0.052000001072883606
+              ],
+              "max": [
+                -0.08000000566244125,
+                0.052000001072883606,
+                0.052000001072883606
+              ]
+            },
+            "diagonal": 0.149188,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 13584,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 1,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 9192,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 4528,
+              "posicoesDivididasPct": 100,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": {
+              "count": 9192,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0,
+              "wInvalido": 0
+            },
+            "uv": {
+              "degenerados": 0,
+              "degeneradosPct": 0,
+              "faixa": {
+                "u": [
+                  0.0074942829087376595,
+                  0.9847387671470642
+                ],
+                "v": [
+                  0.00749439001083374,
+                  0.992505669593811
+                ]
+              }
+            }
+          },
+          {
+            "label": "Valve_OutletFlange_Mesh#0",
+            "mesh": 7,
+            "primitive": 0,
+            "material": "Mat_Inox_Escovado",
+            "needsUv": true,
+            "vertices": 9192,
+            "uniquePositions": 4528,
+            "duplicationRatio": 2.03,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 9056,
+            "bbox": {
+              "min": [
+                0.08000000566244125,
+                -0.052000001072883606,
+                -0.052000001072883606
+              ],
+              "max": [
+                0.10500000417232513,
+                0.052000001072883606,
+                0.052000001072883606
+              ]
+            },
+            "diagonal": 0.149188,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 13584,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 1,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 9192,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 4528,
+              "posicoesDivididasPct": 100,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": {
+              "count": 9192,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0,
+              "wInvalido": 0
+            },
+            "uv": {
+              "degenerados": 0,
+              "degeneradosPct": 0,
+              "faixa": {
+                "u": [
+                  0.0074942829087376595,
+                  0.9847387671470642
+                ],
+                "v": [
+                  0.00749439001083374,
+                  0.992505669593811
+                ]
+              }
+            }
+          },
+          {
+            "label": "Valve_SeatSeal_Mesh#0",
+            "mesh": 8,
+            "primitive": 0,
+            "material": "Mat_Valve_Elastomer",
+            "needsUv": true,
+            "vertices": 4512,
+            "uniquePositions": 2240,
+            "duplicationRatio": 2.014,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 4480,
+            "bbox": {
+              "min": [
+                -0.029500002041459084,
+                -0.027500001713633537,
+                -0.027500001713633537
+              ],
+              "max": [
+                0.029500002041459084,
+                0.027500001713633537,
+                0.027500001713633537
+              ]
+            },
+            "diagonal": 0.097627,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 6720,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 2,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 4512,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 2240,
+              "posicoesDivididasPct": 100,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": {
+              "count": 4512,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0,
+              "wInvalido": 0
+            },
+            "uv": {
+              "degenerados": 0,
+              "degeneradosPct": 0,
+              "faixa": {
+                "u": [
+                  0.0045954277738928795,
+                  0.9944905638694763
+                ],
+                "v": [
+                  0.004595458507537842,
+                  0.9954045414924622
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "animacoes": [],
+      "pivos": [
+        {
+          "node": "Valve_ActuatorWheel",
+          "origemMundo": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "Valve_BodyCore",
+          "origemMundo": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "Valve_BonnetGland",
+          "origemMundo": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "Valve_ControlBall",
+          "origemMundo": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "Valve_ControlStem",
+          "origemMundo": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "Valve_CutawayCap",
+          "origemMundo": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "Valve_InletFlange",
+          "origemMundo": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "Valve_OutletFlange",
+          "origemMundo": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "Valve_SeatSeal",
+          "origemMundo": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "performance": {
+        "tipo": "CALCULADO",
+        "bytesTotal": 21863652,
+        "composicao": {
+          "texturas": 18273072,
+          "geometria": 3575880,
+          "tangentes": 1031824,
+          "animacao": 0,
+          "auxiliares": 0,
+          "estruturaJsonEPadding": 14700
+        },
+        "percentual": {
+          "texturas": 83.58,
+          "geometria": 16.36,
+          "tangentes": 4.72,
+          "animacao": 0,
+          "auxiliares": 0,
+          "estruturaJsonEPadding": 0.07
+        },
+        "memoriaTexturasBytes": 50331648,
+        "memoriaTexturasComMipmapsBytes": 67108864,
+        "memoriaGeometriaBytes": 3575880,
+        "drawCallsMinimas": 9,
+        "triangulos": 80068,
+        "materiais": 6,
+        "texturasDuplicadasBytes": 0,
+        "compressao": {
+          "geometria": [],
+          "texturas": [
+            "image/png"
+          ]
+        },
+        "compatibilidade": {
+          "meshopt": {
+            "formato": true,
+            "runtime": true,
+            "nota": "Aplicável a qualquer geometria; quantização exige validar precisão."
+          },
+          "draco": {
+            "formato": true,
+            "runtime": false,
+            "nota": "Primitivas triangulares."
+          },
+          "webp": {
+            "formato": true,
+            "runtime": true,
+            "nota": "6 normal map(s): usar WebP sem perdas ou KTX2 UASTC."
+          },
+          "ktx2": {
+            "formato": true,
+            "runtime": false,
+            "nota": "Dimensões múltiplas de 4."
+          }
+        },
+        "somenteRuntime": [
+          "FPS",
+          "tempo de carregamento",
+          "memória de GPU real",
+          "tempo de decodificação",
+          "custo de shader"
+        ]
+      },
+      "licenca": {
+        "correspondencias": [
+          {
+            "id": "(manifesto)",
+            "via": "declarado no manifesto",
+            "classificacao": "INTERNO",
+            "origem": "Geometria gerada pelos scripts do workspace (3d-toolchain/scripts/blender/valve_parts_builder.py, valve_materials.py).",
+            "observacao": "Declaração de procedência do manifesto do validador; não catalogado em biblioteca-3d/catalogos. Confirmar com o responsável."
+          }
+        ],
+        "classificacao": [
+          "INTERNO"
+        ],
+        "bloqueioComercial": false,
+        "aviso": "Verificação documental do catálogo; não substitui análise jurídica."
+      },
+      "khronos": {
+        "versao": "2.0.0-dev.3.10",
+        "erros": 0,
+        "avisos": 0,
+        "infos": 0,
+        "dicas": 0,
+        "truncado": false,
+        "codigos": {},
+        "info": {
+          "drawCallCount": 9,
+          "totalVertexCount": 64489,
+          "totalTriangleCount": 80068
+        }
+      },
+      "duracaoMs": 1277,
+      "copiaDe": null
+    }
+  ]
+}

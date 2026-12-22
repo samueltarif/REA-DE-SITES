@@ -1,0 +1,25 @@
+{
+  "id": "ADR-0035",
+  "title": "Priorizacao de entrega funcional web e backlog de 9 refinamentos artisticos adiados",
+  "topic": "Prioridade Estrategica e Backlog de Refinamentos",
+  "date": "2026-12-17",
+  "problem": "Evitar ciclos interminaveis de experimentacao offline antes de existir site 3D funcional no navegador.",
+  "context": null,
+  "alternatives": null,
+  "criteria": null,
+  "decision": "Prioridade 1-8: produto 3D convincente, experiencia funcional no navegador, animacoes, interatividade, integracao ao ambiente, responsividade, desempenho e refinamentos avancados posteriores. Backlog adiado (NAO concluido, reapresentar apos 1a versao funcional): simulacao avancada de liquidos, respingos complexos, frutas fotorrealistas avancadas, microimperfeicoes vidro/metal, refinamento macro gomas, aprimoramento condensacao, reflexos, iluminacao avancada e comparacao final Blender vs navegador.",
+  "rationale": null,
+  "consequences": null,
+  "limitations": null,
+  "owner": "Samuel Tarif",
+  "status": "PROPOSTA",
+  "evidence": "PRM-0018 (§3 e §8)",
+  "supersedes": null,
+  "tags": [
+    "prioridade,backlog,f3,f3-2"
+  ],
+  "sourceLevel": "SAMUEL",
+  "rev": 1,
+  "updatedAt": "2026-12-17T13:50:24-03:00",
+  "updatedBy": "Antigravity"
+}

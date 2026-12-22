@@ -1,0 +1,18 @@
+{
+  "id": "APR-0012",
+  "mission": "M-F1",
+  "scope": "VISUAL",
+  "decision": "APROVADO_COM_RESSALVAS",
+  "planVersion": null,
+  "date": "2026-12-17T11:04:16-03:00",
+  "approver": "Samuel Tarif",
+  "approvedScope": "Encerramento da M-F1 (F1 — Estabilização local do motor Fizzi) com as ressalvas da auditoria independente do Claude Code (VAL-0004) e um único commit local de checkpoint (34a0f04) no premium-react-engine.",
+  "evidence": "Mensagem direta de Samuel Tarif em 2026-12-17 (texto integral em prompts/PRM-0015/texto-original.md, itens 2 e 3): 'Eu, Samuel Tarif, aprovo: - Encerramento da M-F1 com as ressalvas da auditoria.' e 'Autorizo um único commit local das alterações da F1 no premium-react-engine.'",
+  "caveats": "Ressalvas mantidas em aberto sem exclusão: ERR-0054 a ERR-0060, ERR-0042 e ERR-0039.",
+  "pendingRequirements": "ERR-0054..ERR-0060 a prevenir/corrigir na F3; ERR-0042 em celular real; ERR-0039 na F8.",
+  "recordedBy": "Antigravity",
+  "trustNote": "Registro local sem autenticação: válido somente com evidência rastreável da manifestação explícita de Samuel Tarif. Silêncio não é aprovação.",
+  "rev": 1,
+  "updatedAt": "2026-12-17T11:04:16-03:00",
+  "updatedBy": "Antigravity"
+}

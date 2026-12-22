@@ -1,0 +1,18 @@
+{
+  "id": "APR-0057",
+  "mission": "M-CAT-09.1",
+  "scope": "INICIO",
+  "decision": "APROVADO",
+  "planVersion": null,
+  "date": "2026-12-22",
+  "approver": "Samuel Tarif",
+  "approvedScope": "",
+  "evidence": "Samuel Tarif (2026-12-22T16:00:04Z, thread do projeto, cmsg_01VV156pVjM3DQV5Rg9qvr8hKdekZYdDks5wxjBNP45ubh, PRM-0034): 'Preserve todo o trabalho realizado, com exceção dos três refinamentos destacados na imagem anexa.'",
+  "caveats": "Somente as tres areas. Sem commit, push ou deploy. Aprovacao visual da versao refinada ainda nao concedida.",
+  "pendingRequirements": "",
+  "recordedBy": "Claude Code",
+  "trustNote": "Registro local sem autenticação: válido somente com evidência rastreável da manifestação explícita de Samuel Tarif. Silêncio não é aprovação.",
+  "rev": 1,
+  "updatedAt": "2026-12-22T13:57:35-03:00",
+  "updatedBy": "Claude Code"
+}

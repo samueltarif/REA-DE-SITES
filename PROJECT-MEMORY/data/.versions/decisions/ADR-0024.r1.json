@@ -1,0 +1,25 @@
+{
+  "id": "ADR-0024",
+  "title": "Roadmap proposto v1 (fases F0–F9) e matriz com o planejamento oficial",
+  "topic": "roadmap-v2",
+  "date": "2026-12-17",
+  "problem": "Como reorganizar o roadmap para as novas prioridades sem perder missões?",
+  "context": null,
+  "alternatives": null,
+  "criteria": null,
+  "decision": "Ver 16-DIRECAO-ESTRATEGICA-E-ROADMAP-PROPOSTO.md: fases F0–F9, missões até M-10 preservadas, nenhuma renumerada; Site 01 deixa de depender da M-03.1B.8.",
+  "rationale": null,
+  "consequences": null,
+  "limitations": "Roadmap oficial (06) inalterado até aprovação de escopo PLANEJAMENTO.",
+  "owner": "Claude Code",
+  "status": "PROPOSTA",
+  "evidence": "PROJECT-MEMORY/16-DIRECAO-ESTRATEGICA-E-ROADMAP-PROPOSTO.md (M-00.1A)",
+  "supersedes": null,
+  "tags": [
+    "governanca"
+  ],
+  "sourceLevel": "PLANEJAMENTO",
+  "rev": 1,
+  "updatedAt": "2026-12-17T08:22:36-03:00",
+  "updatedBy": "Claude Code"
+}

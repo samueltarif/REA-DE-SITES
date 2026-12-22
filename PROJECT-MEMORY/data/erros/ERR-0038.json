@@ -1,0 +1,60 @@
+{
+  "subcategory": null,
+  "tags": [
+    "otimizacao",
+    "gltf"
+  ],
+  "discoveredAt": "2026-12-16",
+  "originMission": null,
+  "identifiedInMission": "M-00.1",
+  "discoveredBy": "Claude Code",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": null,
+  "fixedAt": null,
+  "fixedBy": null,
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": "REG-0006",
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [
+    "ERR-0020"
+  ],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-16T18:30:00-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial a partir da documentação histórica"
+    }
+  ],
+  "fixEvidence": [],
+  "sourceLevel": "TESTE",
+  "id": "ERR-0038",
+  "title": "GLBs regenerados em staging na M-03.1B.2 ficaram muito maiores",
+  "category": "otimizacao",
+  "classification": "RISCO",
+  "status": "ABERTO",
+  "severity": "P2",
+  "symptoms": "valve-demo 3,81 MB -> 21,86 MB; flange-demo 2,68 MB -> 7,99 MB; valve-demo reprovado em COMMERCIAL_WEB por orçamento.",
+  "evidence": [
+    "docs/missao-03-1b-2-pbr-fix/hashes-antes-depois.json",
+    "docs/missao-03-1b-2-pbr-fix/comparacao-p0-p1.csv"
+  ],
+  "samuelItems": [],
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:44-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

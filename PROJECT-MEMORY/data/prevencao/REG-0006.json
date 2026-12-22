@@ -1,0 +1,31 @@
+{
+  "id": "REG-0006",
+  "title": "Integração total do produto 3D ao ambiente (proibido fundo retangular ou moldura)",
+  "categories": [
+    "ui-comercial",
+    "qualidade",
+    "camera",
+    "fizzi"
+  ],
+  "cares": [
+    "Nunca exibir o produto principal dentro de foto retangular, cartão, moldura, caixa decorativa, cantos arredondados ou canvas com borda visível",
+    "Garantir fundo contínuo edge-to-edge sem quebra entre produto e página",
+    "Preservar transparência real de vidro/frasco e refração coerente com o fundo atrás dele",
+    "Aplicar sombras de contato naturais e reflexos alinhados à superfície/luz do cenário",
+    "Estruturar 1º, 2º e 3º planos com integração tipografia x produto e continuidade na rolagem",
+    "Inspecionar visualmente capturas desktop e mobile antes de pedir aprovação"
+  ],
+  "errors": [
+    "ERR-0061"
+  ],
+  "tests": [],
+  "files": [
+    "docs/missao-f3-1-direcao-artistica/"
+  ],
+  "missions": [
+    "M-F3.1"
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T11:48:00-03:00",
+  "updatedBy": "Antigravity"
+}

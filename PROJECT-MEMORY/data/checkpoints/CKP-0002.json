@@ -1,0 +1,48 @@
+{
+  "id": "CKP-0002",
+  "mission": "M-00.1A",
+  "agent": "Claude Code",
+  "at": "2026-12-17T08:22:35-03:00",
+  "kind": "MANUAL",
+  "step": "reconciliação histórica e riscos registrados (ERR-0039..0051)",
+  "done": [
+    "M-03.1C registrada",
+    "M-03.1B.1/2 com níveis de resultado",
+    "WRK-0002 encerrado",
+    "13 erros novos + ocorrência ERR-0033"
+  ],
+  "pending": [
+    "decisões",
+    "project.json",
+    "instruções compartilhadas",
+    "validação",
+    "relatório"
+  ],
+  "tests": [],
+  "resumePoint": "registrar decisões de Samuel e atualizar project.json (s3_directives.py); depois build",
+  "notes": "",
+  "activeWork": [
+    "WRK-0003"
+  ],
+  "memoryRevision": 39,
+  "dataHash": "e5dfe0c4ef42106f",
+  "files": [
+    {
+      "path": "PROJECT-MEMORY/data/erros",
+      "exists": true,
+      "kind": "dir",
+      "files": 51,
+      "sha256": "29a7887c1bd413f97259db4cc725c0554f198266eb300ff1ddfd67dbf78ac580"
+    },
+    {
+      "path": "PROJECT-MEMORY/data/missoes",
+      "exists": true,
+      "kind": "dir",
+      "files": 29,
+      "sha256": "79e4ac3b395664e014148bb111a130f8462dbc4ab224d53288580bdd158af796"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T08:22:36-03:00",
+  "updatedBy": "Claude Code"
+}

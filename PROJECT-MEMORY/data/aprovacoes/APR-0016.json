@@ -1,0 +1,18 @@
+{
+  "id": "APR-0016",
+  "mission": "M-F3.1A",
+  "scope": "INICIO",
+  "decision": "APROVADO",
+  "planVersion": null,
+  "date": "2026-12-17T12:16:02-03:00",
+  "approver": "Samuel Tarif",
+  "approvedScope": "Criação e execução da missão experimental M-F3.1A — Laboratório de Realismo e Produção Artística 3D em ambiente isolado (Blender Cycles, R$ 0,00).",
+  "evidence": "Mensagem direta de Samuel Tarif em 2026-12-17 (PRM-0017): 'Autorizo a criação e execução desta missão experimental.'",
+  "caveats": "F3.1 permanece aguardando aprovação visual; F3.2 permanece NÃO autorizada; não alterar motor gráfico, GLBs definitivos ou dependências.",
+  "pendingRequirements": "",
+  "recordedBy": "Antigravity",
+  "trustNote": "Registro local sem autenticação: válido somente com evidência rastreável da manifestação explícita de Samuel Tarif. Silêncio não é aprovação.",
+  "rev": 1,
+  "updatedAt": "2026-12-17T12:16:02-03:00",
+  "updatedBy": "Antigravity"
+}

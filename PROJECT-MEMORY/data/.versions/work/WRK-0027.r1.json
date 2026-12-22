@@ -1,0 +1,19 @@
+{
+  "id": "WRK-0027",
+  "agent": "Claude Code",
+  "mission": "M-F4.2",
+  "startedAt": "2026-12-22T07:38:41-03:00",
+  "authorizedPaths": [
+    "premium-react-engine/",
+    "docs/missao-f4-2-geada-realista/",
+    "PROJECT-MEMORY/",
+    "backups-codigo/"
+  ],
+  "responsibilities": "Encerramento da F4.2 (aprovação com ressalvas, backup, commit local) e plano do Site 02; sem iniciar F2 nem F5",
+  "dependencies": [],
+  "status": "ATIVO",
+  "source": "registrado pela CLI",
+  "rev": 1,
+  "updatedAt": "2026-12-22T07:38:41-03:00",
+  "updatedBy": "Claude Code"
+}

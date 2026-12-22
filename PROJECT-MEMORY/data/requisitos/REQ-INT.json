@@ -1,0 +1,77 @@
+{
+  "id": "REQ-INT",
+  "title": "Interatividade",
+  "category": "INT",
+  "source": "Prompt Missão 00.1 (Samuel Tarif, 2026-12-16) §11",
+  "items": [
+    {
+      "id": "REQ-INT-01",
+      "text": "Rotação",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-INT-02",
+      "text": "Zoom",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-INT-03",
+      "text": "Exploração de componentes",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-INT-04",
+      "text": "Seleção individual de peças",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-INT-05",
+      "text": "Controle de câmera",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-INT-06",
+      "text": "Montagem sequencial",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-INT-07",
+      "text": "Desmontagem reversível",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-INT-08",
+      "text": "Cortes internos",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-INT-09",
+      "text": "Funcionamento mecânico",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-INT-10",
+      "text": "Personalização de produtos",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-INT-11",
+      "text": "Animações sincronizadas ao scroll",
+      "mandatory": true,
+      "status": "PENDENTE"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:48-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

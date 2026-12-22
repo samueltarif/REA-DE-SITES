@@ -1,0 +1,67 @@
+{
+  "id": "M-F2",
+  "title": "F2 consolidada - validação da válvula v3 para o Site 02",
+  "order": 4.5,
+  "state": "AGUARDANDO_REVISAO_HUMANA",
+  "objective": "Cena de referência Blender x WebGL, paridade de materiais, geometria, liberação de GPU e validador, só nos dois GLBs v3",
+  "sourceLevel": "PLANEJAMENTO",
+  "agents": [],
+  "historical": false,
+  "dependencies": [
+    "M-F4.2"
+  ],
+  "evidence": [
+    "docs/missao-f2-valvula-v3/RELATORIO-M-F2.md"
+  ],
+  "conflicts": [],
+  "notes": "Substitui a execução de M-03.1B.3 a M-03.1B.8 exclusivamente para o Site 02; modelos antigos permanecem sem promoção.",
+  "preflightCategories": [],
+  "relatedErrors": [],
+  "approvalIds": [
+    "APR-0047"
+  ],
+  "humanReview": {
+    "status": "PENDENTE"
+  },
+  "authorization": {
+    "status": "APROVADO",
+    "approvalId": "APR-0047"
+  },
+  "technical": {
+    "completedAt": "2026-12-22T08:22:25-03:00",
+    "summary": "v3 promovida para o Site 02 conforme autorizacao condicional (APR-0047)"
+  },
+  "rev": 7,
+  "updatedAt": "2026-12-22T08:22:25-03:00",
+  "updatedBy": "Claude Code",
+  "stateHistory": [
+    {
+      "from": "PLANEJADA",
+      "to": "AUTORIZADA",
+      "at": "2026-12-22T07:54:59-03:00",
+      "by": "Claude Code",
+      "note": "autorização registrada"
+    },
+    {
+      "from": "AUTORIZADA",
+      "to": "EM_EXECUCAO",
+      "at": "2026-12-22T07:54:59-03:00",
+      "by": "Claude Code",
+      "note": "início da execução"
+    },
+    {
+      "from": "EM_EXECUCAO",
+      "to": "CONCLUIDA_TECNICAMENTE",
+      "at": "2026-12-22T08:22:25-03:00",
+      "by": "Claude Code",
+      "note": "v3 promovida para o Site 02 conforme autorizacao condicional (APR-0047)"
+    },
+    {
+      "from": "CONCLUIDA_TECNICAMENTE",
+      "to": "AGUARDANDO_REVISAO_HUMANA",
+      "at": "2026-12-22T08:22:25-03:00",
+      "by": "Claude Code",
+      "note": "aguardando revisão humana obrigatória"
+    }
+  ]
+}

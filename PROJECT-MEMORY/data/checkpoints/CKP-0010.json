@@ -1,0 +1,31 @@
+{
+  "id": "CKP-0010",
+  "mission": "M-00.1B",
+  "agent": "Claude Code",
+  "at": "2026-12-17T09:08:53-03:00",
+  "kind": "MANUAL",
+  "step": "requisitos universais e verificações preventivas",
+  "done": [
+    "REQ-IDI (16) e REQ-ASS (6) + baseline",
+    "project.json universalSiteRequirements, portfólio e roadmap aprovados, próxima fase F1",
+    "ADR-0025/0026/0027 ACEITAS",
+    "REG-0013, TST-0109..0112",
+    "validate: verificação requisitos-universais",
+    "ferramentas/verificar-requisitos-site (8/8 testes)",
+    "memória 60/60 testes",
+    "ERR-0052 premium-react-engine sem pt-BR/assinatura (pendente para F3)"
+  ],
+  "pending": [],
+  "tests": [],
+  "resumePoint": "conferir arquivos do premium-react-engine (segredos, .env, node_modules, caches, debug.log) e fazer o commit LOCAL único; depois resolver ERR-0046",
+  "notes": "",
+  "activeWork": [
+    "WRK-0005"
+  ],
+  "memoryRevision": 100,
+  "dataHash": "8a089fdcc1ac115f",
+  "files": [],
+  "rev": 1,
+  "updatedAt": "2026-12-17T09:08:54-03:00",
+  "updatedBy": "Claude Code"
+}

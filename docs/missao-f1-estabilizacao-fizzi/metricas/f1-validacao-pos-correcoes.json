@@ -1,0 +1,127 @@
+{
+  "timestamp": "2026-12-17T13:17:08.769Z",
+  "viewports": [
+    {
+      "name": "1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "lang": "pt-BR",
+      "overflowX": false,
+      "bodyBg": "rgb(253, 224, 71)",
+      "heroOpacity": "1",
+      "consoleErrors": [],
+      "failedUrls": []
+    },
+    {
+      "name": "1440x900",
+      "width": 1440,
+      "height": 900,
+      "lang": "pt-BR",
+      "overflowX": false,
+      "bodyBg": "rgb(253, 224, 71)",
+      "heroOpacity": "1",
+      "consoleErrors": [],
+      "failedUrls": []
+    },
+    {
+      "name": "1366x768",
+      "width": 1366,
+      "height": 768,
+      "lang": "pt-BR",
+      "overflowX": false,
+      "bodyBg": "rgb(253, 224, 71)",
+      "heroOpacity": "1",
+      "consoleErrors": [],
+      "failedUrls": []
+    },
+    {
+      "name": "768x1024",
+      "width": 768,
+      "height": 1024,
+      "lang": "pt-BR",
+      "overflowX": false,
+      "bodyBg": "rgb(253, 224, 71)",
+      "heroOpacity": "1",
+      "consoleErrors": [],
+      "failedUrls": []
+    },
+    {
+      "name": "390x844",
+      "width": 390,
+      "height": 844,
+      "isMobile": true,
+      "hasTouch": true,
+      "lang": "pt-BR",
+      "overflowX": false,
+      "bodyBg": "rgb(253, 224, 71)",
+      "heroOpacity": "1",
+      "consoleErrors": [],
+      "failedUrls": []
+    },
+    {
+      "name": "360x800",
+      "width": 360,
+      "height": 800,
+      "isMobile": true,
+      "hasTouch": true,
+      "lang": "pt-BR",
+      "overflowX": false,
+      "bodyBg": "rgb(253, 224, 71)",
+      "heroOpacity": "1",
+      "consoleErrors": [],
+      "failedUrls": []
+    }
+  ],
+  "err0040Fix": {
+    "bgBeforeScroll": "rgb(253, 224, 71)",
+    "returnTimeline": [
+      {
+        "elapsedMs": 150,
+        "computed": "rgb(251, 225, 77)",
+        "scrollY": 0
+      },
+      {
+        "elapsedMs": 700,
+        "computed": "rgb(253, 224, 71)",
+        "scrollY": 0
+      },
+      {
+        "elapsedMs": 1700,
+        "computed": "rgb(253, 224, 71)",
+        "scrollY": 0
+      },
+      {
+        "elapsedMs": 2300,
+        "computed": "rgb(253, 224, 71)",
+        "scrollY": 0
+      }
+    ],
+    "bgAfterRapidBounce": "rgb(253, 224, 71)"
+  },
+  "perf": {
+    "gpuInfo": {
+      "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "totalTransferBytes": 1583143,
+      "resourceCount": 36,
+      "drawCounters": {
+        "frames": 259,
+        "drawsInLastFrame": 7,
+        "trisInLastFrame": 238336,
+        "_draws": 7,
+        "_tris": 238336
+      }
+    },
+    "fpsIdle": {
+      "frames": 151,
+      "durationMs": 2504,
+      "fpsAvg": 60.3,
+      "fpsMin": 59.5,
+      "fpsMax": 588.2,
+      "frameTimeAvgMs": 16.59,
+      "frameTimeMaxMs": 16.8
+    }
+  },
+  "externalRequests": [],
+  "verificarExecucaoExit": 0,
+  "verificarExecucaoOutput": "VERIFICAÇÃO EM EXECUÇÃO DOS REQUISITOS UNIVERSAIS — http://127.0.0.1:3105\nResultado geral: PASS\n[PASS] computador REQ-IDI-02: lang=\"pt-BR\"\n[PASS] computador REQ-ASS-02: dentro do rodapé\n[PASS] computador REQ-ASS-03: visível=true, na tela após rolar=true\n[PASS] computador REQ-ASS-04: fonte 12px, opacidade 1\n[PASS] computador REQ-ASS-04: contraste 11.1:1 (mínimo 4.5:1)\n[PASS] celular REQ-IDI-02: lang=\"pt-BR\"\n[PASS] celular REQ-ASS-02: dentro do rodapé\n[PASS] celular REQ-ASS-03: visível=true, na tela após rolar=true\n[PASS] celular REQ-ASS-04: fonte 12px, opacidade 1\n[PASS] celular REQ-ASS-04: contraste 11.1:1 (mínimo 4.5:1)\n"
+}

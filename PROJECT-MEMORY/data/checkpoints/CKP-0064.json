@@ -1,0 +1,31 @@
+{
+  "id": "CKP-0064",
+  "mission": "M-F3.5",
+  "agent": "Claude Code",
+  "at": "2026-12-18T11:30:57-03:00",
+  "kind": "MANUAL",
+  "step": "1/6 contexto, commit 36c2d31, aprovacoes APR-0026..0028, missao iniciada",
+  "done": [
+    "commit local 36c2d31",
+    "PRM-0022 registrado",
+    "APR-0026/0027/0028",
+    "WRK-0018"
+  ],
+  "pending": [
+    "VFX",
+    "testes",
+    "evidencias"
+  ],
+  "tests": [],
+  "resumePoint": "Implementar VFX em premium-react-engine/src/engine/vfx e src/components/lab-vitaminas/VitaminasVfx.tsx",
+  "notes": "",
+  "activeWork": [
+    "WRK-0018"
+  ],
+  "memoryRevision": 363,
+  "dataHash": "21776a2b6da99688",
+  "files": [],
+  "rev": 1,
+  "updatedAt": "2026-12-18T11:30:57-03:00",
+  "updatedBy": "Claude Code"
+}

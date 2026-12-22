@@ -1,0 +1,47 @@
+{
+  "id": "M-08",
+  "title": "Skills especializadas e automação da produção",
+  "order": 8,
+  "state": "PLANEJADA",
+  "objective": "Skills para cada etapa da produção.",
+  "agents": [
+    "Claude Code",
+    "Antigravity"
+  ],
+  "sourceLevel": "PLANEJAMENTO",
+  "dependencies": [
+    "M-07"
+  ],
+  "evidence": [],
+  "technical": {},
+  "humanReview": {
+    "status": "NAO_APLICAVEL"
+  },
+  "authorization": {
+    "status": "NAO_AUTORIZADA",
+    "note": "Planejada. Exige revisão do plano com Samuel antes de executar."
+  },
+  "conflicts": [],
+  "notes": "",
+  "preflightCategories": [
+    "governanca"
+  ],
+  "relatedErrors": [],
+  "approvalIds": [],
+  "requirementGroups": [],
+  "plan": {
+    "doc": null,
+    "version": "1",
+    "versions": [
+      {
+        "version": "1",
+        "date": "2026-12-16",
+        "source": "Prompt Missão 00.1 §12 (Samuel)",
+        "summary": "título e objetivo informados por Samuel"
+      }
+    ]
+  },
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:43-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

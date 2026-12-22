@@ -1,0 +1,61 @@
+{
+  "subcategory": null,
+  "tags": [
+    "mobile",
+    "rede",
+    "f3"
+  ],
+  "discoveredAt": "2026-12-18",
+  "originMission": null,
+  "identifiedInMission": "M-F3.4",
+  "discoveredBy": "Claude Code",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": "Sem preload global do GLB desktop; celular baixa so GLB Mobile; HDRIs secundarios sob demanda. 12.5 -> 7.9 MB; HDRI 2K 6.3 MB fica para F3.7",
+  "fixedAt": "2026-12-18T11:15:03-03:00",
+  "fixedBy": "Claude Code",
+  "testsRun": [
+    "desempenho.mjs rede 390x844/360x800"
+  ],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": null,
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-18T08:32:12-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial"
+    }
+  ],
+  "fixEvidence": [
+    "docs/missao-f3-4a-correcoes/00-RELATORIO-M-F3.4A.md"
+  ],
+  "sourceLevel": null,
+  "id": "ERR-0073",
+  "title": "Carga de 12,5 MB no celular: HDRI 2K de 6,2 MB e GLB Desktop pre-carregado sem uso",
+  "category": "otimizacao",
+  "classification": "DEFEITO",
+  "status": "PARCIALMENTE_CORRIGIDO",
+  "severity": "P1",
+  "symptoms": "Rede em 390x844: studio_small_09_2k.hdr 6165 KB + s-tarif-desktop.glb 2571 KB (useGLTF.preload global) + s-tarif-mobile.glb 2133 KB",
+  "evidence": [
+    "D:\\REA SITES\\docs\\auditoria-f3-claude-code\\00-RELATORIO-AUDITORIA-F3.md"
+  ],
+  "rev": 2,
+  "updatedAt": "2026-12-18T11:15:03-03:00",
+  "updatedBy": "Claude Code"
+}

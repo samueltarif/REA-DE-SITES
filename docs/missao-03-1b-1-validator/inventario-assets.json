@@ -1,0 +1,153 @@
+{
+  "geradoEm": "2026-12-16T17:37:38.879Z",
+  "origem": "Varredura dos conjuntos biblioteca e comercial de config/validator.config.json (somente leitura).",
+  "totalArquivos": 16,
+  "hashesUnicos": 13,
+  "auditoriaAnterior": {
+    "arquivosCitados": 8,
+    "unicos": 7,
+    "observacao": "A auditoria 03.1B.0 analisou 8 arquivos (7 únicos + 1 cópia). Esta varredura encontrou 16 arquivos/13 hashes: inclui 5 GLBs de fabricante Generant, mcp-validation-test.glb e cópias públicas idênticas. Cópias em .output/ foram excluídas (artefato de build)."
+  },
+  "assets": [
+    {
+      "caminho": "biblioteca-3d/modelos/experimentais/exp1-camera-01.glb",
+      "bytes": 35621200,
+      "sha256": "e4ad920f505ac8a0bd3ffceb7cee2b2d25bf3962bb7c2868c811ae101c39474e",
+      "copiaIdentica": [],
+      "naAuditoria03_1B0": true,
+      "veredito": "APROVADO_COM_RESSALVAS"
+    },
+    {
+      "caminho": "biblioteca-3d/modelos/experimentais/exp2-generant-4gdr500b.glb",
+      "bytes": 25693008,
+      "sha256": "fa98897fa79fe7d2697954ef748248a83cf9bb6236abbb3733cd1928f2a0a5de",
+      "copiaIdentica": [],
+      "naAuditoria03_1B0": true,
+      "veredito": "REPROVADO"
+    },
+    {
+      "caminho": "biblioteca-3d/modelos/experimentais/exp3-valve-upgraded.glb",
+      "bytes": 69478040,
+      "sha256": "18a8f2b65e1a53767dc022c7e4d37bc6bd3d9e889b105e10c4fa7679d24c7767",
+      "copiaIdentica": [],
+      "naAuditoria03_1B0": true,
+      "veredito": "REPROVADO"
+    },
+    {
+      "caminho": "biblioteca-3d/modelos/fabricantes/generant-4gdr-1000b/4GDR-1000B.glb",
+      "bytes": 1388180,
+      "sha256": "fc695d20c3bac1c08c0754923aa4256ffb3551d3cbf956bbdb25393becd2ffd0",
+      "copiaIdentica": [],
+      "naAuditoria03_1B0": false,
+      "veredito": "APROVADO_COM_RESSALVAS"
+    },
+    {
+      "caminho": "biblioteca-3d/modelos/fabricantes/generant-4gdr-500b/4GDR-500B.glb",
+      "bytes": 1224252,
+      "sha256": "584e75d1ebdeff4a93a1908a4b8aba01502593e23541f773dd5b55ebe48bb553",
+      "copiaIdentica": [],
+      "naAuditoria03_1B0": true,
+      "veredito": "APROVADO_COM_RESSALVAS"
+    },
+    {
+      "caminho": "biblioteca-3d/modelos/fabricantes/generant-crv-4/CRV-4.glb",
+      "bytes": 338104,
+      "sha256": "9f27050ebcae936f4ac5b62bfdbec0831622655e4a3733d93ce08e02ece7f904",
+      "copiaIdentica": [],
+      "naAuditoria03_1B0": false,
+      "veredito": "APROVADO_COM_RESSALVAS"
+    },
+    {
+      "caminho": "biblioteca-3d/modelos/fabricantes/generant-crv-500b/CRV-500B.glb",
+      "bytes": 342436,
+      "sha256": "18ce39c2931d1429a45e9af413dda72dd502c0436074be8e2981e2bf6a21b417",
+      "copiaIdentica": [],
+      "naAuditoria03_1B0": false,
+      "veredito": "APROVADO_COM_RESSALVAS"
+    },
+    {
+      "caminho": "biblioteca-3d/modelos/fabricantes/generant-cv-375/CV-375.glb",
+      "bytes": 249240,
+      "sha256": "b5eaad1f3ffeba7177574dc0702f9f861ee6b6e4fa4a4aabd0806e4e86e3798e",
+      "copiaIdentica": [],
+      "naAuditoria03_1B0": false,
+      "veredito": "APROVADO_COM_RESSALVAS"
+    },
+    {
+      "caminho": "biblioteca-3d/modelos/fabricantes/generant-pmv-2f/PMV-2F.glb",
+      "bytes": 564120,
+      "sha256": "b1ff3927103998f17d6a94887b9b13da7c6cf4ba177772869f68214ddee63223",
+      "copiaIdentica": [],
+      "naAuditoria03_1B0": false,
+      "veredito": "APROVADO_COM_RESSALVAS"
+    },
+    {
+      "caminho": "biblioteca-3d/modelos/flange-demo/source/mcp-validation-test.glb",
+      "bytes": 9344,
+      "sha256": "22b6c29497e106e832be5517211feeb0d6e49d88641b86449cfbc1595439a361",
+      "copiaIdentica": [],
+      "naAuditoria03_1B0": false,
+      "veredito": "APROVADO_TECNICAMENTE"
+    },
+    {
+      "caminho": "biblioteca-3d/modelos/flange-demo/web/flange-demo.glb",
+      "bytes": 2679252,
+      "sha256": "85133f52c8fa67317eb2a5c82ca3515e7ff3358970a703d268c5f6f19dcc177f",
+      "copiaIdentica": [
+        "premium-web-lab/public/models/flange-demo.glb"
+      ],
+      "naAuditoria03_1B0": true,
+      "veredito": "REPROVADO"
+    },
+    {
+      "caminho": "biblioteca-3d/modelos/valve-demo-blender-ref/web/valve-demo.glb",
+      "bytes": 960464,
+      "sha256": "2016913d8c89533910e76f2df35c7b9ee9fdf702ca732ee212f5ec34dc2824c1",
+      "copiaIdentica": [
+        "premium-web-lab/public/models/valve-demo-blender-ref.glb"
+      ],
+      "naAuditoria03_1B0": true,
+      "veredito": "REPROVADO"
+    },
+    {
+      "caminho": "biblioteca-3d/modelos/valve-demo/web/valve-demo.glb",
+      "bytes": 3812800,
+      "sha256": "871241092326a5fc8e20902b7788fbd9e0e1b570eb2bc5e5880abc8e1803e0fe",
+      "copiaIdentica": [
+        "premium-web-lab/public/models/valve-demo.glb"
+      ],
+      "naAuditoria03_1B0": true,
+      "veredito": "REPROVADO"
+    },
+    {
+      "caminho": "premium-web-lab/public/models/flange-demo.glb",
+      "bytes": 2679252,
+      "sha256": "85133f52c8fa67317eb2a5c82ca3515e7ff3358970a703d268c5f6f19dcc177f",
+      "copiaIdentica": [
+        "biblioteca-3d/modelos/flange-demo/web/flange-demo.glb"
+      ],
+      "naAuditoria03_1B0": false,
+      "veredito": "REPROVADO"
+    },
+    {
+      "caminho": "premium-web-lab/public/models/valve-demo-blender-ref.glb",
+      "bytes": 960464,
+      "sha256": "2016913d8c89533910e76f2df35c7b9ee9fdf702ca732ee212f5ec34dc2824c1",
+      "copiaIdentica": [
+        "biblioteca-3d/modelos/valve-demo-blender-ref/web/valve-demo.glb"
+      ],
+      "naAuditoria03_1B0": false,
+      "veredito": "REPROVADO"
+    },
+    {
+      "caminho": "premium-web-lab/public/models/valve-demo.glb",
+      "bytes": 3812800,
+      "sha256": "871241092326a5fc8e20902b7788fbd9e0e1b570eb2bc5e5880abc8e1803e0fe",
+      "copiaIdentica": [
+        "biblioteca-3d/modelos/valve-demo/web/valve-demo.glb"
+      ],
+      "naAuditoria03_1B0": false,
+      "veredito": "REPROVADO"
+    }
+  ]
+}

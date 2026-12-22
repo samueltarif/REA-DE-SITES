@@ -1,0 +1,14 @@
+{
+  "id": "TST-0105",
+  "title": "Sem fluxo de água/gás com válvula fechada ou desmontada",
+  "status": "BACKLOG",
+  "command": null,
+  "errors": [
+    "ERR-0029"
+  ],
+  "evidence": null,
+  "notes": "Backlog preventivo: não implementado nesta missão.",
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:54-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

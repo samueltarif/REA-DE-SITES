@@ -1,0 +1,22 @@
+{
+  "id": "AG-ANTIGRAVITY",
+  "name": "Antigravity",
+  "kind": "IA",
+  "responsibilities": [
+    "Blender MCP",
+    "FreeCAD",
+    "Produção e processamento de modelos",
+    "Materiais",
+    "Iluminação",
+    "Acabamento artístico",
+    "Renders",
+    "Desenvolvimento visual",
+    "Implementação de animações",
+    "Interfaces comerciais",
+    "Revisão técnica quando Claude implementa"
+  ],
+  "source": "Prompt Missão 00.1 §22",
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:54-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

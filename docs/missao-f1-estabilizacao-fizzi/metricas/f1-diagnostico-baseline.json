@@ -1,0 +1,937 @@
+{
+  "timestamp": "2026-12-17T12:56:38.030Z",
+  "runs": {
+    "desktopHeadedGpu": {
+      "info": {
+        "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "vendor": "Google Inc. (Intel)",
+        "domContentLoadedMs": 169,
+        "loadEventMs": 644,
+        "resourceCount": 36,
+        "totalTransferBytes": 1490270,
+        "resources": [
+          {
+            "name": "/_next/static/css/f684c9a359c55a04.css",
+            "type": "link",
+            "transferSize": 5228,
+            "encodedBodySize": 4928,
+            "durationMs": 62
+          },
+          {
+            "name": "/_next/static/chunks/webpack-5363c5327ba1ff24.js",
+            "type": "link",
+            "transferSize": 2276,
+            "encodedBodySize": 1976,
+            "durationMs": 78.7
+          },
+          {
+            "name": "/_next/static/chunks/fd9d1056-741b144fc4ee6f4e.js",
+            "type": "script",
+            "transferSize": 54042,
+            "encodedBodySize": 53742,
+            "durationMs": 224.6
+          },
+          {
+            "name": "/_next/static/chunks/117-a8a61f63867f741f.js",
+            "type": "script",
+            "transferSize": 32142,
+            "encodedBodySize": 31842,
+            "durationMs": 158.4
+          },
+          {
+            "name": "/_next/static/chunks/main-app-45f82b32bc79f99f.js",
+            "type": "script",
+            "transferSize": 761,
+            "encodedBodySize": 461,
+            "durationMs": 75.2
+          },
+          {
+            "name": "/_next/static/chunks/b536a0f1-7608d1db9283843d.js",
+            "type": "script",
+            "transferSize": 169245,
+            "encodedBodySize": 168945,
+            "durationMs": 449.7
+          },
+          {
+            "name": "/_next/static/chunks/191-26989c7cbd7c3bf7.js",
+            "type": "script",
+            "transferSize": 55104,
+            "encodedBodySize": 54804,
+            "durationMs": 223.9
+          },
+          {
+            "name": "/_next/static/chunks/300-37d392efd42bd6e8.js",
+            "type": "script",
+            "transferSize": 3759,
+            "encodedBodySize": 3459,
+            "durationMs": 154.3
+          },
+          {
+            "name": "/_next/static/chunks/454-dc2fac0263d8f82b.js",
+            "type": "script",
+            "transferSize": 14478,
+            "encodedBodySize": 14178,
+            "durationMs": 189.8
+          },
+          {
+            "name": "/_next/static/chunks/897-d752de4a005c3062.js",
+            "type": "script",
+            "transferSize": 3691,
+            "encodedBodySize": 3391,
+            "durationMs": 200.9
+          },
+          {
+            "name": "/_next/static/chunks/app/layout-b5492675b0a4e62f.js",
+            "type": "script",
+            "transferSize": 7451,
+            "encodedBodySize": 7151,
+            "durationMs": 217.2
+          },
+          {
+            "name": "/_next/static/chunks/0f8af13e-5f06dd0d52c2a796.js",
+            "type": "script",
+            "transferSize": 28592,
+            "encodedBodySize": 28292,
+            "durationMs": 289.4
+          },
+          {
+            "name": "/_next/static/chunks/c15bf2b0-19ff368ffb2158b2.js",
+            "type": "script",
+            "transferSize": 20002,
+            "encodedBodySize": 19702,
+            "durationMs": 275.6
+          },
+          {
+            "name": "/_next/static/chunks/719-f5a8d85d37887591.js",
+            "type": "script",
+            "transferSize": 20567,
+            "encodedBodySize": 20267,
+            "durationMs": 290.6
+          },
+          {
+            "name": "/_next/static/chunks/534-22a714db0806ff25.js",
+            "type": "script",
+            "transferSize": 23221,
+            "encodedBodySize": 22921,
+            "durationMs": 327.4
+          },
+          {
+            "name": "/_next/static/chunks/623-2ed4909f81b41f96.js",
+            "type": "script",
+            "transferSize": 16960,
+            "encodedBodySize": 16660,
+            "durationMs": 310.7
+          },
+          {
+            "name": "/_next/static/chunks/432-317603414107aa93.js",
+            "type": "script",
+            "transferSize": 8014,
+            "encodedBodySize": 7714,
+            "durationMs": 340.9
+          },
+          {
+            "name": "/_next/static/chunks/890-9da3fe9a5ac347e1.js",
+            "type": "script",
+            "transferSize": 27889,
+            "encodedBodySize": 27589,
+            "durationMs": 349.3
+          },
+          {
+            "name": "/_next/static/chunks/app/page-8bd4ef8acf2441ae.js",
+            "type": "script",
+            "transferSize": 962,
+            "encodedBodySize": 662,
+            "durationMs": 321.9
+          },
+          {
+            "name": "/_next/static/media/a7a42acf8a9f1f49-s.p.woff2",
+            "type": "css",
+            "transferSize": 44844,
+            "encodedBodySize": 44544,
+            "durationMs": 43.4
+          },
+          {
+            "name": "/Soda-can.gltf",
+            "type": "fetch",
+            "transferSize": 1151,
+            "encodedBodySize": 851,
+            "durationMs": 43.3
+          },
+          {
+            "name": "/icon.svg?ff5e6c64a05c7da2",
+            "type": "other",
+            "transferSize": 1708,
+            "encodedBodySize": 1408,
+            "durationMs": 130.6
+          },
+          {
+            "name": "/_next/static/chunks/679-eeacfe42c66b118c.js",
+            "type": "script",
+            "transferSize": 15003,
+            "encodedBodySize": 14703,
+            "durationMs": 35.2
+          },
+          {
+            "name": "/_next/static/chunks/121-0bf4978d68d0a97c.js",
+            "type": "script",
+            "transferSize": 4747,
+            "encodedBodySize": 4447,
+            "durationMs": 77.7
+          },
+          {
+            "name": "/_next/static/chunks/975.59e9942eb393b6cd.js",
+            "type": "script",
+            "transferSize": 258432,
+            "encodedBodySize": 258132,
+            "durationMs": 403.5
+          },
+          {
+            "name": "/draco/draco_wasm_wrapper.js",
+            "type": "fetch",
+            "transferSize": 12048,
+            "encodedBodySize": 11748,
+            "durationMs": 141.6
+          },
+          {
+            "name": "/draco/draco_decoder.wasm",
+            "type": "fetch",
+            "transferSize": 63758,
+            "encodedBodySize": 63458,
+            "durationMs": 108.5
+          },
+          {
+            "name": "/Soda-can.bin",
+            "type": "fetch",
+            "transferSize": 91632,
+            "encodedBodySize": 91332,
+            "durationMs": 94.4
+          },
+          {
+            "name": "/hdr/lobby.hdr",
+            "type": "fetch",
+            "transferSize": 25059,
+            "encodedBodySize": 24759,
+            "durationMs": 40.4
+          },
+          {
+            "name": "/hdr/field.hdr",
+            "type": "fetch",
+            "transferSize": 25980,
+            "encodedBodySize": 25680,
+            "durationMs": 40.8
+          },
+          {
+            "name": "https://rawcdn.githack.com/pmndrs/drei-assets/9225a9f1fbd449d9411125c2f419b843d0308c9f/cloud.png",
+            "type": "img",
+            "transferSize": 0,
+            "encodedBodySize": 0,
+            "durationMs": 326.1
+          },
+          {
+            "name": "/labels/cherry.png",
+            "type": "img",
+            "transferSize": 91089,
+            "encodedBodySize": 90789,
+            "durationMs": 44.7
+          },
+          {
+            "name": "/labels/lemon-lime.png",
+            "type": "img",
+            "transferSize": 95259,
+            "encodedBodySize": 94959,
+            "durationMs": 39
+          },
+          {
+            "name": "/labels/grape.png",
+            "type": "img",
+            "transferSize": 87176,
+            "encodedBodySize": 86876,
+            "durationMs": 44.8
+          },
+          {
+            "name": "/labels/strawberry.png",
+            "type": "img",
+            "transferSize": 88721,
+            "encodedBodySize": 88421,
+            "durationMs": 38.2
+          },
+          {
+            "name": "/labels/watermelon.png",
+            "type": "img",
+            "transferSize": 89279,
+            "encodedBodySize": 88979,
+            "durationMs": 46.8
+          }
+        ],
+        "drawCounters": {
+          "frames": 186,
+          "drawsInLastFrame": 7,
+          "trisInLastFrame": 238336,
+          "_draws": 7,
+          "_tris": 238336
+        }
+      },
+      "fpsIdle": {
+        "frames": 179,
+        "durationMs": 3011,
+        "fpsAvg": 59.4,
+        "fpsMin": 23.4,
+        "fpsMax": 137,
+        "frameTimeAvgMs": 16.82,
+        "frameTimeMaxMs": 42.7
+      },
+      "fpsScroll": {
+        "frames": 195,
+        "durationMs": 3514,
+        "fpsAvg": 55.5,
+        "fpsMin": 3.7,
+        "fpsMax": 101,
+        "frameTimeAvgMs": 18.02,
+        "frameTimeMaxMs": 267.1
+      },
+      "productTelemetry": "FPS: 60Frame: 16.69 msDraws: 7Tris: 47.242Geoms: 15DPR: 1[Hardware GPU] ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "renderingTelemetry": "FPS: 62Frame: 16.13 msDraws: 23Tris: 93.404Geoms: 21DPR: 1[Hardware GPU] ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "mobileEmulated390": {
+      "note": "EMULACAO Playwright 390x844 (nao e celular fisico)",
+      "info": {
+        "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "vendor": "Google Inc. (Intel)",
+        "domContentLoadedMs": 277,
+        "loadEventMs": 469,
+        "resourceCount": 37,
+        "totalTransferBytes": 3582287,
+        "resources": [
+          {
+            "name": "/_next/static/css/f684c9a359c55a04.css",
+            "type": "link",
+            "transferSize": 5228,
+            "encodedBodySize": 4928,
+            "durationMs": 42.4
+          },
+          {
+            "name": "/_next/static/chunks/webpack-5363c5327ba1ff24.js",
+            "type": "link",
+            "transferSize": 2276,
+            "encodedBodySize": 1976,
+            "durationMs": 53.8
+          },
+          {
+            "name": "/_next/static/chunks/fd9d1056-741b144fc4ee6f4e.js",
+            "type": "script",
+            "transferSize": 54042,
+            "encodedBodySize": 53742,
+            "durationMs": 90.3
+          },
+          {
+            "name": "/_next/static/chunks/117-a8a61f63867f741f.js",
+            "type": "script",
+            "transferSize": 32142,
+            "encodedBodySize": 31842,
+            "durationMs": 74.7
+          },
+          {
+            "name": "/_next/static/chunks/main-app-45f82b32bc79f99f.js",
+            "type": "script",
+            "transferSize": 761,
+            "encodedBodySize": 461,
+            "durationMs": 58.3
+          },
+          {
+            "name": "/_next/static/chunks/b536a0f1-7608d1db9283843d.js",
+            "type": "script",
+            "transferSize": 169245,
+            "encodedBodySize": 168945,
+            "durationMs": 193.9
+          },
+          {
+            "name": "/_next/static/chunks/300-37d392efd42bd6e8.js",
+            "type": "script",
+            "transferSize": 3759,
+            "encodedBodySize": 3459,
+            "durationMs": 95.8
+          },
+          {
+            "name": "/_next/static/chunks/191-26989c7cbd7c3bf7.js",
+            "type": "script",
+            "transferSize": 55104,
+            "encodedBodySize": 54804,
+            "durationMs": 129.2
+          },
+          {
+            "name": "/_next/static/chunks/897-d752de4a005c3062.js",
+            "type": "script",
+            "transferSize": 3691,
+            "encodedBodySize": 3391,
+            "durationMs": 116.2
+          },
+          {
+            "name": "/_next/static/chunks/454-dc2fac0263d8f82b.js",
+            "type": "script",
+            "transferSize": 14478,
+            "encodedBodySize": 14178,
+            "durationMs": 114.7
+          },
+          {
+            "name": "/_next/static/chunks/app/layout-b5492675b0a4e62f.js",
+            "type": "script",
+            "transferSize": 7451,
+            "encodedBodySize": 7151,
+            "durationMs": 127.9
+          },
+          {
+            "name": "/_next/static/chunks/0f8af13e-5f06dd0d52c2a796.js",
+            "type": "script",
+            "transferSize": 28592,
+            "encodedBodySize": 28292,
+            "durationMs": 145.1
+          },
+          {
+            "name": "/_next/static/chunks/c15bf2b0-19ff368ffb2158b2.js",
+            "type": "script",
+            "transferSize": 20002,
+            "encodedBodySize": 19702,
+            "durationMs": 163.8
+          },
+          {
+            "name": "/_next/static/chunks/719-f5a8d85d37887591.js",
+            "type": "script",
+            "transferSize": 20567,
+            "encodedBodySize": 20267,
+            "durationMs": 157.8
+          },
+          {
+            "name": "/_next/static/chunks/623-2ed4909f81b41f96.js",
+            "type": "script",
+            "transferSize": 16960,
+            "encodedBodySize": 16660,
+            "durationMs": 168.2
+          },
+          {
+            "name": "/_next/static/chunks/534-22a714db0806ff25.js",
+            "type": "script",
+            "transferSize": 23221,
+            "encodedBodySize": 22921,
+            "durationMs": 168.8
+          },
+          {
+            "name": "/_next/static/chunks/432-317603414107aa93.js",
+            "type": "script",
+            "transferSize": 8014,
+            "encodedBodySize": 7714,
+            "durationMs": 184.1
+          },
+          {
+            "name": "/_next/static/chunks/890-9da3fe9a5ac347e1.js",
+            "type": "script",
+            "transferSize": 27889,
+            "encodedBodySize": 27589,
+            "durationMs": 182.1
+          },
+          {
+            "name": "/_next/static/chunks/app/page-8bd4ef8acf2441ae.js",
+            "type": "script",
+            "transferSize": 962,
+            "encodedBodySize": 662,
+            "durationMs": 179.5
+          },
+          {
+            "name": "/_next/static/media/a7a42acf8a9f1f49-s.p.woff2",
+            "type": "css",
+            "transferSize": 44844,
+            "encodedBodySize": 44544,
+            "durationMs": 189
+          },
+          {
+            "name": "/images/all-cans-bunched.png",
+            "type": "img",
+            "transferSize": 2092017,
+            "encodedBodySize": 2091717,
+            "durationMs": 112.9
+          },
+          {
+            "name": "/Soda-can.gltf",
+            "type": "fetch",
+            "transferSize": 1151,
+            "encodedBodySize": 851,
+            "durationMs": 17.5
+          },
+          {
+            "name": "/draco/draco_wasm_wrapper.js",
+            "type": "fetch",
+            "transferSize": 12048,
+            "encodedBodySize": 11748,
+            "durationMs": 35.2
+          },
+          {
+            "name": "/draco/draco_decoder.wasm",
+            "type": "fetch",
+            "transferSize": 63758,
+            "encodedBodySize": 63458,
+            "durationMs": 85.5
+          },
+          {
+            "name": "/Soda-can.bin",
+            "type": "fetch",
+            "transferSize": 91632,
+            "encodedBodySize": 91332,
+            "durationMs": 26.1
+          },
+          {
+            "name": "/icon.svg?ff5e6c64a05c7da2",
+            "type": "other",
+            "transferSize": 1708,
+            "encodedBodySize": 1408,
+            "durationMs": 71.5
+          },
+          {
+            "name": "/_next/static/chunks/679-eeacfe42c66b118c.js",
+            "type": "script",
+            "transferSize": 15003,
+            "encodedBodySize": 14703,
+            "durationMs": 25.5
+          },
+          {
+            "name": "/_next/static/chunks/121-0bf4978d68d0a97c.js",
+            "type": "script",
+            "transferSize": 4747,
+            "encodedBodySize": 4447,
+            "durationMs": 20.8
+          },
+          {
+            "name": "/_next/static/chunks/975.59e9942eb393b6cd.js",
+            "type": "script",
+            "transferSize": 258432,
+            "encodedBodySize": 258132,
+            "durationMs": 105.5
+          },
+          {
+            "name": "/hdr/field.hdr",
+            "type": "fetch",
+            "transferSize": 25980,
+            "encodedBodySize": 25680,
+            "durationMs": 13.5
+          },
+          {
+            "name": "/hdr/lobby.hdr",
+            "type": "fetch",
+            "transferSize": 25059,
+            "encodedBodySize": 24759,
+            "durationMs": 14.1
+          },
+          {
+            "name": "https://rawcdn.githack.com/pmndrs/drei-assets/9225a9f1fbd449d9411125c2f419b843d0308c9f/cloud.png",
+            "type": "img",
+            "transferSize": 0,
+            "encodedBodySize": 0,
+            "durationMs": 172
+          },
+          {
+            "name": "/labels/cherry.png",
+            "type": "img",
+            "transferSize": 91089,
+            "encodedBodySize": 90789,
+            "durationMs": 15.1
+          },
+          {
+            "name": "/labels/grape.png",
+            "type": "img",
+            "transferSize": 87176,
+            "encodedBodySize": 86876,
+            "durationMs": 19.7
+          },
+          {
+            "name": "/labels/lemon-lime.png",
+            "type": "img",
+            "transferSize": 95259,
+            "encodedBodySize": 94959,
+            "durationMs": 17.8
+          },
+          {
+            "name": "/labels/strawberry.png",
+            "type": "img",
+            "transferSize": 88721,
+            "encodedBodySize": 88421,
+            "durationMs": 23.3
+          },
+          {
+            "name": "/labels/watermelon.png",
+            "type": "img",
+            "transferSize": 89279,
+            "encodedBodySize": 88979,
+            "durationMs": 23.8
+          }
+        ],
+        "drawCounters": {
+          "frames": 4,
+          "drawsInLastFrame": 7,
+          "trisInLastFrame": 94416,
+          "_draws": 0,
+          "_tris": 0
+        }
+      },
+      "fpsHero": {
+        "frames": 151,
+        "durationMs": 2510,
+        "fpsAvg": 60.2,
+        "fpsMin": 59.2,
+        "fpsMax": 140.8,
+        "frameTimeAvgMs": 16.62,
+        "frameTimeMaxMs": 16.9
+      },
+      "fpsCarousel": {
+        "frames": 151,
+        "durationMs": 2509,
+        "fpsAvg": 60.2,
+        "fpsMin": 58.5,
+        "fpsMax": 153.8,
+        "frameTimeAvgMs": 16.62,
+        "frameTimeMaxMs": 17.1
+      }
+    },
+    "desktopHeadlessSoftware": {
+      "info": {
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "vendor": "Google Inc. (Google)",
+        "domContentLoadedMs": 106,
+        "loadEventMs": 436,
+        "resourceCount": 35,
+        "totalTransferBytes": 1488562,
+        "resources": [
+          {
+            "name": "/_next/static/css/f684c9a359c55a04.css",
+            "type": "link",
+            "transferSize": 5228,
+            "encodedBodySize": 4928,
+            "durationMs": 18.1
+          },
+          {
+            "name": "/_next/static/chunks/webpack-5363c5327ba1ff24.js",
+            "type": "link",
+            "transferSize": 2276,
+            "encodedBodySize": 1976,
+            "durationMs": 17.2
+          },
+          {
+            "name": "/_next/static/chunks/fd9d1056-741b144fc4ee6f4e.js",
+            "type": "script",
+            "transferSize": 54042,
+            "encodedBodySize": 53742,
+            "durationMs": 27.8
+          },
+          {
+            "name": "/_next/static/chunks/main-app-45f82b32bc79f99f.js",
+            "type": "script",
+            "transferSize": 761,
+            "encodedBodySize": 461,
+            "durationMs": 21
+          },
+          {
+            "name": "/_next/static/chunks/117-a8a61f63867f741f.js",
+            "type": "script",
+            "transferSize": 32142,
+            "encodedBodySize": 31842,
+            "durationMs": 27.1
+          },
+          {
+            "name": "/_next/static/chunks/191-26989c7cbd7c3bf7.js",
+            "type": "script",
+            "transferSize": 55104,
+            "encodedBodySize": 54804,
+            "durationMs": 35.2
+          },
+          {
+            "name": "/_next/static/chunks/b536a0f1-7608d1db9283843d.js",
+            "type": "script",
+            "transferSize": 169245,
+            "encodedBodySize": 168945,
+            "durationMs": 69
+          },
+          {
+            "name": "/_next/static/chunks/300-37d392efd42bd6e8.js",
+            "type": "script",
+            "transferSize": 3759,
+            "encodedBodySize": 3459,
+            "durationMs": 25.2
+          },
+          {
+            "name": "/_next/static/chunks/454-dc2fac0263d8f82b.js",
+            "type": "script",
+            "transferSize": 14478,
+            "encodedBodySize": 14178,
+            "durationMs": 29
+          },
+          {
+            "name": "/_next/static/chunks/897-d752de4a005c3062.js",
+            "type": "script",
+            "transferSize": 3691,
+            "encodedBodySize": 3391,
+            "durationMs": 39.3
+          },
+          {
+            "name": "/_next/static/chunks/app/layout-b5492675b0a4e62f.js",
+            "type": "script",
+            "transferSize": 7451,
+            "encodedBodySize": 7151,
+            "durationMs": 43.4
+          },
+          {
+            "name": "/_next/static/chunks/0f8af13e-5f06dd0d52c2a796.js",
+            "type": "script",
+            "transferSize": 28592,
+            "encodedBodySize": 28292,
+            "durationMs": 49.4
+          },
+          {
+            "name": "/_next/static/chunks/c15bf2b0-19ff368ffb2158b2.js",
+            "type": "script",
+            "transferSize": 20002,
+            "encodedBodySize": 19702,
+            "durationMs": 52.4
+          },
+          {
+            "name": "/_next/static/chunks/719-f5a8d85d37887591.js",
+            "type": "script",
+            "transferSize": 20567,
+            "encodedBodySize": 20267,
+            "durationMs": 54.8
+          },
+          {
+            "name": "/_next/static/chunks/534-22a714db0806ff25.js",
+            "type": "script",
+            "transferSize": 23221,
+            "encodedBodySize": 22921,
+            "durationMs": 55.2
+          },
+          {
+            "name": "/_next/static/chunks/623-2ed4909f81b41f96.js",
+            "type": "script",
+            "transferSize": 16960,
+            "encodedBodySize": 16660,
+            "durationMs": 55.9
+          },
+          {
+            "name": "/_next/static/chunks/432-317603414107aa93.js",
+            "type": "script",
+            "transferSize": 8014,
+            "encodedBodySize": 7714,
+            "durationMs": 58.7
+          },
+          {
+            "name": "/_next/static/chunks/890-9da3fe9a5ac347e1.js",
+            "type": "script",
+            "transferSize": 27889,
+            "encodedBodySize": 27589,
+            "durationMs": 58.4
+          },
+          {
+            "name": "/_next/static/chunks/app/page-8bd4ef8acf2441ae.js",
+            "type": "script",
+            "transferSize": 962,
+            "encodedBodySize": 662,
+            "durationMs": 59.2
+          },
+          {
+            "name": "/_next/static/media/a7a42acf8a9f1f49-s.p.woff2",
+            "type": "css",
+            "transferSize": 44844,
+            "encodedBodySize": 44544,
+            "durationMs": 7.3
+          },
+          {
+            "name": "/Soda-can.gltf",
+            "type": "fetch",
+            "transferSize": 1151,
+            "encodedBodySize": 851,
+            "durationMs": 3.7
+          },
+          {
+            "name": "/draco/draco_wasm_wrapper.js",
+            "type": "fetch",
+            "transferSize": 12048,
+            "encodedBodySize": 11748,
+            "durationMs": 5.9
+          },
+          {
+            "name": "/draco/draco_decoder.wasm",
+            "type": "fetch",
+            "transferSize": 63758,
+            "encodedBodySize": 63458,
+            "durationMs": 14.6
+          },
+          {
+            "name": "/Soda-can.bin",
+            "type": "fetch",
+            "transferSize": 91632,
+            "encodedBodySize": 91332,
+            "durationMs": 3.9
+          },
+          {
+            "name": "/_next/static/chunks/679-eeacfe42c66b118c.js",
+            "type": "script",
+            "transferSize": 15003,
+            "encodedBodySize": 14703,
+            "durationMs": 5.7
+          },
+          {
+            "name": "/_next/static/chunks/121-0bf4978d68d0a97c.js",
+            "type": "script",
+            "transferSize": 4747,
+            "encodedBodySize": 4447,
+            "durationMs": 3.8
+          },
+          {
+            "name": "/_next/static/chunks/975.59e9942eb393b6cd.js",
+            "type": "script",
+            "transferSize": 258432,
+            "encodedBodySize": 258132,
+            "durationMs": 44.3
+          },
+          {
+            "name": "/hdr/lobby.hdr",
+            "type": "fetch",
+            "transferSize": 25059,
+            "encodedBodySize": 24759,
+            "durationMs": 3.2
+          },
+          {
+            "name": "/hdr/field.hdr",
+            "type": "fetch",
+            "transferSize": 25980,
+            "encodedBodySize": 25680,
+            "durationMs": 3.2
+          },
+          {
+            "name": "/labels/cherry.png",
+            "type": "img",
+            "transferSize": 91089,
+            "encodedBodySize": 90789,
+            "durationMs": 6.2
+          },
+          {
+            "name": "/labels/grape.png",
+            "type": "img",
+            "transferSize": 87176,
+            "encodedBodySize": 86876,
+            "durationMs": 7.6
+          },
+          {
+            "name": "/labels/lemon-lime.png",
+            "type": "img",
+            "transferSize": 95259,
+            "encodedBodySize": 94959,
+            "durationMs": 7.7
+          },
+          {
+            "name": "/labels/strawberry.png",
+            "type": "img",
+            "transferSize": 88721,
+            "encodedBodySize": 88421,
+            "durationMs": 9.6
+          },
+          {
+            "name": "/labels/watermelon.png",
+            "type": "img",
+            "transferSize": 89279,
+            "encodedBodySize": 88979,
+            "durationMs": 9.8
+          },
+          {
+            "name": "https://rawcdn.githack.com/pmndrs/drei-assets/9225a9f1fbd449d9411125c2f419b843d0308c9f/cloud.png",
+            "type": "img",
+            "transferSize": 0,
+            "encodedBodySize": 0,
+            "durationMs": 2827.3
+          }
+        ],
+        "drawCounters": {
+          "frames": 5,
+          "drawsInLastFrame": 8,
+          "trisInLastFrame": 238416,
+          "_draws": 1,
+          "_tris": 144000
+        }
+      },
+      "fpsIdle": {
+        "frames": 14,
+        "durationMs": 2618,
+        "fpsAvg": 5.3,
+        "fpsMin": 3.3,
+        "fpsMax": 15,
+        "frameTimeAvgMs": 188.09,
+        "frameTimeMaxMs": 300.1
+      }
+    }
+  },
+  "err0040": {
+    "bgInitial": {
+      "computed": "rgb(217, 249, 157)",
+      "inline": "rgb(217, 249, 157)",
+      "scrollY": 0
+    },
+    "stopSamples": [
+      {
+        "frac": 0.25,
+        "computed": "rgb(217, 249, 157)",
+        "inline": "rgb(217, 249, 157)",
+        "scrollY": 2146
+      },
+      {
+        "frac": 0.5,
+        "computed": "rgb(217, 249, 157)",
+        "inline": "rgb(217, 249, 157)",
+        "scrollY": 4291
+      },
+      {
+        "frac": 0.75,
+        "computed": "rgb(217, 249, 157)",
+        "inline": "rgb(217, 249, 157)",
+        "scrollY": 6437
+      },
+      {
+        "frac": 1,
+        "computed": "rgb(217, 249, 157)",
+        "inline": "rgb(217, 249, 157)",
+        "scrollY": 8582
+      }
+    ],
+    "returnTimeline": [
+      {
+        "elapsedMs": 50,
+        "computed": "rgb(217, 249, 157)",
+        "inline": "rgb(217, 249, 157)",
+        "scrollY": 0
+      },
+      {
+        "elapsedMs": 150,
+        "computed": "rgb(217, 249, 157)",
+        "inline": "rgb(217, 249, 157)",
+        "scrollY": 0
+      },
+      {
+        "elapsedMs": 500,
+        "computed": "rgb(198, 242, 222)",
+        "inline": "rgb(198, 242, 222)",
+        "scrollY": 0
+      },
+      {
+        "elapsedMs": 700,
+        "computed": "rgb(209, 246, 186)",
+        "inline": "rgb(209, 246, 186)",
+        "scrollY": 0
+      },
+      {
+        "elapsedMs": 1500,
+        "computed": "rgb(217, 249, 157)",
+        "inline": "rgb(217, 249, 157)",
+        "scrollY": 0
+      },
+      {
+        "elapsedMs": 2200,
+        "computed": "rgb(217, 249, 157)",
+        "inline": "rgb(217, 249, 157)",
+        "scrollY": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+ "camera": {
+  "azimute": 45.32,
+  "elevacao": 11.08,
+  "distMm": 1887.6,
+  "f": 9250.6,
+  "cx": 308.0,
+  "cy": 695.0
+ },
+ "residuoPx": [
+  -0.44,
+  0.69,
+  0.49,
+  -0.52,
+  -0.14,
+  0.44,
+  -0.4,
+  -0.1,
+  -0.0
+ ],
+ "alturasMm": {
+  "haste_topo": 125.9,
+  "cubo_base": 102.3,
+  "porca_topo": 97.0,
+  "porca_base": 75.7,
+  "degrau_anel": 66.5,
+  "bronze_topo": 57.5,
+  "bronze_base": 44.3,
+  "inox_topo": 43.3,
+  "inox_base": 28.8,
+  "parafuso_topo": 67.7
+ },
+ "largurasMm": {
+  "cubo_base": 17.9,
+  "cubo_topo": 24.4,
+  "haste": 10.8,
+  "ponta_haste": 5.0,
+  "porca": 33.3,
+  "colar": 23.7,
+  "anel": 25.7,
+  "bronze": 69.5,
+  "inox": 70.8,
+  "parafusos_centros": 50.8,
+  "cabeca": 15.8
+ },
+ "meioEntreParafusos": 17.96,
+ "somaMeioLadoBronze": 34.75,
+ "senMaisCos": 1.4142
+}

@@ -1,0 +1,131 @@
+{
+  "id": "REQ-VFX",
+  "title": "Líquidos, gases e VFX (obrigatórios, definidos por Samuel)",
+  "category": "VFX",
+  "source": "Prompt Missão 00.1 (Samuel Tarif, 2026-12-16) §11",
+  "items": [
+    {
+      "id": "REQ-VFX-01",
+      "text": "Escoamento de água",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-VFX-02",
+      "text": "Escoamento de gases",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-VFX-03",
+      "text": "Vapor",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-VFX-04",
+      "text": "Névoa",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-VFX-05",
+      "text": "Condensação",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-VFX-06",
+      "text": "Turbulência",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-VFX-07",
+      "text": "Microbolhas",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-VFX-08",
+      "text": "Partículas",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-VFX-09",
+      "text": "Refração e distorção",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-VFX-10",
+      "text": "Congelamento",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-VFX-11",
+      "text": "Aplicações criogênicas",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-VFX-12",
+      "text": "Gotas",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-VFX-13",
+      "text": "Respingos",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-VFX-14",
+      "text": "Espuma",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-VFX-15",
+      "text": "Preenchimento de recipientes",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-VFX-16",
+      "text": "Líquidos viscosos",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-VFX-17",
+      "text": "Interação visual com componentes mecânicos",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-VFX-18",
+      "text": "Coerência entre abertura, fechamento e fluxo",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-VFX-19",
+      "text": "Coerência entre desmontagem e funcionamento",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-VFX-20",
+      "text": "Diferenciar visualizações ilustrativas de simulações físicas ou de engenharia validadas",
+      "mandatory": true,
+      "status": "PENDENTE"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:48-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

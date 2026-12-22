@@ -1,0 +1,45 @@
+{
+  "id": "M-02",
+  "title": "Arquitetura gráfica e laboratórios",
+  "order": 2,
+  "state": "AGUARDANDO_REVISAO_HUMANA",
+  "objective": "Engenharia reversa gráfica profunda, especificação de materiais/iluminação/diretor de cena e laboratórios gráficos modulares.",
+  "agents": [
+    "Antigravity"
+  ],
+  "sourceLevel": "RELATORIO",
+  "historical": true,
+  "dependencies": [],
+  "evidence": [
+    "docs/auditoria-3d/missao-02/00-RESUMO-EXECUTIVO.md",
+    "docs/missao-03/00-RESUMO-EXECUTIVO.md"
+  ],
+  "technical": {
+    "completedAt": "2026-12-15",
+    "summary": "Especificação (missao-02) e laboratório premium-web-lab com 4 rotas (relatório docs/missao-03).",
+    "source": "declarado em relatório técnico (não é aprovação humana)"
+  },
+  "humanReview": {
+    "status": "NAO_REGISTRADA",
+    "note": "Nenhum registro de aprovação explícita de Samuel foi localizado."
+  },
+  "authorization": {
+    "status": "NAO_REGISTRADA",
+    "note": "Missão anterior à memória; texto do prompt original indisponível."
+  },
+  "conflicts": [
+    "Os relatórios chamam de 'Missão 02' a engenharia reversa/especificação e de 'Missão 03' a implementação dos laboratórios (docs/missao-03, 2026-12-15 16:01). Samuel descreve a 02 como 'Arquitetura gráfica e laboratórios'. As duas evidências foram preservadas: nomenclatura de Samuel, conteúdo dos relatórios."
+  ],
+  "notes": "",
+  "preflightCategories": [
+    "materiais",
+    "iluminacao",
+    "engine",
+    "qualidade"
+  ],
+  "relatedErrors": [],
+  "approvalIds": [],
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:43-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

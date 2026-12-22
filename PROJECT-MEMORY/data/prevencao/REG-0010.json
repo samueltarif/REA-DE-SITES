@@ -1,0 +1,25 @@
+{
+  "id": "REG-0010",
+  "title": "Validação e métricas confiáveis",
+  "categories": [
+    "validacao"
+  ],
+  "cares": [
+    "Não tratar SwiftShader como GPU real",
+    "Comparador com GLB e cena comuns",
+    "Vídeos cobrindo ciclo completo"
+  ],
+  "errors": [
+    "ERR-0023",
+    "ERR-0024",
+    "ERR-0025"
+  ],
+  "tests": [
+    "TST-0001"
+  ],
+  "files": [],
+  "missions": [],
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:50-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

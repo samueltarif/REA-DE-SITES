@@ -1,0 +1,542 @@
+[
+ {
+  "arquivo": "desce-00-inicio-0.png",
+  "s": 0,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "desce-01-inicio-25.png",
+  "s": 0.25,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "desce-02-inicio-50.png",
+  "s": 0.5,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "desce-03-inicio-75.png",
+  "s": 0.75,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "desce-04-sabor-0.png",
+  "s": 1,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "desce-05-sabor-25.png",
+  "s": 1.25,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "desce-06-sabor-50.png",
+  "s": 1.5,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "desce-07-sabor-75.png",
+  "s": 1.75,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "desce-08-ritual-0.png",
+  "s": 2,
+  "colisao": 0.025,
+  "texto": "Nada de água, nada de preparo."
+ },
+ {
+  "arquivo": "desce-09-ritual-25.png",
+  "s": 2.25,
+  "colisao": 0.308,
+  "texto": "Um giro, e o frasco se abre."
+ },
+ {
+  "arquivo": "desce-10-ritual-50.png",
+  "s": 2.5,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "desce-11-ritual-75.png",
+  "s": 2.75,
+  "colisao": 0.24,
+  "texto": "Um giro, e o frasco se abre."
+ },
+ {
+  "arquivo": "desce-12-ingredientes-0.png",
+  "s": 3,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "desce-13-ingredientes-25.png",
+  "s": 3.25,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "desce-14-ingredientes-50.png",
+  "s": 3.5,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "desce-15-ingredientes-75.png",
+  "s": 3.75,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "desce-16-experiencia-0.png",
+  "s": 4,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "desce-17-experiencia-25.png",
+  "s": 4.25,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "desce-18-experiencia-50.png",
+  "s": 4.5,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "desce-19-experiencia-75.png",
+  "s": 4.75,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "desce-20-gomas-0.png",
+  "s": 5,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "desce-21-gomas-25.png",
+  "s": 5.25,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "desce-22-gomas-50.png",
+  "s": 5.5,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "desce-23-gomas-75.png",
+  "s": 5.75,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "desce-24-kits-0.png",
+  "s": 6,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "desce-25-kits-25.png",
+  "s": 6.25,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "desce-26-kits-50.png",
+  "s": 6.499,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "desce-27-kits-75.png",
+  "s": 6.75,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "desce-28-duvidas-0.png",
+  "s": 7,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "desce-29-duvidas-25.png",
+  "s": 7.25,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "desce-30-duvidas-50.png",
+  "s": 7.5,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "desce-31-duvidas-75.png",
+  "s": 7.75,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "desce-32-final-0.png",
+  "s": 8,
+  "colisao": 0.058,
+  "texto": "Voltar ao início"
+ },
+ {
+  "arquivo": "desce-33-final-25.png",
+  "s": 8.25,
+  "colisao": 0.054,
+  "texto": "Voltar ao início"
+ },
+ {
+  "arquivo": "desce-34-final-50.png",
+  "s": 8.5,
+  "colisao": 0.054,
+  "texto": "Voltar ao início"
+ },
+ {
+  "arquivo": "desce-35-final-75.png",
+  "s": 8.55,
+  "colisao": 0.054,
+  "texto": "Voltar ao início"
+ },
+ {
+  "arquivo": "sobe-00-final-75.png",
+  "s": 8.55,
+  "colisao": 0.054,
+  "texto": "Voltar ao início"
+ },
+ {
+  "arquivo": "sobe-01-final-50.png",
+  "s": 8.5,
+  "colisao": 0.054,
+  "texto": "Voltar ao início"
+ },
+ {
+  "arquivo": "sobe-02-final-25.png",
+  "s": 8.25,
+  "colisao": 0.054,
+  "texto": "Voltar ao início"
+ },
+ {
+  "arquivo": "sobe-03-final-0.png",
+  "s": 8,
+  "colisao": 0.058,
+  "texto": "Voltar ao início"
+ },
+ {
+  "arquivo": "sobe-04-duvidas-75.png",
+  "s": 7.75,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "sobe-05-duvidas-50.png",
+  "s": 7.5,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "sobe-06-duvidas-25.png",
+  "s": 7.25,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "sobe-07-duvidas-0.png",
+  "s": 7.001,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "sobe-08-kits-75.png",
+  "s": 6.751,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "sobe-09-kits-50.png",
+  "s": 6.5,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "sobe-10-kits-25.png",
+  "s": 6.25,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "sobe-11-kits-0.png",
+  "s": 6.001,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "sobe-12-gomas-75.png",
+  "s": 5.75,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "sobe-13-gomas-50.png",
+  "s": 5.501,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "sobe-14-gomas-25.png",
+  "s": 5.25,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "sobe-15-gomas-0.png",
+  "s": 5,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "sobe-16-experiencia-75.png",
+  "s": 4.75,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "sobe-17-experiencia-50.png",
+  "s": 4.5,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "sobe-18-experiencia-25.png",
+  "s": 4.25,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "sobe-19-experiencia-0.png",
+  "s": 4.001,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "sobe-20-ingredientes-75.png",
+  "s": 3.75,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "sobe-21-ingredientes-50.png",
+  "s": 3.501,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "sobe-22-ingredientes-25.png",
+  "s": 3.25,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "sobe-23-ingredientes-0.png",
+  "s": 3,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "sobe-24-ritual-75.png",
+  "s": 2.75,
+  "colisao": 0.242,
+  "texto": "Um giro, e o frasco se abre."
+ },
+ {
+  "arquivo": "sobe-25-ritual-50.png",
+  "s": 2.5,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "sobe-26-ritual-25.png",
+  "s": 2.25,
+  "colisao": 0.308,
+  "texto": "Um giro, e o frasco se abre."
+ },
+ {
+  "arquivo": "sobe-27-ritual-0.png",
+  "s": 2,
+  "colisao": 0.025,
+  "texto": "Nada de água, nada de preparo."
+ },
+ {
+  "arquivo": "sobe-28-sabor-75.png",
+  "s": 1.751,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "sobe-29-sabor-50.png",
+  "s": 1.5,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "sobe-30-sabor-25.png",
+  "s": 1.251,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "sobe-31-sabor-0.png",
+  "s": 1,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "sobe-32-inicio-75.png",
+  "s": 0.75,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "sobe-33-inicio-50.png",
+  "s": 0.5,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "sobe-34-inicio-25.png",
+  "s": 0.251,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "sobe-35-inicio-0.png",
+  "s": 0,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "mov-00-inicio-25.png",
+  "s": 0.126,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "mov-01-inicio-75.png",
+  "s": 0.522,
+  "colisao": 0.231,
+  "texto": "Morango maduro na primeira nota, framboe"
+ },
+ {
+  "arquivo": "mov-02-sabor-25.png",
+  "s": 1.02,
+  "colisao": 0.281,
+  "texto": "Macia e mastigável"
+ },
+ {
+  "arquivo": "mov-03-sabor-75.png",
+  "s": 1.518,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "mov-04-ritual-25.png",
+  "s": 2.03,
+  "colisao": 0.301,
+  "texto": "Um giro, e o frasco se abre."
+ },
+ {
+  "arquivo": "mov-05-ritual-75.png",
+  "s": 2.477,
+  "colisao": 0.325,
+  "texto": "Um giro, e o frasco se abre."
+ },
+ {
+  "arquivo": "mov-06-ingredientes-25.png",
+  "s": 3.044,
+  "colisao": 0.225,
+  "texto": "Composição ilustrativa desta apresentaçã"
+ },
+ {
+  "arquivo": "mov-07-ingredientes-75.png",
+  "s": 3.542,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "mov-08-experiencia-25.png",
+  "s": 4.044,
+  "colisao": 0.2,
+  "texto": "Primeiro o perfume de fruta fresca. Depo"
+ },
+ {
+  "arquivo": "mov-09-experiencia-75.png",
+  "s": 4.542,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "mov-10-gomas-25.png",
+  "s": 5.02,
+  "colisao": 0.212,
+  "texto": "Macias por dentro. Brilhantes por fora."
+ },
+ {
+  "arquivo": "mov-11-gomas-75.png",
+  "s": 5.618,
+  "colisao": 0.187,
+  "texto": "Para conhecer, para dividir ou para nunc"
+ },
+ {
+  "arquivo": "mov-12-kits-25.png",
+  "s": 6.021,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "mov-13-kits-75.png",
+  "s": 6.548,
+  "colisao": 0.247,
+  "texto": "Perguntas frequentes."
+ },
+ {
+  "arquivo": "mov-14-duvidas-25.png",
+  "s": 7.015,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "mov-15-duvidas-75.png",
+  "s": 7.542,
+  "colisao": 0.127,
+  "texto": "Torne seu dia mais saboroso."
+ },
+ {
+  "arquivo": "mov-16-final-25.png",
+  "s": 8.032,
+  "colisao": 0.596,
+  "texto": "Escolher meu kit"
+ },
+ {
+  "arquivo": "mov-17-final-75.png",
+  "s": 8.406,
+  "colisao": 0.056,
+  "texto": "Voltar ao início"
+ }
+]

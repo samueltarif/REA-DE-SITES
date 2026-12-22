@@ -1,0 +1,45 @@
+{
+  "id": "CKP-0003",
+  "mission": "M-00.1A",
+  "agent": "Claude Code",
+  "at": "2026-12-17T08:23:01-03:00",
+  "kind": "MANUAL",
+  "step": "ADR-0019..0024 registradas e project.json atualizado (diretrizes, propostas, protocolo)",
+  "done": [
+    "decisões",
+    "project.json"
+  ],
+  "pending": [
+    "instruções compartilhadas",
+    "docs 00.1A",
+    "validação",
+    "relatório"
+  ],
+  "tests": [],
+  "resumePoint": "atualizar AGENTS.md, CLAUDE.md, SKILL project-continuity, 00-LEIA-PRIMEIRO e README",
+  "notes": "",
+  "activeWork": [
+    "WRK-0003"
+  ],
+  "memoryRevision": 48,
+  "dataHash": "f18eb5e75ecd33d8",
+  "files": [
+    {
+      "path": "PROJECT-MEMORY/data/decisoes",
+      "exists": true,
+      "kind": "dir",
+      "files": 24,
+      "sha256": "5d6e1c0e1291f9d3c1b0592e52562a31a70f00bae5a5bf838b39e54584076042"
+    },
+    {
+      "path": "PROJECT-MEMORY/data/project.json",
+      "exists": true,
+      "kind": "file",
+      "bytes": 28565,
+      "sha256": "f8ea5713a23283cc991250a16c796500c03b570d6b6aa8d863cf1cfe7a6eb49e"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T08:23:01-03:00",
+  "updatedBy": "Claude Code"
+}

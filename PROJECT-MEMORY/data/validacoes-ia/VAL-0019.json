@@ -1,0 +1,15 @@
+{
+  "id": "VAL-0019",
+  "mission": "M-F5",
+  "agent": "Claude Code",
+  "date": "2026-12-22T09:32:25-03:00",
+  "result": "WARN",
+  "evidence": [
+    "D:\\REA SITES\\docs\\missao-f5-site-02\\RELATORIO-M-F5.md"
+  ],
+  "summary": "Site 02: mediana 59,9 qps; p95 maximo 33,4 ms contra meta 33; celular fisico nao testado; revisao estetica pendente",
+  "isHumanApproval": false,
+  "rev": 1,
+  "updatedAt": "2026-12-22T09:32:25-03:00",
+  "updatedBy": "Claude Code"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "TST-0110",
+  "title": "Verificador estático do site: <html lang=\"pt-BR\"> e assinatura no rodapé",
+  "status": "EXISTENTE",
+  "command": "python \"D:\\REA SITES\\ferramentas\\verificar-requisitos-site\\verificar_estatico.py\" <pasta-do-site>",
+  "errors": [],
+  "evidence": "docs/missao-00-1b-aprovacoes-requisitos-universais/",
+  "notes": "M-00.1B (PRM-0012 §3)",
+  "rev": 1,
+  "updatedAt": "2026-12-17T09:02:32-03:00",
+  "updatedBy": "Claude Code"
+}

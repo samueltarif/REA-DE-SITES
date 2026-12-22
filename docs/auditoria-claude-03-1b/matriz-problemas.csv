@@ -1,0 +1,16 @@
+id;problema;arquivo;funcao;linhas;causa_raiz;evidencia;confianca;prioridade;tipo_limitacao;identificado_pelo_antigravity
+P0-A;Texturas procedurais pretas no GLB de produção;3d-toolchain/scripts/blender/pbr_metals.py;_save_array_png;13-18;Colorspace definido após foreach_set zera o buffer;CONFIRMADA;Alta;P0;Implementação + Blender;Não
+1;Alavanca vermelha aparece branca;3d-toolchain/scripts/experiments/pbr_library_loader.py;build_cc0_pbr_material;72-87;ShaderNodeMix de tint não exportado;CONFIRMADA;Alta;P1;Formato + Blender + Implementação;Sim
+2;Generant dourado fica rosado;pbr_library_loader.py;build_cc0_pbr_material;72-87;Tint não exportado + tone mapping divergente;CONFIRMADA (cor) / PROVÁVEL (tone mapping);Alta/Média;P1;Formato + Implementação;Parcial
+3;Reflexos facetados em cilindros;3d-toolchain/scripts/experiments/exp2_industrial_cad.py;_prepare_cad_mesh;48-89;Decimate antes do weld + EdgeSplit 40° sobre OBJ com normais por faceta;CONFIRMADA;Alta;P1;Implementação;Não
+4;Fragmentação em conexões e roscas;exp2_industrial_cad.py;_prepare_cad_mesh;48-89;Mesma do 3 + degenerados e tangentes nulas;CONFIRMADA;Alta;P1;Implementação;Não
+5;Flanges excessivamente escuros;pbr_library_loader.py;build_cc0_pbr_material;97+;MapRange de roughness não exportado (0,034 vs 0,22-0,38) + ambiente escuro;CONFIRMADA;Alta;P1;Formato + Implementação + Artística;Não
+6;Bronze manchado;pbr_library_loader.py;_load_tex;56-63;Projeção BOX no Blender vs UV smart_project no glTF;CONFIRMADA (mapeamento) / PROVÁVEL (peso visual);Média-alta;P1;Formato + Implementação;Não
+7;Camera_01 melhor que industriais;Pipeline CAD + pbr_library_loader.py;-;-;Asset artístico bakeado vs CAD + procedural;CONFIRMADA;Alta;P1;Modelos externos + Implementação;Parcial
+8;Sem sombras de contato na web;docs/missao-03-1a-asset-research/comparador-webgl/viewer.mjs;loadState;27-28 e 99-110;Sem plano receptor, luz direcional;CONFIRMADA;Alta;P1;Implementação + Three.js;Não
+9;GLBs excessivos;exp1/exp2/exp3 scripts de exportação;-;-;Sem compressão, PNG/JPEG 2K-4K, vértices ×3 no exp2;CONFIRMADA;Alta;P2;Implementação;Parcial
+10;Produto pequeno na tela;viewer.mjs;loadState;132-139;Fit por esfera + vetor com norma 1,123;CONFIRMADA;Alta;P1;Implementação;Não
+11;Iluminação e exposição divergentes;viewer.mjs + core/rendererSetup.ts;loadState / createRenderer;84-104 / 26;Três tone mappers, luzes direcionais vs área, PMREM procedural;CONFIRMADA;Alta;P1;Implementação + Artística;Não
+12;Perda de propriedades procedurais;pbr_library_loader.py + viewer.mjs;build_cc0_pbr_material / loadState;56-100 / 116-123;Nós não exportáveis + overrides no viewer;CONFIRMADA;Alta;P1;Formato + Blender + Implementação;Parcial
+13;Componentes cortados na vista explodida;exp3_valve_upgrade.py + core/commercialCameraDirector.ts;run_experiment_3 / chapter framing;132 / 146-149;Câmera fixa no Blender, distanceScale estático na web;CONFIRMADA (Blender) / PROVÁVEL (web);Alta/Média;P1;Implementação;Não
+14;Recursos GPU não liberados;viewer.mjs + core/resourceRegistry.ts;clearSceneObjects / disposeSubtree;49-68 / 106-123;Texturas não liberadas, corrida assíncrona;CONFIRMADA (código) / não medido;Alta;P2;Implementação + Metodologia;Não

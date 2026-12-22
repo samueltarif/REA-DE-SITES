@@ -1,0 +1,18 @@
+{
+  "id": "WRK-0008",
+  "agent": "Claude Code",
+  "mission": "M-F1",
+  "startedAt": "2026-12-17T10:43:50-03:00",
+  "authorizedPaths": [
+    "PROJECT-MEMORY/",
+    "docs/auditoria-f1-claude-code/"
+  ],
+  "responsibilities": "Auditoria independente da M-F1 e atualizacao estrategica (F3 gomas, marca S. Tarif, direcao artistica, Figma)",
+  "dependencies": [],
+  "status": "CONCLUIDO",
+  "source": "registrado pela CLI",
+  "rev": 2,
+  "updatedAt": "2026-12-17T10:49:01-03:00",
+  "updatedBy": "Claude Code",
+  "finishedAt": "2026-12-17T10:49:01-03:00"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "REG-0011",
+  "title": "Interface comercial",
+  "categories": [
+    "ui-comercial"
+  ],
+  "cares": [
+    "Sem controles de laboratório no site comercial",
+    "Poucos controles no mobile",
+    "Produto protagonista e legível"
+  ],
+  "errors": [
+    "ERR-0030"
+  ],
+  "tests": [
+    "TST-0004"
+  ],
+  "files": [],
+  "missions": [],
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:50-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "REQ-VIS",
+  "title": "Direção visual",
+  "category": "VIS",
+  "source": "Prompt Missão 00.1 (Samuel Tarif, 2026-12-16) §10",
+  "items": [
+    {
+      "id": "REQ-VIS-01",
+      "text": "Apresentação publicitária de alto padrão",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-VIS-02",
+      "text": "Objetos tridimensionais protagonistas",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-VIS-03",
+      "text": "Realismo de materiais",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-VIS-04",
+      "text": "Microdetalhamento",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-VIS-05",
+      "text": "Composição cinematográfica",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-VIS-06",
+      "text": "Tipografia editorial",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-VIS-07",
+      "text": "Navegação fluida",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-VIS-08",
+      "text": "Minimalismo",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-VIS-09",
+      "text": "Interações sofisticadas",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-VIS-10",
+      "text": "Narrativa visual controlada pelo scroll",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-VIS-11",
+      "text": "Movimentação reversível",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-VIS-12",
+      "text": "Transições contínuas",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-VIS-13",
+      "text": "Experiências desktop e mobile",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-VIS-14",
+      "text": "Experiências originais: não reproduzir código, marcas ou recursos proprietários das referências",
+      "mandatory": true,
+      "status": "PENDENTE"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:48-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

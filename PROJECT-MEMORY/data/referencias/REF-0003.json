@@ -1,0 +1,11 @@
+{
+  "id": "REF-0003",
+  "name": "Calibre (demo)",
+  "url": "https://calibre.lumette.ai/",
+  "status": "PERMANENTE_DOCUMENTADA",
+  "focus": "Precisão mecânica (AGENTS.md)",
+  "evidence": "AGENTS.md",
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:54-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

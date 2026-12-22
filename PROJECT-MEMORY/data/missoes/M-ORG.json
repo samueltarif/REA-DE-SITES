@@ -1,0 +1,43 @@
+{
+  "id": "M-ORG",
+  "title": "Reorganização do workspace D:\\REA SITES",
+  "order": 2.2,
+  "state": "AGUARDANDO_REVISAO_HUMANA",
+  "objective": "Reorganizar o workspace sem quebrar instalações, isolar o ERP legado e criar AGENTS.md.",
+  "agents": [
+    "Antigravity"
+  ],
+  "sourceLevel": "RELATORIO",
+  "historical": true,
+  "dependencies": [],
+  "evidence": [
+    "docs/organizacao-workspace/00-RESUMO-EXECUTIVO.md",
+    "workspace.config.json",
+    "AGENTS.md"
+  ],
+  "technical": {
+    "completedAt": "2026-12-15",
+    "summary": "Legado movido para legado/erp-qualitec; checkpoint a09a220; 10/10 E2E sem divergências.",
+    "source": "declarado em relatório técnico (não é aprovação humana)"
+  },
+  "humanReview": {
+    "status": "NAO_REGISTRADA",
+    "note": "Nenhum registro de aprovação explícita de Samuel foi localizado."
+  },
+  "authorization": {
+    "status": "NAO_REGISTRADA",
+    "note": "Missão anterior à memória; texto do prompt original indisponível."
+  },
+  "conflicts": [
+    "Etapa encontrada na documentação, mas ausente do histórico informado por Samuel; registrada sem número oficial."
+  ],
+  "notes": "",
+  "preflightCategories": [
+    "governanca"
+  ],
+  "relatedErrors": [],
+  "approvalIds": [],
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:43-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

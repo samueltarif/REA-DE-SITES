@@ -1,0 +1,68 @@
+[
+ {
+  "res": "1440x900",
+  "fase": "ocioso",
+  "antes": "51.9 fps / p95 33.4 / max 33.8",
+  "depois": "51.8 fps / p95 35.7 / max 37.1"
+ },
+ {
+  "res": "1440x900",
+  "fase": "demonstracao2",
+  "antes": "49.1 fps / p95 33.5 / max 100.3",
+  "depois": "48.3 fps / p95 36.2 / max 37.6"
+ },
+ {
+  "res": "1440x900",
+  "fase": "trocaPorcelana",
+  "antes": "52.4 fps / p95 33.4 / max 50.7",
+  "depois": "50.1 fps / p95 35.7 / max 53.4"
+ },
+ {
+  "res": "1440x900",
+  "fase": "frio-primeiros-4s",
+  "antes": "35.1 fps / p95 50 / max 266.9",
+  "depois": "43.4 fps / p95 36.4 / max 267.1"
+ },
+ {
+  "res": "390x844",
+  "fase": "ocioso",
+  "antes": "58.7 fps / p95 16.8 / max 166.8",
+  "depois": "56.6 fps / p95 18.3 / max 18.8"
+ },
+ {
+  "res": "390x844",
+  "fase": "demonstracao2",
+  "antes": "58.4 fps / p95 16.8 / max 134.3",
+  "depois": "56.6 fps / p95 18.3 / max 18.9"
+ },
+ {
+  "res": "390x844",
+  "fase": "trocaPorcelana",
+  "antes": "57.4 fps / p95 16.8 / max 166.8",
+  "depois": "54.1 fps / p95 18.4 / max 179.3"
+ },
+ {
+  "res": "390x844",
+  "fase": "frio-primeiros-4s",
+  "antes": "59.7 fps / p95 16.8 / max 33.4",
+  "depois": "56.6 fps / p95 18.4 / max 18.7"
+ },
+ {
+  "res": "1440x900",
+  "fase": "draw calls/tri/prog",
+  "antes": "193 / 152924 / 28",
+  "depois": "196 / 189188 / 33"
+ },
+ {
+  "res": "390x844",
+  "fase": "draw calls/tri/prog",
+  "antes": "127 / 107424 / 27",
+  "depois": "130 / 125770 / 32"
+ },
+ {
+  "res": "rede",
+  "fase": "MB 1440 / 390",
+  "antes": "14.48 / 7.91",
+  "depois": "8.12 / 7.92"
+ }
+]

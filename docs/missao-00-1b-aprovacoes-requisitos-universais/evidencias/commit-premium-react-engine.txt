@@ -1,0 +1,25 @@
+# Commit LOCAL inicial — premium-react-engine (M-00.1B)
+
+hash: 8c5fe5d6117a79c70e1d6c644b416a6a6d7eec27
+autor: Samuel Tarif
+data: Thu Dec 17 09:10:10 2026 -0300
+
+Checkpoint inicial local do premium-react-engine (base R3F do Fizzi)
+
+Primeiro commit LOCAL autorizado por Samuel Tarif como ponto de
+recuperação (PRM-0012 §6, ADR-0027, ERR-0046). Estado da M-03.1C sem
+alteração de código gráfico; único ajuste: debug.log no .gitignore.
+
+Conferido antes do commit: sem credenciais/segredos, sem .env, sem
+node_modules, .next, tsbuildinfo ou next-env.d.ts; recursos de public/
+referenciados presentes; check:lines PASS, test:unit 7/7, tsc sem erros.
+Sem push, sem remoto, sem deploy.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+--- arquivos: 109
+--- remotos configurados: 0
+--- status após commit (linhas): 0
+--- git fsck: OK (sem erros)
+--- excluídos conferidos: node_modules/, .next/, tsconfig.tsbuildinfo, next-env.d.ts, debug.log, .env* (nenhum .env existe)
+--- check:lines PASS (59 arquivos); test:unit 7/7; tsc --noEmit exit 0

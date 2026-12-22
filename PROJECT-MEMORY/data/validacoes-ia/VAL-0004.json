@@ -1,0 +1,16 @@
+{
+  "id": "VAL-0004",
+  "mission": "M-F1",
+  "agent": "Claude Code",
+  "date": "2026-12-17T10:48:11-03:00",
+  "result": "PARCIAL",
+  "evidence": [
+    "docs/auditoria-f1-claude-code/00-RELATORIO-AUDITORIA-F1.md",
+    "docs/auditoria-f1-claude-code/metricas/"
+  ],
+  "summary": "Aprovacao tecnica com ressalvas (nao e aprovacao de Samuel). Auditoria independente: ERR-0040/0053 e assinatura confirmados; testes conferem; projetos anteriores preservados. Ressalvas: ERR-0054 (travamento de shader 100-217 ms), ERR-0057 (pt-BR falha em SVG e rotulos, verificador cego), ERR-0058 (HDRI licenca presumida). Nao e aprovacao de Samuel.",
+  "isHumanApproval": false,
+  "rev": 1,
+  "updatedAt": "2026-12-17T10:48:11-03:00",
+  "updatedBy": "Claude Code"
+}

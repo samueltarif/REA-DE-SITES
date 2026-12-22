@@ -1,0 +1,26 @@
+{
+  "id": "CKP-0017",
+  "mission": "M-00.1C",
+  "agent": "Claude Code",
+  "at": "2026-12-17T09:24:46-03:00",
+  "kind": "MANUAL",
+  "step": "encerramento",
+  "done": [
+    "mission finish",
+    "work finish WRK-0006",
+    "dashboard capturado"
+  ],
+  "pending": [],
+  "tests": [
+    "memória 61/61"
+  ],
+  "resumePoint": "aguardar revisão humana de Samuel da M-00.1C; a F1 (M-F1) será executada pelo Antigravity em nova sessão com o prompt de transferência; não iniciar F1 nem F3 pelo Claude Code",
+  "notes": "",
+  "activeWork": [],
+  "memoryRevision": 132,
+  "dataHash": "2d8d1dd4b909f08c",
+  "files": [],
+  "rev": 1,
+  "updatedAt": "2026-12-17T09:24:46-03:00",
+  "updatedBy": "Claude Code"
+}

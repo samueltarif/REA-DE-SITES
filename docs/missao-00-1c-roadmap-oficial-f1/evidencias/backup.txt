@@ -1,0 +1,3 @@
+Pacote: D:\REA SITES\PROJECT-MEMORY\exports\REA-SITES-CONTEXTO-2026-12-17-0924.zip
+Integridade: OK
+Recuperação isolada: {'FAIL': 0, 'WARN': 16, 'NOT_VERIFIED': 4, 'NOT_APPLICABLE': 0, 'PASS': 15} · hash igual: True

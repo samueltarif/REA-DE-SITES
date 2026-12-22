@@ -1,0 +1,560 @@
+{
+ "tag": "390x844",
+ "profileSample": [
+  [
+   0,
+   0.216,
+   0.329
+  ],
+  [
+   0.14,
+   0.414,
+   0.414
+  ],
+  [
+   0.26,
+   0.347,
+   0.347
+  ],
+  [
+   0.44,
+   0.274,
+   0.312
+  ],
+  [
+   0.66,
+   0.286,
+   0.286
+  ],
+  [
+   0.84,
+   0.344,
+   0.344
+  ],
+  [
+   0.98,
+   0.316,
+   0.378
+  ],
+  [
+   1.1,
+   0.303,
+   0.303
+  ]
+ ],
+ "rest": {
+  "ndc": {
+   "top": 0.597,
+   "bottom": -0.358,
+   "left": -0.756,
+   "right": 0.795,
+   "lidTop": 0.438
+  },
+  "cutTop": false,
+  "cutBottom": false,
+  "cutSide": false,
+  "lidY": 1.044,
+  "gumTopY": 0.97,
+  "gumMaxR": 0.265,
+  "gummiesInsideLid": 0,
+  "gummiesCrossingGlassWall": 0,
+  "waterYRange": 0.012,
+  "tilt": 0,
+  "camDist": 6.579
+ },
+ "stages": [
+  {
+   "target": 8,
+   "at": 9,
+   "shot": "capturas/demo-390x844-008.png",
+   "ndc": {
+    "top": 0.777,
+    "bottom": 0.257,
+    "left": -0.512,
+    "right": 0.348,
+    "lidTop": 0.757
+   },
+   "cutTop": false,
+   "cutBottom": false,
+   "cutSide": false,
+   "lidY": 1.273,
+   "gumTopY": 0.97,
+   "gumMaxR": 0.265,
+   "gummiesInsideLid": 0,
+   "gummiesCrossingGlassWall": 0,
+   "waterYRange": 0.012,
+   "tilt": 0,
+   "camDist": 11.839
+  },
+  {
+   "target": 16,
+   "at": 16,
+   "shot": "capturas/demo-390x844-016.png",
+   "ndc": {
+    "top": 0.778,
+    "bottom": 0.257,
+    "left": -0.512,
+    "right": 0.534,
+    "lidTop": 0.778
+   },
+   "cutTop": false,
+   "cutBottom": false,
+   "cutSide": false,
+   "lidY": 1.284,
+   "gumTopY": 0.97,
+   "gumMaxR": 0.265,
+   "gummiesInsideLid": 0,
+   "gummiesCrossingGlassWall": 0,
+   "waterYRange": 0.012,
+   "tilt": 0,
+   "camDist": 11.85
+  },
+  {
+   "target": 24,
+   "at": 25,
+   "shot": "capturas/demo-390x844-024.png",
+   "ndc": {
+    "top": 0.738,
+    "bottom": 0.257,
+    "left": -0.441,
+    "right": 0.442,
+    "lidTop": 0.738
+   },
+   "cutTop": false,
+   "cutBottom": false,
+   "cutSide": false,
+   "lidY": 1.283,
+   "gumTopY": 0.971,
+   "gumMaxR": 0.265,
+   "gummiesInsideLid": 0,
+   "gummiesCrossingGlassWall": 0,
+   "waterYRange": 0.012,
+   "tilt": 0,
+   "camDist": 13.376
+  },
+  {
+   "target": 32,
+   "at": 32,
+   "shot": "capturas/demo-390x844-032.png",
+   "ndc": {
+    "top": 0.732,
+    "bottom": 0.26,
+    "left": -0.4,
+    "right": 0.459,
+    "lidTop": 0.732
+   },
+   "cutTop": false,
+   "cutBottom": false,
+   "cutSide": false,
+   "lidY": 1.283,
+   "gumTopY": 1.179,
+   "gumMaxR": 0.265,
+   "gummiesInsideLid": 0,
+   "gummiesCrossingGlassWall": 0,
+   "waterYRange": 0.012,
+   "tilt": 0,
+   "camDist": 13.733
+  },
+  {
+   "target": 40,
+   "at": 40,
+   "shot": "capturas/demo-390x844-040.png",
+   "ndc": {
+    "top": 0.775,
+    "bottom": 0.265,
+    "left": -0.396,
+    "right": 0.471,
+    "lidTop": 0.732
+   },
+   "cutTop": false,
+   "cutBottom": false,
+   "cutSide": false,
+   "lidY": 1.283,
+   "gumTopY": 1.794,
+   "gumMaxR": 0.302,
+   "gummiesInsideLid": 0,
+   "gummiesCrossingGlassWall": 0,
+   "waterYRange": 0.012,
+   "tilt": 0,
+   "camDist": 13.814
+  },
+  {
+   "target": 50,
+   "at": 52,
+   "shot": "capturas/demo-390x844-050.png",
+   "ndc": {
+    "top": 0.796,
+    "bottom": 0.265,
+    "left": -0.448,
+    "right": 0.47,
+    "lidTop": 0.731
+   },
+   "cutTop": false,
+   "cutBottom": false,
+   "cutSide": false,
+   "lidY": 1.283,
+   "gumTopY": 1.864,
+   "gumMaxR": 0.758,
+   "gummiesInsideLid": 0,
+   "gummiesCrossingGlassWall": 0,
+   "waterYRange": 0.012,
+   "tilt": 0,
+   "camDist": 13.846
+  },
+  {
+   "target": 62,
+   "at": 64,
+   "shot": "capturas/demo-390x844-062.png",
+   "ndc": {
+    "top": 0.795,
+    "bottom": 0.265,
+    "left": -0.454,
+    "right": 0.469,
+    "lidTop": 0.731
+   },
+   "cutTop": false,
+   "cutBottom": false,
+   "cutSide": false,
+   "lidY": 1.283,
+   "gumTopY": 1.859,
+   "gumMaxR": 0.756,
+   "gummiesInsideLid": 0,
+   "gummiesCrossingGlassWall": 0,
+   "waterYRange": 0.012,
+   "tilt": 0,
+   "camDist": 13.844
+  },
+  {
+   "target": 70,
+   "at": 75,
+   "shot": "capturas/demo-390x844-070.png",
+   "ndc": {
+    "top": 0.755,
+    "bottom": 0.264,
+    "left": -0.467,
+    "right": 0.455,
+    "lidTop": 0.755
+   },
+   "cutTop": false,
+   "cutBottom": false,
+   "cutSide": false,
+   "lidY": 1.283,
+   "gumTopY": 1.496,
+   "gumMaxR": 0.265,
+   "gummiesInsideLid": 0,
+   "gummiesCrossingGlassWall": 0,
+   "waterYRange": 0.012,
+   "tilt": 0,
+   "camDist": 13.004
+  },
+  {
+   "target": 80,
+   "at": 84,
+   "shot": "capturas/demo-390x844-080.png",
+   "ndc": {
+    "top": 0.794,
+    "bottom": 0.257,
+    "left": -0.51,
+    "right": 0.506,
+    "lidTop": 0.794
+   },
+   "cutTop": false,
+   "cutBottom": false,
+   "cutSide": false,
+   "lidY": 1.283,
+   "gumTopY": 0.968,
+   "gumMaxR": 0.265,
+   "gummiesInsideLid": 0,
+   "gummiesCrossingGlassWall": 0,
+   "waterYRange": 0.012,
+   "tilt": 0,
+   "camDist": 11.889
+  },
+  {
+   "target": 86,
+   "at": 89,
+   "shot": "capturas/demo-390x844-086.png",
+   "ndc": {
+    "top": 0.799,
+    "bottom": 0.257,
+    "left": -0.531,
+    "right": 0.542,
+    "lidTop": 0.799
+   },
+   "cutTop": false,
+   "cutBottom": false,
+   "cutSide": false,
+   "lidY": 1.288,
+   "gumTopY": 0.97,
+   "gumMaxR": 0.265,
+   "gummiesInsideLid": 0,
+   "gummiesCrossingGlassWall": 0,
+   "waterYRange": 0.012,
+   "tilt": 0,
+   "camDist": 11.462
+  },
+  {
+   "target": 92,
+   "at": 94,
+   "shot": "capturas/demo-390x844-092.png",
+   "ndc": {
+    "top": 0.801,
+    "bottom": 0.257,
+    "left": -0.521,
+    "right": 0.378,
+    "lidTop": 0.772
+   },
+   "cutTop": false,
+   "cutBottom": false,
+   "cutSide": false,
+   "lidY": 1.251,
+   "gumTopY": 0.97,
+   "gumMaxR": 0.265,
+   "gummiesInsideLid": 0,
+   "gummiesCrossingGlassWall": 0,
+   "waterYRange": 0.012,
+   "tilt": 0,
+   "camDist": 11.353
+  },
+  {
+   "target": 100,
+   "at": 100,
+   "shot": "capturas/demo-390x844-100.png",
+   "ndc": {
+    "top": 0.801,
+    "bottom": 0.257,
+    "left": -0.444,
+    "right": 0.457,
+    "lidTop": 0.707
+   },
+   "cutTop": false,
+   "cutBottom": false,
+   "cutSide": false,
+   "lidY": 1.044,
+   "gumTopY": 0.97,
+   "gumMaxR": 0.265,
+   "gummiesInsideLid": 0,
+   "gummiesCrossingGlassWall": 0,
+   "waterYRange": 0.012,
+   "tilt": 0,
+   "camDist": 11.346
+  }
+ ],
+ "timeline": [
+  {
+   "label": "ciclo-amostrado",
+   "samples": 453,
+   "maxGummiesInsideLid": 0,
+   "maxGummiesCrossingWall": 0,
+   "framesCutTop": 0,
+   "framesCutSide": 0,
+   "maxNdcTop": 0.803,
+   "maxLidNdc": 0.796,
+   "maxWaterYRange": 0.012,
+   "maxGumTopY": 1.927,
+   "firstLidHit": null,
+   "firstWallHit": null
+  }
+ ],
+ "cycles": [
+  {
+   "cycle": 1,
+   "perturb": false,
+   "labelEndFwd": 100,
+   "labelEndRev": 0,
+   "nodes": 73,
+   "countMismatch": false,
+   "maxPos": 0,
+   "maxRot": 0,
+   "worst": ""
+  },
+  {
+   "cycle": 2,
+   "perturb": false,
+   "labelEndFwd": 100,
+   "labelEndRev": 0,
+   "nodes": 73,
+   "countMismatch": false,
+   "maxPos": 0,
+   "maxRot": 0,
+   "worst": ""
+  },
+  {
+   "cycle": 3,
+   "perturb": true,
+   "labelEndFwd": 100,
+   "labelEndRev": 0,
+   "nodes": 73,
+   "countMismatch": false,
+   "maxPos": 0,
+   "maxRot": 0,
+   "worst": ""
+  },
+  {
+   "cycle": 4,
+   "perturb": true,
+   "labelEndFwd": 100,
+   "labelEndRev": 0,
+   "nodes": 73,
+   "countMismatch": false,
+   "maxPos": 0,
+   "maxRot": 0,
+   "worst": ""
+  },
+  {
+   "cycle": 5,
+   "perturb": true,
+   "labelEndFwd": 100,
+   "labelEndRev": 0,
+   "nodes": 73,
+   "countMismatch": false,
+   "maxPos": 0,
+   "maxRot": 0,
+   "worst": ""
+  },
+  {
+   "cycle": 6,
+   "perturb": false,
+   "labelEndFwd": 100,
+   "labelEndRev": 0,
+   "nodes": 73,
+   "countMismatch": false,
+   "maxPos": 0,
+   "maxRot": 0,
+   "worst": ""
+  },
+  {
+   "cycle": 7,
+   "perturb": true,
+   "labelEndFwd": 100,
+   "labelEndRev": 0,
+   "nodes": 73,
+   "countMismatch": false,
+   "maxPos": 0,
+   "maxRot": 0,
+   "worst": ""
+  },
+  {
+   "cycle": 8,
+   "perturb": false,
+   "labelEndFwd": 100,
+   "labelEndRev": 0,
+   "nodes": 73,
+   "countMismatch": false,
+   "maxPos": 0,
+   "maxRot": 0,
+   "worst": ""
+  },
+  {
+   "cycle": 9,
+   "perturb": false,
+   "labelEndFwd": 100,
+   "labelEndRev": 0,
+   "nodes": 73,
+   "countMismatch": false,
+   "maxPos": 0,
+   "maxRot": 0,
+   "worst": ""
+  },
+  {
+   "cycle": 10,
+   "perturb": false,
+   "labelEndFwd": 100,
+   "labelEndRev": 0,
+   "nodes": 73,
+   "countMismatch": false,
+   "maxPos": 0,
+   "maxRot": 0,
+   "worst": ""
+  }
+ ],
+ "probes": {
+  "replayAfterEnd": {
+   "pctAfter1500ms": 22
+  },
+  "manualAfterPausedDemo": {
+   "nodes": 73,
+   "countMismatch": false,
+   "maxPos": 0,
+   "maxRot": 0,
+   "worst": "",
+   "frame": {
+    "ndc": {
+     "top": 0.792,
+     "bottom": 0.266,
+     "left": -0.43,
+     "right": 0.443,
+     "lidTop": 0.702
+    },
+    "cutTop": false,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidY": 1.044,
+    "gumTopY": 0.97,
+    "gumMaxR": 0.265,
+    "gummiesInsideLid": 0,
+    "gummiesCrossingGlassWall": 0,
+    "waterYRange": 0.012,
+    "tilt": 0,
+    "camDist": 11.663
+   }
+  },
+  "afterRedefinir": {
+   "nodes": 73,
+   "countMismatch": false,
+   "maxPos": 0,
+   "maxRot": 0,
+   "worst": ""
+  },
+  "switchModelMidDemo": {
+   "pct": 93,
+   "frame": {
+    "ndc": {
+     "top": 0.794,
+     "bottom": 0.258,
+     "left": -0.528,
+     "right": 0.361,
+     "lidTop": 0.774
+    },
+    "cutTop": false,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidY": 1.282,
+    "gumTopY": 0.97,
+    "gumMaxR": 0.269,
+    "gummiesInsideLid": 0,
+    "gummiesCrossingGlassWall": 0,
+    "waterYRange": 0.012,
+    "tilt": 0,
+    "camDist": 11.483
+   }
+  }
+ },
+ "frameStatsDemo": {
+  "frames": 461,
+  "seconds": 7.69,
+  "fpsAvg": 59.9,
+  "fpsMin1s": null,
+  "p50": 16.7,
+  "p95": 16.8,
+  "p99": 16.9,
+  "max": 17.2,
+  "over50": 0,
+  "over100": 0,
+  "worstWindowFps": 59
+ },
+ "renderer": {
+  "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "calls": 193,
+  "triangles": 237156,
+  "geometries": 70,
+  "textures": 32,
+  "programs": 29,
+  "antialias": true,
+  "exposure": 1.06,
+  "pixelRatio": 1,
+  "shadows": true,
+  "heapMB": 69.9
+ },
+ "errors": []
+}

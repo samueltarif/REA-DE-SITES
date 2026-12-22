@@ -1,0 +1,22 @@
+{
+  "id": "CKP-0062",
+  "mission": "M-F3.4A",
+  "agent": "Claude Code",
+  "at": "2026-12-18T11:15:21-03:00",
+  "kind": "AUTO_MISSION_FINISH",
+  "step": "conclusão técnica",
+  "done": [],
+  "pending": [],
+  "tests": [],
+  "resumePoint": "aguardar revisão humana de Samuel; não iniciar a missão seguinte",
+  "notes": "",
+  "activeWork": [
+    "WRK-0017"
+  ],
+  "memoryRevision": 351,
+  "dataHash": "d83f9b88a7932fea",
+  "files": [],
+  "rev": 1,
+  "updatedAt": "2026-12-18T11:15:21-03:00",
+  "updatedBy": "Claude Code"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "M-00.1",
+  "title": "Memória permanente, governança multiagente e aprovação humana",
+  "order": 0.1,
+  "state": "EM_EXECUCAO",
+  "agents": [
+    "Claude Code"
+  ],
+  "sourceLevel": "SAMUEL",
+  "objective": "Infraestrutura local de memória, continuidade, prevenção de regressões e controle de aprovações humanas (CLI, dashboard, skill, backup).",
+  "dependencies": [],
+  "evidence": [
+    "docs/missao-00-1-project-memory"
+  ],
+  "technical": {},
+  "humanReview": {
+    "status": "NAO_APLICAVEL"
+  },
+  "authorization": {
+    "status": "APROVADO",
+    "approvalId": "APR-0001"
+  },
+  "conflicts": [],
+  "notes": "Prompt integral preservado em prompts/PRM-0001 (PRM-0001).",
+  "relatedErrors": [],
+  "preflightCategories": [
+    "governanca"
+  ],
+  "approvalIds": [
+    "APR-0001",
+    "APR-0002"
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:43-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "M-F2",
+  "title": "F2 consolidada - validação da válvula v3 para o Site 02",
+  "order": 4.5,
+  "state": "PLANEJADA",
+  "objective": "Cena de referência Blender x WebGL, paridade de materiais, geometria, liberação de GPU e validador, só nos dois GLBs v3",
+  "sourceLevel": "PLANEJAMENTO",
+  "agents": [],
+  "historical": false,
+  "dependencies": [
+    "M-F4.2"
+  ],
+  "evidence": [],
+  "conflicts": [],
+  "notes": "Substitui a execução de M-03.1B.3 a M-03.1B.8 exclusivamente para o Site 02; modelos antigos permanecem sem promoção.",
+  "preflightCategories": [],
+  "relatedErrors": [],
+  "approvalIds": [
+    "APR-0047"
+  ],
+  "humanReview": {
+    "status": "NAO_APLICAVEL"
+  },
+  "authorization": {
+    "status": "APROVADO",
+    "approvalId": "APR-0047"
+  },
+  "technical": {},
+  "rev": 2,
+  "updatedAt": "2026-12-22T07:54:58-03:00",
+  "updatedBy": "Claude Code"
+}

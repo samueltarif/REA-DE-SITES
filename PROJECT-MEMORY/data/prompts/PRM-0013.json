@@ -1,0 +1,20 @@
+{
+  "id": "PRM-0013",
+  "mission": "M-00.1C",
+  "version": "1",
+  "date": "2026-12-17T09:18:36-03:00",
+  "agent": "Claude Code",
+  "author": "Samuel Tarif",
+  "objective": "Oficialização do roadmap F0→F1→F3→F4→F2→F5→F6→F7→F8→F9, autorização da F1 (Antigravity), Figma, dashboard, validação, backup e transferência da F1.",
+  "textStatus": "ORIGINAL",
+  "textFile": "prompts/PRM-0013/texto-original.md",
+  "result": "ver M-00.1C",
+  "status": "EM_USO",
+  "changes": [],
+  "evidenceDocs": [
+    "docs/missao-00-1c-roadmap-oficial-f1"
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T09:30:00-03:00",
+  "updatedBy": "Claude Code"
+}

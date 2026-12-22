@@ -1,0 +1,20 @@
+{
+  "id": "PRM-0012",
+  "mission": "M-00.1B",
+  "version": "1",
+  "date": "2026-12-17T08:55:09-03:00",
+  "agent": "Claude Code",
+  "author": "Samuel Tarif",
+  "objective": "Aprovação de M-00.1 e M-00.1A, ADR-0023/0024, requisitos universais pt-BR e assinatura, decisões complementares e commit local inicial.",
+  "textStatus": "ORIGINAL",
+  "textFile": "prompts/PRM-0012/texto-original.md",
+  "result": "ver M-00.1B",
+  "status": "EM_USO",
+  "changes": [],
+  "evidenceDocs": [
+    "docs/missao-00-1b-aprovacoes-requisitos-universais"
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T09:01:51-03:00",
+  "updatedBy": "Claude Code"
+}

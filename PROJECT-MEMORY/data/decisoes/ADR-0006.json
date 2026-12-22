@@ -1,0 +1,27 @@
+{
+  "id": "ADR-0006",
+  "title": "Estratégia híbrida de modelagem (CAD paramétrico + refinamento Blender + procedural)",
+  "topic": "modelagem",
+  "date": "2026-12-16",
+  "problem": "Como obter peças fiéis e bonitas?",
+  "context": null,
+  "alternatives": null,
+  "criteria": null,
+  "decision": "Base paramétrica no FreeCAD, refinamento e materiais no Blender, detalhes procedurais na web.",
+  "rationale": "Combina precisão dimensional e acabamento.",
+  "consequences": null,
+  "limitations": null,
+  "owner": "Samuel Tarif",
+  "status": "ACEITA",
+  "evidence": "docs/missao-03-assembly-vfx/00-RESUMO-EXECUTIVO.md",
+  "supersedes": null,
+  "tags": [
+    "cad",
+    "geometria",
+    "materiais"
+  ],
+  "sourceLevel": "RELATORIO",
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:50-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

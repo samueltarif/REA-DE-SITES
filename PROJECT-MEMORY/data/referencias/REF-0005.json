@@ -1,0 +1,11 @@
+{
+  "id": "REF-0005",
+  "name": "Copper & Main",
+  "url": "https://copper.lumette.ai/",
+  "status": "APROVADA_PELO_USUARIO",
+  "focus": "Materiais e arquitetura gráfica; referência estética do Site 03 (Perfumes e cosméticos)",
+  "evidence": "APR-0009: Mensagem de Samuel Tarif no projeto REA SITES (cmsg_01VV156pVjM3DQV5Rg9qvr8hV2oLy7ezq3DvYGbgGQW7TH, 2026-12-17 08:55 BRT), texto integral em prompts/PRM-0012/texto-original.md, item 1",
+  "rev": 2,
+  "updatedAt": "2026-12-17T09:01:52-03:00",
+  "updatedBy": "Claude Code"
+}

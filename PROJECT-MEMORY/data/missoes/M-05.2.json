@@ -1,0 +1,65 @@
+{
+  "id": "M-05.2",
+  "title": "Modelagem orgânica, alimentos e fluidos viscosos (açaí)",
+  "order": 5.2,
+  "state": "PLANEJADA",
+  "objective": "Experiência comercial original de açaí com ingredientes 3D e fluidos viscosos.",
+  "agents": [
+    "Antigravity",
+    "Claude Code"
+  ],
+  "sourceLevel": "PLANEJAMENTO",
+  "dependencies": [
+    "M-05.1"
+  ],
+  "evidence": [],
+  "technical": {},
+  "humanReview": {
+    "status": "NAO_APLICAVEL"
+  },
+  "authorization": {
+    "status": "NAO_AUTORIZADA",
+    "note": "Planejada. Exige revisão do plano com Samuel antes de executar."
+  },
+  "conflicts": [],
+  "notes": "Solicitada explicitamente por Samuel; não esquecer.",
+  "preflightCategories": [
+    "vfx",
+    "organico",
+    "materiais",
+    "ui-comercial"
+  ],
+  "relatedErrors": [],
+  "approvalIds": [],
+  "requirementGroups": [
+    "REQ-ACAI",
+    "REQ-VFX"
+  ],
+  "plan": {
+    "doc": "PROJECT-MEMORY/planos-futuros/05.2-ALIMENTOS-E-FLUIDOS-VISCOSOS.md",
+    "version": "1",
+    "technologies": [
+      "Geometry Nodes",
+      "Mantaflow",
+      "VAT",
+      "morph targets",
+      "SSS"
+    ],
+    "acceptance": [
+      "checklist REQ-ACAI integral",
+      "comparação com Sola",
+      "aprovação humana"
+    ],
+    "versions": [
+      {
+        "version": "1",
+        "date": "2026-12-16",
+        "source": "Prompt Missão 00.1 §13",
+        "summary": "plano original registrado"
+      }
+    ]
+  },
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:43-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

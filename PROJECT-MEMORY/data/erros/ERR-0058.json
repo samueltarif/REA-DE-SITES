@@ -1,0 +1,60 @@
+{
+  "subcategory": null,
+  "tags": [
+    "licencas",
+    "hdri",
+    "fizzi"
+  ],
+  "discoveredAt": "2026-12-17",
+  "originMission": null,
+  "identifiedInMission": "M-F1",
+  "discoveredBy": "Claude Code",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": null,
+  "fixedAt": null,
+  "fixedBy": null,
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": null,
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-17T10:45:22-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial"
+    }
+  ],
+  "fixEvidence": [],
+  "sourceLevel": null,
+  "id": "ERR-0058",
+  "title": "Licenca dos HDRIs lobby.hdr e field.hdr apenas presumida",
+  "category": "licencas",
+  "classification": "RISCO",
+  "status": "ABERTO",
+  "severity": "P2",
+  "symptoms": "Os arquivos sao identicos (SHA-256) aos do repositorio Apache-2.0 do curso Fizzi (fato confirmado), mas sao HDR Radiance 128x64 sem metadados de autor ou origem; 'origem Poly Haven tipica' e suposicao. Licenca individual: PRESUMIDA. Contraste: os 6 HDRIs da biblioteca-3d tem registro individual CC0 com pagina de origem Poly Haven (CONFIRMADA). Nao usar lobby/field no Site 01; usar HDRIs da biblioteca-3d. Relacionado a ERR-0044.",
+  "evidence": [
+    "premium-react-engine/public/hdr/lobby.hdr",
+    "premium-react-engine/public/hdr/field.hdr",
+    "biblioteca-3d/licencas/studio_small_03-CC0.txt",
+    "docs/auditoria-f1-claude-code/00-RELATORIO-AUDITORIA-F1.md"
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T10:45:22-03:00",
+  "updatedBy": "Claude Code"
+}

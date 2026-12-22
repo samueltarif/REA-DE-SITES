@@ -1,0 +1,1085 @@
+{
+  "geradoEm": "2026-12-16T16:27:55.410Z",
+  "epsSolda_m": 0.000001,
+  "arquivos": [
+    {
+      "arquivo": "exp2-generant-4gdr500b.glb",
+      "malhas": [
+        {
+          "nome": "4gdr-500b_solid_01",
+          "primitiva": 0,
+          "vertices": 124464,
+          "triangulos": 79778,
+          "posicoesUnicas": 39891,
+          "razaoVertPorPosicao": 3.12,
+          "posicoesComNormaisDivididas": 35745,
+          "pctPosicoesDivididas": 89.6,
+          "anguloSplit_p10_p50_p90": [
+            2.4,
+            9.7,
+            87.9
+          ],
+          "triangulosDegenerados": 17,
+          "triangulosFinos": 291,
+          "pctFinos": 0.4,
+          "arestasBordaPosSolda": 0,
+          "arestasNaoManifoldPosSolda": 0,
+          "faixaUV": [
+            [
+              0.003,
+              0.993
+            ],
+            [
+              0.003,
+              0.997
+            ]
+          ],
+          "tangentesW_negativo": 130
+        },
+        {
+          "nome": "4gdr-500b_solid_01.002",
+          "primitiva": 0,
+          "vertices": 442,
+          "triangulos": 384,
+          "posicoesUnicas": 192,
+          "razaoVertPorPosicao": 2.3,
+          "posicoesComNormaisDivididas": 192,
+          "pctPosicoesDivididas": 100,
+          "anguloSplit_p10_p50_p90": [
+            89.9,
+            90,
+            90.2
+          ],
+          "triangulosDegenerados": 0,
+          "triangulosFinos": 0,
+          "pctFinos": 0,
+          "arestasBordaPosSolda": 0,
+          "arestasNaoManifoldPosSolda": 0,
+          "faixaUV": [
+            [
+              0.006,
+              0.994
+            ],
+            [
+              0.031,
+              0.994
+            ]
+          ],
+          "tangentesW_negativo": 0
+        },
+        {
+          "nome": "4gdr-500b_solid_01.001",
+          "primitiva": 0,
+          "vertices": 418,
+          "triangulos": 370,
+          "posicoesUnicas": 185,
+          "razaoVertPorPosicao": 2.26,
+          "posicoesComNormaisDivididas": 185,
+          "pctPosicoesDivididas": 100,
+          "anguloSplit_p10_p50_p90": [
+            89.9,
+            90,
+            90.2
+          ],
+          "triangulosDegenerados": 0,
+          "triangulosFinos": 0,
+          "pctFinos": 0,
+          "arestasBordaPosSolda": 0,
+          "arestasNaoManifoldPosSolda": 0,
+          "faixaUV": [
+            [
+              0.005,
+              0.992
+            ],
+            [
+              0.005,
+              0.995
+            ]
+          ],
+          "tangentesW_negativo": 0
+        },
+        {
+          "nome": "4gdr-500b_solid_01.003",
+          "primitiva": 0,
+          "vertices": 412,
+          "triangulos": 368,
+          "posicoesUnicas": 184,
+          "razaoVertPorPosicao": 2.24,
+          "posicoesComNormaisDivididas": 184,
+          "pctPosicoesDivididas": 100,
+          "anguloSplit_p10_p50_p90": [
+            89.9,
+            90,
+            90.2
+          ],
+          "triangulosDegenerados": 0,
+          "triangulosFinos": 0,
+          "pctFinos": 0,
+          "arestasBordaPosSolda": 0,
+          "arestasNaoManifoldPosSolda": 0,
+          "faixaUV": [
+            [
+              0.005,
+              0.995
+            ],
+            [
+              0.015,
+              0.995
+            ]
+          ],
+          "tangentesW_negativo": 0
+        },
+        {
+          "nome": "4gdr-500b_solid_01.004",
+          "primitiva": 0,
+          "vertices": 414,
+          "triangulos": 366,
+          "posicoesUnicas": 183,
+          "razaoVertPorPosicao": 2.26,
+          "posicoesComNormaisDivididas": 183,
+          "pctPosicoesDivididas": 100,
+          "anguloSplit_p10_p50_p90": [
+            89.8,
+            90,
+            90.2
+          ],
+          "triangulosDegenerados": 0,
+          "triangulosFinos": 0,
+          "pctFinos": 0,
+          "arestasBordaPosSolda": 0,
+          "arestasNaoManifoldPosSolda": 0,
+          "faixaUV": [
+            [
+              0.005,
+              0.995
+            ],
+            [
+              0.037,
+              0.995
+            ]
+          ],
+          "tangentesW_negativo": 0
+        },
+        {
+          "nome": "4gdr-500b_solid_01.005",
+          "primitiva": 0,
+          "vertices": 406,
+          "triangulos": 366,
+          "posicoesUnicas": 183,
+          "razaoVertPorPosicao": 2.22,
+          "posicoesComNormaisDivididas": 183,
+          "pctPosicoesDivididas": 100,
+          "anguloSplit_p10_p50_p90": [
+            89.8,
+            90,
+            90.2
+          ],
+          "triangulosDegenerados": 0,
+          "triangulosFinos": 0,
+          "pctFinos": 0,
+          "arestasBordaPosSolda": 0,
+          "arestasNaoManifoldPosSolda": 0,
+          "faixaUV": [
+            [
+              0.005,
+              0.995
+            ],
+            [
+              0.037,
+              0.995
+            ]
+          ],
+          "tangentesW_negativo": 0
+        },
+        {
+          "nome": "4gdr-500b_solid_01.006",
+          "primitiva": 0,
+          "vertices": 412,
+          "triangulos": 364,
+          "posicoesUnicas": 182,
+          "razaoVertPorPosicao": 2.26,
+          "posicoesComNormaisDivididas": 182,
+          "pctPosicoesDivididas": 100,
+          "anguloSplit_p10_p50_p90": [
+            89.8,
+            90,
+            90.2
+          ],
+          "triangulosDegenerados": 0,
+          "triangulosFinos": 0,
+          "pctFinos": 0,
+          "arestasBordaPosSolda": 0,
+          "arestasNaoManifoldPosSolda": 0,
+          "faixaUV": [
+            [
+              0.005,
+              0.995
+            ],
+            [
+              0.039,
+              0.995
+            ]
+          ],
+          "tangentesW_negativo": 0
+        }
+      ]
+    },
+    {
+      "arquivo": "exp3-valve-upgraded.glb",
+      "malhas": [
+        {
+          "nome": "Valve_ActuatorWheel_Mesh",
+          "primitiva": 0,
+          "vertices": 2206,
+          "triangulos": 2464,
+          "posicoesUnicas": 1234,
+          "razaoVertPorPosicao": 1.79,
+          "posicoesComNormaisDivididas": 956,
+          "pctPosicoesDivididas": 77.5,
+          "anguloSplit_p10_p50_p90": [
+            90,
+            90,
+            90
+          ],
+          "triangulosDegenerados": 0,
+          "triangulosFinos": 1078,
+          "pctFinos": 43.8,
+          "arestasBordaPosSolda": 0,
+          "arestasNaoManifoldPosSolda": 0,
+          "faixaUV": [
+            [
+              0.004,
+              0.979
+            ],
+            [
+              0.004,
+              0.996
+            ]
+          ],
+          "tangentesW_negativo": 0
+        },
+        {
+          "nome": "Valve_BodyCore_Mesh",
+          "primitiva": 0,
+          "vertices": 8248,
+          "triangulos": 8434,
+          "posicoesUnicas": 4217,
+          "razaoVertPorPosicao": 1.96,
+          "posicoesComNormaisDivididas": 3656,
+          "pctPosicoesDivididas": 86.7,
+          "anguloSplit_p10_p50_p90": [
+            45,
+            87.6,
+            90
+          ],
+          "triangulosDegenerados": 0,
+          "triangulosFinos": 1349,
+          "pctFinos": 16,
+          "arestasBordaPosSolda": 0,
+          "arestasNaoManifoldPosSolda": 0,
+          "faixaUV": [
+            [
+              0.008,
+              0.992
+            ],
+            [
+              0.01,
+              0.992
+            ]
+          ],
+          "tangentesW_negativo": 0
+        },
+        {
+          "nome": "Valve_BonnetGland_Mesh",
+          "primitiva": 0,
+          "vertices": 5232,
+          "triangulos": 5344,
+          "posicoesUnicas": 2672,
+          "razaoVertPorPosicao": 1.96,
+          "posicoesComNormaisDivididas": 2252,
+          "pctPosicoesDivididas": 84.3,
+          "anguloSplit_p10_p50_p90": [
+            44.9,
+            90,
+            90
+          ],
+          "triangulosDegenerados": 0,
+          "triangulosFinos": 608,
+          "pctFinos": 11.4,
+          "arestasBordaPosSolda": 0,
+          "arestasNaoManifoldPosSolda": 0,
+          "faixaUV": [
+            [
+              0.006,
+              0.953
+            ],
+            [
+              0.006,
+              0.994
+            ]
+          ],
+          "tangentesW_negativo": 0
+        },
+        {
+          "nome": "Valve_ControlBall_Mesh",
+          "primitiva": 0,
+          "vertices": 17947,
+          "triangulos": 33370,
+          "posicoesUnicas": 16685,
+          "razaoVertPorPosicao": 1.08,
+          "posicoesComNormaisDivididas": 626,
+          "pctPosicoesDivididas": 3.8,
+          "anguloSplit_p10_p50_p90": [
+            102.7,
+            127.9,
+            128.3
+          ],
+          "triangulosDegenerados": 0,
+          "triangulosFinos": 560,
+          "pctFinos": 1.7,
+          "arestasBordaPosSolda": 0,
+          "arestasNaoManifoldPosSolda": 0,
+          "faixaUV": [
+            [
+              0.005,
+              0.995
+            ],
+            [
+              0.029,
+              0.995
+            ]
+          ],
+          "tangentesW_negativo": 0
+        },
+        {
+          "nome": "Valve_ControlStem_Mesh",
+          "primitiva": 0,
+          "vertices": 3408,
+          "triangulos": 3372,
+          "posicoesUnicas": 1688,
+          "razaoVertPorPosicao": 2.02,
+          "posicoesComNormaisDivididas": 1688,
+          "pctPosicoesDivididas": 100,
+          "anguloSplit_p10_p50_p90": [
+            90,
+            90,
+            90
+          ],
+          "triangulosDegenerados": 0,
+          "triangulosFinos": 742,
+          "pctFinos": 22,
+          "arestasBordaPosSolda": 0,
+          "arestasNaoManifoldPosSolda": 0,
+          "faixaUV": [
+            [
+              0.005,
+              0.995
+            ],
+            [
+              0.029,
+              0.995
+            ]
+          ],
+          "tangentesW_negativo": 0
+        },
+        {
+          "nome": "Valve_CutawayCap_Mesh",
+          "primitiva": 0,
+          "vertices": 4552,
+          "triangulos": 4492,
+          "posicoesUnicas": 2248,
+          "razaoVertPorPosicao": 2.02,
+          "posicoesComNormaisDivididas": 2248,
+          "pctPosicoesDivididas": 100,
+          "anguloSplit_p10_p50_p90": [
+            59.2,
+            90,
+            90
+          ],
+          "triangulosDegenerados": 0,
+          "triangulosFinos": 1572,
+          "pctFinos": 35,
+          "arestasBordaPosSolda": 0,
+          "arestasNaoManifoldPosSolda": 0,
+          "faixaUV": [
+            [
+              0.007,
+              0.993
+            ],
+            [
+              0.013,
+              0.993
+            ]
+          ],
+          "tangentesW_negativo": 0
+        },
+        {
+          "nome": "Valve_InletFlange_Mesh",
+          "primitiva": 0,
+          "vertices": 9192,
+          "triangulos": 9056,
+          "posicoesUnicas": 4528,
+          "razaoVertPorPosicao": 2.03,
+          "posicoesComNormaisDivididas": 4528,
+          "pctPosicoesDivididas": 100,
+          "anguloSplit_p10_p50_p90": [
+            45,
+            90,
+            90
+          ],
+          "triangulosDegenerados": 0,
+          "triangulosFinos": 3248,
+          "pctFinos": 35.9,
+          "arestasBordaPosSolda": 0,
+          "arestasNaoManifoldPosSolda": 0,
+          "faixaUV": [
+            [
+              0.007,
+              0.985
+            ],
+            [
+              0.007,
+              0.993
+            ]
+          ],
+          "tangentesW_negativo": 0
+        },
+        {
+          "nome": "Valve_OutletFlange_Mesh",
+          "primitiva": 0,
+          "vertices": 9192,
+          "triangulos": 9056,
+          "posicoesUnicas": 4528,
+          "razaoVertPorPosicao": 2.03,
+          "posicoesComNormaisDivididas": 4528,
+          "pctPosicoesDivididas": 100,
+          "anguloSplit_p10_p50_p90": [
+            45,
+            90,
+            90
+          ],
+          "triangulosDegenerados": 0,
+          "triangulosFinos": 3248,
+          "pctFinos": 35.9,
+          "arestasBordaPosSolda": 0,
+          "arestasNaoManifoldPosSolda": 0,
+          "faixaUV": [
+            [
+              0.007,
+              0.985
+            ],
+            [
+              0.007,
+              0.993
+            ]
+          ],
+          "tangentesW_negativo": 0
+        },
+        {
+          "nome": "Valve_SeatSeal_Mesh",
+          "primitiva": 0,
+          "vertices": 4512,
+          "triangulos": 4480,
+          "posicoesUnicas": 2240,
+          "razaoVertPorPosicao": 2.01,
+          "posicoesComNormaisDivididas": 2240,
+          "pctPosicoesDivididas": 100,
+          "anguloSplit_p10_p50_p90": [
+            90,
+            90,
+            90
+          ],
+          "triangulosDegenerados": 0,
+          "triangulosFinos": 0,
+          "pctFinos": 0,
+          "arestasBordaPosSolda": 0,
+          "arestasNaoManifoldPosSolda": 0,
+          "faixaUV": [
+            [
+              0.005,
+              0.994
+            ],
+            [
+              0.005,
+              0.995
+            ]
+          ],
+          "tangentesW_negativo": 0
+        }
+      ]
+    },
+    {
+      "arquivo": "exp1-camera-01.glb",
+      "malhas": [
+        {
+          "nome": "Mesh.016",
+          "primitiva": 0,
+          "vertices": 6123,
+          "triangulos": 7924,
+          "posicoesUnicas": 4154,
+          "razaoVertPorPosicao": 1.47,
+          "posicoesComNormaisDivididas": 1839,
+          "pctPosicoesDivididas": 44.3,
+          "anguloSplit_p10_p50_p90": [
+            85.6,
+            90,
+            90.1
+          ],
+          "triangulosDegenerados": 0,
+          "triangulosFinos": 0,
+          "pctFinos": 0,
+          "arestasBordaPosSolda": 380,
+          "arestasNaoManifoldPosSolda": 0,
+          "faixaUV": [
+            [
+              0.007,
+              0.99
+            ],
+            [
+              0.005,
+              0.995
+            ]
+          ],
+          "tangentesW_negativo": 0
+        },
+        {
+          "nome": "Mesh.016",
+          "primitiva": 1,
+          "vertices": 2987,
+          "triangulos": 4826,
+          "posicoesUnicas": 2488,
+          "razaoVertPorPosicao": 1.2,
+          "posicoesComNormaisDivididas": 480,
+          "pctPosicoesDivididas": 19.3,
+          "anguloSplit_p10_p50_p90": [
+            61.6,
+            82.2,
+            102.1
+          ],
+          "triangulosDegenerados": 0,
+          "triangulosFinos": 0,
+          "pctFinos": 0,
+          "arestasBordaPosSolda": 104,
+          "arestasNaoManifoldPosSolda": 0,
+          "faixaUV": [
+            [
+              0.171,
+              0.99
+            ],
+            [
+              0.005,
+              0.61
+            ]
+          ],
+          "tangentesW_negativo": 635
+        },
+        {
+          "nome": "Mesh.016",
+          "primitiva": 2,
+          "vertices": 7537,
+          "triangulos": 8217,
+          "posicoesUnicas": 4443,
+          "razaoVertPorPosicao": 1.7,
+          "posicoesComNormaisDivididas": 2822,
+          "pctPosicoesDivididas": 63.5,
+          "anguloSplit_p10_p50_p90": [
+            84.3,
+            90,
+            90
+          ],
+          "triangulosDegenerados": 0,
+          "triangulosFinos": 18,
+          "pctFinos": 0.2,
+          "arestasBordaPosSolda": 603,
+          "arestasNaoManifoldPosSolda": 0,
+          "faixaUV": [
+            [
+              0.003,
+              0.996
+            ],
+            [
+              0.003,
+              0.997
+            ]
+          ],
+          "tangentesW_negativo": 3756
+        },
+        {
+          "nome": "Mesh.016",
+          "primitiva": 3,
+          "vertices": 1056,
+          "triangulos": 1352,
+          "posicoesUnicas": 678,
+          "razaoVertPorPosicao": 1.56,
+          "posicoesComNormaisDivididas": 356,
+          "pctPosicoesDivididas": 52.5,
+          "anguloSplit_p10_p50_p90": [
+            24.4,
+            90,
+            90
+          ],
+          "triangulosDegenerados": 0,
+          "triangulosFinos": 0,
+          "pctFinos": 0,
+          "arestasBordaPosSolda": 0,
+          "arestasNaoManifoldPosSolda": 0,
+          "faixaUV": [
+            [
+              0.005,
+              0.99
+            ],
+            [
+              0.004,
+              0.321
+            ]
+          ],
+          "tangentesW_negativo": 0
+        },
+        {
+          "nome": "Mesh.024",
+          "primitiva": 0,
+          "vertices": 3628,
+          "triangulos": 4668,
+          "posicoesUnicas": 2336,
+          "razaoVertPorPosicao": 1.55,
+          "posicoesComNormaisDivididas": 1068,
+          "pctPosicoesDivididas": 45.7,
+          "anguloSplit_p10_p50_p90": [
+            89.8,
+            90,
+            90.2
+          ],
+          "triangulosDegenerados": 0,
+          "triangulosFinos": 0,
+          "pctFinos": 0,
+          "arestasBordaPosSolda": 0,
+          "arestasNaoManifoldPosSolda": 0,
+          "faixaUV": [
+            [
+              0.003,
+              0.996
+            ],
+            [
+              0.068,
+              0.995
+            ]
+          ],
+          "tangentesW_negativo": 0
+        }
+      ]
+    },
+    {
+      "arquivo": "flange-demo.glb",
+      "malhas": [
+        {
+          "nome": "Flange_CollarHub_Mesh",
+          "primitiva": 0,
+          "vertices": 4497,
+          "triangulos": 4412,
+          "posicoesUnicas": 2206,
+          "razaoVertPorPosicao": 2.04,
+          "posicoesComNormaisDivididas": 1890,
+          "pctPosicoesDivididas": 85.7,
+          "anguloSplit_p10_p50_p90": [
+            44.9,
+            45.1,
+            90
+          ],
+          "triangulosDegenerados": 0,
+          "triangulosFinos": 0,
+          "pctFinos": 0,
+          "arestasBordaPosSolda": 0,
+          "arestasNaoManifoldPosSolda": 0,
+          "faixaUV": [
+            [
+              0.006,
+              0.979
+            ],
+            [
+              0.006,
+              0.994
+            ]
+          ],
+          "tangentesW_negativo": 0
+        },
+        {
+          "nome": "Flange_MachinedRing_Mesh",
+          "primitiva": 0,
+          "vertices": 3824,
+          "triangulos": 3780,
+          "posicoesUnicas": 1890,
+          "razaoVertPorPosicao": 2.02,
+          "posicoesComNormaisDivididas": 1890,
+          "pctPosicoesDivididas": 100,
+          "anguloSplit_p10_p50_p90": [
+            45,
+            45,
+            90
+          ],
+          "triangulosDegenerados": 0,
+          "triangulosFinos": 0,
+          "pctFinos": 0,
+          "arestasBordaPosSolda": 0,
+          "arestasNaoManifoldPosSolda": 0,
+          "faixaUV": [
+            [
+              0.004,
+              0.996
+            ],
+            [
+              0.004,
+              0.996
+            ]
+          ],
+          "tangentesW_negativo": 0
+        },
+        {
+          "nome": "Flange_MainPlate_Mesh",
+          "primitiva": 0,
+          "vertices": 33281,
+          "triangulos": 35030,
+          "posicoesUnicas": 17499,
+          "razaoVertPorPosicao": 1.9,
+          "posicoesComNormaisDivididas": 12285,
+          "pctPosicoesDivididas": 70.2,
+          "anguloSplit_p10_p50_p90": [
+            45,
+            45,
+            45
+          ],
+          "triangulosDegenerados": 0,
+          "triangulosFinos": 8138,
+          "pctFinos": 23.2,
+          "arestasBordaPosSolda": 0,
+          "arestasNaoManifoldPosSolda": 0,
+          "faixaUV": [
+            [
+              0.008,
+              0.99
+            ],
+            [
+              0.008,
+              0.992
+            ]
+          ],
+          "tangentesW_negativo": 0
+        },
+        {
+          "nome": "Flange_RaisedFace_Mesh",
+          "primitiva": 0,
+          "vertices": 6352,
+          "triangulos": 6300,
+          "posicoesUnicas": 3150,
+          "razaoVertPorPosicao": 2.02,
+          "posicoesComNormaisDivididas": 3150,
+          "pctPosicoesDivididas": 100,
+          "anguloSplit_p10_p50_p90": [
+            45,
+            90,
+            90
+          ],
+          "triangulosDegenerados": 0,
+          "triangulosFinos": 0,
+          "pctFinos": 0,
+          "arestasBordaPosSolda": 0,
+          "arestasNaoManifoldPosSolda": 0,
+          "faixaUV": [
+            [
+              0.004,
+              0.919
+            ],
+            [
+              0.004,
+              0.996
+            ]
+          ],
+          "tangentesW_negativo": 0
+        }
+      ]
+    },
+    {
+      "arquivo": "valve-demo.glb",
+      "malhas": [
+        {
+          "nome": "Valve_ActuatorWheel",
+          "primitiva": 0,
+          "vertices": 1941,
+          "triangulos": 1420,
+          "posicoesUnicas": 131,
+          "razaoVertPorPosicao": 14.82,
+          "posicoesComNormaisDivididas": 131,
+          "pctPosicoesDivididas": 100,
+          "anguloSplit_p10_p50_p90": [
+            51.4,
+            95.1,
+            165.8
+          ],
+          "triangulosDegenerados": 240,
+          "triangulosFinos": 927,
+          "pctFinos": 65.3,
+          "arestasBordaPosSolda": 0,
+          "arestasNaoManifoldPosSolda": 143,
+          "faixaUV": [
+            [
+              0.004,
+              0.708
+            ],
+            [
+              0.004,
+              0.996
+            ]
+          ],
+          "tangentesW_negativo": 1015
+        },
+        {
+          "nome": "Valve_BodyCore",
+          "primitiva": 0,
+          "vertices": 2572,
+          "triangulos": 3510,
+          "posicoesUnicas": 1757,
+          "razaoVertPorPosicao": 1.46,
+          "posicoesComNormaisDivididas": 521,
+          "pctPosicoesDivididas": 29.7,
+          "anguloSplit_p10_p50_p90": [
+            42.9,
+            45,
+            45
+          ],
+          "triangulosDegenerados": 0,
+          "triangulosFinos": 78,
+          "pctFinos": 2.2,
+          "arestasBordaPosSolda": 0,
+          "arestasNaoManifoldPosSolda": 0,
+          "faixaUV": [
+            [
+              0.007,
+              0.993
+            ],
+            [
+              0.009,
+              0.993
+            ]
+          ],
+          "tangentesW_negativo": 0
+        },
+        {
+          "nome": "Valve_BonnetGland",
+          "primitiva": 0,
+          "vertices": 865,
+          "triangulos": 1128,
+          "posicoesUnicas": 564,
+          "razaoVertPorPosicao": 1.53,
+          "posicoesComNormaisDivididas": 250,
+          "pctPosicoesDivididas": 44.3,
+          "anguloSplit_p10_p50_p90": [
+            40.9,
+            45,
+            157.5
+          ],
+          "triangulosDegenerados": 0,
+          "triangulosFinos": 0,
+          "pctFinos": 0,
+          "arestasBordaPosSolda": 0,
+          "arestasNaoManifoldPosSolda": 1,
+          "faixaUV": [
+            [
+              0.005,
+              0.995
+            ],
+            [
+              0.017,
+              0.995
+            ]
+          ],
+          "tangentesW_negativo": 0
+        },
+        {
+          "nome": "Valve_ControlBall_Mesh",
+          "primitiva": 0,
+          "vertices": 2386,
+          "triangulos": 3816,
+          "posicoesUnicas": 1904,
+          "razaoVertPorPosicao": 1.25,
+          "posicoesComNormaisDivididas": 192,
+          "pctPosicoesDivididas": 10.1,
+          "anguloSplit_p10_p50_p90": [
+            125,
+            127,
+            128.3
+          ],
+          "triangulosDegenerados": 2,
+          "triangulosFinos": 22,
+          "pctFinos": 0.6,
+          "arestasBordaPosSolda": 0,
+          "arestasNaoManifoldPosSolda": 8,
+          "faixaUV": [
+            [
+              0.005,
+              0.995
+            ],
+            [
+              0.008,
+              0.995
+            ]
+          ],
+          "tangentesW_negativo": 6
+        },
+        {
+          "nome": "Valve_ControlStem",
+          "primitiva": 0,
+          "vertices": 403,
+          "triangulos": 572,
+          "posicoesUnicas": 288,
+          "razaoVertPorPosicao": 1.4,
+          "posicoesComNormaisDivididas": 96,
+          "pctPosicoesDivididas": 33.3,
+          "anguloSplit_p10_p50_p90": [
+            45,
+            45,
+            45
+          ],
+          "triangulosDegenerados": 0,
+          "triangulosFinos": 0,
+          "pctFinos": 0,
+          "arestasBordaPosSolda": 0,
+          "arestasNaoManifoldPosSolda": 0,
+          "faixaUV": [
+            [
+              0.003,
+              0.701
+            ],
+            [
+              0.003,
+              0.997
+            ]
+          ],
+          "tangentesW_negativo": 0
+        },
+        {
+          "nome": "Valve_CutawayCap",
+          "primitiva": 0,
+          "vertices": 2008,
+          "triangulos": 2732,
+          "posicoesUnicas": 1360,
+          "razaoVertPorPosicao": 1.48,
+          "posicoesComNormaisDivididas": 392,
+          "pctPosicoesDivididas": 28.8,
+          "anguloSplit_p10_p50_p90": [
+            41.3,
+            45,
+            45
+          ],
+          "triangulosDegenerados": 0,
+          "triangulosFinos": 102,
+          "pctFinos": 3.7,
+          "arestasBordaPosSolda": 0,
+          "arestasNaoManifoldPosSolda": 12,
+          "faixaUV": [
+            [
+              0.006,
+              0.993
+            ],
+            [
+              0.006,
+              0.994
+            ]
+          ],
+          "tangentesW_negativo": 0
+        },
+        {
+          "nome": "Valve_InletFlange",
+          "primitiva": 0,
+          "vertices": 2262,
+          "triangulos": 3048,
+          "posicoesUnicas": 1523,
+          "razaoVertPorPosicao": 1.49,
+          "posicoesComNormaisDivididas": 469,
+          "pctPosicoesDivididas": 30.8,
+          "anguloSplit_p10_p50_p90": [
+            40.9,
+            45,
+            45
+          ],
+          "triangulosDegenerados": 2,
+          "triangulosFinos": 2,
+          "pctFinos": 0.1,
+          "arestasBordaPosSolda": 0,
+          "arestasNaoManifoldPosSolda": 2,
+          "faixaUV": [
+            [
+              0.006,
+              0.994
+            ],
+            [
+              0.081,
+              0.994
+            ]
+          ],
+          "tangentesW_negativo": 4
+        },
+        {
+          "nome": "Valve_OutletFlange",
+          "primitiva": 0,
+          "vertices": 2247,
+          "triangulos": 3036,
+          "posicoesUnicas": 1518,
+          "razaoVertPorPosicao": 1.48,
+          "posicoesComNormaisDivididas": 466,
+          "pctPosicoesDivididas": 30.7,
+          "anguloSplit_p10_p50_p90": [
+            40.9,
+            45,
+            45
+          ],
+          "triangulosDegenerados": 0,
+          "triangulosFinos": 810,
+          "pctFinos": 26.7,
+          "arestasBordaPosSolda": 0,
+          "arestasNaoManifoldPosSolda": 0,
+          "faixaUV": [
+            [
+              0.006,
+              0.994
+            ],
+            [
+              0.08,
+              0.994
+            ]
+          ],
+          "tangentesW_negativo": 0
+        },
+        {
+          "nome": "Valve_SeatSeal_Mesh",
+          "primitiva": 0,
+          "vertices": 1620,
+          "triangulos": 2304,
+          "posicoesUnicas": 1152,
+          "razaoVertPorPosicao": 1.41,
+          "posicoesComNormaisDivididas": 384,
+          "pctPosicoesDivididas": 33.3,
+          "anguloSplit_p10_p50_p90": [
+            45,
+            45,
+            45
+          ],
+          "triangulosDegenerados": 0,
+          "triangulosFinos": 0,
+          "pctFinos": 0,
+          "arestasBordaPosSolda": 0,
+          "arestasNaoManifoldPosSolda": 0,
+          "faixaUV": [
+            [
+              0.005,
+              0.963
+            ],
+            [
+              0.005,
+              0.995
+            ]
+          ],
+          "tangentesW_negativo": 0
+        }
+      ]
+    }
+  ]
+}

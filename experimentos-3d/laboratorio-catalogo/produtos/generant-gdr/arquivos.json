@@ -1,0 +1,8 @@
+{
+ "computador.glb": "../cat-09-generant-4gdr-500b-refinado/glb/generant-4gdr-500b-v-c-refinado-computador.glb",
+ "celular.glb": "../cat-09-generant-4gdr-500b-refinado/glb/generant-4gdr-500b-v-c-refinado-celular.glb",
+ "corte.glb": "../cat-09-generant-4gdr-500b-refinado/glb/generant-4gdr-500b-v-c-refinado-corte.glb",
+ "cad-oficial.glb": "../../biblioteca-3d/modelos/fabricantes/generant-4gdr-500b/4GDR-500B.glb",
+ "ref-foto.jpg": "../cat-09-generant-4gdr-500b/referencias/vista.jpg",
+ "ref-corte.jpg": "../cat-09-generant-4gdr-500b/referencias/corte-gdr500.jpg"
+}

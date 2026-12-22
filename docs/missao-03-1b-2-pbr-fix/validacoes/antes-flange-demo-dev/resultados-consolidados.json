@@ -1,0 +1,1607 @@
+{
+  "ferramenta": {
+    "nome": "rea-asset-validator",
+    "versao": "0.1.0"
+  },
+  "geradoEm": "2026-12-16T18:03:40.901Z",
+  "perfil": "DEVELOPMENT",
+  "comando": "node cli/index.mjs validate D:\\REA SITES\\biblioteca-3d\\modelos\\flange-demo\\web\\flange-demo.glb --manifest D:\\REA SITES\\3d-toolchain\\asset-validator\\manifests\\flange-demo.json --profile DEVELOPMENT --out-dir D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\validacoes\\antes-flange-demo-dev",
+  "totalAssets": 1,
+  "vereditos": {
+    "Reprovado": 1
+  },
+  "achadosPorSeveridade": {
+    "P0": 2,
+    "P1": 4,
+    "P2": 3,
+    "P3": 5
+  },
+  "aprovacaoVisual": "Nenhum modelo é aprovado visualmente por este validador: aprovação artística é humana.",
+  "assets": [
+    {
+      "ferramenta": {
+        "nome": "rea-asset-validator",
+        "versao": "0.1.0"
+      },
+      "geradoEm": "2026-12-16T18:03:40.896Z",
+      "arquivo": "D:\\REA SITES\\biblioteca-3d\\modelos\\flange-demo\\web\\flange-demo.glb",
+      "nome": "D:\\REA SITES\\biblioteca-3d\\modelos\\flange-demo\\web\\flange-demo.glb",
+      "sha256": "85133f52c8fa67317eb2a5c82ca3515e7ff3358970a703d268c5f6f19dcc177f",
+      "bytes": 2679252,
+      "perfil": "DEVELOPMENT",
+      "manifestos": [
+        "D:\\REA SITES\\3d-toolchain\\asset-validator\\manifests\\flange-demo.json",
+        "D:\\REA SITES\\3d-toolchain\\asset-validator\\manifests\\flange-demo.json"
+      ],
+      "veredito": {
+        "codigo": "REPROVADO",
+        "rotulo": "Reprovado",
+        "bloqueioComercial": false,
+        "aprovacaoVisual": "PENDENTE — aprovação artística é humana"
+      },
+      "categorias": {
+        "estrutura": {
+          "status": "PASS",
+          "verificacoes": 18,
+          "falhas": 0,
+          "avisos": 0,
+          "naoVerificadas": 0,
+          "piorSeveridade": null
+        },
+        "geometria": {
+          "status": "PASS",
+          "verificacoes": 7,
+          "falhas": 0,
+          "avisos": 0,
+          "naoVerificadas": 0,
+          "piorSeveridade": null
+        },
+        "materiais": {
+          "status": "FAIL",
+          "verificacoes": 8,
+          "falhas": 2,
+          "avisos": 0,
+          "naoVerificadas": 0,
+          "piorSeveridade": "P1"
+        },
+        "texturas": {
+          "status": "FAIL",
+          "verificacoes": 14,
+          "falhas": 2,
+          "avisos": 8,
+          "naoVerificadas": 0,
+          "piorSeveridade": "P0"
+        },
+        "animacoes": {
+          "status": "PASS",
+          "verificacoes": 3,
+          "falhas": 0,
+          "avisos": 0,
+          "naoVerificadas": 0,
+          "piorSeveridade": null
+        },
+        "performance": {
+          "status": "WARN",
+          "verificacoes": 7,
+          "falhas": 0,
+          "avisos": 2,
+          "naoVerificadas": 0,
+          "piorSeveridade": "P2"
+        },
+        "licenciamento": {
+          "status": "PASS",
+          "verificacoes": 1,
+          "falhas": 0,
+          "avisos": 0,
+          "naoVerificadas": 0,
+          "piorSeveridade": null
+        },
+        "metadados": {
+          "status": "SKIPPED",
+          "verificacoes": 0,
+          "falhas": 0,
+          "avisos": 0,
+          "naoVerificadas": 0,
+          "piorSeveridade": null
+        },
+        "compatibilidade": {
+          "status": "PASS",
+          "verificacoes": 1,
+          "falhas": 0,
+          "avisos": 0,
+          "naoVerificadas": 0,
+          "piorSeveridade": null
+        }
+      },
+      "porSeveridade": {
+        "P0": {
+          "FAIL": 2,
+          "WARN": 0
+        },
+        "P1": {
+          "FAIL": 2,
+          "WARN": 2
+        },
+        "P2": {
+          "FAIL": 0,
+          "WARN": 3
+        },
+        "P3": {
+          "FAIL": 0,
+          "WARN": 5
+        }
+      },
+      "exitCode": 1,
+      "obrigatoriasNaoExecutadas": [],
+      "verificacoes": [
+        {
+          "id": "GLB_MAGIC",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "Magic bytes \"glTF\" presentes."
+        },
+        {
+          "id": "GLB_VERSION",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "Contêiner GLB versão 2."
+        },
+        {
+          "id": "GLB_LENGTH",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "Comprimento declarado = real (2679252 bytes)."
+        },
+        {
+          "id": "GLB_ALIGNMENT",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "Chunks alinhados a 4 bytes (JSON, BIN)."
+        },
+        {
+          "id": "GLB_JSON_PARSE",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "Chunk JSON legível."
+        },
+        {
+          "id": "GLB_BIN",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "Chunk BIN compatível com buffers[0] (2673028 bytes)."
+        },
+        {
+          "id": "ASSET_VERSION",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "asset.version 2.0."
+        },
+        {
+          "id": "REFERENCES",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "94 referências entre objetos válidas."
+        },
+        {
+          "id": "NODE_HIERARCHY",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "Hierarquia de 5 nodes acíclica, um pai por node."
+        },
+        {
+          "id": "SCENES",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "1 cena(s); cena padrão 0."
+        },
+        {
+          "id": "BUFFERS",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "1 buffer(s) disponível(is) com o tamanho declarado."
+        },
+        {
+          "id": "BUFFER_VIEWS",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "24 bufferViews dentro dos limites."
+        },
+        {
+          "id": "ACCESSORS",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "20 accessors dentro dos limites."
+        },
+        {
+          "id": "ACCESSOR_ALIGNMENT",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "Offsets de accessors alinhados ao tamanho do componente."
+        },
+        {
+          "id": "EXT_SUPPORT",
+          "category": "compatibilidade",
+          "status": "PASS",
+          "message": "Extensões suportadas: KHR_materials_specular, KHR_materials_anisotropy, KHR_texture_transform."
+        },
+        {
+          "id": "NAN_INF",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "Nenhum NaN ou infinito nos accessors de malha e animação lidos."
+        },
+        {
+          "id": "INDEX_RANGE",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "Todos os índices dentro do número de vértices."
+        },
+        {
+          "id": "POSITION_MINMAX",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "min/max de POSITION coerentes com os dados."
+        },
+        {
+          "id": "EMPTY_GEOMETRY",
+          "category": "geometria",
+          "status": "PASS",
+          "message": "4 primitiva(s), 49522 triângulo(s)."
+        },
+        {
+          "id": "KHRONOS",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "Khronos glTF Validator 2.0.0-dev.3.10: 0 erros, 0 avisos (0 infos)."
+        },
+        {
+          "id": "NORMAL_MAP_INVALID",
+          "category": "texturas",
+          "status": "FAIL",
+          "message": "Normal map inválido: 100% dos pixels decodificam vetores com z ≤ 0 ou comprimento fora de [0.5, 1.5] (média RGB (0, 0, 0)).",
+          "nature": "ERRO_COMPROVADO",
+          "target": "imagem[0] inox_escovado_normal → Mat_Inox_Escovado",
+          "evidence": {
+            "mediaRGB": [
+              0,
+              0,
+              0
+            ],
+            "invalidosPct": 100,
+            "comprimentoMedio": 1.7321,
+            "vetorMedio": [
+              -1,
+              -1,
+              -1
+            ],
+            "pretosPct": 100
+          },
+          "severity": "P0"
+        },
+        {
+          "id": "NORMAL_MAP_CONVENTION",
+          "category": "texturas",
+          "status": "NOT_VERIFIED",
+          "message": "Convenção do canal verde (OpenGL × DirectX) não é determinável apenas pelos pixels.",
+          "target": "imagem[0] inox_escovado_normal → Mat_Inox_Escovado",
+          "nature": "INFORMATIVO"
+        },
+        {
+          "id": "TEXTURE_UNIFORM_OVERSIZED",
+          "category": "texturas",
+          "status": "WARN",
+          "message": "imagem[0] inox_escovado_normal é uniforme mas ocupa 1024×1024: resolução desnecessária.",
+          "nature": "ESCOLHA_VALIDA",
+          "recommendation": "Usar fator do material ou textura 1×1.",
+          "severity": "P3"
+        },
+        {
+          "id": "MR_ROUGHNESS_ZERO",
+          "category": "texturas",
+          "status": "WARN",
+          "message": "Rugosidade efetiva ≈ 0 em 100% dos pixels (espelho perfeito; máx 0).",
+          "nature": "ANOMALIA_PROVAVEL",
+          "target": "imagem[1] inox_escovado_roughness → Mat_Inox_Escovado",
+          "evidence": {
+            "rugosidadeEfetiva": {
+              "media": 0,
+              "min": 0,
+              "max": 0
+            },
+            "metalicidadeEfetiva": {
+              "media": 1,
+              "min": 1,
+              "max": 1
+            },
+            "fatores": {
+              "roughnessFactor": 1,
+              "metallicFactor": 1
+            },
+            "imagemTodaPreta": false
+          },
+          "severity": "P1"
+        },
+        {
+          "id": "MR_METALLIC_UNIFORM",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Metalicidade uniforme 1 (metal): escolha válida.",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "imagem[1] inox_escovado_roughness → Mat_Inox_Escovado"
+        },
+        {
+          "id": "TEXTURE_UNIFORM_OVERSIZED",
+          "category": "texturas",
+          "status": "WARN",
+          "message": "imagem[1] inox_escovado_roughness é uniforme mas ocupa 1024×1024: resolução desnecessária.",
+          "nature": "ESCOLHA_VALIDA",
+          "recommendation": "Usar fator do material ou textura 1×1.",
+          "severity": "P3"
+        },
+        {
+          "id": "NORMAL_MAP_INVALID",
+          "category": "texturas",
+          "status": "FAIL",
+          "message": "Normal map inválido: 100% dos pixels decodificam vetores com z ≤ 0 ou comprimento fora de [0.5, 1.5] (média RGB (0, 0, 0)).",
+          "nature": "ERRO_COMPROVADO",
+          "target": "imagem[2] inox_usinado_normal → Mat_Inox_Usinado",
+          "evidence": {
+            "mediaRGB": [
+              0,
+              0,
+              0
+            ],
+            "invalidosPct": 100,
+            "comprimentoMedio": 1.7321,
+            "vetorMedio": [
+              -1,
+              -1,
+              -1
+            ],
+            "pretosPct": 100
+          },
+          "severity": "P0"
+        },
+        {
+          "id": "NORMAL_MAP_CONVENTION",
+          "category": "texturas",
+          "status": "NOT_VERIFIED",
+          "message": "Convenção do canal verde (OpenGL × DirectX) não é determinável apenas pelos pixels.",
+          "target": "imagem[2] inox_usinado_normal → Mat_Inox_Usinado",
+          "nature": "INFORMATIVO"
+        },
+        {
+          "id": "TEXTURE_UNIFORM_OVERSIZED",
+          "category": "texturas",
+          "status": "WARN",
+          "message": "imagem[2] inox_usinado_normal é uniforme mas ocupa 1024×1024: resolução desnecessária.",
+          "nature": "ESCOLHA_VALIDA",
+          "recommendation": "Usar fator do material ou textura 1×1.",
+          "severity": "P3"
+        },
+        {
+          "id": "MR_ROUGHNESS_ZERO",
+          "category": "texturas",
+          "status": "WARN",
+          "message": "Rugosidade efetiva ≈ 0 em 100% dos pixels (espelho perfeito; máx 0).",
+          "nature": "ANOMALIA_PROVAVEL",
+          "target": "imagem[3] inox_usinado_roughness → Mat_Inox_Usinado",
+          "evidence": {
+            "rugosidadeEfetiva": {
+              "media": 0,
+              "min": 0,
+              "max": 0
+            },
+            "metalicidadeEfetiva": {
+              "media": 1,
+              "min": 1,
+              "max": 1
+            },
+            "fatores": {
+              "roughnessFactor": 1,
+              "metallicFactor": 1
+            },
+            "imagemTodaPreta": false
+          },
+          "severity": "P1"
+        },
+        {
+          "id": "MR_METALLIC_UNIFORM",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Metalicidade uniforme 1 (metal): escolha válida.",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "imagem[3] inox_usinado_roughness → Mat_Inox_Usinado"
+        },
+        {
+          "id": "TEXTURE_UNIFORM_OVERSIZED",
+          "category": "texturas",
+          "status": "WARN",
+          "message": "imagem[3] inox_usinado_roughness é uniforme mas ocupa 1024×1024: resolução desnecessária.",
+          "nature": "ESCOLHA_VALIDA",
+          "recommendation": "Usar fator do material ou textura 1×1.",
+          "severity": "P3"
+        },
+        {
+          "id": "TEXTURE_DUPLICATE",
+          "category": "texturas",
+          "status": "WARN",
+          "message": "2 imagens com pixels idênticos (normal): duplicação desnecessária.",
+          "nature": "ANOMALIA_PROVAVEL",
+          "target": "imagem[0] inox_escovado_normal; imagem[2] inox_usinado_normal",
+          "evidence": {
+            "pixelHash": "5cce1a0e6e66085298a2275ad27f3fb2ba8befe185fae9560f01565ba3e015ad",
+            "bytesDesperdicados": 20726
+          },
+          "severity": "P2"
+        },
+        {
+          "id": "TEXTURE_DUPLICATE",
+          "category": "texturas",
+          "status": "WARN",
+          "message": "2 imagens com pixels idênticos (metallicRoughness): duplicação desnecessária.",
+          "nature": "ANOMALIA_PROVAVEL",
+          "target": "imagem[1] inox_escovado_roughness; imagem[3] inox_usinado_roughness",
+          "evidence": {
+            "pixelHash": "4160fffe6a72b854f9e8748caabec095c196259b9831cb6904ffb276d488d869",
+            "bytesDesperdicados": 16321
+          },
+          "severity": "P2"
+        },
+        {
+          "id": "MATERIAL_PARAMS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Inox_Escovado: base #ced3d8, metallic 1, roughness 0 (efetivos).",
+          "target": "Mat_Inox_Escovado",
+          "evidence": {
+            "baseColorLinear": [
+              0.62,
+              0.65,
+              0.69
+            ],
+            "roughness": {
+              "media": 0,
+              "min": 0,
+              "max": 0
+            },
+            "metallic": {
+              "media": 1,
+              "min": 1,
+              "max": 1
+            }
+          }
+        },
+        {
+          "id": "MATERIAL_ROUGHNESS",
+          "category": "materiais",
+          "status": "FAIL",
+          "message": "Mat_Inox_Escovado: roughness efetivo 0 fora da faixa esperada [0.2,0.42] (perfil aco_inox_escovado).",
+          "nature": "ERRO_COMPROVADO",
+          "target": "Mat_Inox_Escovado",
+          "evidence": {
+            "efetivo": 0,
+            "esperado": [
+              0.2,
+              0.42
+            ],
+            "fonte": "biblioteca-3d/materiais/metais/inox-escovado.json"
+          },
+          "severity": "P1"
+        },
+        {
+          "id": "MATERIAL_METALLIC",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Inox_Escovado: metallic efetivo 1 dentro de [0.85,1].",
+          "target": "Mat_Inox_Escovado"
+        },
+        {
+          "id": "MATERIAL_COLOR",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Inox_Escovado: cor exportada #ced3d8 corresponde à esperada (ΔE 3.26).",
+          "target": "Mat_Inox_Escovado",
+          "evidence": {
+            "exportado": "#ced3d8",
+            "esperado": "#c5cad1",
+            "deltaE76": 3.26,
+            "fonte": "biblioteca-3d/materiais/metais/inox-escovado.json"
+          }
+        },
+        {
+          "id": "MATERIAL_PARAMS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Inox_Usinado: base #dddfe5, metallic 1, roughness 0 (efetivos).",
+          "target": "Mat_Inox_Usinado",
+          "evidence": {
+            "baseColorLinear": [
+              0.72,
+              0.74,
+              0.78
+            ],
+            "roughness": {
+              "media": 0,
+              "min": 0,
+              "max": 0
+            },
+            "metallic": {
+              "media": 1,
+              "min": 1,
+              "max": 1
+            }
+          }
+        },
+        {
+          "id": "MATERIAL_ROUGHNESS",
+          "category": "materiais",
+          "status": "FAIL",
+          "message": "Mat_Inox_Usinado: roughness efetivo 0 fora da faixa esperada [0.14,0.3] (perfil aco_inox_escovado).",
+          "nature": "ERRO_COMPROVADO",
+          "target": "Mat_Inox_Usinado",
+          "evidence": {
+            "efetivo": 0,
+            "esperado": [
+              0.14,
+              0.3
+            ],
+            "fonte": "biblioteca-3d/materiais/metais/inox-usinado.json"
+          },
+          "severity": "P1"
+        },
+        {
+          "id": "MATERIAL_METALLIC",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Inox_Usinado: metallic efetivo 1 dentro de [0.85,1].",
+          "target": "Mat_Inox_Usinado"
+        },
+        {
+          "id": "MATERIAL_COLOR",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Inox_Usinado: cor exportada #dddfe5 corresponde à esperada (ΔE 2.73).",
+          "target": "Mat_Inox_Usinado",
+          "evidence": {
+            "exportado": "#dddfe5",
+            "esperado": "#d4d8de",
+            "deltaE76": 2.73,
+            "fonte": "biblioteca-3d/materiais/metais/inox-usinado.json"
+          }
+        },
+        {
+          "id": "HARD_EDGES",
+          "category": "geometria",
+          "status": "PASS",
+          "message": "Flange_CollarHub_Mesh#0: 85.68% das posições com arestas duras, quase todas em ângulo ≥ 20° (intencionais).",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "Flange_CollarHub_Mesh#0"
+        },
+        {
+          "id": "HARD_EDGES",
+          "category": "geometria",
+          "status": "PASS",
+          "message": "Flange_MachinedRing_Mesh#0: 100% das posições com arestas duras, quase todas em ângulo ≥ 20° (intencionais).",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "Flange_MachinedRing_Mesh#0"
+        },
+        {
+          "id": "HARD_EDGES",
+          "category": "geometria",
+          "status": "PASS",
+          "message": "Flange_MainPlate_Mesh#0: 70.2% das posições com arestas duras, quase todas em ângulo ≥ 20° (intencionais).",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "Flange_MainPlate_Mesh#0"
+        },
+        {
+          "id": "HARD_EDGES",
+          "category": "geometria",
+          "status": "PASS",
+          "message": "Flange_RaisedFace_Mesh#0: 100% das posições com arestas duras, quase todas em ângulo ≥ 20° (intencionais).",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "Flange_RaisedFace_Mesh#0"
+        },
+        {
+          "id": "SCENE_SCALE",
+          "category": "geometria",
+          "status": "PASS",
+          "message": "Dimensões da cena 0.180 × 0.043 × 0.180 m."
+        },
+        {
+          "id": "GEOMETRY",
+          "category": "geometria",
+          "status": "PASS",
+          "message": "4 primitiva(s) sem defeitos geométricos detectados."
+        },
+        {
+          "id": "ANIMATIONS",
+          "category": "animacoes",
+          "status": "SKIPPED",
+          "message": "Modelo estático: nenhuma animação (não é falha)."
+        },
+        {
+          "id": "NODE_NAMES",
+          "category": "animacoes",
+          "status": "PASS",
+          "message": "5 nodes nomeados, sem duplicatas."
+        },
+        {
+          "id": "ASSEMBLY",
+          "category": "animacoes",
+          "status": "SKIPPED",
+          "message": "Sem manifesto de montagem: modelo tratado como estático (não exigido)."
+        },
+        {
+          "id": "BUDGET_maxFileBytes",
+          "category": "performance",
+          "status": "PASS",
+          "message": "Tamanho do arquivo: 2.68 MB dentro do orçamento DEVELOPMENT."
+        },
+        {
+          "id": "BUDGET_maxTextureVramBytes",
+          "category": "performance",
+          "status": "PASS",
+          "message": "Memória estimada de texturas (com mipmaps): 22.37 MB dentro do orçamento DEVELOPMENT."
+        },
+        {
+          "id": "BUDGET_maxTriangles",
+          "category": "performance",
+          "status": "PASS",
+          "message": "Triângulos: 49.5 kB dentro do orçamento DEVELOPMENT."
+        },
+        {
+          "id": "BUDGET_maxDrawCalls",
+          "category": "performance",
+          "status": "PASS",
+          "message": "Draw calls mínimas: 4 dentro do orçamento DEVELOPMENT."
+        },
+        {
+          "id": "DUPLICATE_TEXTURE_BYTES",
+          "category": "performance",
+          "status": "WARN",
+          "message": "37.0 kB em texturas duplicadas.",
+          "nature": "ANOMALIA_PROVAVEL",
+          "severity": "P2"
+        },
+        {
+          "id": "GEOMETRY_UNCOMPRESSED",
+          "category": "performance",
+          "status": "WARN",
+          "message": "Geometria sem compressão (2.60 MB); Meshopt é suportado pelo runtime.",
+          "nature": "INFORMATIVO",
+          "severity": "P3"
+        },
+        {
+          "id": "RUNTIME_METRICS",
+          "category": "performance",
+          "status": "NOT_VERIFIED",
+          "message": "Métricas somente de runtime não medidas: FPS, tempo de carregamento, memória de GPU real, tempo de decodificação, custo de shader.",
+          "nature": "INFORMATIVO"
+        },
+        {
+          "id": "LICENSE_COMMERCIAL",
+          "category": "licenciamento",
+          "status": "PASS",
+          "message": "Licença(s) INTERNO sem restrição comercial catalogada.",
+          "evidence": {
+            "recursos": [
+              {
+                "id": "(manifesto)",
+                "via": "declarado no manifesto",
+                "classificacao": "INTERNO",
+                "origem": "Geometria gerada pelos scripts do workspace (3d-toolchain/scripts/blender/process_flange.py).",
+                "observacao": "Declaração de procedência do manifesto do validador; não catalogado em biblioteca-3d/catalogos. Confirmar com o responsável."
+              }
+            ],
+            "aviso": "Verificação documental do catálogo; não substitui análise jurídica."
+          }
+        }
+      ],
+      "texturas": [
+        {
+          "index": 0,
+          "name": "inox_escovado_normal",
+          "usages": [
+            {
+              "material": "Mat_Inox_Escovado",
+              "slot": "normalTexture",
+              "role": "normal"
+            }
+          ],
+          "external": false,
+          "mimeDeclared": "image/png",
+          "mime": "image/png",
+          "bytes": 20726,
+          "sha256": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+          "stats": {
+            "width": 1024,
+            "height": 1024,
+            "channels": 4,
+            "porCanal": [
+              {
+                "mean": 0,
+                "stdev": 0,
+                "min": 0,
+                "max": 0
+              },
+              {
+                "mean": 0,
+                "stdev": 0,
+                "min": 0,
+                "max": 0
+              },
+              {
+                "mean": 0,
+                "stdev": 0,
+                "min": 0,
+                "max": 0
+              },
+              {
+                "mean": 255,
+                "stdev": 0,
+                "min": 255,
+                "max": 255
+              }
+            ],
+            "linearMeanRGB": [
+              0,
+              0,
+              0
+            ],
+            "blackPct": 100,
+            "whitePct": 0,
+            "maxStdev": 0,
+            "entropy": 0,
+            "alpha": {
+              "present": true,
+              "min": 255,
+              "transparentPct": 0
+            },
+            "pixelHash": "5cce1a0e6e66085298a2275ad27f3fb2ba8befe185fae9560f01565ba3e015ad",
+            "normal": {
+              "invalidPct": 100,
+              "meanLength": 1.7321,
+              "meanVector": [
+                -1,
+                -1,
+                -1
+              ]
+            },
+            "thumbnail": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAAqElEQVR4nOXOIQEAAAwEoetf+hcDMYGnas/xgMYDGg9oPKDxgMYDGg9oPKDxgMYDGg9oPKDxgMYDGg9oPKDxgMYDGg9oPKDxgMYDGg9oPKDxgMYDGg9oPKDxgMYDGg9oPKDxgMYDGg9oPKDxgMYDGg9oPKDxgMYDGg9oPKDxgMYDGg9oPKDxgMYDGg9oPKDxgMYDGg9oPKDxgMYDGg9oPKDxgMYDGg9QB1h88OKlPjZIAAAAAElFTkSuQmCC"
+          },
+          "decode": "sharp",
+          "header": {
+            "mime": "image/png",
+            "width": 1024,
+            "height": 1024,
+            "bitDepth": 8,
+            "channels": 4
+          },
+          "bitDepth": 8
+        },
+        {
+          "index": 1,
+          "name": "inox_escovado_roughness",
+          "usages": [
+            {
+              "material": "Mat_Inox_Escovado",
+              "slot": "metallicRoughnessTexture",
+              "role": "metallicRoughness"
+            }
+          ],
+          "external": false,
+          "mimeDeclared": "image/png",
+          "mime": "image/png",
+          "bytes": 16321,
+          "sha256": "d76f7d545c0139101c5078be95069ce5b3b28750748f3ec85d9b05a7398a3e0c",
+          "stats": {
+            "width": 1024,
+            "height": 1024,
+            "channels": 3,
+            "porCanal": [
+              {
+                "mean": 255,
+                "stdev": 0,
+                "min": 255,
+                "max": 255
+              },
+              {
+                "mean": 0,
+                "stdev": 0,
+                "min": 0,
+                "max": 0
+              },
+              {
+                "mean": 255,
+                "stdev": 0,
+                "min": 255,
+                "max": 255
+              }
+            ],
+            "linearMeanRGB": [
+              1,
+              0,
+              1
+            ],
+            "blackPct": 0,
+            "whitePct": 0,
+            "maxStdev": 0,
+            "entropy": 0,
+            "alpha": {
+              "present": false
+            },
+            "pixelHash": "4160fffe6a72b854f9e8748caabec095c196259b9831cb6904ffb276d488d869",
+            "thumbnail": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAIAAAAlC+aJAAAAdklEQVR4nO3PQQkAMAzAwPo33Yno4xgEIuAyO/t1wwUNaEEDWtCAFjSgBQ1oQQNa0IAWNKAFDWhBA1rQgBY0oAUNaEEDWtCAFjSgBQ1oQQNa0IAWNKAFDWhBA1rQgBY0oAUNaEEDWtCAFjSgBQ1oQQNa0IAWHHtBp+HSthEAJgAAAABJRU5ErkJggg=="
+          },
+          "decode": "sharp",
+          "header": {
+            "mime": "image/png",
+            "width": 1024,
+            "height": 1024,
+            "bitDepth": 8,
+            "channels": 3
+          },
+          "bitDepth": 8
+        },
+        {
+          "index": 2,
+          "name": "inox_usinado_normal",
+          "usages": [
+            {
+              "material": "Mat_Inox_Usinado",
+              "slot": "normalTexture",
+              "role": "normal"
+            }
+          ],
+          "external": false,
+          "mimeDeclared": "image/png",
+          "mime": "image/png",
+          "bytes": 20726,
+          "sha256": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+          "stats": {
+            "width": 1024,
+            "height": 1024,
+            "channels": 4,
+            "porCanal": [
+              {
+                "mean": 0,
+                "stdev": 0,
+                "min": 0,
+                "max": 0
+              },
+              {
+                "mean": 0,
+                "stdev": 0,
+                "min": 0,
+                "max": 0
+              },
+              {
+                "mean": 0,
+                "stdev": 0,
+                "min": 0,
+                "max": 0
+              },
+              {
+                "mean": 255,
+                "stdev": 0,
+                "min": 255,
+                "max": 255
+              }
+            ],
+            "linearMeanRGB": [
+              0,
+              0,
+              0
+            ],
+            "blackPct": 100,
+            "whitePct": 0,
+            "maxStdev": 0,
+            "entropy": 0,
+            "alpha": {
+              "present": true,
+              "min": 255,
+              "transparentPct": 0
+            },
+            "pixelHash": "5cce1a0e6e66085298a2275ad27f3fb2ba8befe185fae9560f01565ba3e015ad",
+            "normal": {
+              "invalidPct": 100,
+              "meanLength": 1.7321,
+              "meanVector": [
+                -1,
+                -1,
+                -1
+              ]
+            },
+            "thumbnail": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAAqElEQVR4nOXOIQEAAAwEoetf+hcDMYGnas/xgMYDGg9oPKDxgMYDGg9oPKDxgMYDGg9oPKDxgMYDGg9oPKDxgMYDGg9oPKDxgMYDGg9oPKDxgMYDGg9oPKDxgMYDGg9oPKDxgMYDGg9oPKDxgMYDGg9oPKDxgMYDGg9oPKDxgMYDGg9oPKDxgMYDGg9oPKDxgMYDGg9oPKDxgMYDGg9oPKDxgMYDGg9QB1h88OKlPjZIAAAAAElFTkSuQmCC"
+          },
+          "decode": "sharp",
+          "header": {
+            "mime": "image/png",
+            "width": 1024,
+            "height": 1024,
+            "bitDepth": 8,
+            "channels": 4
+          },
+          "bitDepth": 8
+        },
+        {
+          "index": 3,
+          "name": "inox_usinado_roughness",
+          "usages": [
+            {
+              "material": "Mat_Inox_Usinado",
+              "slot": "metallicRoughnessTexture",
+              "role": "metallicRoughness"
+            }
+          ],
+          "external": false,
+          "mimeDeclared": "image/png",
+          "mime": "image/png",
+          "bytes": 16321,
+          "sha256": "d76f7d545c0139101c5078be95069ce5b3b28750748f3ec85d9b05a7398a3e0c",
+          "stats": {
+            "width": 1024,
+            "height": 1024,
+            "channels": 3,
+            "porCanal": [
+              {
+                "mean": 255,
+                "stdev": 0,
+                "min": 255,
+                "max": 255
+              },
+              {
+                "mean": 0,
+                "stdev": 0,
+                "min": 0,
+                "max": 0
+              },
+              {
+                "mean": 255,
+                "stdev": 0,
+                "min": 255,
+                "max": 255
+              }
+            ],
+            "linearMeanRGB": [
+              1,
+              0,
+              1
+            ],
+            "blackPct": 0,
+            "whitePct": 0,
+            "maxStdev": 0,
+            "entropy": 0,
+            "alpha": {
+              "present": false
+            },
+            "pixelHash": "4160fffe6a72b854f9e8748caabec095c196259b9831cb6904ffb276d488d869",
+            "thumbnail": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAIAAAAlC+aJAAAAdklEQVR4nO3PQQkAMAzAwPo33Yno4xgEIuAyO/t1wwUNaEEDWtCAFjSgBQ1oQQNa0IAWNKAFDWhBA1rQgBY0oAUNaEEDWtCAFjSgBQ1oQQNa0IAWNKAFDWhBA1rQgBY0oAUNaEEDWtCAFjSgBQ1oQQNa0IAWHHtBp+HSthEAJgAAAABJRU5ErkJggg=="
+          },
+          "decode": "sharp",
+          "header": {
+            "mime": "image/png",
+            "width": 1024,
+            "height": 1024,
+            "bitDepth": 8,
+            "channels": 3
+          },
+          "bitDepth": 8
+        }
+      ],
+      "materiais": [
+        {
+          "name": "Mat_Inox_Escovado",
+          "index": 0,
+          "verificavel": true,
+          "baseColorLinear": [
+            0.62,
+            0.65,
+            0.69
+          ],
+          "baseColorHex": "#ced3d8",
+          "alpha": 1,
+          "roughness": {
+            "media": 0,
+            "min": 0,
+            "max": 0
+          },
+          "metallic": {
+            "media": 1,
+            "min": 1,
+            "max": 1
+          },
+          "transmission": 0,
+          "ior": 1.5,
+          "fatores": {
+            "baseColorFactor": [
+              0.6200000047683716,
+              0.6499999761581421,
+              0.6899999976158142,
+              1
+            ],
+            "metallicFactor": 1,
+            "roughnessFactor": 1,
+            "emissiveFactor": [
+              0,
+              0,
+              0
+            ]
+          },
+          "texturas": {
+            "baseColor": false,
+            "metallicRoughness": true,
+            "normal": true,
+            "normalScale": 0.25999999046325684,
+            "occlusion": false,
+            "emissive": false
+          },
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "extensoes": [
+            "KHR_materials_specular",
+            "KHR_materials_anisotropy"
+          ],
+          "anisotropy": {
+            "strength": 0.550000011920929,
+            "rotation": 0
+          },
+          "textureTransform": {
+            "metallicRoughness": {
+              "offset": [
+                0,
+                -11
+              ],
+              "scale": [
+                12,
+                12
+              ]
+            },
+            "normal": {
+              "offset": [
+                0,
+                -11
+              ],
+              "scale": [
+                12,
+                12
+              ]
+            }
+          }
+        },
+        {
+          "name": "Mat_Inox_Usinado",
+          "index": 1,
+          "verificavel": true,
+          "baseColorLinear": [
+            0.72,
+            0.74,
+            0.78
+          ],
+          "baseColorHex": "#dddfe5",
+          "alpha": 1,
+          "roughness": {
+            "media": 0,
+            "min": 0,
+            "max": 0
+          },
+          "metallic": {
+            "media": 1,
+            "min": 1,
+            "max": 1
+          },
+          "transmission": 0,
+          "ior": 1.5,
+          "fatores": {
+            "baseColorFactor": [
+              0.7200000286102295,
+              0.7400000095367432,
+              0.7799999713897705,
+              1
+            ],
+            "metallicFactor": 1,
+            "roughnessFactor": 1,
+            "emissiveFactor": [
+              0,
+              0,
+              0
+            ]
+          },
+          "texturas": {
+            "baseColor": false,
+            "metallicRoughness": true,
+            "normal": true,
+            "normalScale": 0.20000000298023224,
+            "occlusion": false,
+            "emissive": false
+          },
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "extensoes": [
+            "KHR_materials_specular",
+            "KHR_materials_anisotropy"
+          ],
+          "anisotropy": {
+            "strength": 0.30000001192092896,
+            "rotation": 0
+          },
+          "textureTransform": {
+            "metallicRoughness": {
+              "offset": [
+                0,
+                -11
+              ],
+              "scale": [
+                12,
+                12
+              ]
+            },
+            "normal": {
+              "offset": [
+                0,
+                -11
+              ],
+              "scale": [
+                12,
+                12
+              ]
+            }
+          }
+        }
+      ],
+      "geometria": {
+        "totais": {
+          "malhas": 4,
+          "primitivas": 4,
+          "materiais": 2,
+          "vertices": 47954,
+          "posicoesUnicas": 24745,
+          "triangulos": 49522,
+          "degenerados": 0,
+          "ilhas": 4,
+          "arestasBorda": 0,
+          "arestasNaoManifold": 0,
+          "tangentesNulas": 0,
+          "normaisNulas": 0,
+          "bboxMundo": {
+            "min": [
+              -0.08999552577733994,
+              0,
+              -0.08999888598918915
+            ],
+            "max": [
+              0.09000000357627869,
+              0.0430000014603138,
+              0.08999888598918915
+            ],
+            "dimensoes": [
+              0.179996,
+              0.043,
+              0.179998
+            ]
+          }
+        },
+        "primitivas": [
+          {
+            "label": "Flange_CollarHub_Mesh#0",
+            "mesh": 0,
+            "primitive": 0,
+            "material": "Mat_Inox_Escovado",
+            "needsUv": true,
+            "vertices": 4497,
+            "uniquePositions": 2206,
+            "duplicationRatio": 2.039,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 4412,
+            "bbox": {
+              "min": [
+                -0.05399731546640396,
+                0,
+                -0.05399933084845543
+              ],
+              "max": [
+                0.05400000140070915,
+                0.018000001087784767,
+                0.05399933084845543
+              ]
+            },
+            "diagonal": 0.153789,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 6618,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 1,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 4497,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 1890,
+              "posicoesDivididasPct": 85.68,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": {
+              "count": 4497,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0,
+              "wInvalido": 0
+            },
+            "uv": {
+              "degenerados": 0,
+              "degeneradosPct": 0,
+              "faixa": {
+                "u": [
+                  0.005834870971739292,
+                  0.9785255789756775
+                ],
+                "v": [
+                  0.005834817886352539,
+                  0.9941651821136475
+                ]
+              }
+            }
+          },
+          {
+            "label": "Flange_MachinedRing_Mesh#0",
+            "mesh": 1,
+            "primitive": 0,
+            "material": "Mat_Inox_Usinado",
+            "needsUv": true,
+            "vertices": 3824,
+            "uniquePositions": 1890,
+            "duplicationRatio": 2.023,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 3780,
+            "bbox": {
+              "min": [
+                -0.04794761911034584,
+                0.04179999977350235,
+                -0.0479494072496891
+              ],
+              "max": [
+                0.047950003296136856,
+                0.0430000014603138,
+                0.0479494072496891
+              ]
+            },
+            "diagonal": 0.135626,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 5670,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 1,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 3824,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 1890,
+              "posicoesDivididasPct": 100,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": {
+              "count": 3824,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0,
+              "wInvalido": 0
+            },
+            "uv": {
+              "degenerados": 0,
+              "degeneradosPct": 0,
+              "faixa": {
+                "u": [
+                  0.003907856065779924,
+                  0.9960919618606567
+                ],
+                "v": [
+                  0.004067540168762207,
+                  0.9960921406745911
+                ]
+              }
+            }
+          },
+          {
+            "label": "Flange_MainPlate_Mesh#0",
+            "mesh": 2,
+            "primitive": 0,
+            "material": "Mat_Inox_Escovado",
+            "needsUv": true,
+            "vertices": 33281,
+            "uniquePositions": 17499,
+            "duplicationRatio": 1.902,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 35030,
+            "bbox": {
+              "min": [
+                -0.08999552577733994,
+                0.018000001087784767,
+                -0.08999888598918915
+              ],
+              "max": [
+                0.09000000357627869,
+                0.04000000283122063,
+                0.08999888598918915
+              ]
+            },
+            "diagonal": 0.255503,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 52545,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 1,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 33281,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 12285,
+              "posicoesDivididasPct": 70.2,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": {
+              "count": 33281,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0,
+              "wInvalido": 0
+            },
+            "uv": {
+              "degenerados": 0,
+              "degeneradosPct": 0,
+              "faixa": {
+                "u": [
+                  0.0077920700423419476,
+                  0.9902612566947937
+                ],
+                "v": [
+                  0.007791996002197266,
+                  0.9922078847885132
+                ]
+              }
+            }
+          },
+          {
+            "label": "Flange_RaisedFace_Mesh#0",
+            "mesh": 3,
+            "primitive": 0,
+            "material": "Mat_Inox_Usinado",
+            "needsUv": true,
+            "vertices": 6352,
+            "uniquePositions": 3150,
+            "duplicationRatio": 2.017,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 6300,
+            "bbox": {
+              "min": [
+                -0.060996972024440765,
+                0.04000000283122063,
+                -0.06099924445152283
+              ],
+              "max": [
+                0.06100000441074371,
+                0.0430000014603138,
+                0.06099924445152283
+              ]
+            },
+            "diagonal": 0.172557,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 9450,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 1,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 6352,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 3150,
+              "posicoesDivididasPct": 100,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": {
+              "count": 6352,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0,
+              "wInvalido": 0
+            },
+            "uv": {
+              "degenerados": 0,
+              "degeneradosPct": 0,
+              "faixa": {
+                "u": [
+                  0.004194091074168682,
+                  0.91889488697052
+                ],
+                "v": [
+                  0.004194140434265137,
+                  0.9958059191703796
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "animacoes": [],
+      "pivos": [
+        {
+          "node": "Flange_CollarHub",
+          "origemMundo": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "Flange_MachinedRing",
+          "origemMundo": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "Flange_MainPlate",
+          "origemMundo": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "Flange_RaisedFace",
+          "origemMundo": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "performance": {
+        "tipo": "CALCULADO",
+        "bytesTotal": 2679252,
+        "composicao": {
+          "texturas": 74094,
+          "geometria": 2598924,
+          "tangentes": 767264,
+          "animacao": 0,
+          "auxiliares": 0,
+          "estruturaJsonEPadding": 6234
+        },
+        "percentual": {
+          "texturas": 2.77,
+          "geometria": 97,
+          "tangentes": 28.64,
+          "animacao": 0,
+          "auxiliares": 0,
+          "estruturaJsonEPadding": 0.23
+        },
+        "memoriaTexturasBytes": 16777216,
+        "memoriaTexturasComMipmapsBytes": 22369621,
+        "memoriaGeometriaBytes": 2598924,
+        "drawCallsMinimas": 4,
+        "triangulos": 49522,
+        "materiais": 2,
+        "texturasDuplicadasBytes": 37047,
+        "compressao": {
+          "geometria": [],
+          "texturas": [
+            "image/png"
+          ]
+        },
+        "compatibilidade": {
+          "meshopt": {
+            "formato": true,
+            "runtime": true,
+            "nota": "Aplicável a qualquer geometria; quantização exige validar precisão."
+          },
+          "draco": {
+            "formato": true,
+            "runtime": false,
+            "nota": "Primitivas triangulares."
+          },
+          "webp": {
+            "formato": true,
+            "runtime": true,
+            "nota": "2 normal map(s): usar WebP sem perdas ou KTX2 UASTC."
+          },
+          "ktx2": {
+            "formato": true,
+            "runtime": false,
+            "nota": "Dimensões múltiplas de 4."
+          }
+        },
+        "somenteRuntime": [
+          "FPS",
+          "tempo de carregamento",
+          "memória de GPU real",
+          "tempo de decodificação",
+          "custo de shader"
+        ]
+      },
+      "licenca": {
+        "correspondencias": [
+          {
+            "id": "(manifesto)",
+            "via": "declarado no manifesto",
+            "classificacao": "INTERNO",
+            "origem": "Geometria gerada pelos scripts do workspace (3d-toolchain/scripts/blender/process_flange.py).",
+            "observacao": "Declaração de procedência do manifesto do validador; não catalogado em biblioteca-3d/catalogos. Confirmar com o responsável."
+          }
+        ],
+        "classificacao": [
+          "INTERNO"
+        ],
+        "bloqueioComercial": false,
+        "aviso": "Verificação documental do catálogo; não substitui análise jurídica."
+      },
+      "khronos": {
+        "versao": "2.0.0-dev.3.10",
+        "erros": 0,
+        "avisos": 0,
+        "infos": 0,
+        "dicas": 0,
+        "truncado": false,
+        "codigos": {},
+        "info": {
+          "drawCallCount": 4,
+          "totalVertexCount": 47954,
+          "totalTriangleCount": 49522
+        }
+      },
+      "duracaoMs": 674,
+      "copiaDe": null
+    }
+  ]
+}

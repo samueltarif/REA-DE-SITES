@@ -1,0 +1,59 @@
+{
+  "subcategory": null,
+  "tags": [
+    "blender,python,depsgraph,pivos,f3-2"
+  ],
+  "discoveredAt": "2026-12-17",
+  "originMission": null,
+  "identifiedInMission": "M-F3.2",
+  "discoveredBy": "Antigravity",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": "Adicionado bpy.context.view_layer.update() imediatamente antes de ler obj.matrix_world e new_parent.matrix_world.inverted() em _reparent_keep_world (rig_hierarquia.py).",
+  "fixedAt": "2026-12-17T14:02:48-03:00",
+  "fixedBy": "Antigravity",
+  "testsRun": [
+    "Verificado nos renders 02-frasco-frontal-identidade-A e B com pivos independentes preservando coordenadas exatas."
+  ],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": null,
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-17T14:02:46-03:00",
+      "by": "Antigravity",
+      "note": "registro inicial"
+    }
+  ],
+  "fixEvidence": [
+    "experimentos-3d/f3-1a-realismo/scripts/rig_hierarquia.py"
+  ],
+  "sourceLevel": null,
+  "id": "ERR-0063",
+  "title": "Reaparentamento no Blender Python sem view_layer.update zera matrix_world e duplica pivo",
+  "category": "BLENDER_PYTHON",
+  "classification": "DEFEITO",
+  "status": "CORRIGIDO",
+  "severity": "P1",
+  "symptoms": "Apos criar Empties de pivo e atribuir obj.location nas gomas sem chamar bpy.context.view_layer.update(), obj.matrix_world.copy() retornou vetor zero e agrupou todas as 46 gomas em (0,0,0) enquanto tampa e rotulo sofreram deslocamento duplo.",
+  "evidence": [
+    "experimentos-3d/f3-1a-realismo/scripts/rig_hierarquia.py"
+  ],
+  "rev": 2,
+  "updatedAt": "2026-12-17T14:02:48-03:00",
+  "updatedBy": "Antigravity"
+}

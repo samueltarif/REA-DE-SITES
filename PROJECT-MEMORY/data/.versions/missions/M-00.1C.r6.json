@@ -1,0 +1,65 @@
+{
+  "id": "M-00.1C",
+  "title": "Oficialização do roadmap, autorização da F1, Figma e transferência ao Antigravity",
+  "order": 0.13,
+  "state": "CONCLUIDA_TECNICAMENTE",
+  "objective": "Oficializar a ordem F0→F1→F3→F4→F2→F5→F6→F7→F8→F9, registrar a autorização de início da F1 (executada pelo Antigravity), atualizar contextos universais, preservar pt-BR e assinatura, registrar o Figma (MCP em validação), atualizar dashboard, validar, fazer backup e preparar a transferência da F1. Sem implementar a F1.",
+  "sourceLevel": "SAMUEL",
+  "agents": [
+    "Claude Code"
+  ],
+  "historical": false,
+  "dependencies": [],
+  "evidence": [
+    "docs/missao-00-1c-roadmap-oficial-f1/00-RELATORIO-FINAL.md",
+    "docs/missao-00-1c-roadmap-oficial-f1/PROMPT-TRANSFERENCIA-F1-ANTIGRAVITY.md",
+    "docs/missao-00-1c-roadmap-oficial-f1/evidencias/dashboard-topo.png",
+    "docs/missao-00-1c-roadmap-oficial-f1/evidencias/testes-memoria.txt"
+  ],
+  "conflicts": [],
+  "notes": "Prompt integral em prompts/PRM-0013. Fase F0. Não implementa a F1, não altera o motor, não promove GLBs, não atualiza dependências, sem push/deploy, não autoriza a F3.",
+  "preflightCategories": [
+    "governanca"
+  ],
+  "relatedErrors": [],
+  "approvalIds": [
+    "APR-0010"
+  ],
+  "humanReview": {
+    "status": "PENDENTE"
+  },
+  "authorization": {
+    "status": "APROVADO",
+    "approvalId": "APR-0010"
+  },
+  "technical": {
+    "completedAt": "2026-12-17T09:24:40-03:00",
+    "summary": "Roadmap oficial F0→F1→F3→F4→F2→F5→F6→F7→F8→F9 (ADR-0028); F1 registrada como M-F1 e AUTORIZADA (APR-0011, executor Antigravity); M-03.1B.3 mantida na F2; Figma registrado (ADR-0029, MCP em validação, whoami OK); contextos e dashboard com estado por fase; pt-BR e assinatura preservados; prompt de transferência pronto. Sem executar F1, sem alterar motor, GLBs, dependências, push ou deploy."
+  },
+  "rev": 6,
+  "updatedAt": "2026-12-17T09:24:40-03:00",
+  "updatedBy": "Claude Code",
+  "stateHistory": [
+    {
+      "from": "PLANEJADA",
+      "to": "AUTORIZADA",
+      "at": "2026-12-17T09:20:31-03:00",
+      "by": "Claude Code",
+      "note": "autorização registrada"
+    },
+    {
+      "from": "AUTORIZADA",
+      "to": "EM_EXECUCAO",
+      "at": "2026-12-17T09:20:31-03:00",
+      "by": "Claude Code",
+      "note": "início da execução"
+    },
+    {
+      "from": "EM_EXECUCAO",
+      "to": "CONCLUIDA_TECNICAMENTE",
+      "at": "2026-12-17T09:24:40-03:00",
+      "by": "Claude Code",
+      "note": "Roadmap oficial F0→F1→F3→F4→F2→F5→F6→F7→F8→F9 (ADR-0028); F1 registrada como M-F1 e AUTORIZADA (APR-0011, executor Antigravity); M-03.1B.3 mantida na F2; Figma registrado (ADR-0029, MCP em validação, whoami OK); contextos e dashboard com estado por fase; pt-BR e assinatura preservados; prompt de transferência pronto. Sem executar F1, sem alterar motor, GLBs, dependências, push ou deploy."
+    }
+  ]
+}

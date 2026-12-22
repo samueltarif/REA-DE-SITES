@@ -1,0 +1,69 @@
+{
+  "subcategory": null,
+  "tags": [
+    "qualidade",
+    "localStorage",
+    "persistencia",
+    "canvas"
+  ],
+  "discoveredAt": "DESCONHECIDA",
+  "originMission": "M-02",
+  "identifiedInMission": null,
+  "discoveredBy": "Samuel Tarif (informado)",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": "Não documentada nos relatórios disponíveis (informação de Samuel).",
+  "confidence": "MÉDIA",
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": "Modos Econômico/Alto/Ultra fixos e persistidos em localStorage; Auto único dinâmico (regra AGENTS.md).",
+  "fixedAt": null,
+  "fixedBy": null,
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": "REG-0003",
+  "regressionTests": [
+    "TST-0004"
+  ],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-16T18:30:00-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial a partir da documentação histórica"
+    }
+  ],
+  "fixEvidence": [
+    "docs/organizacao-workspace/00-RESUMO-EXECUTIVO.md (test:e2e 10/10 com Ultra fixo > 60 s)"
+  ],
+  "sourceLevel": "RELATORIO",
+  "id": "ERR-0002",
+  "title": "Qualidade manual não persistia: retorno para High, perda ao navegar, localStorage e corrida na inicialização do canvas",
+  "category": "qualidade",
+  "classification": "DEFEITO",
+  "status": "CORRIGIDO",
+  "severity": "P1",
+  "symptoms": "Modos fixos voltavam para High; qualidade perdida ao trocar de página; persistência falhava.",
+  "evidence": [
+    "AGENTS.md",
+    "docs/organizacao-workspace/00-RESUMO-EXECUTIVO.md"
+  ],
+  "samuelItems": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:44-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

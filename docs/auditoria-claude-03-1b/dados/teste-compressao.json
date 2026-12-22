@@ -1,0 +1,19 @@
+{
+  "descricao": "Teste exploratório de compressão com gltf-transform 4.4.0 (instalação global existente em C:\\nodejs). Saídas gravadas apenas no scratchpad temporário da sessão; nenhum arquivo original alterado. Qualidade visual das saídas NÃO validada.",
+  "comandos": [
+    "gltf-transform webp <in> <out> --quality 85",
+    "gltf-transform resize <in> <out> --width 1024 --height 1024 (variante 1k)",
+    "gltf-transform meshopt <in> <out>"
+  ],
+  "resultados_bytes": {
+    "exp1-camera-01": {"original": 35621200, "webp": 4244444, "webp_meshopt": 3293212, "webp1k": 1910228, "webp1k_meshopt": 958968},
+    "exp2-generant-4gdr500b": {"original": 25693008, "webp": 8097024, "webp_meshopt": 2209016, "webp1k": 7255540, "webp1k_meshopt": 1367520},
+    "exp3-valve-upgraded": {"original": 69478040, "webp": 11268116, "webp_meshopt": 8292228, "webp1k": 4735096, "webp1k_meshopt": 1759196}
+  },
+  "observacoes": [
+    "WebP reduz transferência, não VRAM (GPU recebe RGBA8 descomprimido).",
+    "KTX2/Basis não testado: toktx/basisu ausentes no ambiente.",
+    "Meshopt exige MeshoptDecoder no cliente (presente em premium-web-lab/app/three/loaders/glbImporter.ts; ausente em comparador-webgl/viewer.mjs).",
+    "Comparação visual com o original não foi realizada; as metas só podem ser declaradas atingidas após inspeção visual."
+  ]
+}

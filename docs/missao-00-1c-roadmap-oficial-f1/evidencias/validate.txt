@@ -1,0 +1,34 @@
+VALIDAÇÃO DA MEMÓRIA
+WARN: 16 · PASS: 16
+[WARN] erros-prevencao: ERR-0005 corrigido sem teste preventivo
+[WARN] erros-prevencao: ERR-0022 corrigido sem teste preventivo
+[WARN] erros-prevencao: ERR-0048 corrigido sem teste preventivo
+[WARN] erros-prevencao: ERR-0049 corrigido sem teste preventivo
+[WARN] erros-prevencao: ERR-0050 corrigido sem teste preventivo
+[WARN] erros-prevencao: ERR-0051 corrigido sem teste preventivo
+[WARN] missao-autorizacao: M-01 iniciada sem autorização registrada (pendência histórica)
+[WARN] missao-autorizacao: M-02.5 iniciada sem autorização registrada (pendência histórica)
+[WARN] missao-autorizacao: M-02 iniciada sem autorização registrada (pendência histórica)
+[WARN] missao-autorizacao: M-03.1A iniciada sem autorização registrada (pendência histórica)
+[WARN] missao-autorizacao: M-03.1B.0 iniciada sem autorização registrada (pendência histórica)
+[WARN] missao-autorizacao: M-03.1B.1 iniciada sem autorização registrada (pendência histórica)
+[WARN] missao-autorizacao: M-03.1B.2 iniciada sem autorização registrada (pendência histórica)
+[WARN] missao-autorizacao: M-03.1C iniciada sem autorização registrada (pendência histórica)
+[WARN] missao-autorizacao: M-03 iniciada sem autorização registrada (pendência histórica)
+[WARN] missao-autorizacao: M-ORG iniciada sem autorização registrada (pendência histórica)
+[PASS] agentes: 0 trabalhos ativos sem sobreposição
+[PASS] consolidacao: documentos e contextos atualizados
+[PASS] datas: datas consistentes
+[PASS] decisoes: sem decisões aceitas conflitantes
+[PASS] documentos: 26 documentos obrigatórios presentes
+[PASS] esquema: todos os registros respeitam o esquema
+[PASS] evidencias-locais: 161 caminhos locais conferidos
+[PASS] ids: 225 IDs únicos
+[PASS] json: todos os registros JSON são legíveis
+[PASS] links: 112 links internos válidos
+[PASS] plano-05.2: plano 05.2 contém os 28 itens obrigatórios
+[PASS] proxima-missao: próxima missão planejada: M-03.1B.3
+[PASS] referencias: todas as referências entre registros existem
+[PASS] requisitos: 163 requisitos obrigatórios preservados
+[PASS] requisitos-universais: idioma pt-BR e assinatura presentes na fonte, em 17 contextos/regras/instruções e em 2 grupos
+[PASS] residuos: sem temporários ou travas abandonadas

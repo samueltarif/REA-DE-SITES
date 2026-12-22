@@ -1,0 +1,18 @@
+{
+  "id": "APR-0024",
+  "mission": "M-F3.4",
+  "scope": "INICIO",
+  "decision": "APROVADO",
+  "planVersion": null,
+  "date": "2026-12-17T16:26:34-03:00",
+  "approver": "Samuel Tarif",
+  "approvedScope": "Execucao da M-F3.4: refinamento WebGL de gomas, frutas, materiais organicos, iluminacao, correcoes do laboratorio e demonstracao animada em 8 etapas. F3.5 permanece NAO autorizada.",
+  "evidence": "PRM-0020 (Samuel Tarif, 2026-12-17T16:24:02-03:00): Autorizo o inicio e a execucao da M-F3.4.",
+  "caveats": "",
+  "pendingRequirements": "",
+  "recordedBy": "Antigravity",
+  "trustNote": "Registro local sem autenticação: válido somente com evidência rastreável da manifestação explícita de Samuel Tarif. Silêncio não é aprovação.",
+  "rev": 1,
+  "updatedAt": "2026-12-17T16:26:34-03:00",
+  "updatedBy": "Antigravity"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "APR-0059",
+  "mission": "M-PORT-01",
+  "scope": "INICIO",
+  "decision": "APROVADO",
+  "planVersion": null,
+  "date": "2026-12-22",
+  "approver": "Samuel Tarif",
+  "approvedScope": "",
+  "evidence": "Samuel Tarif (2026-12-22T17:15:09Z, thread do projeto, cmsg_01VV156pVjM3DQV5Rg9qvr8hHDnyke77hPZyjNXRjdGPr8, PRM-0035): 'Antes de iniciar qualquer outra missão, prepare o projeto completo para continuidade em outro computador.' Complemento (17:16:53Z): 'pode ser repositorio publico'",
+  "caveats": "Commit e push autorizados somente para https://github.com/samueltarif/REA-DE-SITES.git. Sem deploy. Sem credenciais, .env ou ativos restritos.",
+  "pendingRequirements": "",
+  "recordedBy": "Claude Code",
+  "trustNote": "Registro local sem autenticação: válido somente com evidência rastreável da manifestação explícita de Samuel Tarif. Silêncio não é aprovação.",
+  "rev": 1,
+  "updatedAt": "2026-12-22T14:27:11-03:00",
+  "updatedBy": "Claude Code"
+}

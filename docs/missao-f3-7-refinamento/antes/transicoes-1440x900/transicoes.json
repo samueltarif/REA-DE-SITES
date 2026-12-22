@@ -1,0 +1,1177 @@
+{
+ "url": "http://127.0.0.1:3143/vitaminas",
+ "size": "1440x900",
+ "errors": [],
+ "rel": [
+  {
+   "sentido": "desce",
+   "id": "inicio",
+   "f": 0,
+   "s": 0,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "desce-00-inicio-0.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "inicio",
+   "f": 0.25,
+   "s": 0.25,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "desce-01-inicio-25.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "inicio",
+   "f": 0.5,
+   "s": 0.5,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "desce-02-inicio-50.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "inicio",
+   "f": 0.75,
+   "s": 0.75,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "desce-03-inicio-75.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "frasco",
+   "f": 0,
+   "s": 1,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "desce-04-frasco-0.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "frasco",
+   "f": 0.25,
+   "s": 1.25,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "desce-05-frasco-25.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "frasco",
+   "f": 0.5,
+   "s": 1.5,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "desce-06-frasco-50.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "frasco",
+   "f": 0.75,
+   "s": 1.75,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "desce-07-frasco-75.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "ritual",
+   "f": 0,
+   "s": 2,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "desce-08-ritual-0.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "ritual",
+   "f": 0.25,
+   "s": 2.25,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "desce-09-ritual-25.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "ritual",
+   "f": 0.5,
+   "s": 2.5,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "desce-10-ritual-50.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "ritual",
+   "f": 0.75,
+   "s": 2.75,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "desce-11-ritual-75.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "composicao",
+   "f": 0,
+   "s": 3,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "desce-12-composicao-0.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "composicao",
+   "f": 0.25,
+   "s": 3.25,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "desce-13-composicao-25.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "composicao",
+   "f": 0.5,
+   "s": 3.5,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "desce-14-composicao-50.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "composicao",
+   "f": 0.75,
+   "s": 3.749,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "desce-15-composicao-75.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "sensorial",
+   "f": 0,
+   "s": 4,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "desce-16-sensorial-0.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "sensorial",
+   "f": 0.25,
+   "s": 4.25,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "desce-17-sensorial-25.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "sensorial",
+   "f": 0.5,
+   "s": 4.5,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "desce-18-sensorial-50.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "sensorial",
+   "f": 0.75,
+   "s": 4.75,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "desce-19-sensorial-75.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "gomas",
+   "f": 0,
+   "s": 5,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "desce-20-gomas-0.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "gomas",
+   "f": 0.25,
+   "s": 5.25,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "desce-21-gomas-25.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "gomas",
+   "f": 0.5,
+   "s": 5.5,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "desce-22-gomas-50.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "gomas",
+   "f": 0.75,
+   "s": 5.749,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "desce-23-gomas-75.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "adquirir",
+   "f": 0,
+   "s": 6,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "desce-24-adquirir-0.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "adquirir",
+   "f": 0.25,
+   "s": 6.25,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "desce-25-adquirir-25.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "adquirir",
+   "f": 0.5,
+   "s": 6.5,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "desce-26-adquirir-50.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "adquirir",
+   "f": 0.75,
+   "s": 6.75,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "desce-27-adquirir-75.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "duvidas",
+   "f": 0,
+   "s": 7,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "desce-28-duvidas-0.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "duvidas",
+   "f": 0.25,
+   "s": 7.25,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "desce-29-duvidas-25.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "duvidas",
+   "f": 0.5,
+   "s": 7.496,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "desce-30-duvidas-50.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "duvidas",
+   "f": 0.75,
+   "s": 7.75,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "desce-31-duvidas-75.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "final",
+   "f": 0,
+   "s": 8,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "desce-32-final-0.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "final",
+   "f": 0.25,
+   "s": 8.25,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "desce-33-final-25.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "final",
+   "f": 0.5,
+   "s": 8.319,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "desce-34-final-50.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "final",
+   "f": 0.75,
+   "s": 8.319,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "desce-35-final-75.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "final",
+   "f": 0.75,
+   "s": 8.319,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "sobe-00-final-75.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "final",
+   "f": 0.5,
+   "s": 8.319,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "sobe-01-final-50.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "final",
+   "f": 0.25,
+   "s": 8.25,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "sobe-02-final-25.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "final",
+   "f": 0,
+   "s": 8,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "sobe-03-final-0.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "duvidas",
+   "f": 0.75,
+   "s": 7.751,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "sobe-04-duvidas-75.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "duvidas",
+   "f": 0.5,
+   "s": 7.5,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "sobe-05-duvidas-50.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "duvidas",
+   "f": 0.25,
+   "s": 7.251,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "sobe-06-duvidas-25.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "duvidas",
+   "f": 0,
+   "s": 7,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "sobe-07-duvidas-0.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "adquirir",
+   "f": 0.75,
+   "s": 6.751,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "sobe-08-adquirir-75.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "adquirir",
+   "f": 0.5,
+   "s": 6.5,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "sobe-09-adquirir-50.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "adquirir",
+   "f": 0.25,
+   "s": 6.251,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "sobe-10-adquirir-25.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "adquirir",
+   "f": 0,
+   "s": 6,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "sobe-11-adquirir-0.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "gomas",
+   "f": 0.75,
+   "s": 5.75,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "sobe-12-gomas-75.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "gomas",
+   "f": 0.5,
+   "s": 5.501,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "sobe-13-gomas-50.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "gomas",
+   "f": 0.25,
+   "s": 5.251,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "sobe-14-gomas-25.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "gomas",
+   "f": 0,
+   "s": 5,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "sobe-15-gomas-0.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "sensorial",
+   "f": 0.75,
+   "s": 4.751,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "sobe-16-sensorial-75.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "sensorial",
+   "f": 0.5,
+   "s": 4.5,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "sobe-17-sensorial-50.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "sensorial",
+   "f": 0.25,
+   "s": 4.251,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "sobe-18-sensorial-25.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "sensorial",
+   "f": 0,
+   "s": 4,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "sobe-19-sensorial-0.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "composicao",
+   "f": 0.75,
+   "s": 3.75,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "sobe-20-composicao-75.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "composicao",
+   "f": 0.5,
+   "s": 3.501,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "sobe-21-composicao-50.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "composicao",
+   "f": 0.25,
+   "s": 3.251,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "sobe-22-composicao-25.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "composicao",
+   "f": 0,
+   "s": 3,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "sobe-23-composicao-0.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "ritual",
+   "f": 0.75,
+   "s": 2.75,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "sobe-24-ritual-75.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "ritual",
+   "f": 0.5,
+   "s": 2.5,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "sobe-25-ritual-50.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "ritual",
+   "f": 0.25,
+   "s": 2.25,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "sobe-26-ritual-25.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "ritual",
+   "f": 0,
+   "s": 2,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "sobe-27-ritual-0.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "frasco",
+   "f": 0.75,
+   "s": 1.75,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "sobe-28-frasco-75.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "frasco",
+   "f": 0.5,
+   "s": 1.5,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "sobe-29-frasco-50.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "frasco",
+   "f": 0.25,
+   "s": 1.25,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "sobe-30-frasco-25.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "frasco",
+   "f": 0,
+   "s": 1,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "sobe-31-frasco-0.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "inicio",
+   "f": 0.75,
+   "s": 0.75,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "sobe-32-inicio-75.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "inicio",
+   "f": 0.5,
+   "s": 0.5,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "sobe-33-inicio-50.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "inicio",
+   "f": 0.25,
+   "s": 0.25,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "sobe-34-inicio-25.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "inicio",
+   "f": 0,
+   "s": 0,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "sobe-35-inicio-0.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "inicio",
+   "f": 0.25,
+   "s": 0.158,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "mov-00-inicio-25.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "inicio",
+   "f": 0.75,
+   "s": 0.483,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "mov-01-inicio-75.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "frasco",
+   "f": 0.25,
+   "s": 0.979,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "mov-02-frasco-25.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "frasco",
+   "f": 0.75,
+   "s": 1.529,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "mov-03-frasco-75.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "ritual",
+   "f": 0.25,
+   "s": 2.039,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "mov-04-ritual-25.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "ritual",
+   "f": 0.75,
+   "s": 2.556,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "mov-05-ritual-75.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "composicao",
+   "f": 0.25,
+   "s": 3.03,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "mov-06-composicao-25.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "composicao",
+   "f": 0.75,
+   "s": 3.514,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "mov-07-composicao-75.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "sensorial",
+   "f": 0.25,
+   "s": 4.024,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "mov-08-sensorial-25.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "sensorial",
+   "f": 0.75,
+   "s": 4.515,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "mov-09-sensorial-75.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "gomas",
+   "f": 0.25,
+   "s": 5.03,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "mov-10-gomas-25.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "gomas",
+   "f": 0.75,
+   "s": 5.531,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "mov-11-gomas-75.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "adquirir",
+   "f": 0.25,
+   "s": 6.03,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "mov-12-adquirir-25.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "adquirir",
+   "f": 0.75,
+   "s": 6.536,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "mov-13-adquirir-75.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "duvidas",
+   "f": 0.25,
+   "s": 7.033,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "mov-14-duvidas-25.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "duvidas",
+   "f": 0.75,
+   "s": 7.528,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "mov-15-duvidas-75.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "final",
+   "f": 0.25,
+   "s": 8.023,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "mov-16-final-25.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "final",
+   "f": 0.75,
+   "s": 8.284,
+   "rect": null,
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "mov-17-final-75.png"
+  }
+ ]
+}

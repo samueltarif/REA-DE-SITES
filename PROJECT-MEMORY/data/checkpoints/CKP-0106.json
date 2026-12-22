@@ -1,0 +1,22 @@
+{
+  "id": "CKP-0106",
+  "mission": "M-F5",
+  "agent": "Claude Code",
+  "at": "2026-12-22T08:25:07-03:00",
+  "kind": "MANUAL",
+  "step": "E1 iniciada: rota /industrial",
+  "done": [],
+  "pending": [],
+  "tests": [],
+  "resumePoint": "Construir src/components/site-industrial e src/app/industrial; conceito rolagem=temperatura; Site 01 intocado",
+  "notes": "",
+  "activeWork": [
+    "WRK-0029"
+  ],
+  "memoryRevision": 563,
+  "dataHash": "5ce5fc5fe191168a",
+  "files": [],
+  "rev": 1,
+  "updatedAt": "2026-12-22T08:25:07-03:00",
+  "updatedBy": "Claude Code"
+}

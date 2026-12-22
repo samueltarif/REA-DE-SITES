@@ -1,0 +1,78 @@
+[APROVADO_COM_RESSALVAS] D:\REA SITES\biblioteca-3d\modelos\experimentais\exp1-camera-01.glb  (P0:0F/0W P1:0F/0W P2:0F/2W P3:0F/1W)
+[REPROVADO] D:\REA SITES\biblioteca-3d\modelos\experimentais\exp2-generant-4gdr500b.glb  (P0:0F/0W P1:5F/0W P2:0F/3W P3:0F/5W)
+    P1 estrutura/KHRONOS_ACCESSOR_VECTOR3_NON_UNIT: Khronos ACCESSOR_VECTOR3_NON_UNIT ×1: Vector3 at accessor indices 497604..497606 is not of unit length: 0.
+    P1 materiais/MATERIAL_COLOR: Mat_CAD_BrassBody: cor exportada #ab8367 difere da esperada #d4b37a (ΔE 21.67).
+    P1 materiais/MATERIAL_ROUGHNESS: Mat_CAD_Inox: roughness efetivo 0.0339 fora da faixa esperada [0.22,0.38] (perfil aco_inox_escovado).
+    P1 materiais/MATERIAL_LUMINANCE: Mat_CAD_Inox: luminância da base efetivo 0.9623 fora da faixa esperada [0.35,0.8] (perfil aco_inox_escovado).
+    P1 geometria/SHADING_FRAGMENTATION: 4gdr-500b_solid_01#0: 48.42% das posições têm normais divididas em ângulo raso (< 20°): superfície lisa renderizada facetada/fragmentada.
+[REPROVADO] D:\REA SITES\biblioteca-3d\modelos\experimentais\exp3-valve-upgraded.glb  (P0:0F/0W P1:8F/0W P2:0F/2W P3:0F/10W)
+    P1 materiais/MATERIAL_COLOR: CC0_RedGrip: cor exportada #eeeae9 difere da esperada #8d3b3b (ΔE 67.97).
+    P1 materiais/MATERIAL_ROUGHNESS: CC0_CastBronze: roughness efetivo 0.2359 fora da faixa esperada [0.3,0.46] (perfil bronze).
+    P1 materiais/MATERIAL_ROUGHNESS: CC0_MachinedBrass: roughness efetivo 0.0899 fora da faixa esperada [0.18,0.32] (perfil latao).
+    P1 materiais/MATERIAL_ROUGHNESS: CC0_InoxPolished: roughness efetivo 0.4081 fora da faixa esperada [0.12,0.22] (perfil aco_inox_polido).
+    P1 materiais/MATERIAL_LUMINANCE: CC0_InoxPolished: luminância da base efetivo 0.2426 fora da faixa esperada [0.35,0.8] (perfil aco_inox_polido).
+    P1 materiais/MATERIAL_ROUGHNESS: CC0_InoxBrushed: roughness efetivo 0.0339 fora da faixa esperada [0.22,0.38] (perfil aco_inox_escovado).
+    P1 materiais/MATERIAL_LUMINANCE: CC0_InoxBrushed: luminância da base efetivo 0.9623 fora da faixa esperada [0.35,0.8] (perfil aco_inox_escovado).
+    P1 materiais/MATERIAL_ROUGHNESS: CC0_EPDMSeal: roughness efetivo 0.5903 fora da faixa esperada [0.8,0.94] (perfil borracha).
+[APROVADO_COM_RESSALVAS] D:\REA SITES\biblioteca-3d\modelos\fabricantes\generant-4gdr-1000b\4GDR-1000B.glb  (P0:0F/0W P1:0F/0W P2:0F/1W P3:0F/2W)
+[APROVADO_COM_RESSALVAS] D:\REA SITES\biblioteca-3d\modelos\fabricantes\generant-4gdr-500b\4GDR-500B.glb  (P0:0F/0W P1:0F/0W P2:0F/1W P3:0F/2W)
+[APROVADO_COM_RESSALVAS] D:\REA SITES\biblioteca-3d\modelos\fabricantes\generant-crv-4\CRV-4.glb  (P0:0F/0W P1:0F/0W P2:0F/5W P3:0F/5W)
+[APROVADO_COM_RESSALVAS] D:\REA SITES\biblioteca-3d\modelos\fabricantes\generant-crv-500b\CRV-500B.glb  (P0:0F/0W P1:0F/0W P2:0F/1W P3:0F/1W)
+[APROVADO_COM_RESSALVAS] D:\REA SITES\biblioteca-3d\modelos\fabricantes\generant-cv-375\CV-375.glb  (P0:0F/0W P1:0F/0W P2:0F/4W P3:0F/5W)
+[APROVADO_COM_RESSALVAS] D:\REA SITES\biblioteca-3d\modelos\fabricantes\generant-pmv-2f\PMV-2F.glb  (P0:0F/0W P1:0F/0W P2:0F/1W P3:0F/2W)
+[APROVADO_TECNICAMENTE] D:\REA SITES\biblioteca-3d\modelos\flange-demo\source\mcp-validation-test.glb  (P0:0F/0W P1:0F/0W P2:0F/0W P3:0F/0W)
+[REPROVADO] D:\REA SITES\biblioteca-3d\modelos\flange-demo\web\flange-demo.glb  (P0:2F/0W P1:2F/2W P2:0F/3W P3:0F/5W)
+    P0 texturas/NORMAL_MAP_INVALID: Normal map inválido: 100% dos pixels decodificam vetores com z ≤ 0 ou comprimento fora de [0.5, 1.5] (média RGB (0, 0, 0)).
+    P0 texturas/NORMAL_MAP_INVALID: Normal map inválido: 100% dos pixels decodificam vetores com z ≤ 0 ou comprimento fora de [0.5, 1.5] (média RGB (0, 0, 0)).
+    P1 materiais/MATERIAL_ROUGHNESS: Mat_Inox_Escovado: roughness efetivo 0 fora da faixa esperada [0.2,0.42] (perfil aco_inox_escovado).
+    P1 materiais/MATERIAL_ROUGHNESS: Mat_Inox_Usinado: roughness efetivo 0 fora da faixa esperada [0.14,0.3] (perfil aco_inox_escovado).
+[REPROVADO] D:\REA SITES\biblioteca-3d\modelos\valve-demo-blender-ref\web\valve-demo.glb  (P0:1F/0W P1:4F/1W P2:0F/4W P3:0F/6W)
+    P1 estrutura/KHRONOS_ACCESSOR_VECTOR3_NON_UNIT: Khronos ACCESSOR_VECTOR3_NON_UNIT ×113: Vector3 at accessor indices 12..14 is not of unit length: 0.
+    P0 texturas/NORMAL_MAP_INVALID: Normal map inválido: 100% dos pixels decodificam vetores com z ≤ 0 ou comprimento fora de [0.5, 1.5] (média RGB (0, 0, 0)).
+    P1 materiais/MATERIAL_ROUGHNESS: Mat_Inox_Escovado: roughness efetivo 0 fora da faixa esperada [0.2,0.42] (perfil aco_inox_escovado).
+    P1 geometria/TANGENTS_INVALID: Valve_ActuatorWheel#0: 113 tangentes nulas (5.8217%), 0 com w ≠ ±1 — normal map e anisotropia quebram nesses vértices.
+    P1 geometria/DEGENERATE_TRIANGLES: Valve_ActuatorWheel#0: 1146 triângulos degenerados (80.70%).
+[REPROVADO] D:\REA SITES\biblioteca-3d\modelos\valve-demo\web\valve-demo.glb  (P0:6F/0W P1:6F/6W P2:0F/3W P3:0F/13W)
+    P0 texturas/NORMAL_MAP_INVALID: Normal map inválido: 100% dos pixels decodificam vetores com z ≤ 0 ou comprimento fora de [0.5, 1.5] (média RGB (0, 0, 0)).
+    P0 texturas/NORMAL_MAP_INVALID: Normal map inválido: 100% dos pixels decodificam vetores com z ≤ 0 ou comprimento fora de [0.5, 1.5] (média RGB (0, 0, 0)).
+    P0 texturas/NORMAL_MAP_INVALID: Normal map inválido: 100% dos pixels decodificam vetores com z ≤ 0 ou comprimento fora de [0.5, 1.5] (média RGB (0, 0, 0)).
+    P0 texturas/NORMAL_MAP_INVALID: Normal map inválido: 100% dos pixels decodificam vetores com z ≤ 0 ou comprimento fora de [0.5, 1.5] (média RGB (0, 0, 0)).
+    P0 texturas/NORMAL_MAP_INVALID: Normal map inválido: 100% dos pixels decodificam vetores com z ≤ 0 ou comprimento fora de [0.5, 1.5] (média RGB (0, 0, 0)).
+    P0 texturas/NORMAL_MAP_INVALID: Normal map inválido: 100% dos pixels decodificam vetores com z ≤ 0 ou comprimento fora de [0.5, 1.5] (média RGB (0, 0, 0)).
+    P1 materiais/MATERIAL_ROUGHNESS: Mat_Valve_GripRubber: roughness efetivo 0 fora da faixa esperada [0.64,0.76] (perfil borracha).
+    P1 materiais/MATERIAL_ROUGHNESS: Mat_Valve_CastBronze: roughness efetivo 0 fora da faixa esperada [0.35,0.47] (perfil bronze).
+    P1 materiais/MATERIAL_ROUGHNESS: Mat_Valve_MachinedBrass: roughness efetivo 0 fora da faixa esperada [0.23,0.34] (perfil latao).
+    P1 materiais/MATERIAL_ROUGHNESS: Mat_Inox_Polido: roughness efetivo 0 fora da faixa esperada [0.14,0.22] (perfil aco_inox_polido).
+    P1 materiais/MATERIAL_ROUGHNESS: Mat_Inox_Escovado: roughness efetivo 0 fora da faixa esperada [0.2,0.42] (perfil aco_inox_escovado).
+    P1 materiais/MATERIAL_ROUGHNESS: Mat_Valve_Elastomer: roughness efetivo 0 fora da faixa esperada [0.83,0.93] (perfil borracha).
+[REPROVADO] D:\REA SITES\premium-web-lab\public\models\flange-demo.glb  (P0:2F/0W P1:2F/2W P2:0F/3W P3:0F/5W)  [cópia idêntica]
+    P0 texturas/NORMAL_MAP_INVALID: Normal map inválido: 100% dos pixels decodificam vetores com z ≤ 0 ou comprimento fora de [0.5, 1.5] (média RGB (0, 0, 0)).
+    P0 texturas/NORMAL_MAP_INVALID: Normal map inválido: 100% dos pixels decodificam vetores com z ≤ 0 ou comprimento fora de [0.5, 1.5] (média RGB (0, 0, 0)).
+    P1 materiais/MATERIAL_ROUGHNESS: Mat_Inox_Escovado: roughness efetivo 0 fora da faixa esperada [0.2,0.42] (perfil aco_inox_escovado).
+    P1 materiais/MATERIAL_ROUGHNESS: Mat_Inox_Usinado: roughness efetivo 0 fora da faixa esperada [0.14,0.3] (perfil aco_inox_escovado).
+[REPROVADO] D:\REA SITES\premium-web-lab\public\models\valve-demo-blender-ref.glb  (P0:1F/0W P1:4F/1W P2:0F/4W P3:0F/6W)  [cópia idêntica]
+    P1 estrutura/KHRONOS_ACCESSOR_VECTOR3_NON_UNIT: Khronos ACCESSOR_VECTOR3_NON_UNIT ×113: Vector3 at accessor indices 12..14 is not of unit length: 0.
+    P0 texturas/NORMAL_MAP_INVALID: Normal map inválido: 100% dos pixels decodificam vetores com z ≤ 0 ou comprimento fora de [0.5, 1.5] (média RGB (0, 0, 0)).
+    P1 materiais/MATERIAL_ROUGHNESS: Mat_Inox_Escovado: roughness efetivo 0 fora da faixa esperada [0.2,0.42] (perfil aco_inox_escovado).
+    P1 geometria/TANGENTS_INVALID: Valve_ActuatorWheel#0: 113 tangentes nulas (5.8217%), 0 com w ≠ ±1 — normal map e anisotropia quebram nesses vértices.
+    P1 geometria/DEGENERATE_TRIANGLES: Valve_ActuatorWheel#0: 1146 triângulos degenerados (80.70%).
+[REPROVADO] D:\REA SITES\premium-web-lab\public\models\valve-demo.glb  (P0:6F/0W P1:6F/6W P2:0F/3W P3:0F/13W)  [cópia idêntica]
+    P0 texturas/NORMAL_MAP_INVALID: Normal map inválido: 100% dos pixels decodificam vetores com z ≤ 0 ou comprimento fora de [0.5, 1.5] (média RGB (0, 0, 0)).
+    P0 texturas/NORMAL_MAP_INVALID: Normal map inválido: 100% dos pixels decodificam vetores com z ≤ 0 ou comprimento fora de [0.5, 1.5] (média RGB (0, 0, 0)).
+    P0 texturas/NORMAL_MAP_INVALID: Normal map inválido: 100% dos pixels decodificam vetores com z ≤ 0 ou comprimento fora de [0.5, 1.5] (média RGB (0, 0, 0)).
+    P0 texturas/NORMAL_MAP_INVALID: Normal map inválido: 100% dos pixels decodificam vetores com z ≤ 0 ou comprimento fora de [0.5, 1.5] (média RGB (0, 0, 0)).
+    P0 texturas/NORMAL_MAP_INVALID: Normal map inválido: 100% dos pixels decodificam vetores com z ≤ 0 ou comprimento fora de [0.5, 1.5] (média RGB (0, 0, 0)).
+    P0 texturas/NORMAL_MAP_INVALID: Normal map inválido: 100% dos pixels decodificam vetores com z ≤ 0 ou comprimento fora de [0.5, 1.5] (média RGB (0, 0, 0)).
+    P1 materiais/MATERIAL_ROUGHNESS: Mat_Valve_GripRubber: roughness efetivo 0 fora da faixa esperada [0.64,0.76] (perfil borracha).
+    P1 materiais/MATERIAL_ROUGHNESS: Mat_Valve_CastBronze: roughness efetivo 0 fora da faixa esperada [0.35,0.47] (perfil bronze).
+    P1 materiais/MATERIAL_ROUGHNESS: Mat_Valve_MachinedBrass: roughness efetivo 0 fora da faixa esperada [0.23,0.34] (perfil latao).
+    P1 materiais/MATERIAL_ROUGHNESS: Mat_Inox_Polido: roughness efetivo 0 fora da faixa esperada [0.14,0.22] (perfil aco_inox_polido).
+    P1 materiais/MATERIAL_ROUGHNESS: Mat_Inox_Escovado: roughness efetivo 0 fora da faixa esperada [0.2,0.42] (perfil aco_inox_escovado).
+    P1 materiais/MATERIAL_ROUGHNESS: Mat_Valve_Elastomer: roughness efetivo 0 fora da faixa esperada [0.83,0.93] (perfil borracha).
+
+16 asset(s) · perfil DEVELOPMENT · Aprovado com ressalvas: 7 · Reprovado: 8 · Aprovado tecnicamente: 1
+  json: D:\REA SITES\docs\missao-03-1b-1-validator\resultados-consolidados.json
+  csv: D:\REA SITES\docs\missao-03-1b-1-validator\resumo-assets.csv
+  matrix: D:\REA SITES\docs\missao-03-1b-1-validator\matriz-qualidade.csv
+  html: D:\REA SITES\docs\missao-03-1b-1-validator\relatorio-qualidade.html
+Código de saída: 1

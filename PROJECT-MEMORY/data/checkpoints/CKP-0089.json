@@ -1,0 +1,63 @@
+{
+  "id": "CKP-0089",
+  "mission": "M-F4",
+  "agent": "Antigravity",
+  "at": "2026-12-21T11:31:05-03:00",
+  "kind": "MANUAL",
+  "step": "GLBs desktop (3.36MB) e mobile (2.88MB) aprovados com 0 FAIL no asset-validator",
+  "done": [
+    "Pesquisa HEROSE 01321",
+    "Modelo B-Rep 16 pecas FreeCAD",
+    "Texturas PBR CC0 + placa S. Tarif",
+    "GLBs desktop e mobile validados 0 FAIL",
+    "Sistema cryo GLSL e VFX criado"
+  ],
+  "pending": [
+    "Rota /lab/criogenico",
+    "Testes cryo-vfx.test.mjs",
+    "Storyboard Figma MCP",
+    "Videos e metricas desktop/mobile",
+    "Relatorio e encerramento F4"
+  ],
+  "tests": [],
+  "resumePoint": "Criar rota /lab/criogenico, testes unitarios cryo-vfx e direcao no Figma MCP",
+  "notes": "",
+  "activeWork": [
+    "WRK-0024"
+  ],
+  "memoryRevision": 478,
+  "dataHash": "1d4a61779953392a",
+  "files": [
+    {
+      "path": "experimentos-3d/f4-criogenico/freecad/build_cryo_valve.py",
+      "exists": true,
+      "kind": "file",
+      "bytes": 17971,
+      "sha256": "5d30734a8a2814215bbb119408cc78c474168cd50f6afd0ee2f1e8727e5303ce"
+    },
+    {
+      "path": "experimentos-3d/f4-criogenico/blender/build_cryo_glbs.py",
+      "exists": true,
+      "kind": "file",
+      "bytes": 15916,
+      "sha256": "37992a3a1b7377006a262b2e4e0afb3deb883ef07b7ed2f1377d6ce425ee22f5"
+    },
+    {
+      "path": "premium-react-engine/public/models/s-tarif-criogenico/s-tarif-criogenico-desktop.glb",
+      "exists": true,
+      "kind": "file",
+      "bytes": 3365496,
+      "sha256": "a42b664b3ff79df59e3aab248ae67ae44ef3bb5aaa8145378b157964a5790b09"
+    },
+    {
+      "path": "premium-react-engine/public/models/s-tarif-criogenico/s-tarif-criogenico-mobile.glb",
+      "exists": true,
+      "kind": "file",
+      "bytes": 2886484,
+      "sha256": "117bec05832239275ea76ff5287c604adbd0a2d4f123d61b0287dc07e653a86e"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-21T11:31:25-03:00",
+  "updatedBy": "Antigravity"
+}

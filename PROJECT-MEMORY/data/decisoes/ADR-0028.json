@@ -1,0 +1,35 @@
+{
+  "id": "ADR-0028",
+  "title": "Roadmap oficial F0→F1→F3→F4→F2→F5→F6→F7→F8→F9 e início da F1 pelo Antigravity",
+  "topic": "roadmap-oficial-f1",
+  "date": "2026-12-17",
+  "problem": "Oficializar a reorganização do roadmap e autorizar o início da F1 sem perder missões, requisitos ou evidências.",
+  "context": "Confirma e oficializa a ADR-0024 (não a substitui).",
+  "alternatives": null,
+  "criteria": null,
+  "decision": "Ordem oficial de execução F0 → F1 → F3 → F4 → F2 → F5 → F6 → F7 → F8 → F9 (confirma ADR-0024). Identificadores históricos e todas as missões anteriores preservados, sem excluir requisitos ou evidências. M-03.1B.3 permanece vinculada à F2. F1 registrada como M-F1 e autorizada (APR-0011), executada pelo Antigravity; Claude Code faz auditoria independente.",
+  "rationale": null,
+  "consequences": null,
+  "limitations": "Não autoriza a F3 nem outras fases; cada fase exige approval record INICIO de Samuel. Sem deploy, push, promoção de GLBs ou atualização de dependências.",
+  "owner": "Samuel Tarif",
+  "status": "ACEITA",
+  "evidence": "Samuel Tarif, PRM-0013 (cmsg_01VV156pVjM3DQV5Rg9qvr8hEFUSTGE9vEnR4GMev1p8L4, 2026-12-17 09:18 BRT), texto integral em prompts/PRM-0013/texto-original.md",
+  "supersedes": null,
+  "tags": [
+    "governanca",
+    "fizzi",
+    "roadmap"
+  ],
+  "sourceLevel": "SAMUEL",
+  "rev": 2,
+  "updatedAt": "2026-12-17T09:21:19-03:00",
+  "updatedBy": "Claude Code",
+  "approvalId": "APR-0011",
+  "acceptedAt": "2026-12-17T09:21:19-03:00",
+  "previous": {
+    "status": "PROPOSTA",
+    "decision": "Ordem oficial de execução F0 → F1 → F3 → F4 → F2 → F5 → F6 → F7 → F8 → F9 (confirma ADR-0024). Identificadores históricos e todas as missões anteriores preservados, sem excluir requisitos ou evidências. M-03.1B.3 permanece vinculada à F2. F1 registrada como M-F1 e autorizada (APR-0011), executada pelo Antigravity; Claude Code faz auditoria independente.",
+    "title": "Roadmap oficial F0→F1→F3→F4→F2→F5→F6→F7→F8→F9 e início da F1 pelo Antigravity",
+    "owner": "Claude Code"
+  }
+}

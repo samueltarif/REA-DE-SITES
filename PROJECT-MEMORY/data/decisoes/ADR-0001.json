@@ -1,0 +1,27 @@
+{
+  "id": "ADR-0001",
+  "title": "Prioridade para 3D real interativo",
+  "topic": "abordagem-3d",
+  "date": "2026-12-16",
+  "problem": "Como entregar a experiência principal?",
+  "context": null,
+  "alternatives": "Vídeo de IA por scroll; sequência de imagens; 3D real",
+  "criteria": null,
+  "decision": "Geometria 3D real em tempo real; vídeo de IA e sequência de imagens não substituem a experiência principal.",
+  "rationale": "Exigência de interatividade (rotação, desmontagem, personalização).",
+  "consequences": "Exige pipeline de assets e otimização.",
+  "limitations": null,
+  "owner": "Samuel Tarif",
+  "status": "ACEITA",
+  "evidence": "Prompt Missão 00.1 (Samuel Tarif, 2026-12-16) §11",
+  "supersedes": null,
+  "tags": [
+    "ui-comercial",
+    "vfx",
+    "camera"
+  ],
+  "sourceLevel": "SAMUEL",
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:50-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

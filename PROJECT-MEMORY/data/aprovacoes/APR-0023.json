@@ -1,0 +1,18 @@
+{
+  "id": "APR-0023",
+  "mission": "M-F3.3",
+  "scope": "VISUAL",
+  "decision": "APROVADO_COM_RESSALVAS",
+  "planVersion": null,
+  "date": "2026-12-17T16:26:33-03:00",
+  "approver": "Samuel Tarif",
+  "approvedScope": "Laboratorio WebGL /lab/vitaminas, 3 variantes GLB e controles interativos testados pessoalmente por Samuel.",
+  "evidence": "PRM-0020 (Samuel Tarif, 2026-12-17T16:24:02-03:00): Aprovo a M-F3.3 com ressalvas apos realizar pessoalmente os testes no navegador.",
+  "caveats": "10 pontos levantados nos testes humanos transferidos para investigacao e correcao na M-F3.4.",
+  "pendingRequirements": "",
+  "recordedBy": "Antigravity",
+  "trustNote": "Registro local sem autenticação: válido somente com evidência rastreável da manifestação explícita de Samuel Tarif. Silêncio não é aprovação.",
+  "rev": 1,
+  "updatedAt": "2026-12-17T16:26:33-03:00",
+  "updatedBy": "Antigravity"
+}

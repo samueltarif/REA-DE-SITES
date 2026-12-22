@@ -1,0 +1,36 @@
+{
+  "id": "CON-0002",
+  "platform": "Claude (plano Pro)",
+  "plan": "Pro",
+  "model": null,
+  "mission": null,
+  "observedAt": "2026-12-16",
+  "observedAtPrecision": "dia (horário desconhecido)",
+  "source": "Capturas de tela informadas por Samuel (horário de São Paulo)",
+  "metrics": [
+    {
+      "name": "Sessão Claude Pro",
+      "value": 28,
+      "unit": "PERCENT",
+      "windowId": null
+    },
+    {
+      "name": "Uso semanal",
+      "value": 4,
+      "unit": "PERCENT",
+      "windowId": null
+    },
+    {
+      "name": "Créditos promocionais Duet",
+      "value": 2.43,
+      "unit": "USD",
+      "windowId": null,
+      "limit": "US$ 75 por janela de 24 h; US$ 500 por janela semanal (observado em 16/12/2026)"
+    }
+  ],
+  "financialCostConfirmed": null,
+  "notes": "Após auditoria 03.1B.0",
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:54-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

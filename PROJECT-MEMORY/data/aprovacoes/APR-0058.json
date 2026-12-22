@@ -1,0 +1,18 @@
+{
+  "id": "APR-0058",
+  "mission": "M-CAT-09.1",
+  "scope": "VISUAL",
+  "decision": "APROVADO",
+  "planVersion": null,
+  "date": "2026-12-22",
+  "approver": "Samuel Tarif",
+  "approvedScope": "",
+  "evidence": "Samuel Tarif (2026-12-22T17:15:09Z, thread do projeto, cmsg_01VV156pVjM3DQV5Rg9qvr8hHDnyke77hPZyjNXRjdGPr8, PRM-0035): 'Aprovo visualmente o refinamento do Generant.'",
+  "caveats": "Aprovacao somente visual. ERR-0099 e ERR-0100 (licenca do CAD) continuam abertas; geometria fora do repositorio publico.",
+  "pendingRequirements": "",
+  "recordedBy": "Claude Code",
+  "trustNote": "Registro local sem autenticação: válido somente com evidência rastreável da manifestação explícita de Samuel Tarif. Silêncio não é aprovação.",
+  "rev": 1,
+  "updatedAt": "2026-12-22T14:27:11-03:00",
+  "updatedBy": "Claude Code"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "WRK-0003",
+  "agent": "Claude Code",
+  "mission": "M-00.1A",
+  "startedAt": "2026-12-17T08:16:23-03:00",
+  "authorizedPaths": [
+    "PROJECT-MEMORY/",
+    "skills/project-continuity/",
+    "docs/missao-00-1a-sincronizacao-memoria/",
+    "AGENTS.md",
+    "CLAUDE.md"
+  ],
+  "responsibilities": "Sincronização da memória e roadmap proposto",
+  "dependencies": [],
+  "status": "ATIVO",
+  "source": "registrado pela CLI",
+  "rev": 1,
+  "updatedAt": "2026-12-17T08:16:23-03:00",
+  "updatedBy": "Claude Code"
+}

@@ -1,0 +1,69 @@
+{
+  "subcategory": null,
+  "tags": [
+    "webgl",
+    "morango",
+    "gomas",
+    "violeta",
+    "shadows"
+  ],
+  "discoveredAt": "2026-12-17",
+  "originMission": null,
+  "identifiedInMission": "M-F3.4",
+  "discoveredBy": "Antigravity",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": "Adicionadas UVs e texturas morango_polpa_{albedo,orm,normal}, micro-normal/roughness + Fresnel rubi nas gomas sem dupla transmissao (ERR-0064 preservado), AO nas framboesas, nervuras nas folhas, tampa sem clearcoat com Environment em Suspense proprio e shadowMaterial no piso sem ContactShadows ao isolar agua.",
+  "fixedAt": "2026-12-17T17:02:07-03:00",
+  "fixedBy": "Antigravity",
+  "testsRun": [
+    "Playwright /lab/vitaminas D3D11 + asset-validator exit 0"
+  ],
+  "resultBefore": null,
+  "resultAfter": "10 pontos dos testes humanos resolvidos em 37-60 FPS (GPU Intel UHD D3D11), 0 erros console/pagina.",
+  "recurrenceRisk": null,
+  "prevention": null,
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-17T17:01:25-03:00",
+      "by": "Antigravity",
+      "note": "registro inicial"
+    }
+  ],
+  "fixEvidence": [
+    "D:\\REA SITES\\docs\\missao-f3-4-organicos\\comparativos\\comp-gomas.png",
+    "D:\\REA SITES\\docs\\missao-f3-4-organicos\\comparativos\\comp-frutas.png",
+    "D:\\REA SITES\\docs\\missao-f3-4-organicos\\comparativos\\comp-iluminacao.png",
+    "D:\\REA SITES\\docs\\missao-f3-4-organicos\\comparativos\\comp-agua-piso.png",
+    "D:\\REA SITES\\docs\\missao-f3-4-organicos\\comparativos\\comp-mobile.png"
+  ],
+  "sourceLevel": null,
+  "id": "ERR-0065",
+  "title": "Morango cortado sem UV e gomas/tampa lavadas em WebGL (testes humanos M-F3.3 -> M-F3.4)",
+  "category": "MATERIAIS_PBR",
+  "classification": "DEFEITO",
+  "status": "CORRIGIDO",
+  "severity": "P1",
+  "symptoms": "Morango_Hero_Cortado sem mapa UV renderizava interior branco; gomas com sheen rosa ficavam rosadas; tampa com clearcoat e Environment sem Suspense suspendia/estourava no Violeta; ContactShadows estatico manchava piso ao isolar agua.",
+  "evidence": [
+    "D:\\REA SITES\\docs\\missao-f3-4-organicos\\comparativos\\antes-01-violeta-tampa-painel.png",
+    "D:\\REA SITES\\docs\\missao-f3-4-organicos\\comparativos\\antes-02-agua-mancha-piso.png",
+    "D:\\REA SITES\\docs\\missao-f3-4-organicos\\comparativos\\antes-03-frutas-e-gomas.png"
+  ],
+  "rev": 2,
+  "updatedAt": "2026-12-17T17:02:07-03:00",
+  "updatedBy": "Antigravity"
+}

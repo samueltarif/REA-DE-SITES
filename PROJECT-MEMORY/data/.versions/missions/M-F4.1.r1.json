@@ -1,0 +1,29 @@
+{
+  "id": "M-F4.1",
+  "title": "F4.1 — Refinamento artístico e realismo industrial da válvula criogênica",
+  "order": 4.1,
+  "state": "PLANEJADA",
+  "objective": "Auditar, corrigir e elevar geometria HEROSE 01321 DN25, materiais, congelamento, névoa, fluxo interno, mecânica, iluminação e desempenho do /lab/criogenico",
+  "sourceLevel": "PLANEJAMENTO",
+  "agents": [],
+  "historical": false,
+  "dependencies": [
+    "M-F4"
+  ],
+  "evidence": [],
+  "conflicts": [],
+  "notes": "",
+  "preflightCategories": [],
+  "relatedErrors": [],
+  "approvalIds": [],
+  "humanReview": {
+    "status": "NAO_APLICAVEL"
+  },
+  "authorization": {
+    "status": "NAO_AUTORIZADA"
+  },
+  "technical": {},
+  "rev": 1,
+  "updatedAt": "2026-12-21T12:58:49-03:00",
+  "updatedBy": "Claude Code"
+}

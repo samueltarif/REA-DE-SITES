@@ -1,0 +1,453 @@
+{
+  "modelId": "valve-demo",
+  "displayName": "Válvula de Controle Conceitual Série V-08",
+  "sourcePipeline": "freecad-parametric",
+  "demonstrativeOnly": true,
+  "certifiedStandard": null,
+  "disclaimer": "Equipamento industrial conceitual demonstrativo desenvolvido exclusivamente para prova de conceito CAD-to-Web (FreeCAD -> Blender -> Three.js), montagem animada e VFX. Sem certificação dimensional, de pressão ou normativa.",
+  "freecadVersion": "26.3.0",
+  "units": "mm",
+  "mmToMetersFactor": 0.001,
+  "paramsMm": {
+    "bodyOuterRadiusMm": 44.0,
+    "bodyHeightMm": 88.0,
+    "barrelOuterRadiusMm": 29.0,
+    "barrelLengthMm": 164.0,
+    "boreRadiusMm": 17.5,
+    "chamberRadiusMm": 31.0,
+    "chamberHeightMm": 62.0,
+    "neckOuterRadiusMm": 24.0,
+    "neckTopZMm": 60.0,
+    "flangeOuterRadiusMm": 52.0,
+    "flangeThicknessMm": 16.0,
+    "flangeRaisedRadiusMm": 32.0,
+    "flangeBoltCircleRadiusMm": 38.0,
+    "flangeBoltHoleRadiusMm": 4.8,
+    "ballRadiusMm": 24.0,
+    "ballBoreRadiusMm": 14.5,
+    "stemRadiusMm": 7.8,
+    "stemBottomZMm": 21.0,
+    "stemTopZMm": 104.0,
+    "leverLengthMm": 122.0
+  },
+  "tessellation": {
+    "linearDeflectionMm": 0.025,
+    "angularDeflectionRad": 0.045,
+    "relative": false
+  },
+  "globalBoundsMm": {
+    "xMinMm": -105.0,
+    "xMaxMm": 122.0,
+    "yMinMm": -52.0,
+    "yMaxMm": 52.0,
+    "zMinMm": -52.0,
+    "zMaxMm": 118.0,
+    "widthMm": 227.0,
+    "depthMm": 104.0,
+    "heightMm": 170.0
+  },
+  "artifacts": {
+    "fcstd": "biblioteca-3d/modelos/valve-demo/source/valve-demo.FCStd",
+    "step": "biblioteca-3d/modelos/valve-demo/source/valve-demo.step"
+  },
+  "parts": [
+    {
+      "name": "Valve_BodyCore",
+      "label": "Corpo Principal Fundido",
+      "materialId": "Mat_Valve_CastBronze",
+      "meshFile": "meshes/Valve_BodyCore.obj",
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "stage": [
+        0.0,
+        0.1
+      ],
+      "volumeMm3": 258126.856,
+      "isValid": true,
+      "points": 4217,
+      "facets": 8434,
+      "boundsMm": {
+        "xMinMm": -82.0,
+        "xMaxMm": 82.0,
+        "yMinMm": -24.0,
+        "yMaxMm": 44.0,
+        "zMinMm": -48.0,
+        "zMaxMm": 60.0,
+        "widthMm": 164.0,
+        "depthMm": 68.0,
+        "heightMm": 108.0
+      },
+      "solidBoundsMm": [
+        {
+          "xMinMm": -82.0,
+          "xMaxMm": 82.0,
+          "yMinMm": -24.0,
+          "yMaxMm": 44.0,
+          "zMinMm": -48.0,
+          "zMaxMm": 60.0,
+          "widthMm": 164.0,
+          "depthMm": 68.0,
+          "heightMm": 108.0
+        }
+      ]
+    },
+    {
+      "name": "Valve_CutawayCap",
+      "label": "Tampa Frontal de Inspeção",
+      "materialId": "Mat_Valve_CastBronze",
+      "meshFile": "meshes/Valve_CutawayCap.obj",
+      "explode": [
+        0,
+        0,
+        0.165
+      ],
+      "stage": [
+        0.05,
+        0.4
+      ],
+      "volumeMm3": 228574.916,
+      "isValid": true,
+      "points": 2248,
+      "facets": 4492,
+      "boundsMm": {
+        "xMinMm": -82.0,
+        "xMaxMm": 82.0,
+        "yMinMm": -44.0,
+        "yMaxMm": 0.0,
+        "zMinMm": -44.0,
+        "zMaxMm": 44.0,
+        "widthMm": 164.0,
+        "depthMm": 44.0,
+        "heightMm": 88.0
+      },
+      "solidBoundsMm": [
+        {
+          "xMinMm": -82.0,
+          "xMaxMm": 82.0,
+          "yMinMm": -44.0,
+          "yMaxMm": 0.0,
+          "zMinMm": -44.0,
+          "zMaxMm": 44.0,
+          "widthMm": 164.0,
+          "depthMm": 44.0,
+          "heightMm": 88.0
+        }
+      ]
+    },
+    {
+      "name": "Valve_InletFlange",
+      "label": "Contra-Flange Entrada (-X)",
+      "materialId": "Mat_Inox_Escovado",
+      "meshFile": "meshes/Valve_InletFlange.obj",
+      "explode": [
+        -0.085,
+        0,
+        0
+      ],
+      "stage": [
+        0.0,
+        0.3
+      ],
+      "volumeMm3": 123130.496,
+      "isValid": true,
+      "points": 4528,
+      "facets": 9056,
+      "boundsMm": {
+        "xMinMm": -105.0,
+        "xMaxMm": -80.0,
+        "yMinMm": -52.0,
+        "yMaxMm": 52.0,
+        "zMinMm": -52.0,
+        "zMaxMm": 52.0,
+        "widthMm": 25.0,
+        "depthMm": 104.0,
+        "heightMm": 104.0
+      },
+      "solidBoundsMm": [
+        {
+          "xMinMm": -105.0,
+          "xMaxMm": -80.0,
+          "yMinMm": -52.0,
+          "yMaxMm": 52.0,
+          "zMinMm": -52.0,
+          "zMaxMm": 52.0,
+          "widthMm": 25.0,
+          "depthMm": 104.0,
+          "heightMm": 104.0
+        }
+      ]
+    },
+    {
+      "name": "Valve_OutletFlange",
+      "label": "Contra-Flange Saída (+X)",
+      "materialId": "Mat_Inox_Escovado",
+      "meshFile": "meshes/Valve_OutletFlange.obj",
+      "explode": [
+        0.085,
+        0,
+        0
+      ],
+      "stage": [
+        0.0,
+        0.3
+      ],
+      "volumeMm3": 123130.496,
+      "isValid": true,
+      "points": 4528,
+      "facets": 9056,
+      "boundsMm": {
+        "xMinMm": 80.0,
+        "xMaxMm": 105.0,
+        "yMinMm": -52.0,
+        "yMaxMm": 52.0,
+        "zMinMm": -52.0,
+        "zMaxMm": 52.0,
+        "widthMm": 25.0,
+        "depthMm": 104.0,
+        "heightMm": 104.0
+      },
+      "solidBoundsMm": [
+        {
+          "xMinMm": 80.0,
+          "xMaxMm": 105.0,
+          "yMinMm": -52.0,
+          "yMaxMm": 52.0,
+          "zMinMm": -52.0,
+          "zMaxMm": 52.0,
+          "widthMm": 25.0,
+          "depthMm": 104.0,
+          "heightMm": 104.0
+        }
+      ]
+    },
+    {
+      "name": "Valve_SeatSeal",
+      "label": "Anéis de Vedação EPDM/PTFE",
+      "materialId": "Mat_Valve_Elastomer",
+      "meshFile": "meshes/Valve_SeatSeal.obj",
+      "explode": [
+        0,
+        0,
+        0.105
+      ],
+      "stage": [
+        0.42,
+        0.78
+      ],
+      "volumeMm3": 14702.654,
+      "isValid": true,
+      "points": 2240,
+      "facets": 4480,
+      "boundsMm": {
+        "xMinMm": -29.5,
+        "xMaxMm": 29.5,
+        "yMinMm": -27.5,
+        "yMaxMm": 27.5,
+        "zMinMm": -27.5,
+        "zMaxMm": 27.5,
+        "widthMm": 59.0,
+        "depthMm": 55.0,
+        "heightMm": 55.0
+      },
+      "solidBoundsMm": [
+        {
+          "xMinMm": -29.5,
+          "xMaxMm": -24.3,
+          "yMinMm": -27.5,
+          "yMaxMm": 27.5,
+          "zMinMm": -27.5,
+          "zMaxMm": 27.5,
+          "widthMm": 5.2,
+          "depthMm": 55.0,
+          "heightMm": 55.0
+        },
+        {
+          "xMinMm": 24.3,
+          "xMaxMm": 29.5,
+          "yMinMm": -27.5,
+          "yMaxMm": 27.5,
+          "zMinMm": -27.5,
+          "zMaxMm": 27.5,
+          "widthMm": 5.2,
+          "depthMm": 55.0,
+          "heightMm": 55.0
+        }
+      ]
+    },
+    {
+      "name": "Valve_ControlBall",
+      "label": "Esfera de Controle Usinada",
+      "materialId": "Mat_Inox_Polido",
+      "meshFile": "meshes/Valve_ControlBall.obj",
+      "explode": [
+        0,
+        0,
+        0.048
+      ],
+      "stage": [
+        0.62,
+        1.0
+      ],
+      "volumeMm3": 29044.103,
+      "isValid": true,
+      "points": 16685,
+      "facets": 33370,
+      "boundsMm": {
+        "xMinMm": -19.1246,
+        "xMaxMm": 19.1246,
+        "yMinMm": -24.0,
+        "yMaxMm": 24.0,
+        "zMinMm": -24.0,
+        "zMaxMm": 23.8103,
+        "widthMm": 38.2492,
+        "depthMm": 48.0,
+        "heightMm": 47.8103
+      },
+      "solidBoundsMm": [
+        {
+          "xMinMm": -19.1246,
+          "xMaxMm": 19.1246,
+          "yMinMm": -24.0,
+          "yMaxMm": 24.0,
+          "zMinMm": -24.0,
+          "zMaxMm": 23.8103,
+          "widthMm": 38.2492,
+          "depthMm": 48.0,
+          "heightMm": 47.8103
+        }
+      ]
+    },
+    {
+      "name": "Valve_BonnetGland",
+      "label": "Castelo & Porca Sextavada",
+      "materialId": "Mat_Valve_MachinedBrass",
+      "meshFile": "meshes/Valve_BonnetGland.obj",
+      "explode": [
+        0,
+        0.068,
+        0
+      ],
+      "stage": [
+        0.35,
+        0.72
+      ],
+      "volumeMm3": 41749.867,
+      "isValid": true,
+      "points": 2672,
+      "facets": 5344,
+      "boundsMm": {
+        "xMinMm": -27.0,
+        "xMaxMm": 27.0,
+        "yMinMm": -23.3827,
+        "yMaxMm": 23.3827,
+        "zMinMm": 56.0,
+        "zMaxMm": 88.0,
+        "widthMm": 54.0,
+        "depthMm": 46.7654,
+        "heightMm": 32.0
+      },
+      "solidBoundsMm": [
+        {
+          "xMinMm": -27.0,
+          "xMaxMm": 27.0,
+          "yMinMm": -23.3827,
+          "yMaxMm": 23.3827,
+          "zMinMm": 56.0,
+          "zMaxMm": 88.0,
+          "widthMm": 54.0,
+          "depthMm": 46.7654,
+          "heightMm": 32.0
+        }
+      ]
+    },
+    {
+      "name": "Valve_ControlStem",
+      "label": "Haste de Acionamento Inox",
+      "materialId": "Mat_Inox_Polido",
+      "meshFile": "meshes/Valve_ControlStem.obj",
+      "explode": [
+        0,
+        0.145,
+        0
+      ],
+      "stage": [
+        0.18,
+        0.58
+      ],
+      "volumeMm3": 17074.293,
+      "isValid": true,
+      "points": 1688,
+      "facets": 3372,
+      "boundsMm": {
+        "xMinMm": -11.0,
+        "xMaxMm": 11.0,
+        "yMinMm": -11.0,
+        "yMaxMm": 11.0,
+        "zMinMm": 19.5,
+        "zMaxMm": 104.0,
+        "widthMm": 22.0,
+        "depthMm": 22.0,
+        "heightMm": 84.5
+      },
+      "solidBoundsMm": [
+        {
+          "xMinMm": -11.0,
+          "xMaxMm": 11.0,
+          "yMinMm": -11.0,
+          "yMaxMm": 11.0,
+          "zMinMm": 19.5,
+          "zMaxMm": 104.0,
+          "widthMm": 22.0,
+          "depthMm": 22.0,
+          "heightMm": 84.5
+        }
+      ]
+    },
+    {
+      "name": "Valve_ActuatorWheel",
+      "label": "Alavanca / Volante de Comando",
+      "materialId": "Mat_Valve_GripRubber",
+      "meshFile": "meshes/Valve_ActuatorWheel.obj",
+      "explode": [
+        0,
+        0.195,
+        0
+      ],
+      "stage": [
+        0.0,
+        0.35
+      ],
+      "volumeMm3": 33352.584,
+      "isValid": true,
+      "points": 1234,
+      "facets": 2464,
+      "boundsMm": {
+        "xMinMm": -15.5,
+        "xMaxMm": 122.0,
+        "yMinMm": -15.5,
+        "yMaxMm": 15.5,
+        "zMinMm": 104.0,
+        "zMaxMm": 118.0,
+        "widthMm": 137.5,
+        "depthMm": 31.0,
+        "heightMm": 14.0
+      },
+      "solidBoundsMm": [
+        {
+          "xMinMm": -15.5,
+          "xMaxMm": 122.0,
+          "yMinMm": -15.5,
+          "yMaxMm": 15.5,
+          "zMinMm": 104.0,
+          "zMaxMm": 118.0,
+          "widthMm": 137.5,
+          "depthMm": 31.0,
+          "heightMm": 14.0
+        }
+      ]
+    }
+  ]
+}

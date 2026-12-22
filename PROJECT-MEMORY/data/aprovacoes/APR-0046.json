@@ -1,0 +1,18 @@
+{
+  "id": "APR-0046",
+  "mission": "M-F4.1",
+  "scope": "VISUAL",
+  "decision": "APROVADO_COM_RESSALVAS",
+  "planVersion": null,
+  "date": "2026-12-22",
+  "approver": "Samuel Tarif",
+  "approvedScope": "",
+  "evidence": "Samuel Tarif (2026-12-22T10:54:38Z, thread do projeto, cmsg_01VV156pVjM3DQV5Rg9qvr8hXukUVJMgdyp2JMw5cXmHmo): 'Samuel Tarif aprova com ressalvas a M-F4 e a M-F4.1, preservando o histórico e as pendências existentes.'",
+  "caveats": "Histórico e pendências existentes preservados.",
+  "pendingRequirements": "",
+  "recordedBy": "Claude Code",
+  "trustNote": "Registro local sem autenticação: válido somente com evidência rastreável da manifestação explícita de Samuel Tarif. Silêncio não é aprovação.",
+  "rev": 1,
+  "updatedAt": "2026-12-22T07:54:57-03:00",
+  "updatedBy": "Claude Code"
+}

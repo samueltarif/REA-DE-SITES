@@ -1,0 +1,24 @@
+{
+  "id": "WRK-0020",
+  "agent": "Claude Code",
+  "mission": "M-F3.7",
+  "startedAt": "2026-12-18T15:40:07-03:00",
+  "authorizedPaths": [
+    "premium-react-engine/src/engine/",
+    "premium-react-engine/src/components/site-vitaminas/",
+    "premium-react-engine/src/app/vitaminas/",
+    "premium-react-engine/tests/",
+    "premium-react-engine/public/",
+    "docs/missao-f3-7-refinamento/",
+    "PROJECT-MEMORY/",
+    "ferramentas/verificar-requisitos-site/"
+  ],
+  "responsibilities": "",
+  "dependencies": [],
+  "status": "CONCLUIDO",
+  "source": "registrado pela CLI",
+  "rev": 2,
+  "updatedAt": "2026-12-18T19:36:19-03:00",
+  "updatedBy": "Claude Code",
+  "finishedAt": "2026-12-18T19:36:19-03:00"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "VAL-0018",
+  "mission": "M-F2",
+  "agent": "Claude Code",
+  "date": "2026-12-22T08:22:24-03:00",
+  "result": "PASS",
+  "evidence": [
+    "docs/missao-f2-valvula-v3/RELATORIO-M-F2.md",
+    "docs/missao-f2-valvula-v3/evidencias/paridade_iso.json",
+    "docs/missao-f2-valvula-v3/evidencias/montagem.json"
+  ],
+  "summary": "Criterios da secao 2 cumpridos com modelo de luz igual (so ambiente); render completo difere nas cavidades. v3 promovida para o Site 02; modelos antigos sem promocao.",
+  "isHumanApproval": false,
+  "rev": 1,
+  "updatedAt": "2026-12-22T08:22:24-03:00",
+  "updatedBy": "Claude Code"
+}

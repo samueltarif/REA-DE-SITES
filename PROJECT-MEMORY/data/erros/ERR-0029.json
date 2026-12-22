@@ -1,0 +1,64 @@
+{
+  "subcategory": null,
+  "tags": [
+    "vfx",
+    "coerencia",
+    "montagem"
+  ],
+  "discoveredAt": "2026-12-16",
+  "originMission": null,
+  "identifiedInMission": null,
+  "discoveredBy": null,
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": null,
+  "fixedAt": null,
+  "fixedBy": null,
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": "REG-0004",
+  "regressionTests": [
+    "TST-0105"
+  ],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-16T18:30:00-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial a partir da documentação histórica"
+    }
+  ],
+  "fixEvidence": [],
+  "sourceLevel": "RELATORIO",
+  "id": "ERR-0029",
+  "title": "Coerência VFX: fluxo durante desmontagem, vapor parecendo vazamento e fluxo com válvula fechada",
+  "category": "vfx",
+  "classification": "DEFEITO",
+  "status": "ABERTO",
+  "severity": "P1",
+  "symptoms": "Água visível com válvula desmontada; vapor na haste lido como vazamento.",
+  "evidence": [
+    "docs/auditoria-claude-03-1b/10-AUDITORIA-VFX.md"
+  ],
+  "samuelItems": [
+    48,
+    49,
+    50
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:44-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

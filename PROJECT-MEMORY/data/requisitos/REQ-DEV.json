@@ -1,0 +1,101 @@
+{
+  "id": "REQ-DEV",
+  "title": "Regras de desenvolvimento",
+  "category": "DEV",
+  "source": "Prompt Missão 00.1 (Samuel Tarif, 2026-12-16) §4 e AGENTS.md",
+  "items": [
+    {
+      "id": "REQ-DEV-01",
+      "text": "Máximo de 200 linhas por arquivo de lógica (e bloco script de .vue)",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-DEV-02",
+      "text": "Máximo de 500 linhas nos demais arquivos, exceto auditorias",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-DEV-03",
+      "text": "Modularização",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-DEV-04",
+      "text": "Responsabilidade única",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-DEV-05",
+      "text": "Tipagem adequada",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-DEV-06",
+      "text": "Tratamento de erros",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-DEV-07",
+      "text": "Caminhos configuráveis",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-DEV-08",
+      "text": "Compatibilidade com Windows",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-DEV-09",
+      "text": "Suporte a diretórios contendo espaços",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-DEV-10",
+      "text": "UTF-8",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-DEV-11",
+      "text": "Testes automatizados",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-DEV-12",
+      "text": "Documentação em português brasileiro",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-DEV-13",
+      "text": "Ausência de duplicações desnecessárias",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-DEV-14",
+      "text": "Three.js puro desacoplado da reatividade Vue (shallowRef) e descarte explícito de recursos GPU",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-DEV-15",
+      "text": "Auto é o único modo que ajusta qualidade; Econômico, Alto e Ultra fixos e persistidos em localStorage",
+      "mandatory": true,
+      "status": "PENDENTE"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:48-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

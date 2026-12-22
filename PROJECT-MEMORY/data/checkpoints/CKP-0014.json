@@ -1,0 +1,35 @@
+{
+  "id": "CKP-0014",
+  "mission": "M-00.1C",
+  "agent": "Claude Code",
+  "at": "2026-12-17T09:20:53-03:00",
+  "kind": "MANUAL",
+  "step": "PRM-0013 preservado; M-00.1C (APR-0010) em execução; M-F1 registrada e AUTORIZADA (APR-0011, executor Antigravity)",
+  "done": [
+    "PRM-0013",
+    "APR-0010",
+    "APR-0011",
+    "M-F1 AUTORIZADA"
+  ],
+  "pending": [],
+  "tests": [],
+  "resumePoint": "registrar ADR-0028 (roadmap oficial + F1 + M-03.1B.3 na F2) e ADR-0029 (Figma), depois atualizar project.json",
+  "notes": "",
+  "activeWork": [
+    "WRK-0006"
+  ],
+  "memoryRevision": 121,
+  "dataHash": "2500b39737edea10",
+  "files": [
+    {
+      "path": "PROJECT-MEMORY/prompts/PRM-0013/texto-original.md",
+      "exists": true,
+      "kind": "file",
+      "bytes": 2025,
+      "sha256": "1469e9d0e0b63983016a8b1ef30f6e7e4af81f48decb8a1e48b0966a76c69a6a"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T09:20:53-03:00",
+  "updatedBy": "Claude Code"
+}

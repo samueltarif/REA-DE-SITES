@@ -1,0 +1,21 @@
+{
+  "id": "PRM-0015",
+  "mission": "M-F1",
+  "version": "1",
+  "date": "2026-12-17T11:00:00-03:00",
+  "agent": "Antigravity",
+  "author": "Samuel Tarif",
+  "objective": "Encerramento da M-F1 (aprovação com ressalvas e commit local único 34a0f04), aceite de ADR-0030 e ADR-0031, registro de F3.1–F3.9 e autorização inicial limitada à F3.1.",
+  "textStatus": "ORIGINAL",
+  "textFile": "prompts/PRM-0015/texto-original.md",
+  "result": "Memória consolidada, commit local 34a0f04 no premium-react-engine e F3.1 preparada aguardando briefing artístico.",
+  "status": "EM_USO",
+  "changes": [],
+  "evidenceDocs": [
+    "docs/auditoria-f1-claude-code/00-RELATORIO-AUDITORIA-F1.md",
+    "PROJECT-MEMORY/planos-futuros/F3-VITAMINAS-EM-GOMAS.md"
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T11:05:00-03:00",
+  "updatedBy": "Antigravity"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "ADR-0030",
+  "title": "F3 passa a ser vitaminas em gomas e todos os produtos demonstrativos usam so a marca S. Tarif",
+  "topic": "f3-vitaminas-marca-unica",
+  "date": "2026-12-17",
+  "problem": "Samuel substituiu o projeto de bebidas da F3 e definiu a marca dos produtos demonstrativos.",
+  "context": null,
+  "alternatives": null,
+  "criteria": null,
+  "decision": "F3 (identificador preservado) = Site 01, vitaminas em gomas, produto ficticio demonstrativo. Fizzi segue como referencia tecnologica. Marca unica 'S. Tarif' sem complementos (sem Beauty, Engineering, Essence ou outra extensao); categoria em linha separada (ex.: S. Tarif / Vitaminas em Gomas). Lamari e so referencia de categoria: proibido usar marca, propriedade visual, fotografias, embalagens ou depoimentos. Proibido inventar resultados clinicos, eficacia, composicao nutricional certificada, registros sanitarios ou depoimentos.",
+  "rationale": null,
+  "consequences": null,
+  "limitations": "Nao autoriza iniciar a F3. Registrada como PROPOSTA porque o PRM-0014 proibe registrar aprovacao humana nesta missao; Samuel confirma para virar ACEITA.",
+  "owner": "Samuel Tarif",
+  "status": "PROPOSTA",
+  "evidence": "PRM-0014 itens 4 e 6 (texto integral em prompts/PRM-0014/texto-original.md)",
+  "supersedes": null,
+  "tags": [
+    "f3",
+    "marca",
+    "vitaminas",
+    "portfolio"
+  ],
+  "sourceLevel": "SAMUEL",
+  "rev": 1,
+  "updatedAt": "2026-12-17T10:46:35-03:00",
+  "updatedBy": "Claude Code"
+}

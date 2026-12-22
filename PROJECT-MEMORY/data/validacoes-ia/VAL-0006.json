@@ -1,0 +1,20 @@
+{
+  "id": "VAL-0006",
+  "mission": "M-F3.2",
+  "agent": "Antigravity",
+  "date": "2026-12-17T14:40:11-03:00",
+  "result": "PASS",
+  "evidence": [
+    "docs/missao-f3-2-identidade-embalagem/00-RESUMO-EXECUTIVO.md",
+    "docs/missao-f3-2-identidade-embalagem/01-GUIA-IDENTIDADE-E-PIVOS.md",
+    "docs/missao-f3-2-identidade-embalagem/galeria.html",
+    "docs/missao-f3-2-identidade-embalagem/renders/01-comparativo-antes-depois.png",
+    "docs/missao-f3-2-identidade-embalagem/renders/07-composicao-publicitaria-completa.png",
+    "docs/missao-f3-2-identidade-embalagem/renders/08-composicao-vertical-celular.png"
+  ],
+  "summary": "Validacao tecnica da M-F3.2: ajustes prioritarios (gomas preenchidas e rubi luminosas, vidro sem brilho retangular, tampa com reflexos suavizados e lavanda perolada mais clara), duas identidades S. Tarif em SVG/PNG, pivos de animacao organizados, 8 renders obrigatorios inspecionados via read_file e galeria HTML portatil embutida (16.1 MB) + ZIP portatil.",
+  "isHumanApproval": false,
+  "rev": 1,
+  "updatedAt": "2026-12-17T14:40:11-03:00",
+  "updatedBy": "Antigravity"
+}

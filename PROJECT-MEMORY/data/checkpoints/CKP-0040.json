@@ -1,0 +1,48 @@
+{
+  "id": "CKP-0040",
+  "mission": "M-F3.1A",
+  "agent": "Antigravity",
+  "at": "2026-12-17T13:31:56-03:00",
+  "kind": "MANUAL",
+  "step": "M-F3.1A finalizada tecnicamente (4 ciclos, 16 renders, galeria HTML, memoria validada e backup gerado)",
+  "done": [
+    "Ciclos 01..04, 16 renders, 5 comparativos, 4 .blend mestres, galeria.html, relatorios 00..03, ADR-0034, VAL-0005, ERR-0062 resolvido"
+  ],
+  "pending": [
+    "Aprovacao visual humana de Samuel Tarif (M-F3.1 / M-F3.1A) e eventual autorizacao explicita da F3.2"
+  ],
+  "tests": [],
+  "resumePoint": "Aguardar revisao visual de Samuel Tarif em docs/missao-f3-1a-realismo-3d/galeria.html; se aprovar F3.1/F3.1A e autorizar F3.2, iniciar identidade/logotipo/rotulo definitivo.",
+  "notes": "",
+  "activeWork": [
+    "WRK-0012"
+  ],
+  "memoryRevision": 240,
+  "dataHash": "781cfba247b4f58e",
+  "files": [
+    {
+      "path": "docs/missao-f3-1a-realismo-3d/galeria.html",
+      "exists": true,
+      "kind": "file",
+      "bytes": 13727,
+      "sha256": "329d307b84dd5fbdd102bfef113889bdca79e9d5e01f9dd4c6cca979c3eb03f3"
+    },
+    {
+      "path": "docs/missao-f3-1a-realismo-3d/00-RESUMO-EXECUTIVO.md",
+      "exists": true,
+      "kind": "file",
+      "bytes": 3876,
+      "sha256": "cac379912e38dbd0e6aa499009c4051a39aed029a821d8ff28effc2e771d0c1b"
+    },
+    {
+      "path": "experimentos-3d/f3-1a-realismo/blend/ciclo04_composicao_publicitaria_mestre.blend",
+      "exists": true,
+      "kind": "file",
+      "bytes": 795279,
+      "sha256": "1e7f6b8c8782c9d0d34dbe36741a94e2ea42cab7315bb887cf83a66a3d22d451"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T13:31:56-03:00",
+  "updatedBy": "Antigravity"
+}

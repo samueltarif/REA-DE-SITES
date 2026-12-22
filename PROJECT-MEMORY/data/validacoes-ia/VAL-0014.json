@@ -1,0 +1,18 @@
+{
+  "id": "VAL-0014",
+  "mission": "M-F3.7A",
+  "agent": "Antigravity",
+  "date": "2026-12-21T08:58:46-03:00",
+  "result": "PASS",
+  "evidence": [
+    "D:\\REA SITES\\docs\\missao-f3-7a-transicoes-auditoria\\00-RESUMO-EXECUTIVO.md",
+    "D:\\REA SITES\\docs\\missao-f3-7a-transicoes-auditoria\\01-AUDITORIA-INDEPENDENTE-F3.7.md",
+    "D:\\REA SITES\\docs\\missao-f3-7a-transicoes-auditoria\\02-REUTILIZACAO-DO-MOTOR.md",
+    "D:\\REA SITES\\docs\\missao-f3-7a-transicoes-auditoria\\03-DESEMPENHO-E-TRANSICOES.md"
+  ],
+  "summary": "Transicoes sem cortes horizontais, ponte para rodape, trilho minimalista, 6 resolucoes, 2 videos, check:lines/typecheck/35 unit tests e ADR-0025 aprovados em build de producao.",
+  "isHumanApproval": false,
+  "rev": 1,
+  "updatedAt": "2026-12-21T08:58:46-03:00",
+  "updatedBy": "Antigravity"
+}

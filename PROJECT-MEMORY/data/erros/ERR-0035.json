@@ -1,0 +1,58 @@
+{
+  "subcategory": null,
+  "tags": [
+    "mcp"
+  ],
+  "discoveredAt": "2026-12-16",
+  "originMission": null,
+  "identifiedInMission": null,
+  "discoveredBy": null,
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": null,
+  "fixedAt": null,
+  "fixedBy": null,
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": null,
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-16T18:30:00-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial a partir da documentação histórica"
+    }
+  ],
+  "fixEvidence": [],
+  "sourceLevel": "SAMUEL",
+  "id": "ERR-0035",
+  "title": "Falhas temporárias de consulta ao Context7",
+  "category": "ferramentas",
+  "classification": "LIMITACAO_EXTERNA",
+  "status": "MONITORADO",
+  "severity": "P3",
+  "symptoms": "Consultas intermitentes.",
+  "evidence": [
+    "Prompt Missão 00.1 §16 item 59"
+  ],
+  "samuelItems": [
+    59
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:44-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

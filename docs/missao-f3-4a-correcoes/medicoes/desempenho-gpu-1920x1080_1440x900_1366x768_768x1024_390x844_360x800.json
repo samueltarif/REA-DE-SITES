@@ -1,0 +1,1270 @@
+{
+ "mode": "gpu",
+ "note": "390/360 = emulação de viewport móvel sobre a GPU do notebook; não representa aparelho físico.",
+ "runs": {
+  "1920x1080": {
+   "net": {
+    "total": 15187853,
+    "byType": {
+     "html": 10920,
+     "css": 6572,
+     "js": 562998,
+     "woff2": 44844,
+     "svg": 1724,
+     "gltf": 1206,
+     "bin": 91629,
+     "wasm": 63855,
+     "hdr": 12987354,
+     "glb": 1278756,
+     "png": 137995
+    },
+    "files": [
+     [
+      "/_next/static/chunks/b536a0f1-7376c893d88ce946.js",
+      169468
+     ],
+     [
+      "/hdr/studio_small_09_2k.hdr",
+      6313247
+     ],
+     [
+      "/models/s-tarif/s-tarif-desktop.glb",
+      1278756
+     ],
+     [
+      "/models/s-tarif/textures/goma_micro_normal.png",
+      102210
+     ],
+     [
+      "/hdr/studio_small_03_2k.hdr",
+      6674107
+     ]
+    ],
+    "totalMB": 14.48
+   },
+   "frioCarregamentoMs": 1895,
+   "frioModeloVisivelMs": 2778,
+   "frio-primeiros-4s": {
+    "frames": 108,
+    "seconds": 4,
+    "fpsAvg": 27,
+    "fpsMin1s": null,
+    "p50": 33.4,
+    "p95": 50.3,
+    "p99": 83.4,
+    "max": 300.3,
+    "over50": 19,
+    "over100": 1,
+    "worstWindowFps": 17
+   },
+   "ocioso": {
+    "frames": 305,
+    "seconds": 7.99,
+    "fpsAvg": 38.2,
+    "fpsMin1s": null,
+    "p50": 33,
+    "p95": 34,
+    "p99": 50.4,
+    "max": 133.7,
+    "over50": 9,
+    "over100": 1,
+    "worstWindowFps": 28
+   },
+   "demonstracao1": {
+    "frames": 227,
+    "seconds": 7.78,
+    "fpsAvg": 29.2,
+    "fpsMin1s": null,
+    "p50": 33.4,
+    "p95": 50.5,
+    "p99": 69.1,
+    "max": 83.5,
+    "over50": 22,
+    "over100": 0,
+    "worstWindowFps": 23
+   },
+   "demonstracao2": {
+    "frames": 264,
+    "seconds": 7.71,
+    "fpsAvg": 34.2,
+    "fpsMin1s": null,
+    "p50": 33.3,
+    "p95": 36,
+    "p99": 53.1,
+    "max": 100.2,
+    "over50": 8,
+    "over100": 1,
+    "worstWindowFps": 26
+   },
+   "trocaVioleta": {
+    "frames": 99,
+    "seconds": 2.62,
+    "fpsAvg": 37.8,
+    "fpsMin1s": null,
+    "p50": 33.3,
+    "p95": 33.5,
+    "p99": 66.7,
+    "max": 66.7,
+    "over50": 1,
+    "over100": 0,
+    "worstWindowFps": 35
+   },
+   "trocaPorcelana": {
+    "frames": 152,
+    "seconds": 3.6,
+    "fpsAvg": 42.2,
+    "fpsMin1s": null,
+    "p50": 16.8,
+    "p95": 33.6,
+    "p99": 33.8,
+    "max": 33.8,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 39
+   },
+   "voltaLavanda": {
+    "frames": 108,
+    "seconds": 2.57,
+    "fpsAvg": 42,
+    "fpsMin1s": null,
+    "p50": 16.8,
+    "p95": 33.5,
+    "p99": 33.6,
+    "max": 33.7,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 40
+   },
+   "trocaVioleta2": {
+    "frames": 108,
+    "seconds": 2.59,
+    "fpsAvg": 41.8,
+    "fpsMin1s": null,
+    "p50": 16.8,
+    "p95": 33.5,
+    "p99": 33.8,
+    "max": 33.9,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 40
+   },
+   "trocaPorcelana2": {
+    "frames": 102,
+    "seconds": 2.59,
+    "fpsAvg": 39.4,
+    "fpsMin1s": null,
+    "p50": 33.3,
+    "p95": 33.6,
+    "p99": 33.7,
+    "max": 50,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 38
+   },
+   "voltaLavanda2": {
+    "frames": 101,
+    "seconds": 2.6,
+    "fpsAvg": 38.8,
+    "fpsMin1s": null,
+    "p50": 33.3,
+    "p95": 33.5,
+    "p99": 33.7,
+    "max": 33.8,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 37
+   },
+   "renderer": {
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "calls": 193,
+    "triangles": 152924,
+    "geometries": 41,
+    "textures": 20,
+    "programs": 28,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": true,
+    "heapMB": 62.5
+   },
+   "trocaMaster": {
+    "frames": 298,
+    "seconds": 6.17,
+    "fpsAvg": 48.3,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 33.5,
+    "p99": 50.1,
+    "max": 216.9,
+    "over50": 3,
+    "over100": 1,
+    "worstWindowFps": 29
+   },
+   "rendererMaster": {
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "calls": 193,
+    "triangles": 237156,
+    "geometries": 68,
+    "textures": 28,
+    "programs": 28,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": true,
+    "heapMB": 69.9
+   },
+   "errors": []
+  },
+  "1440x900": {
+   "net": {
+    "total": 15187853,
+    "byType": {
+     "html": 10920,
+     "css": 6572,
+     "js": 562998,
+     "woff2": 44844,
+     "svg": 1724,
+     "gltf": 1206,
+     "hdr": 12987354,
+     "glb": 1278756,
+     "bin": 91629,
+     "wasm": 63855,
+     "png": 137995
+    },
+    "files": [
+     [
+      "/_next/static/chunks/b536a0f1-7376c893d88ce946.js",
+      169468
+     ],
+     [
+      "/hdr/studio_small_09_2k.hdr",
+      6313247
+     ],
+     [
+      "/models/s-tarif/s-tarif-desktop.glb",
+      1278756
+     ],
+     [
+      "/models/s-tarif/textures/goma_micro_normal.png",
+      102210
+     ],
+     [
+      "/hdr/studio_small_03_2k.hdr",
+      6674107
+     ]
+    ],
+    "totalMB": 14.48
+   },
+   "frioCarregamentoMs": 1613,
+   "frioModeloVisivelMs": 2188,
+   "frio-primeiros-4s": {
+    "frames": 141,
+    "seconds": 4.02,
+    "fpsAvg": 35.1,
+    "fpsMin1s": null,
+    "p50": 33.2,
+    "p95": 50,
+    "p99": 70,
+    "max": 266.9,
+    "over50": 6,
+    "over100": 1,
+    "worstWindowFps": 24
+   },
+   "ocioso": {
+    "frames": 416,
+    "seconds": 8.01,
+    "fpsAvg": 51.9,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 33.4,
+    "p99": 33.6,
+    "max": 33.8,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 43
+   },
+   "demonstracao1": {
+    "frames": 395,
+    "seconds": 7.88,
+    "fpsAvg": 50.2,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 33.5,
+    "p99": 50,
+    "max": 50.2,
+    "over50": 1,
+    "over100": 0,
+    "worstWindowFps": 41
+   },
+   "demonstracao2": {
+    "frames": 380,
+    "seconds": 7.74,
+    "fpsAvg": 49.1,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 33.5,
+    "p99": 57.8,
+    "max": 100.3,
+    "over50": 6,
+    "over100": 1,
+    "worstWindowFps": 38
+   },
+   "trocaVioleta": {
+    "frames": 124,
+    "seconds": 2.69,
+    "fpsAvg": 46.2,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 34.5,
+    "p99": 66.7,
+    "max": 101.7,
+    "over50": 5,
+    "over100": 1,
+    "worstWindowFps": 36
+   },
+   "trocaPorcelana": {
+    "frames": 189,
+    "seconds": 3.6,
+    "fpsAvg": 52.4,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 33.4,
+    "p99": 33.6,
+    "max": 50.7,
+    "over50": 1,
+    "over100": 0,
+    "worstWindowFps": 48
+   },
+   "voltaLavanda": {
+    "frames": 126,
+    "seconds": 2.69,
+    "fpsAvg": 46.9,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 33.6,
+    "p99": 64.8,
+    "max": 84.2,
+    "over50": 3,
+    "over100": 0,
+    "worstWindowFps": 42
+   },
+   "trocaVioleta2": {
+    "frames": 136,
+    "seconds": 2.95,
+    "fpsAvg": 46.1,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 33.6,
+    "p99": 50,
+    "max": 117.9,
+    "over50": 1,
+    "over100": 1,
+    "worstWindowFps": 41
+   },
+   "trocaPorcelana2": {
+    "frames": 128,
+    "seconds": 2.72,
+    "fpsAvg": 47.1,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 33.6,
+    "p99": 35.1,
+    "max": 48.3,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 43
+   },
+   "voltaLavanda2": {
+    "frames": 120,
+    "seconds": 2.64,
+    "fpsAvg": 45.5,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 33.5,
+    "p99": 52.8,
+    "max": 183.9,
+    "over50": 3,
+    "over100": 1,
+    "worstWindowFps": 40
+   },
+   "renderer": {
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "calls": 193,
+    "triangles": 152924,
+    "geometries": 41,
+    "textures": 20,
+    "programs": 28,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": true,
+    "heapMB": 65.2
+   },
+   "trocaMaster": {
+    "frames": 245,
+    "seconds": 6.17,
+    "fpsAvg": 39.7,
+    "fpsMin1s": null,
+    "p50": 16.8,
+    "p95": 33.6,
+    "p99": 129.6,
+    "max": 350.4,
+    "over50": 3,
+    "over100": 3,
+    "worstWindowFps": 28
+   },
+   "rendererMaster": {
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "calls": 193,
+    "triangles": 237156,
+    "geometries": 68,
+    "textures": 28,
+    "programs": 28,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": true,
+    "heapMB": 65.7
+   },
+   "errors": []
+  },
+  "1366x768": {
+   "net": {
+    "total": 15187853,
+    "byType": {
+     "html": 10920,
+     "css": 6572,
+     "js": 562998,
+     "woff2": 44844,
+     "svg": 1724,
+     "glb": 1278756,
+     "hdr": 12987354,
+     "gltf": 1206,
+     "bin": 91629,
+     "wasm": 63855,
+     "png": 137995
+    },
+    "files": [
+     [
+      "/_next/static/chunks/b536a0f1-7376c893d88ce946.js",
+      169468
+     ],
+     [
+      "/models/s-tarif/s-tarif-desktop.glb",
+      1278756
+     ],
+     [
+      "/hdr/studio_small_09_2k.hdr",
+      6313247
+     ],
+     [
+      "/models/s-tarif/textures/goma_micro_normal.png",
+      102210
+     ],
+     [
+      "/hdr/studio_small_03_2k.hdr",
+      6674107
+     ]
+    ],
+    "totalMB": 14.48
+   },
+   "frioCarregamentoMs": 1245,
+   "frioModeloVisivelMs": 1862,
+   "frio-primeiros-4s": {
+    "frames": 221,
+    "seconds": 4,
+    "fpsAvg": 55.2,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 16.9,
+    "p99": 50,
+    "max": 250.3,
+    "over50": 1,
+    "over100": 1,
+    "worstWindowFps": 43
+   },
+   "ocioso": {
+    "frames": 478,
+    "seconds": 7.99,
+    "fpsAvg": 59.8,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 16.9,
+    "p99": 17.1,
+    "max": 34.2,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 58
+   },
+   "demonstracao1": {
+    "frames": 443,
+    "seconds": 7.71,
+    "fpsAvg": 57.5,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 17,
+    "p99": 33.5,
+    "max": 50.3,
+    "over50": 1,
+    "over100": 0,
+    "worstWindowFps": 50
+   },
+   "demonstracao2": {
+    "frames": 435,
+    "seconds": 7.84,
+    "fpsAvg": 55.5,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 33.1,
+    "p99": 34.5,
+    "max": 145.6,
+    "over50": 2,
+    "over100": 1,
+    "worstWindowFps": 44
+   },
+   "trocaVioleta": {
+    "frames": 145,
+    "seconds": 2.67,
+    "fpsAvg": 54.3,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 33.4,
+    "p99": 49.3,
+    "max": 50.1,
+    "over50": 1,
+    "over100": 0,
+    "worstWindowFps": 48
+   },
+   "trocaPorcelana": {
+    "frames": 198,
+    "seconds": 3.69,
+    "fpsAvg": 53.7,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 33.4,
+    "p99": 34.5,
+    "max": 37.1,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 49
+   },
+   "voltaLavanda": {
+    "frames": 149,
+    "seconds": 2.94,
+    "fpsAvg": 50.7,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 33.6,
+    "p99": 47.3,
+    "max": 121.7,
+    "over50": 1,
+    "over100": 1,
+    "worstWindowFps": 40
+   },
+   "trocaVioleta2": {
+    "frames": 152,
+    "seconds": 2.64,
+    "fpsAvg": 57.7,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 17.2,
+    "p99": 33.4,
+    "max": 50.1,
+    "over50": 1,
+    "over100": 0,
+    "worstWindowFps": 53
+   },
+   "trocaPorcelana2": {
+    "frames": 158,
+    "seconds": 2.65,
+    "fpsAvg": 59.6,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 17.3,
+    "max": 33.4,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 58
+   },
+   "voltaLavanda2": {
+    "frames": 156,
+    "seconds": 2.6,
+    "fpsAvg": 59.9,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 17,
+    "max": 17,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 59
+   },
+   "renderer": {
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "calls": 193,
+    "triangles": 152924,
+    "geometries": 41,
+    "textures": 20,
+    "programs": 28,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": true,
+    "heapMB": 60.9
+   },
+   "trocaMaster": {
+    "frames": 277,
+    "seconds": 6.07,
+    "fpsAvg": 45.6,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 33.4,
+    "p99": 165,
+    "max": 350.4,
+    "over50": 4,
+    "over100": 3,
+    "worstWindowFps": 29
+   },
+   "rendererMaster": {
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "calls": 193,
+    "triangles": 237156,
+    "geometries": 68,
+    "textures": 28,
+    "programs": 28,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": true,
+    "heapMB": 73.8
+   },
+   "errors": []
+  },
+  "768x1024": {
+   "net": {
+    "total": 8346138,
+    "byType": {
+     "html": 10923,
+     "css": 6572,
+     "js": 550871,
+     "woff2": 44844,
+     "svg": 1724,
+     "gltf": 1206,
+     "glb": 1278756,
+     "png": 137995,
+     "hdr": 6313247
+    },
+    "files": [
+     [
+      "/_next/static/chunks/b536a0f1-7376c893d88ce946.js",
+      169468
+     ],
+     [
+      "/models/s-tarif/s-tarif-desktop.glb",
+      1278756
+     ],
+     [
+      "/models/s-tarif/textures/goma_micro_normal.png",
+      102210
+     ],
+     [
+      "/hdr/studio_small_09_2k.hdr",
+      6313247
+     ]
+    ],
+    "totalMB": 1.94
+   },
+   "frioCarregamentoMs": 4243,
+   "frioModeloVisivelMs": 5738,
+   "frio-primeiros-4s": {
+    "frames": 189,
+    "seconds": 4,
+    "fpsAvg": 47.2,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 41.1,
+    "p99": 83.4,
+    "max": 97.9,
+    "over50": 6,
+    "over100": 0,
+    "worstWindowFps": 40
+   },
+   "ocioso": {
+    "frames": 414,
+    "seconds": 8.01,
+    "fpsAvg": 51.7,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 33.4,
+    "p99": 50.2,
+    "max": 83.7,
+    "over50": 6,
+    "over100": 0,
+    "worstWindowFps": 44
+   },
+   "demonstracao1": {
+    "frames": 436,
+    "seconds": 7.89,
+    "fpsAvg": 55.2,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 33.3,
+    "p99": 34.9,
+    "max": 87.8,
+    "over50": 1,
+    "over100": 0,
+    "worstWindowFps": 46
+   },
+   "demonstracao2": {
+    "frames": 433,
+    "seconds": 7.83,
+    "fpsAvg": 55.3,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 33.4,
+    "p99": 36.8,
+    "max": 66.7,
+    "over50": 1,
+    "over100": 0,
+    "worstWindowFps": 48
+   },
+   "trocaVioleta": {
+    "frames": 157,
+    "seconds": 2.79,
+    "fpsAvg": 56.3,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 33.3,
+    "p99": 33.6,
+    "max": 47.2,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 52
+   },
+   "trocaPorcelana": {
+    "frames": 180,
+    "seconds": 3.65,
+    "fpsAvg": 49.3,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 33.4,
+    "p99": 50.6,
+    "max": 333.8,
+    "over50": 2,
+    "over100": 1,
+    "worstWindowFps": 32
+   },
+   "voltaLavanda": {
+    "frames": 153,
+    "seconds": 2.77,
+    "fpsAvg": 55.2,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 30.3,
+    "p99": 66.8,
+    "max": 83.4,
+    "over50": 2,
+    "over100": 0,
+    "worstWindowFps": 47
+   },
+   "trocaVioleta2": {
+    "frames": 149,
+    "seconds": 2.59,
+    "fpsAvg": 57.6,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 19.1,
+    "p99": 33.7,
+    "max": 35.2,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 54
+   },
+   "trocaPorcelana2": {
+    "frames": 158,
+    "seconds": 2.67,
+    "fpsAvg": 59.2,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 33.3,
+    "max": 33.4,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 57
+   },
+   "voltaLavanda2": {
+    "frames": 156,
+    "seconds": 2.6,
+    "fpsAvg": 59.9,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 16.9,
+    "max": 17.4,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 59
+   },
+   "renderer": {
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "calls": 193,
+    "triangles": 152924,
+    "geometries": 41,
+    "textures": 20,
+    "programs": 27,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": true,
+    "heapMB": 84
+   },
+   "trocaMaster": {
+    "frames": 318,
+    "seconds": 6.19,
+    "fpsAvg": 51.4,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 33.2,
+    "p99": 50,
+    "max": 500.6,
+    "over50": 3,
+    "over100": 2,
+    "worstWindowFps": 27
+   },
+   "rendererMaster": {
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "calls": 193,
+    "triangles": 237156,
+    "geometries": 68,
+    "textures": 28,
+    "programs": 27,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": true,
+    "heapMB": 77.3
+   },
+   "errors": []
+  },
+  "390x844": {
+   "net": {
+    "total": 8295228,
+    "byType": {
+     "html": 10920,
+     "js": 562998,
+     "css": 6572,
+     "woff2": 44844,
+     "svg": 1724,
+     "gltf": 1206,
+     "glb": 1060238,
+     "hdr": 6313247,
+     "bin": 91629,
+     "wasm": 63855,
+     "png": 137995
+    },
+    "files": [
+     [
+      "/_next/static/chunks/b536a0f1-7376c893d88ce946.js",
+      169468
+     ],
+     [
+      "/models/s-tarif/s-tarif-mobile.glb",
+      1060238
+     ],
+     [
+      "/hdr/studio_small_09_2k.hdr",
+      6313247
+     ],
+     [
+      "/models/s-tarif/textures/goma_micro_normal.png",
+      102210
+     ]
+    ],
+    "totalMB": 7.91
+   },
+   "frioCarregamentoMs": 1129,
+   "frioModeloVisivelMs": 1657,
+   "frio-primeiros-4s": {
+    "frames": 240,
+    "seconds": 4.02,
+    "fpsAvg": 59.7,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 16.9,
+    "max": 33.4,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 58
+   },
+   "ocioso": {
+    "frames": 469,
+    "seconds": 7.99,
+    "fpsAvg": 58.7,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 17.3,
+    "max": 166.8,
+    "over50": 1,
+    "over100": 1,
+    "worstWindowFps": 49
+   },
+   "demonstracao1": {
+    "frames": 457,
+    "seconds": 7.63,
+    "fpsAvg": 59.9,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 16.9,
+    "max": 17,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 59
+   },
+   "demonstracao2": {
+    "frames": 446,
+    "seconds": 7.64,
+    "fpsAvg": 58.4,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 30.6,
+    "max": 134.3,
+    "over50": 1,
+    "over100": 1,
+    "worstWindowFps": 48
+   },
+   "trocaVioleta": {
+    "frames": 151,
+    "seconds": 2.57,
+    "fpsAvg": 58.8,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 26,
+    "max": 57.4,
+    "over50": 1,
+    "over100": 0,
+    "worstWindowFps": 56
+   },
+   "trocaPorcelana": {
+    "frames": 203,
+    "seconds": 3.54,
+    "fpsAvg": 57.4,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 16.9,
+    "max": 166.8,
+    "over50": 1,
+    "over100": 1,
+    "worstWindowFps": 50
+   },
+   "voltaLavanda": {
+    "frames": 153,
+    "seconds": 2.55,
+    "fpsAvg": 59.9,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 16.8,
+    "max": 16.8,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 59
+   },
+   "trocaVioleta2": {
+    "frames": 151,
+    "seconds": 2.52,
+    "fpsAvg": 59.9,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 16.8,
+    "max": 16.9,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 59
+   },
+   "trocaPorcelana2": {
+    "frames": 152,
+    "seconds": 2.54,
+    "fpsAvg": 59.9,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 17.6,
+    "max": 19.7,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 59
+   },
+   "voltaLavanda2": {
+    "frames": 147,
+    "seconds": 2.54,
+    "fpsAvg": 58,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 25.9,
+    "max": 83.2,
+    "over50": 1,
+    "over100": 0,
+    "worstWindowFps": 54
+   },
+   "renderer": {
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "calls": 127,
+    "triangles": 107424,
+    "geometries": 41,
+    "textures": 20,
+    "programs": 27,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": true,
+    "heapMB": 60.2
+   },
+   "trocaMaster": {
+    "frames": 348,
+    "seconds": 6.02,
+    "fpsAvg": 57.8,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 17,
+    "max": 233.6,
+    "over50": 1,
+    "over100": 1,
+    "worstWindowFps": 46
+   },
+   "rendererMaster": {
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "calls": 193,
+    "triangles": 237156,
+    "geometries": 68,
+    "textures": 28,
+    "programs": 27,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": true,
+    "heapMB": 87.8
+   },
+   "errors": []
+  },
+  "360x800": {
+   "net": {
+    "total": 8295228,
+    "byType": {
+     "html": 10920,
+     "css": 6572,
+     "js": 562998,
+     "woff2": 44844,
+     "svg": 1724,
+     "glb": 1060238,
+     "hdr": 6313247,
+     "gltf": 1206,
+     "bin": 91629,
+     "png": 137995,
+     "wasm": 63855
+    },
+    "files": [
+     [
+      "/_next/static/chunks/b536a0f1-7376c893d88ce946.js",
+      169468
+     ],
+     [
+      "/models/s-tarif/s-tarif-mobile.glb",
+      1060238
+     ],
+     [
+      "/hdr/studio_small_09_2k.hdr",
+      6313247
+     ],
+     [
+      "/models/s-tarif/textures/goma_micro_normal.png",
+      102210
+     ]
+    ],
+    "totalMB": 7.91
+   },
+   "frioCarregamentoMs": 1048,
+   "frioModeloVisivelMs": 1531,
+   "frio-primeiros-4s": {
+    "frames": 234,
+    "seconds": 4,
+    "fpsAvg": 58.4,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 27.3,
+    "max": 92,
+    "over50": 1,
+    "over100": 0,
+    "worstWindowFps": 54
+   },
+   "ocioso": {
+    "frames": 474,
+    "seconds": 8.01,
+    "fpsAvg": 59.2,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 16.9,
+    "max": 114.4,
+    "over50": 1,
+    "over100": 1,
+    "worstWindowFps": 53
+   },
+   "demonstracao1": {
+    "frames": 459,
+    "seconds": 7.66,
+    "fpsAvg": 59.9,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 16.8,
+    "max": 16.9,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 59
+   },
+   "demonstracao2": {
+    "frames": 458,
+    "seconds": 7.64,
+    "fpsAvg": 59.9,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 16.8,
+    "max": 16.8,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 59
+   },
+   "trocaVioleta": {
+    "frames": 153,
+    "seconds": 2.55,
+    "fpsAvg": 59.9,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 16.8,
+    "max": 16.9,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 59
+   },
+   "trocaPorcelana": {
+    "frames": 202,
+    "seconds": 3.54,
+    "fpsAvg": 57.1,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 16.9,
+    "max": 183.6,
+    "over50": 1,
+    "over100": 1,
+    "worstWindowFps": 49
+   },
+   "voltaLavanda": {
+    "frames": 151,
+    "seconds": 2.52,
+    "fpsAvg": 59.9,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 16.9,
+    "max": 17.1,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 59
+   },
+   "trocaVioleta2": {
+    "frames": 152,
+    "seconds": 2.54,
+    "fpsAvg": 59.9,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 16.9,
+    "max": 16.9,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 59
+   },
+   "trocaPorcelana2": {
+    "frames": 151,
+    "seconds": 2.52,
+    "fpsAvg": 59.9,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 16.9,
+    "max": 17.2,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 59
+   },
+   "voltaLavanda2": {
+    "frames": 151,
+    "seconds": 2.52,
+    "fpsAvg": 59.9,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 16.8,
+    "max": 16.9,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 59
+   },
+   "renderer": {
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "calls": 127,
+    "triangles": 107424,
+    "geometries": 41,
+    "textures": 20,
+    "programs": 27,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": true,
+    "heapMB": 81.9
+   },
+   "trocaMaster": {
+    "frames": 352,
+    "seconds": 6.02,
+    "fpsAvg": 58.4,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 16.9,
+    "max": 166.9,
+    "over50": 1,
+    "over100": 1,
+    "worstWindowFps": 50
+   },
+   "rendererMaster": {
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "calls": 193,
+    "triangles": 237156,
+    "geometries": 68,
+    "textures": 28,
+    "programs": 27,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": true,
+    "heapMB": 66.3
+   },
+   "errors": []
+  }
+ }
+}

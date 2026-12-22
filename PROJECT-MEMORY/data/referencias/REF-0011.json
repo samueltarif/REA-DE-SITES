@@ -1,0 +1,11 @@
+{
+  "id": "REF-0011",
+  "name": "Fizzi (curso Prismic)",
+  "url": "https://prismic.io/courses/fizzi-3d-website",
+  "status": "APROVADA_PELO_USUARIO",
+  "evidence": "APR-0009: Mensagem de Samuel Tarif no projeto REA SITES (cmsg_01VV156pVjM3DQV5Rg9qvr8hV2oLy7ezq3DvYGbgGQW7TH, 2026-12-17 08:55 BRT), texto integral em prompts/PRM-0012/texto-original.md, item 1",
+  "focus": "Referência estética do Site 01 (Bebida) e base tecnológica (premium-react-engine, ADR-0019); marca e produto originais",
+  "rev": 1,
+  "updatedAt": "2026-12-17T09:01:52-03:00",
+  "updatedBy": "Claude Code"
+}

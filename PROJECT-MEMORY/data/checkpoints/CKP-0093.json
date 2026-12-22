@@ -1,0 +1,22 @@
+{
+  "id": "CKP-0093",
+  "mission": "M-F4.1",
+  "agent": "Claude Code",
+  "at": "2026-12-21T14:31:19-03:00",
+  "kind": "MANUAL",
+  "step": "6/7 implementação, métricas, comparativos, vídeos, validador e requisitos concluídos",
+  "done": [],
+  "pending": [],
+  "tests": [],
+  "resumePoint": "Falta: confirmar regressão do Site 01 (docs/missao-f4-1-refinamento-criogenico/regressao-site01), mission finish, build, validate, backup e pedir revisão de Samuel",
+  "notes": "",
+  "activeWork": [
+    "WRK-0025"
+  ],
+  "memoryRevision": 501,
+  "dataHash": "440146265ae6681e",
+  "files": [],
+  "rev": 1,
+  "updatedAt": "2026-12-21T14:31:39-03:00",
+  "updatedBy": "Claude Code"
+}

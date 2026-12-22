@@ -1,0 +1,308 @@
+<!-- GERADO AUTOMATICAMENTE pela CLI da memória (build). NÃO EDITE: fonte = data/history.jsonl -->
+# Histórico de alterações da memória
+
+> Documento gerado · revisão da memória 678 · hash-dados: 9d89d8c1446d2eae · gerado em 2026-12-22T14:44:17-03:00
+> Para alterar, edite os registros em `data/` pela CLI e rode `build`.
+
+Últimos 300 eventos (o arquivo completo é append-only).
+
+- 2026-12-22T14:44:16-03:00 · Claude Code · CHECKPOINT · CKP-0123 · CKP-0123 M-PORT-01: Caminhos portateis, regras de Git/LFS, guia, avisos de licenca e ferramenta do pacote privado prontos
+- 2026-12-22T14:44:16-03:00 · Claude Code · DECISION_ACCEPT · ADR-0039 · ADR-0039 ACEITA por Samuel (APR-0059)
+- 2026-12-22T14:43:58-03:00 · Claude Code · DECISION_ADD · ADR-0039 · ADR-0039 Repositorio unico publico, com pacote privado para o que nao pode ser publicado [PROPOSTA]
+- 2026-12-22T14:42:36-03:00 · Claude Code · project-update · M-PORT-01 · Repositorio unico, caminhos portateis e proxima acao
+- 2026-12-22T14:27:12-03:00 · Claude Code · CHECKPOINT · CKP-0122 · CKP-0122 M-PORT-01: Auditoria do Git, tamanhos e licencas concluida
+- 2026-12-22T14:27:11-03:00 · Claude Code · MISSION_STATE · M-PORT-01 · M-PORT-01: AUTORIZADA -> EM_EXECUCAO
+- 2026-12-22T14:27:11-03:00 · Claude Code · MISSION_STATE · M-PORT-01 · M-PORT-01: PLANEJADA -> AUTORIZADA
+- 2026-12-22T14:27:11-03:00 · Claude Code · MISSION_LINK_APPROVAL · M-PORT-01 · M-PORT-01 <- APR-0059
+- 2026-12-22T14:27:11-03:00 · Claude Code · HUMAN_APPROVAL · APR-0059 · APR-0059 INICIO APROVADO M-PORT-01
+- 2026-12-22T14:27:11-03:00 · Claude Code · MISSION_REGISTER · M-PORT-01 · M-PORT-01 registrada (PLANEJADA)
+- 2026-12-22T14:27:11-03:00 · Claude Code · MISSION_LINK_APPROVAL · M-CAT-09.1 · M-CAT-09.1 <- APR-0058
+- 2026-12-22T14:27:11-03:00 · Claude Code · HUMAN_APPROVAL · APR-0058 · APR-0058 VISUAL APROVADO M-CAT-09.1
+- 2026-12-22T14:27:10-03:00 · Claude Code · SAVE · PRM-0035 · PRM-0035 registrado
+- 2026-12-22T14:14:02-03:00 · cli · EXPORT ·  · pacote REA-SITES-CONTEXTO-2026-12-22-1413.zip (1153 arquivos)
+- 2026-12-22T14:13:55-03:00 · cli · BUILD ·  · 196 arquivos gerados
+- 2026-12-22T14:13:50-03:00 · cli · BUILD ·  · 200 arquivos gerados
+- 2026-12-22T14:13:42-03:00 · Claude Code · ERROR_SOLVE · ERR-0102 · ERR-0102 -> CORRIGIDO
+- 2026-12-22T14:13:42-03:00 · Claude Code · ERROR_ADD · ERR-0102 · Catalogo 01331: superficies piscando no corte interno
+- 2026-12-22T13:57:52-03:00 · cli · EXPORT ·  · pacote REA-SITES-CONTEXTO-2026-12-22-1357.zip (1150 arquivos)
+- 2026-12-22T13:57:44-03:00 · cli · BUILD ·  · 195 arquivos gerados
+- 2026-12-22T13:57:40-03:00 · cli · BUILD ·  · 199 arquivos gerados
+- 2026-12-22T13:57:36-03:00 · Claude Code · CHECKPOINT · CKP-0121 · CKP-0121 M-CAT-09.1: Versao refinada entregue
+- 2026-12-22T13:57:36-03:00 · Claude Code · project-update · M-CAT-09.1 · Proxima acao: avaliacao da versao refinada do Generant
+- 2026-12-22T13:57:36-03:00 · Claude Code · REVIEW_REQUEST · M-CAT-09.1 · M-CAT-09.1 revisão de encerramento
+- 2026-12-22T13:57:36-03:00 · Claude Code · CHECKPOINT · CKP-0120 · CKP-0120 M-CAT-09.1: conclusão técnica
+- 2026-12-22T13:57:35-03:00 · Claude Code · MISSION_STATE · M-CAT-09.1 · M-CAT-09.1: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA
+- 2026-12-22T13:57:35-03:00 · Claude Code · MISSION_FINISH · M-CAT-09.1 · M-CAT-09.1 concluída tecnicamente
+- 2026-12-22T13:57:35-03:00 · Claude Code · MISSION_STATE · M-CAT-09.1 · M-CAT-09.1: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE
+- 2026-12-22T13:57:35-03:00 · Claude Code · MISSION_STATE · M-CAT-09.1 · M-CAT-09.1: AUTORIZADA -> EM_EXECUCAO
+- 2026-12-22T13:57:35-03:00 · Claude Code · MISSION_STATE · M-CAT-09.1 · M-CAT-09.1: PLANEJADA -> AUTORIZADA
+- 2026-12-22T13:57:35-03:00 · Claude Code · MISSION_LINK_APPROVAL · M-CAT-09.1 · M-CAT-09.1 <- APR-0057
+- 2026-12-22T13:57:35-03:00 · Claude Code · HUMAN_APPROVAL · APR-0057 · APR-0057 INICIO APROVADO M-CAT-09.1
+- 2026-12-22T13:57:35-03:00 · Claude Code · MISSION_REGISTER · M-CAT-09.1 · M-CAT-09.1 registrada (PLANEJADA)
+- 2026-12-22T13:57:34-03:00 · Claude Code · SAVE · PRM-0034 · PRM-0034 registrado
+- 2026-12-22T12:56:55-03:00 · cli · BUILD ·  · 198 arquivos gerados
+- 2026-12-22T12:56:53-03:00 · Claude Code · project.update · ERR-0101 · ERR-0101 adiada por Samuel (cmsg_01VV156pVjM3DQV5Rg9qvr8h9EMpEyjwA6SioP4tiUBnKc): 'ignore as pontas nesse momento'
+- 2026-12-22T12:56:30-03:00 · cli · EXPORT ·  · pacote REA-SITES-CONTEXTO-2026-12-22-1256.zip (1136 arquivos)
+- 2026-12-22T12:56:28-03:00 · cli · BUILD ·  · 194 arquivos gerados
+- 2026-12-22T12:56:24-03:00 · cli · BUILD ·  · 198 arquivos gerados
+- 2026-12-22T12:56:23-03:00 · Claude Code · CHECKPOINT · CKP-0119 · CKP-0119 M-CAT-09: Aprovada com ressalvas, metodo registrado
+- 2026-12-22T12:56:22-03:00 · Claude Code · project.update ·  · Proxima acao apos aprovacao da M-CAT-09
+- 2026-12-22T12:56:08-03:00 · Claude Code · ERROR_ADD · ERR-0101 · HEROSE 01321: pontas do corpo sem o ressalto cilindrico da foto oficial
+- 2026-12-22T12:56:08-03:00 · Claude Code · DECISION_ACCEPT · ADR-0038 · ADR-0038 ACEITA por Samuel (APR-0056)
+- 2026-12-22T12:56:07-03:00 · Claude Code · DECISION_ADD · ADR-0038 · ADR-0038 Generant 4GDR-500B como padrao minimo de qualidade do catalogo 3D [PROPOSTA]
+- 2026-12-22T12:55:46-03:00 · Claude Code · MISSION_LINK_APPROVAL · M-CAT-09 · M-CAT-09 <- APR-0056
+- 2026-12-22T12:55:46-03:00 · Claude Code · HUMAN_APPROVAL · APR-0056 · APR-0056 VISUAL APROVADO_COM_RESSALVAS M-CAT-09
+- 2026-12-22T12:55:45-03:00 · Claude Code · SAVE · PRM-0033 · PRM-0033 registrado
+- 2026-12-22T12:41:06-03:00 · cli · EXPORT ·  · pacote REA-SITES-CONTEXTO-2026-12-22-1241.zip (1127 arquivos)
+- 2026-12-22T12:41:01-03:00 · cli · BUILD ·  · 193 arquivos gerados
+- 2026-12-22T12:40:58-03:00 · cli · BUILD ·  · 197 arquivos gerados
+- 2026-12-22T12:40:55-03:00 · Claude Code · CHECKPOINT · CKP-0118 · CKP-0118 M-CAT-09: Entregue para avaliacao visual
+- 2026-12-22T12:40:54-03:00 · Claude Code · REVIEW_REQUEST · M-CAT-09 · M-CAT-09 revisão de encerramento
+- 2026-12-22T12:40:54-03:00 · Claude Code · CHECKPOINT · CKP-0117 · CKP-0117 M-CAT-09: conclusão técnica
+- 2026-12-22T12:40:54-03:00 · Claude Code · MISSION_STATE · M-CAT-09 · M-CAT-09: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA
+- 2026-12-22T12:40:54-03:00 · Claude Code · MISSION_FINISH · M-CAT-09 · M-CAT-09 concluída tecnicamente
+- 2026-12-22T12:40:54-03:00 · Claude Code · MISSION_STATE · M-CAT-09 · M-CAT-09: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE
+- 2026-12-22T12:40:54-03:00 · Claude Code · ERROR_ADD · ERR-0100 · Geometria da 4GDR-500B derivada de CAD SOMENTE_ESTUDO
+- 2026-12-22T12:40:53-03:00 · Claude Code · ERROR_ADD · ERR-0099 · Foto da pasta 09 nao corresponde a variante 4GDR-500B
+- 2026-12-22T12:04:06-03:00 · Claude Code · CHECKPOINT · CKP-0116 · CKP-0116 M-CAT-09: CAD oficial localizado e conferido
+- 2026-12-22T12:04:02-03:00 · Claude Code · MISSION_STATE · M-CAT-09 · M-CAT-09: AUTORIZADA -> EM_EXECUCAO
+- 2026-12-22T12:04:02-03:00 · Claude Code · MISSION_STATE · M-CAT-09 · M-CAT-09: PLANEJADA -> AUTORIZADA
+- 2026-12-22T12:04:02-03:00 · Claude Code · MISSION_LINK_APPROVAL · M-CAT-09 · M-CAT-09 <- APR-0055
+- 2026-12-22T12:04:02-03:00 · Claude Code · HUMAN_APPROVAL · APR-0055 · APR-0055 INICIO APROVADO M-CAT-09
+- 2026-12-22T12:04:01-03:00 · Claude Code · MISSION_REGISTER · M-CAT-09 · M-CAT-09 registrada (PLANEJADA)
+- 2026-12-22T12:04:01-03:00 · Claude Code · SAVE · PRM-0032 · PRM-0032 registrado
+- 2026-12-22T11:46:37-03:00 · cli · EXPORT ·  · pacote REA-SITES-CONTEXTO-2026-12-22-1146.zip (1108 arquivos)
+- 2026-12-22T11:46:35-03:00 · cli · BUILD ·  · 190 arquivos gerados
+- 2026-12-22T11:46:32-03:00 · cli · BUILD ·  · 194 arquivos gerados
+- 2026-12-22T11:46:31-03:00 · Claude Code · SAVE · project · project.json: M-CAT-02 aprovada
+- 2026-12-22T11:46:15-03:00 · cli · EXPORT ·  · pacote REA-SITES-CONTEXTO-2026-12-22-1146.zip (1108 arquivos)
+- 2026-12-22T11:46:13-03:00 · cli · BUILD ·  · 190 arquivos gerados
+- 2026-12-22T11:46:06-03:00 · cli · BUILD ·  · 194 arquivos gerados
+- 2026-12-22T11:46:03-03:00 · Claude Code · CHECKPOINT · CKP-0115 · CKP-0115 M-CAT-02: Encerrada: aprovada visualmente com ressalvas, sem commit
+- 2026-12-22T11:46:03-03:00 · Claude Code · MISSION_STATE · M-CAT-02 · M-CAT-02: AGUARDANDO_REVISAO_HUMANA -> APROVADA
+- 2026-12-22T11:45:49-03:00 · Claude Code · ERROR_ADD · ERR-0098 · Catalogo 01331: validacao estrita nao passa
+- 2026-12-22T11:45:48-03:00 · Claude Code · ERROR_ADD · ERR-0097 · Catalogo 01331: GLBs sem compressao de geometria e texturas uniformes grandes
+- 2026-12-22T11:45:48-03:00 · Claude Code · ERROR_ADD · ERR-0096 · Catalogo 01331: escala do GLB fora do padrao glTF
+- 2026-12-22T11:45:48-03:00 · Claude Code · ERROR_ADD · ERR-0095 · Catalogo 01331: malha com arestas abertas e UV degenerada no volante
+- 2026-12-22T11:45:47-03:00 · Claude Code · MISSION_LINK_APPROVAL · M-CAT-02 · M-CAT-02 <- APR-0054
+- 2026-12-22T11:45:47-03:00 · Claude Code · HUMAN_APPROVAL · APR-0054 · APR-0054 VISUAL APROVADO_COM_RESSALVAS M-CAT-02
+- 2026-12-22T11:45:47-03:00 · Claude Code · REVIEW_REQUEST · M-CAT-02 · M-CAT-02 revisão de encerramento
+- 2026-12-22T11:45:47-03:00 · Claude Code · CHECKPOINT · CKP-0114 · CKP-0114 M-CAT-02: conclusão técnica
+- 2026-12-22T11:45:47-03:00 · Claude Code · MISSION_STATE · M-CAT-02 · M-CAT-02: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA
+- 2026-12-22T11:45:47-03:00 · Claude Code · MISSION_FINISH · M-CAT-02 · M-CAT-02 concluída tecnicamente
+- 2026-12-22T11:45:47-03:00 · Claude Code · MISSION_STATE · M-CAT-02 · M-CAT-02: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE
+- 2026-12-22T11:45:47-03:00 · Claude Code · MISSION_STATE · M-CAT-02 · M-CAT-02: AUTORIZADA -> EM_EXECUCAO
+- 2026-12-22T11:45:47-03:00 · Claude Code · MISSION_STATE · M-CAT-02 · M-CAT-02: PLANEJADA -> AUTORIZADA
+- 2026-12-22T11:45:46-03:00 · Claude Code · MISSION_LINK_APPROVAL · M-CAT-02 · M-CAT-02 <- APR-0053
+- 2026-12-22T11:45:46-03:00 · Claude Code · HUMAN_APPROVAL · APR-0053 · APR-0053 INICIO APROVADO M-CAT-02
+- 2026-12-22T11:45:46-03:00 · Claude Code · MISSION_REGISTER · M-CAT-02 · M-CAT-02 registrada (PLANEJADA)
+- 2026-12-22T11:45:46-03:00 · Claude Code · SAVE · PRM-0031 · PRM-0031 registrado
+- 2026-12-22T11:45:46-03:00 · Claude Code · SAVE · PRM-0030 · PRM-0030 registrado
+- 2026-12-22T11:02:27-03:00 · cli · EXPORT ·  · pacote REA-SITES-CONTEXTO-2026-12-22-1102.zip (1081 arquivos)
+- 2026-12-22T11:02:25-03:00 · cli · BUILD ·  · 185 arquivos gerados
+- 2026-12-22T11:02:22-03:00 · cli · BUILD ·  · 189 arquivos gerados
+- 2026-12-22T11:02:21-03:00 · Claude Code · CHECKPOINT · CKP-0113 · CKP-0113 M-F5.1: Encerrada: aprovada com ressalvas, commit 5bef055
+- 2026-12-22T11:02:21-03:00 · Claude Code · SAVE · project · project.json: M-F5 e M-F5.1 aprovadas
+- 2026-12-22T11:02:21-03:00 · Claude Code · SAVE · PRM-0029 · PRM-0029 encerrado
+- 2026-12-22T11:02:21-03:00 · Claude Code · SAVE · PRM-0028 · PRM-0028 encerrado
+- 2026-12-22T11:02:20-03:00 · Claude Code · REFERENCE_APPROVE · REF-0012 · REF-0012 aprovada por Samuel (APR-0052)
+- 2026-12-22T11:02:20-03:00 · Claude Code · MISSION_STATE · M-F5.1 · M-F5.1: AGUARDANDO_REVISAO_HUMANA -> APROVADA
+- 2026-12-22T11:02:20-03:00 · Claude Code · MISSION_STATE · M-F5 · M-F5: AGUARDANDO_REVISAO_HUMANA -> APROVADA
+- 2026-12-22T11:02:00-03:00 · Claude Code · ERROR_ADD · ERR-0094 · Site 02 sem validação em celular físico
+- 2026-12-22T11:02:00-03:00 · Claude Code · ERROR_ADD · ERR-0093 · Site 02: travada isolada na vista explodida e GLB mais pesado
+- 2026-12-22T11:01:59-03:00 · Claude Code · MISSION_LINK_APPROVAL · M-F5.1 · M-F5.1 <- APR-0052
+- 2026-12-22T11:01:59-03:00 · Claude Code · HUMAN_APPROVAL · APR-0052 · APR-0052 REFERENCIA APROVADO M-F5.1
+- 2026-12-22T11:01:59-03:00 · Claude Code · MISSION_LINK_APPROVAL · M-F5.1 · M-F5.1 <- APR-0051
+- 2026-12-22T11:01:59-03:00 · Claude Code · HUMAN_APPROVAL · APR-0051 · APR-0051 VISUAL APROVADO_COM_RESSALVAS M-F5.1
+- 2026-12-22T11:01:59-03:00 · Claude Code · MISSION_LINK_APPROVAL · M-F5 · M-F5 <- APR-0050
+- 2026-12-22T11:01:59-03:00 · Claude Code · HUMAN_APPROVAL · APR-0050 · APR-0050 VISUAL APROVADO_COM_RESSALVAS M-F5
+- 2026-12-22T11:01:58-03:00 · Claude Code · REVIEW_REQUEST · M-F5.1 · M-F5.1 revisão de encerramento
+- 2026-12-22T11:01:58-03:00 · Claude Code · CHECKPOINT · CKP-0112 · CKP-0112 M-F5.1: conclusão técnica
+- 2026-12-22T11:01:58-03:00 · Claude Code · MISSION_STATE · M-F5.1 · M-F5.1: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA
+- 2026-12-22T11:01:58-03:00 · Claude Code · MISSION_FINISH · M-F5.1 · M-F5.1 concluída tecnicamente
+- 2026-12-22T11:01:58-03:00 · Claude Code · MISSION_STATE · M-F5.1 · M-F5.1: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE
+- 2026-12-22T11:01:58-03:00 · Claude Code · MISSION_STATE · M-F5.1 · M-F5.1: AUTORIZADA -> EM_EXECUCAO
+- 2026-12-22T11:01:58-03:00 · Claude Code · MISSION_STATE · M-F5.1 · M-F5.1: PLANEJADA -> AUTORIZADA
+- 2026-12-22T11:01:58-03:00 · Claude Code · MISSION_LINK_APPROVAL · M-F5.1 · M-F5.1 <- APR-0049
+- 2026-12-22T11:01:58-03:00 · Claude Code · HUMAN_APPROVAL · APR-0049 · APR-0049 INICIO APROVADO M-F5.1
+- 2026-12-22T11:01:57-03:00 · Claude Code · SAVE · PRM-0029 · PRM-0029 registrado
+- 2026-12-22T10:52:45-03:00 · cli · EXPORT ·  · pacote REA-SITES-CONTEXTO-2026-12-22-1052.zip (1054 arquivos)
+- 2026-12-22T10:52:38-03:00 · cli · BUILD ·  · 183 arquivos gerados
+- 2026-12-22T10:52:33-03:00 · cli · BUILD ·  · 187 arquivos gerados
+- 2026-12-22T10:52:30-03:00 · Claude Code · WORK_FINISH · WRK-0030 · WRK-0030 CONCLUIDO
+- 2026-12-22T10:52:30-03:00 · Claude Code · SAVE · project · project.json: M-F5.1 entregue
+- 2026-12-22T10:52:30-03:00 · Claude Code · SAVE · PRM-0028 · PRM-0028 entregue
+- 2026-12-22T10:52:29-03:00 · Claude Code · CHECKPOINT · CKP-0111 · CKP-0111 M-F5.1: Entrega local concluida, sem commit
+- 2026-12-22T10:52:24-03:00 · Claude Code · AI_VALIDATION · VAL-0020 · VAL-0020 WARN M-F5.1
+- 2026-12-22T10:06:39-03:00 · Claude Code · CHECKPOINT · CKP-0110 · CKP-0110 M-F5.1: Backup feito; camera da foto da ficha alinhada (medir_foto.py)
+- 2026-12-22T10:06:39-03:00 · Claude Code · CHECKPOINT · CKP-0109 · CKP-0109 M-F5.1: escopo WRK-0030 declarado
+- 2026-12-22T10:06:36-03:00 · Claude Code · WORK_START · WRK-0030 · Claude Code iniciou M-F5.1
+- 2026-12-22T10:06:35-03:00 · Claude Code · SAVE · PRM-0028 · PRM-0028 registrado
+- 2026-12-22T10:06:35-03:00 · Claude Code · MISSION_REGISTER · M-F5.1 · M-F5.1 registrada (PLANEJADA)
+- 2026-12-22T09:34:24-03:00 · cli · EXPORT ·  · pacote REA-SITES-CONTEXTO-2026-12-22-0934.zip (1043 arquivos)
+- 2026-12-22T09:34:23-03:00 · cli · BUILD ·  · 182 arquivos gerados
+- 2026-12-22T09:34:21-03:00 · cli · BUILD ·  · 186 arquivos gerados
+- 2026-12-22T09:34:20-03:00 · Claude Code · SAVE · project · project.json: contagem de p95 corrigida
+- 2026-12-22T09:32:31-03:00 · cli · EXPORT ·  · pacote REA-SITES-CONTEXTO-2026-12-22-0932.zip (1043 arquivos)
+- 2026-12-22T09:32:29-03:00 · cli · BUILD ·  · 182 arquivos gerados
+- 2026-12-22T09:32:26-03:00 · cli · BUILD ·  · 186 arquivos gerados
+- 2026-12-22T09:32:25-03:00 · Claude Code · AI_VALIDATION · VAL-0019 · VAL-0019 WARN M-F5
+- 2026-12-22T09:32:11-03:00 · cli · EXPORT ·  · pacote REA-SITES-CONTEXTO-2026-12-22-0932.zip (1042 arquivos)
+- 2026-12-22T09:32:03-03:00 · cli · BUILD ·  · 182 arquivos gerados
+- 2026-12-22T09:31:59-03:00 · cli · BUILD ·  · 186 arquivos gerados
+- 2026-12-22T09:31:56-03:00 · Claude Code · REVIEW_REQUEST · M-F5 · M-F5 revisão de encerramento
+- 2026-12-22T09:31:56-03:00 · Claude Code · CHECKPOINT · CKP-0108 · CKP-0108 M-F5: conclusão técnica
+- 2026-12-22T09:31:56-03:00 · Claude Code · MISSION_STATE · M-F5 · M-F5: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA
+- 2026-12-22T09:31:56-03:00 · Claude Code · MISSION_FINISH · M-F5 · M-F5 concluída tecnicamente
+- 2026-12-22T09:31:56-03:00 · Claude Code · MISSION_STATE · M-F5 · M-F5: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE
+- 2026-12-22T09:31:56-03:00 · Claude Code · WORK_FINISH · WRK-0029 · WRK-0029 CONCLUIDO
+- 2026-12-22T09:31:56-03:00 · Claude Code · CHECKPOINT · CKP-0107 · CKP-0107 M-F5: M-F5 E1, E2 e E3 concluidas e entregues
+- 2026-12-22T09:31:50-03:00 · Claude Code · SAVE · project · project.json: M-F5 entregue
+- 2026-12-22T09:31:50-03:00 · Claude Code · SAVE · PRM-0027 · PRM-0027 registrado
+- 2026-12-22T08:25:07-03:00 · Claude Code · CHECKPOINT · CKP-0106 · CKP-0106 M-F5: E1 iniciada: rota /industrial
+- 2026-12-22T08:25:07-03:00 · Claude Code · CHECKPOINT · CKP-0105 · CKP-0105 M-F5: escopo WRK-0029 declarado
+- 2026-12-22T08:25:06-03:00 · Claude Code · WORK_START · WRK-0029 · Claude Code iniciou M-F5
+- 2026-12-22T08:25:06-03:00 · Claude Code · MISSION_STATE · M-F5 · M-F5: AUTORIZADA -> EM_EXECUCAO
+- 2026-12-22T08:25:06-03:00 · Claude Code · MISSION_STATE · M-F5 · M-F5: PLANEJADA -> AUTORIZADA
+- 2026-12-22T08:25:06-03:00 · Claude Code · WORK_FINISH · WRK-0028 · WRK-0028 CONCLUIDO
+- 2026-12-22T08:22:29-03:00 · Claude Code · REVIEW_REQUEST · M-F2 · M-F2 revisão de encerramento
+- 2026-12-22T08:22:29-03:00 · Claude Code · CHECKPOINT · CKP-0104 · CKP-0104 M-F2: conclusão técnica
+- 2026-12-22T08:22:25-03:00 · Claude Code · MISSION_STATE · M-F2 · M-F2: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA
+- 2026-12-22T08:22:25-03:00 · Claude Code · MISSION_FINISH · M-F2 · M-F2 concluída tecnicamente
+- 2026-12-22T08:22:25-03:00 · Claude Code · MISSION_STATE · M-F2 · M-F2: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE
+- 2026-12-22T08:22:24-03:00 · Claude Code · AI_VALIDATION · VAL-0018 · VAL-0018 PASS M-F2
+- 2026-12-22T07:54:59-03:00 · Claude Code · CHECKPOINT · CKP-0103 · CKP-0103 M-F2: escopo WRK-0028 declarado
+- 2026-12-22T07:54:59-03:00 · Claude Code · WORK_START · WRK-0028 · Claude Code iniciou M-F2
+- 2026-12-22T07:54:59-03:00 · Claude Code · MISSION_STATE · M-F2 · M-F2: AUTORIZADA -> EM_EXECUCAO
+- 2026-12-22T07:54:59-03:00 · Claude Code · MISSION_STATE · M-F2 · M-F2: PLANEJADA -> AUTORIZADA
+- 2026-12-22T07:54:59-03:00 · Claude Code · MISSION_LINK_APPROVAL · M-F5 · M-F5 <- APR-0048
+- 2026-12-22T07:54:59-03:00 · Claude Code · HUMAN_APPROVAL · APR-0048 · APR-0048 INICIO APROVADO M-F5
+- 2026-12-22T07:54:58-03:00 · Claude Code · MISSION_LINK_APPROVAL · M-F2 · M-F2 <- APR-0047
+- 2026-12-22T07:54:58-03:00 · Claude Code · HUMAN_APPROVAL · APR-0047 · APR-0047 INICIO APROVADO M-F2
+- 2026-12-22T07:54:58-03:00 · Claude Code · MISSION_REGISTER · M-F5 · M-F5 registrada (PLANEJADA)
+- 2026-12-22T07:54:58-03:00 · Claude Code · MISSION_REGISTER · M-F2 · M-F2 registrada (PLANEJADA)
+- 2026-12-22T07:54:58-03:00 · Claude Code · MISSION_STATE · M-F4.1 · M-F4.1: AGUARDANDO_REVISAO_HUMANA -> APROVADA
+- 2026-12-22T07:54:57-03:00 · Claude Code · MISSION_LINK_APPROVAL · M-F4.1 · M-F4.1 <- APR-0046
+- 2026-12-22T07:54:57-03:00 · Claude Code · HUMAN_APPROVAL · APR-0046 · APR-0046 VISUAL APROVADO_COM_RESSALVAS M-F4.1
+- 2026-12-22T07:54:57-03:00 · Claude Code · MISSION_STATE · M-F4 · M-F4: AGUARDANDO_REVISAO_HUMANA -> APROVADA
+- 2026-12-22T07:54:57-03:00 · Claude Code · MISSION_LINK_APPROVAL · M-F4 · M-F4 <- APR-0045
+- 2026-12-22T07:54:56-03:00 · Claude Code · HUMAN_APPROVAL · APR-0045 · APR-0045 VISUAL APROVADO_COM_RESSALVAS M-F4
+- 2026-12-22T07:43:14-03:00 · cli · EXPORT ·  · pacote REA-SITES-CONTEXTO-2026-12-22-0743.zip (1003 arquivos)
+- 2026-12-22T07:43:07-03:00 · cli · BUILD ·  · 180 arquivos gerados
+- 2026-12-22T07:42:53-03:00 · cli · BUILD ·  · 184 arquivos gerados
+- 2026-12-22T07:42:50-03:00 · Claude Code · WORK_FINISH · WRK-0027 · WRK-0027 CONCLUIDO
+- 2026-12-22T07:42:50-03:00 · Claude Code · CHECKPOINT · CKP-0102 · CKP-0102 M-F4.2: M-F4.2 encerrada e plano do Site 02 pronto
+- 2026-12-22T07:42:47-03:00 · Claude Code · MISSION_STATE · M-F4.2 · M-F4.2: AGUARDANDO_REVISAO_HUMANA -> APROVADA
+- 2026-12-22T07:42:46-03:00 · Claude Code · PROJECT_UPDATE ·  · Próxima ação e resultados após encerramento da M-F4.2
+- 2026-12-22T07:42:46-03:00 · Claude Code · SAVE · PRM-0026 · SAVE PRM-0026
+- 2026-12-22T07:38:42-03:00 · Claude Code · ERROR_ADD · ERR-0092 · Refinamentos futuros da válvula criogênica: irregularidade da geada, tonalidade, microtextura e fluxo interno
+- 2026-12-22T07:38:42-03:00 · Claude Code · MISSION_LINK_APPROVAL · M-F4.2 · M-F4.2 <- APR-0044
+- 2026-12-22T07:38:42-03:00 · Claude Code · HUMAN_APPROVAL · APR-0044 · APR-0044 VISUAL APROVADO_COM_RESSALVAS M-F4.2
+- 2026-12-22T07:38:41-03:00 · Claude Code · CHECKPOINT · CKP-0101 · CKP-0101 M-F4.2: escopo WRK-0027 declarado
+- 2026-12-22T07:38:41-03:00 · Claude Code · WORK_START · WRK-0027 · Claude Code iniciou M-F4.2
+- 2026-12-21T16:51:58-03:00 · cli · EXPORT ·  · pacote REA-SITES-CONTEXTO-2026-12-21-1651.zip (991 arquivos)
+- 2026-12-21T16:51:57-03:00 · cli · BUILD ·  · 179 arquivos gerados
+- 2026-12-21T16:51:55-03:00 · cli · BUILD ·  · 183 arquivos gerados
+- 2026-12-21T16:51:46-03:00 · cli · EXPORT ·  · pacote REA-SITES-CONTEXTO-2026-12-21-1651.zip (991 arquivos)
+- 2026-12-21T16:51:45-03:00 · cli · BUILD ·  · 179 arquivos gerados
+- 2026-12-21T16:51:39-03:00 · cli · EXPORT ·  · pacote REA-SITES-CONTEXTO-2026-12-21-1651.zip (991 arquivos)
+- 2026-12-21T16:51:31-03:00 · cli · BUILD ·  · 179 arquivos gerados
+- 2026-12-21T16:51:26-03:00 · cli · BUILD ·  · 183 arquivos gerados
+- 2026-12-21T16:51:08-03:00 · Claude Code · WORK_FINISH · WRK-0026 · WRK-0026 CONCLUIDO
+- 2026-12-21T16:51:08-03:00 · Claude Code · REVIEW_REQUEST · M-F4.2 · M-F4.2 revisão de encerramento
+- 2026-12-21T16:51:08-03:00 · Claude Code · CHECKPOINT · CKP-0100 · CKP-0100 M-F4.2: conclusão técnica
+- 2026-12-21T16:51:08-03:00 · Claude Code · MISSION_STATE · M-F4.2 · M-F4.2: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA
+- 2026-12-21T16:51:08-03:00 · Claude Code · MISSION_FINISH · M-F4.2 · M-F4.2 concluída tecnicamente
+- 2026-12-21T16:51:08-03:00 · Claude Code · MISSION_STATE · M-F4.2 · M-F4.2: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE
+- 2026-12-21T16:51:07-03:00 · Claude Code · CHECKPOINT · CKP-0099 · CKP-0099 M-F4.2: Relatório escrito; encerrando memória e backup
+- 2026-12-21T16:51:03-03:00 · Claude Code · AI_VALIDATION · VAL-0017 · VAL-0017 APROVADO_TECNICO M-F4.2
+- 2026-12-21T16:50:58-03:00 · Claude Code · ERROR_SOLVE · ERR-0091 · ERR-0091 -> CORRIGIDO
+- 2026-12-21T16:50:57-03:00 · Claude Code · ERROR_ADD · ERR-0091 · Referência HEROSE errada (.001 H270) no CAD v2 da F4.1
+- 2026-12-21T16:05:25-03:00 · Claude Code · CHECKPOINT · CKP-0098 · CKP-0098 M-F4.2: 3-6/8 geada nova (casca opaca suavizada + microgranulação), preset Macro Geada Realista, luz Estúdio Grafite, degelo manual, névoa e fluxo refinados; build OK
+- 2026-12-21T15:46:19-03:00 · Claude Code · CHECKPOINT · CKP-0097 · CKP-0097 M-F4.2: 1-2/8 gravação removida (build_cryo_glbs_v3.py, GLBs sem Placa_*: 3,39/2,48 MB) e HEROSE corrigido para 01321.2533.002 (PDF salvo em referencias/m-f4-2-geada)
+- 2026-12-21T15:39:38-03:00 · Claude Code · CHECKPOINT · CKP-0096 · CKP-0096 M-F4.2: 0/8 registro APR-0043, WRK-0026, backup pre-M-F4.2 (91 arquivos, SHA256 ok), referência salva
+- 2026-12-21T15:39:21-03:00 · Claude Code · CHECKPOINT · CKP-0095 · CKP-0095 M-F4.2: escopo WRK-0026 declarado
+- 2026-12-21T15:39:20-03:00 · Claude Code · WORK_START · WRK-0026 · Claude Code iniciou M-F4.2
+- 2026-12-21T15:39:20-03:00 · Claude Code · WORK_FINISH · WRK-0025 · WRK-0025 CONCLUIDO
+- 2026-12-21T15:39:13-03:00 · Claude Code · MISSION_STATE · M-F4.2 · M-F4.2: AUTORIZADA -> EM_EXECUCAO
+- 2026-12-21T15:39:13-03:00 · Claude Code · MISSION_STATE · M-F4.2 · M-F4.2: PLANEJADA -> AUTORIZADA
+- 2026-12-21T15:39:11-03:00 · Claude Code · MISSION_LINK_APPROVAL · M-F4.2 · M-F4.2 <- APR-0043
+- 2026-12-21T15:39:11-03:00 · Claude Code · HUMAN_APPROVAL · APR-0043 · APR-0043 INICIO APROVADO M-F4.2
+- 2026-12-21T15:39:00-03:00 · Claude Code · MISSION_REGISTER · M-F4.2 · M-F4.2 registrada (PLANEJADA)
+- 2026-12-21T15:08:44-03:00 · cli · EXPORT ·  · pacote REA-SITES-CONTEXTO-2026-12-21-1508.zip (968 arquivos)
+- 2026-12-21T15:08:33-03:00 · cli · BUILD ·  · 177 arquivos gerados
+- 2026-12-21T15:08:28-03:00 · cli · BUILD ·  · 181 arquivos gerados
+- 2026-12-21T15:08:23-03:00 · Claude Code · REVIEW_REQUEST · M-F4.1 · M-F4.1 revisão de encerramento
+- 2026-12-21T15:08:23-03:00 · Claude Code · CHECKPOINT · CKP-0094 · CKP-0094 M-F4.1: conclusão técnica
+- 2026-12-21T15:08:20-03:00 · Claude Code · MISSION_STATE · M-F4.1 · M-F4.1: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA
+- 2026-12-21T15:08:20-03:00 · Claude Code · MISSION_FINISH · M-F4.1 · M-F4.1 concluída tecnicamente
+- 2026-12-21T15:08:20-03:00 · Claude Code · MISSION_STATE · M-F4.1 · M-F4.1: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE
+- 2026-12-21T15:08:14-03:00 · Claude Code · ERROR_ADD · ERR-0090 · Site 01 /lab/vitaminas: produto sob a gaveta em 844x390 (paisagem), anterior à M-F4.1
+- 2026-12-21T14:31:40-03:00 · Claude Code · CHECKPOINT · CKP-0093 · CKP-0093 M-F4.1: 6/7 implementação, métricas, comparativos, vídeos, validador e requisitos concluídos
+- 2026-12-21T14:30:52-03:00 · Claude Code · ERROR_ADD · ERR-0089 · R3F reimpõe o DPR do Canvas a cada renderização do React
+- 2026-12-21T14:30:49-03:00 · Claude Code · ERROR_ADD · ERR-0088 · Scripts Blender da F4 acima de 200 linhas
+- 2026-12-21T14:30:47-03:00 · Claude Code · ERROR_ADD · ERR-0087 · Sombra do volante destacada no piso
+- 2026-12-21T14:30:44-03:00 · Claude Code · ERROR_ADD · ERR-0086 · Vista explodida cortada no topo e explosão manual instantânea
+- 2026-12-21T14:30:42-03:00 · Claude Code · ERROR_ADD · ERR-0085 · Névoa em discos borrados e fluxo interno em esferas azuis
+- 2026-12-21T14:30:39-03:00 · Claude Code · ERROR_ADD · ERR-0084 · Congelamento com aparência de tinta branca e octaedros soltos
+- 2026-12-21T14:30:35-03:00 · Claude Code · ERROR_ADD · ERR-0083 · Placa S. Tarif com aparência de adesivo flutuante
+- 2026-12-21T14:30:33-03:00 · Claude Code · ERROR_ADD · ERR-0082 · Corpo esfera+cilindros e volante redondo divergentes da foto HEROSE 01321
+- 2026-12-21T14:30:30-03:00 · Claude Code · ERROR_ADD · ERR-0081 · Mola de retenção misturada na válvula globo convencional
+- 2026-12-21T12:59:18-03:00 · Claude Code · CHECKPOINT · CKP-0092 · CKP-0092 M-F4.1: 0/7 registro, APR-0042 e backup pre-M-F4.1 (SHA256 verificado)
+- 2026-12-21T12:59:17-03:00 · Claude Code · CHECKPOINT · CKP-0091 · CKP-0091 M-F4.1: escopo WRK-0025 declarado
+- 2026-12-21T12:59:17-03:00 · Claude Code · WORK_START · WRK-0025 · Claude Code iniciou M-F4.1
+- 2026-12-21T12:59:15-03:00 · cli · EXPORT ·  · pacote REA-SITES-CONTEXTO-2026-12-21-1259.zip (939 arquivos)
+- 2026-12-21T12:59:13-03:00 · cli · BUILD ·  · 171 arquivos gerados
+- 2026-12-21T12:58:50-03:00 · Claude Code · MISSION_STATE · M-F4.1 · M-F4.1: AUTORIZADA -> EM_EXECUCAO
+- 2026-12-21T12:58:50-03:00 · Claude Code · MISSION_STATE · M-F4.1 · M-F4.1: PLANEJADA -> AUTORIZADA
+- 2026-12-21T12:58:50-03:00 · Claude Code · MISSION_LINK_APPROVAL · M-F4.1 · M-F4.1 <- APR-0042
+- 2026-12-21T12:58:50-03:00 · Claude Code · HUMAN_APPROVAL · APR-0042 · APR-0042 INICIO APROVADO M-F4.1
+- 2026-12-21T12:58:49-03:00 · Claude Code · MISSION_REGISTER · M-F4.1 · M-F4.1 registrada (PLANEJADA)
+- 2026-12-21T12:32:18-03:00 · cli · EXPORT ·  · pacote REA-SITES-CONTEXTO-2026-12-21-1232.zip (933 arquivos)
+- 2026-12-21T12:32:12-03:00 · cli · BUILD ·  · 166 arquivos gerados
+- 2026-12-21T12:32:06-03:00 · cli · BUILD ·  · 170 arquivos gerados
+- 2026-12-21T12:32:03-03:00 · Claude Code · WORK_FINISH · WRK-0024 · WRK-0024 CONCLUIDO
+- 2026-12-21T12:32:02-03:00 · Antigravity · REVIEW_REQUEST · M-F4 · M-F4 revisão de encerramento
+- 2026-12-21T12:32:02-03:00 · Antigravity · CHECKPOINT · CKP-0090 · CKP-0090 M-F4: conclusão técnica
+- 2026-12-21T12:31:56-03:00 · Antigravity · MISSION_STATE · M-F4 · M-F4: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA
+- 2026-12-21T12:31:56-03:00 · Antigravity · MISSION_FINISH · M-F4 · M-F4 concluída tecnicamente
+- 2026-12-21T12:31:56-03:00 · Antigravity · MISSION_STATE · M-F4 · M-F4: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE
+- 2026-12-21T11:31:25-03:00 · Antigravity · CHECKPOINT · CKP-0089 · CKP-0089 M-F4: GLBs desktop (3.36MB) e mobile (2.88MB) aprovados com 0 FAIL no asset-validator
+- 2026-12-21T11:05:52-03:00 · Antigravity · CHECKPOINT · CKP-0088 · CKP-0088 M-F4: 2/8 FreeCAD B-Rep DN25 H370 concluido
+- 2026-12-21T10:57:23-03:00 · Antigravity · CHECKPOINT · CKP-0087 · CKP-0087 M-F4: 1/8 documentacao HEROSE 01321 e ADR-0037
+- 2026-12-21T10:56:12-03:00 · Antigravity · CHECKPOINT · CKP-0086 · CKP-0086 M-F4: escopo WRK-0024 declarado
+- 2026-12-21T10:56:12-03:00 · Antigravity · WORK_START · WRK-0024 · Antigravity iniciou M-F4
+- 2026-12-21T10:55:47-03:00 · Antigravity · MISSION_STATE · M-F4 · M-F4: AUTORIZADA -> EM_EXECUCAO
+- 2026-12-21T10:55:47-03:00 · Antigravity · MISSION_STATE · M-F4 · M-F4: PLANEJADA -> AUTORIZADA
+- 2026-12-21T10:55:46-03:00 · Antigravity · DECISION_ACCEPT · ADR-0037 · ADR-0037 ACEITA por Samuel (APR-0041)
+- 2026-12-21T10:55:46-03:00 · Antigravity · DECISION_ADD · ADR-0037 · ADR-0037 Nova diretriz artistica universal de minimalismo e leveza para todos os proximos sites [PROPOSTA]
+- 2026-12-21T10:55:46-03:00 · Antigravity · MISSION_LINK_APPROVAL · M-F4 · M-F4 <- APR-0041
+- 2026-12-21T10:55:46-03:00 · Antigravity · HUMAN_APPROVAL · APR-0041 · APR-0041 INICIO APROVADO M-F4
+- 2026-12-21T10:55:45-03:00 · Antigravity · MISSION_REGISTER · M-F4 · M-F4 registrada (PLANEJADA)
+- 2026-12-21T10:45:00-03:00 · cli · EXPORT ·  · pacote REA-SITES-CONTEXTO-2026-12-21-1044.zip (914 arquivos)
+- 2026-12-21T10:44:54-03:00 · cli · BUILD ·  · 165 arquivos gerados
+- 2026-12-21T10:44:48-03:00 · cli · BUILD ·  · 169 arquivos gerados
+- 2026-12-21T10:44:45-03:00 · Antigravity · CHECKPOINT · CKP-0085 · CKP-0085 M-F3.9: encerramento oficial Site 01
+- 2026-12-21T10:43:37-03:00 · Antigravity · MISSION_STATE · M-F3.9 · M-F3.9: AGUARDANDO_REVISAO_HUMANA -> APROVADA
+- 2026-12-21T10:43:36-03:00 · Antigravity · MISSION_STATE · M-F3.8 · M-F3.8: AGUARDANDO_REVISAO_HUMANA -> APROVADA
+- 2026-12-21T10:42:35-03:00 · Antigravity · MISSION_LINK_APPROVAL · M-F3.9 · M-F3.9 <- APR-0040
+- 2026-12-21T10:42:35-03:00 · Antigravity · HUMAN_APPROVAL · APR-0040 · APR-0040 VISUAL APROVADO_COM_RESSALVAS M-F3.9
+- 2026-12-21T10:42:35-03:00 · Antigravity · MISSION_LINK_APPROVAL · M-F3.8 · M-F3.8 <- APR-0039
+- 2026-12-21T10:42:35-03:00 · Antigravity · HUMAN_APPROVAL · APR-0039 · APR-0039 VISUAL APROVADO_COM_RESSALVAS M-F3.8
+- 2026-12-21T10:42:34-03:00 · Antigravity · ERROR_SOLVE · ERR-0080 · ERR-0080 -> CORRIGIDO
+- 2026-12-21T10:42:13-03:00 · Antigravity · ERROR_ADD · ERR-0080 · Morango e folha invadem titulo 'Uma experiencia a cada mordida' e ProgressRail encosta em colunas a direita
+- 2026-12-21T10:17:45-03:00 · cli · BUILD ·  · 168 arquivos gerados
+- 2026-12-21T10:17:36-03:00 · Antigravity · ERROR_SOLVE · ERR-0079 · ERR-0079 -> CORRIGIDO
+- 2026-12-21T10:16:50-03:00 · Antigravity · ERROR_ADD · ERR-0079 · Servidor Next.js antigo na porta 3147 apos rebuild de .next gera Application error no cliente
+- 2026-12-21T10:03:44-03:00 · cli · EXPORT ·  · pacote REA-SITES-CONTEXTO-2026-12-21-1003.zip (901 arquivos)
+- 2026-12-21T10:03:37-03:00 · cli · BUILD ·  · 163 arquivos gerados
+- 2026-12-21T10:03:31-03:00 · cli · BUILD ·  · 167 arquivos gerados
+- 2026-12-21T10:03:24-03:00 · Antigravity · WORK_FINISH · WRK-0023 · WRK-0023 CONCLUIDO
+- 2026-12-21T10:03:24-03:00 · Antigravity · REVIEW_REQUEST · M-F3.9 · M-F3.9 revisão de encerramento
+- 2026-12-21T10:03:24-03:00 · Antigravity · CHECKPOINT · CKP-0084 · CKP-0084 M-F3.9: conclusão técnica
+- 2026-12-21T10:03:24-03:00 · Antigravity · MISSION_STATE · M-F3.9 · M-F3.9: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA
+- 2026-12-21T10:03:24-03:00 · Antigravity · MISSION_FINISH · M-F3.9 · M-F3.9 concluída tecnicamente
+- 2026-12-21T10:03:24-03:00 · Antigravity · MISSION_STATE · M-F3.9 · M-F3.9: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE
+- 2026-12-21T10:03:23-03:00 · Antigravity · AI_VALIDATION · VAL-0016 · VAL-0016 PASS M-F3.9
+- 2026-12-21T10:03:23-03:00 · Antigravity · CHECKPOINT · CKP-0083 · CKP-0083 M-F3.9: escopo WRK-0023 declarado
+- 2026-12-21T10:03:23-03:00 · Antigravity · WORK_START · WRK-0023 · Antigravity iniciou M-F3.9

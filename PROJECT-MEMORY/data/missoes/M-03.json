@@ -1,0 +1,49 @@
+{
+  "id": "M-03",
+  "title": "Montagem, desmontagem, VFX experimentais e primeira experiência comercial",
+  "order": 3,
+  "state": "AGUARDANDO_REVISAO_HUMANA",
+  "objective": "Motor de montagem, VFX de água/gás/vapor e experiência comercial /experience/valvula-pro.",
+  "agents": [
+    "Antigravity"
+  ],
+  "sourceLevel": "RELATORIO",
+  "historical": true,
+  "dependencies": [],
+  "evidence": [
+    "docs/missao-03-assembly-vfx/00-RESUMO-EXECUTIVO.md",
+    "docs/missao-03-assembly-vfx/09-PERFORMANCE-E-TESTES.md"
+  ],
+  "technical": {
+    "completedAt": "2026-12-16",
+    "summary": "AssemblyEngine, VfxManager, valvula-pro; 18/18 unit, 17/17 E2E (SwiftShader); checkpoint 78d4707.",
+    "source": "declarado em relatório técnico (não é aprovação humana)"
+  },
+  "humanReview": {
+    "status": "NAO_REGISTRADA",
+    "note": "Nenhum registro de aprovação explícita de Samuel foi localizado."
+  },
+  "authorization": {
+    "status": "NAO_REGISTRADA",
+    "note": "Missão anterior à memória; texto do prompt original indisponível."
+  },
+  "conflicts": [],
+  "notes": "Relatório declara aprovação estética pendente de inspeção humana em GPU dedicada.",
+  "preflightCategories": [
+    "montagem",
+    "vfx",
+    "camera",
+    "ui-comercial",
+    "materiais"
+  ],
+  "relatedErrors": [
+    "ERR-0005",
+    "ERR-0017",
+    "ERR-0029",
+    "ERR-0030"
+  ],
+  "approvalIds": [],
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:43-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

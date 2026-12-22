@@ -1,0 +1,22 @@
+{
+  "id": "CKP-0075",
+  "mission": "M-F3.7",
+  "agent": "Claude Code",
+  "at": "2026-12-18T15:57:47-03:00",
+  "kind": "MANUAL",
+  "step": "2/7 conteudo comercial reescrito (ids sabor/ingredientes/experiencia/kits), productImpulse",
+  "done": [],
+  "pending": [],
+  "tests": [],
+  "resumePoint": "Refinamento 3D: camera keys, motion layer frutas/gomas, materiais, luz",
+  "notes": "",
+  "activeWork": [
+    "WRK-0020"
+  ],
+  "memoryRevision": 402,
+  "dataHash": "1cb1f83f1d7285f7",
+  "files": [],
+  "rev": 1,
+  "updatedAt": "2026-12-18T15:57:49-03:00",
+  "updatedBy": "Claude Code"
+}

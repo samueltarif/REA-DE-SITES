@@ -1,0 +1,114 @@
+# REA SITES: o que NAO vai para o GitHub (repositorio publico).
+# Tudo o que estiver aqui e nao for reinstalavel vai no pacote privado: ver CONTINUAR-EM-OUTRO-PC.md
+
+# 1. Credenciais e configuracoes pessoais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+.claude/settings.local.json
+
+# 2. Dependencias, caches e saidas geradas
+node_modules/
+.next/
+.nuxt/
+.output/
+dist/
+coverage/
+test-results/
+playwright-report/
+__pycache__/
+*.pyc
+*.tsbuildinfo
+next-env.d.ts
+*.log
+.playwright-mcp/
+testsprite_tests/
+.DS_Store
+Thumbs.db
+*.blend[0-9]
+*.FCBak
+*.fcbak
+
+# 3. Programas instalados na raiz (Blender e FreeCAD)
+/5.3/
+/blender.crt/
+/blender.shared/
+/license/
+/FreeCAD 26.3/
+/*.exe
+/*.dll
+/*.lib
+/*.pdb
+/*.cmd
+/readme.html
+/copyright.txt
+/oculus.json
+
+# 4. Backups e pacotes
+/backups/
+/backups-codigo/
+/PACOTE-PRIVADO*/
+/PROJECT-MEMORY/exports/
+/PROJECT-MEMORY/34
+*.zip
+*.bundle
+
+# 5. Sistema legado e copias de terceiros
+/legado/
+/ferramentas/rea-main/
+/referencias/*
+!/referencias/README.md
+
+# 6. Licenca SOMENTE_ESTUDO (CAD Generant) e derivados
+/biblioteca-3d/modelos/fabricantes/
+/biblioteca-3d/modelos/experimentais/cad-*/
+/biblioteca-3d/modelos/experimentais/exp2-generant*
+/experimentos-3d/cat-09-generant*/**
+!/experimentos-3d/cat-09-generant*/
+!/experimentos-3d/cat-09-generant*/**/
+!/experimentos-3d/cat-09-generant*/**/*.py
+!/experimentos-3d/cat-09-generant*/**/*.mjs
+!/experimentos-3d/cat-09-generant*/**/*.md
+!/experimentos-3d/cat-09-generant*/**/conferencia_glb.json
+
+# 7. Fotos, desenhos e pranchas de fabricantes (uso privado)
+/experimentos-3d/*/referencias/**
+!/experimentos-3d/*/referencias/*.py
+/experimentos-3d/cat-02-herose-01331/comparacao/*.jpg
+*.pdf
+
+# 8. Evidencias visuais das missoes (pesadas e com referencias privadas): so texto e codigo
+/docs/**
+!/docs/**/
+!/docs/**/*.md
+!/docs/**/*.json
+!/docs/**/*.py
+!/docs/**/*.mjs
+!/docs/**/*.js
+!/docs/**/*.ts
+!/docs/**/*.tsx
+!/docs/**/*.css
+!/docs/**/*.csv
+!/docs/**/*.txt
+!/docs/**/*.sh
+!/docs/**/*.ps1
+!/docs/**/*.sha256
+/docs/missao-03-1b-1-validator/**/resultados-consolidados.json
+/docs/missao-f4-site-02-criogenico/referencias/
+
+# 9. Fonte de terceiros: baixar com "npm run fonte" (premium-react-engine)
+/premium-react-engine/public/fonts/*.woff
+/premium-react-engine/public/fonts/*.woff2
+
+# Diagnóstico do sistema antigo: privado
+/docs/auditoria-3d/00-RESUMO-EXECUTIVO.md
+/docs/auditoria-3d/01-AUDITORIA-PROJETO-ATUAL.md
+/docs/auditoria-3d/10-RISCOS-E-LIMITACOES.md
+/docs/auditoria-3d/11-PLANO-DE-IMPLEMENTACAO.md
+
+# Estudos de produtos comerciais de terceiros: privados
+/docs/auditoria-3d/03-ENGENHARIA-REVERSA-LUMETTE.md
+/docs/auditoria-3d/missao-02/01-ANALISE-CODIGO-STAMEN.md

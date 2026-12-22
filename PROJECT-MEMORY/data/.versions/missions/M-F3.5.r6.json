@@ -1,0 +1,65 @@
+{
+  "id": "M-F3.5",
+  "title": "F3.5 — Líquidos, partículas e efeitos especiais",
+  "order": 3.45,
+  "state": "CONCLUIDA_TECNICAMENTE",
+  "objective": "Desenvolver gotas de água, líquidos viscosos, respingos, partículas, microbolhas e representações moleculares ilustrativas, com evidências visuais para revisão de Samuel antes da F3.6.",
+  "sourceLevel": "PLANEJAMENTO",
+  "agents": [],
+  "historical": false,
+  "dependencies": [
+    "M-F3.4"
+  ],
+  "evidence": [
+    "PRM-0022",
+    "docs/missao-f3-5-vfx/00-RELATORIO-M-F3.5.md",
+    "docs/missao-f3-5-vfx/galeria.html",
+    "docs/missao-f3-5-vfx/M-F3.5-evidencias.zip"
+  ],
+  "conflicts": [],
+  "notes": "NÃO autorizada. Exige revisão visual de Samuel após a etapa anterior.",
+  "preflightCategories": [
+    "qualidade"
+  ],
+  "relatedErrors": [],
+  "approvalIds": [
+    "APR-0028"
+  ],
+  "humanReview": {
+    "status": "PENDENTE"
+  },
+  "authorization": {
+    "status": "APROVADO",
+    "approvalId": "APR-0028"
+  },
+  "technical": {
+    "completedAt": "2026-12-18T12:16:22-03:00",
+    "summary": "VFX de agua, respingos, gotas, particulas e microbolhas em /lab/vitaminas, sincronizados ao ProgressDriver; regressao PASS; aguardando revisao de Samuel. F3.6 nao autorizada."
+  },
+  "rev": 6,
+  "updatedAt": "2026-12-18T12:16:23-03:00",
+  "updatedBy": "Claude Code",
+  "stateHistory": [
+    {
+      "from": "PLANEJADA",
+      "to": "AUTORIZADA",
+      "at": "2026-12-18T11:27:13-03:00",
+      "by": "Claude Code",
+      "note": "autorização registrada"
+    },
+    {
+      "from": "AUTORIZADA",
+      "to": "EM_EXECUCAO",
+      "at": "2026-12-18T11:27:14-03:00",
+      "by": "Claude Code",
+      "note": "início da execução"
+    },
+    {
+      "from": "EM_EXECUCAO",
+      "to": "CONCLUIDA_TECNICAMENTE",
+      "at": "2026-12-18T12:16:22-03:00",
+      "by": "Claude Code",
+      "note": "VFX de agua, respingos, gotas, particulas e microbolhas em /lab/vitaminas, sincronizados ao ProgressDriver; regressao PASS; aguardando revisao de Samuel. F3.6 nao autorizada."
+    }
+  ]
+}

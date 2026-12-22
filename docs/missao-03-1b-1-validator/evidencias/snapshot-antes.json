@@ -1,0 +1,2526 @@
+{
+  "geradoEm": "2026-12-16T17:13:11.636Z",
+  "raiz": "D:\\REA SITES",
+  "caminhos": [
+    "biblioteca-3d",
+    "premium-web-lab/public/models",
+    "3d-toolchain/scripts",
+    "3d-toolchain/configs",
+    "docs/auditoria-claude-03-1b"
+  ],
+  "arquivos": [
+    {
+      "arquivo": "biblioteca-3d\\README.md",
+      "existe": true,
+      "bytes": 694,
+      "modificadoEm": "2026-12-15T19:53:47.680Z",
+      "sha256": "0f93d9962f640552c1f1abfa565943aef9ccb3cbd3118d86d074cc0d4bd4c7a7"
+    },
+    {
+      "arquivo": "biblioteca-3d\\catalogos\\catalogo-consolidado.csv",
+      "existe": true,
+      "bytes": 25858,
+      "modificadoEm": "2026-12-16T14:33:22.121Z",
+      "sha256": "075c99fd925c3dea8f1fae57aac40ab5e3cd06186a88864ca64b4a3ef14021d4"
+    },
+    {
+      "arquivo": "biblioteca-3d\\catalogos\\catalogo-consolidado.json",
+      "existe": true,
+      "bytes": 55888,
+      "modificadoEm": "2026-12-16T14:33:22.118Z",
+      "sha256": "9b314434ea1184588d1c74a266b5b44c0ddec49324f553fe7478a99a2976f639"
+    },
+    {
+      "arquivo": "biblioteca-3d\\iluminacao\\estudios\\estudio-flange-cinematografico.json",
+      "existe": true,
+      "bytes": 420,
+      "modificadoEm": "2026-12-16T11:26:50.458Z",
+      "sha256": "ad2087a3e1f49f5de2eb257559d1e15d39a27aa93379a469bc4d072aed3237f6"
+    },
+    {
+      "arquivo": "biblioteca-3d\\iluminacao\\hdri\\brown_photostudio_02_2k.hdr",
+      "existe": true,
+      "bytes": 6492863,
+      "modificadoEm": "2026-12-16T14:31:18.820Z",
+      "sha256": "153ca0cb899575c00f5b23065958d250a0f73e8789c8cf5957ccea313baf2bb6"
+    },
+    {
+      "arquivo": "biblioteca-3d\\iluminacao\\hdri\\cayley_interior_2k.hdr",
+      "existe": true,
+      "bytes": 6693660,
+      "modificadoEm": "2026-12-16T14:31:21.808Z",
+      "sha256": "848a809b90358a52cb89fb2a327fb1c16eb1783a759c58e89c1e7b5fd5b49246"
+    },
+    {
+      "arquivo": "biblioteca-3d\\iluminacao\\hdri\\photo_studio_01_2k.hdr",
+      "existe": true,
+      "bytes": 6375901,
+      "modificadoEm": "2026-12-16T14:31:20.504Z",
+      "sha256": "b6178cf04ea2ac9390b8794d3088a04c0254905f335f5f30d2b582c57c40f387"
+    },
+    {
+      "arquivo": "biblioteca-3d\\iluminacao\\hdri\\studio_small_03_2k.hdr",
+      "existe": true,
+      "bytes": 6673807,
+      "modificadoEm": "2026-12-16T14:31:23.112Z",
+      "sha256": "156c2946a6cd0c1d8b662cd97e8a492436331ec2418a33901a324f4420618076"
+    },
+    {
+      "arquivo": "biblioteca-3d\\iluminacao\\hdri\\studio_small_08_2k.hdr",
+      "existe": true,
+      "bytes": 5930381,
+      "modificadoEm": "2026-12-16T14:31:17.692Z",
+      "sha256": "6e677b7421f4a14f0844dece04243c4ab3f4bf1a05bf4bb79e29368b3ecc7746"
+    },
+    {
+      "arquivo": "biblioteca-3d\\iluminacao\\hdri\\studio_small_09_2k.hdr",
+      "existe": true,
+      "bytes": 6312947,
+      "modificadoEm": "2026-12-16T14:31:16.661Z",
+      "sha256": "36724313c0fc66dab126ff90f081b85a0b1ef47be65eda1417bd20b033f0573f"
+    },
+    {
+      "arquivo": "biblioteca-3d\\materiais\\borrachas\\rubber001.json",
+      "existe": true,
+      "bytes": 1090,
+      "modificadoEm": "2026-12-16T14:32:50.863Z",
+      "sha256": "75b3b47a6761074e399efbce74099ac004b67f1fc603d6a5b92288dcc5083072"
+    },
+    {
+      "arquivo": "biblioteca-3d\\materiais\\borrachas\\rubber004.json",
+      "existe": true,
+      "bytes": 1095,
+      "modificadoEm": "2026-12-16T14:32:40.781Z",
+      "sha256": "a61c8f78648cf5936e1b2b2fcadfb014bb9bb189c3fef3380847e26282237363"
+    },
+    {
+      "arquivo": "biblioteca-3d\\materiais\\metais\\inox-escovado.json",
+      "existe": true,
+      "bytes": 470,
+      "modificadoEm": "2026-12-16T11:52:45.124Z",
+      "sha256": "254d545aea4535e630def5ad2cbbf977db35efeccfbea66334d343320fa27610"
+    },
+    {
+      "arquivo": "biblioteca-3d\\materiais\\metais\\inox-usinado.json",
+      "existe": true,
+      "bytes": 468,
+      "modificadoEm": "2026-12-16T11:52:45.124Z",
+      "sha256": "912eb256a940053e52a94ab824edafd2268ecdc754180bc853c8062bd4613fca"
+    },
+    {
+      "arquivo": "biblioteca-3d\\materiais\\metais\\metal007.json",
+      "existe": true,
+      "bytes": 1165,
+      "modificadoEm": "2026-12-16T14:31:45.226Z",
+      "sha256": "6054afcdb6aeed7bf0cfe1b8210def7806f3bccde3f52c894a2f773b4a14d0dc"
+    },
+    {
+      "arquivo": "biblioteca-3d\\materiais\\metais\\metal008.json",
+      "existe": true,
+      "bytes": 1171,
+      "modificadoEm": "2026-12-16T14:31:52.605Z",
+      "sha256": "6c676605cf82c8003136deecd82cd4d67e70a21ff795fb07c99b536e9947e38b"
+    },
+    {
+      "arquivo": "biblioteca-3d\\materiais\\metais\\metal009.json",
+      "existe": true,
+      "bytes": 1165,
+      "modificadoEm": "2026-12-16T14:31:36.349Z",
+      "sha256": "17534686d7de52766710d77d5459672fb0a9ec4d870dba902a112267afd2d914"
+    },
+    {
+      "arquivo": "biblioteca-3d\\materiais\\metais\\metal012.json",
+      "existe": true,
+      "bytes": 1172,
+      "modificadoEm": "2026-12-16T14:32:13.227Z",
+      "sha256": "fd233ac821979b6da52f5ce90da5898e17905acb6c8a4531009ed094c2054ee5"
+    },
+    {
+      "arquivo": "biblioteca-3d\\materiais\\metais\\metal032.json",
+      "existe": true,
+      "bytes": 1167,
+      "modificadoEm": "2026-12-16T14:31:31.282Z",
+      "sha256": "e3c9cbb3a47845b58c8d088bd4cb085bb73d15fdf99e56228f20232a0a3bf1fd"
+    },
+    {
+      "arquivo": "biblioteca-3d\\materiais\\metais\\metal038.json",
+      "existe": true,
+      "bytes": 1168,
+      "modificadoEm": "2026-12-16T14:31:40.883Z",
+      "sha256": "44310b3b27719478c29b61584be6f209666cfbb7cc01440622a63b10816d5a50"
+    },
+    {
+      "arquivo": "biblioteca-3d\\materiais\\metais\\metal047b.json",
+      "existe": true,
+      "bytes": 1189,
+      "modificadoEm": "2026-12-16T14:31:58.948Z",
+      "sha256": "ea2c509193df2a38fa88d1c39b1a38411159e22882b6096d6de70ff671ee100f"
+    },
+    {
+      "arquivo": "biblioteca-3d\\materiais\\metais\\metal048a.json",
+      "existe": true,
+      "bytes": 1196,
+      "modificadoEm": "2026-12-16T14:31:48.187Z",
+      "sha256": "d6cd5a8fce698de29d731e38b0bac97dea237635a3c4ed2da84ffea39fcd5ed1"
+    },
+    {
+      "arquivo": "biblioteca-3d\\materiais\\metais\\metal049a.json",
+      "existe": true,
+      "bytes": 1183,
+      "modificadoEm": "2026-12-16T14:31:27.092Z",
+      "sha256": "38389463f1f0724348d126f43c2b0ede37570d0e7d745b1d883b9cda026d72ad"
+    },
+    {
+      "arquivo": "biblioteca-3d\\materiais\\metais\\metal055a.json",
+      "existe": true,
+      "bytes": 1185,
+      "modificadoEm": "2026-12-16T14:32:09.193Z",
+      "sha256": "95bf5c39e89e3ef7197cc10e506fb45ae7f3d1ae4b0d70ccec5c8f8483240d77"
+    },
+    {
+      "arquivo": "biblioteca-3d\\materiais\\metais\\valve-materials.json",
+      "existe": true,
+      "bytes": 905,
+      "modificadoEm": "2026-12-16T11:52:46.105Z",
+      "sha256": "7f5bd5ac5247f787a3e9ccd0d63dae3fef62d412a16e0cf4c0fc77742476ae29"
+    },
+    {
+      "arquivo": "biblioteca-3d\\materiais\\pinturas\\metal027.json",
+      "existe": true,
+      "bytes": 1165,
+      "modificadoEm": "2026-12-16T14:32:30.703Z",
+      "sha256": "76c2064aacdc8d4b2b9ffc5f993ba1e850578326ced3f2a8fa8178f65e160972"
+    },
+    {
+      "arquivo": "biblioteca-3d\\materiais\\pinturas\\paintedmetal004.json",
+      "existe": true,
+      "bytes": 1443,
+      "modificadoEm": "2026-12-16T14:32:22.870Z",
+      "sha256": "7bd8745f8da93d7981240b0cbe02827ba6ba11d2fadc84b63385a2cd9cd0f64f"
+    },
+    {
+      "arquivo": "biblioteca-3d\\materiais\\plasticos\\plastic010.json",
+      "existe": true,
+      "bytes": 1109,
+      "modificadoEm": "2026-12-16T14:33:04.854Z",
+      "sha256": "9758058a20dad75ae5dad2eeaf8e4d3d3f4a20e2eba826e48db452b76de948e8"
+    },
+    {
+      "arquivo": "biblioteca-3d\\materiais\\plasticos\\plastic013a.json",
+      "existe": true,
+      "bytes": 1133,
+      "modificadoEm": "2026-12-16T14:33:00.937Z",
+      "sha256": "63299701a518c1394be6e6b4118659e61d979da5a2cc0ccd6fc27f5d357a7e71"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\alarm_clock_01\\alarm_clock_01.bin",
+      "existe": true,
+      "bytes": 284408,
+      "modificadoEm": "2026-12-16T14:31:15.585Z",
+      "sha256": "74b589dc31596fe9350e8ef6d123571955d58cee9955060d831fa0f3055758c6"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\alarm_clock_01\\alarm_clock_01_2k.blend",
+      "existe": true,
+      "bytes": 624188,
+      "modificadoEm": "2026-12-16T14:31:13.239Z",
+      "sha256": "d3349471d6b307c70731cd8509a131bbe4d9147c09166e868caa9f0b209a58e7"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\alarm_clock_01\\alarm_clock_01_2k.gltf",
+      "existe": true,
+      "bytes": 10056,
+      "modificadoEm": "2026-12-16T14:31:14.806Z",
+      "sha256": "d721cd6a93da98ffe1097fe6089b58ff8a83373b6f8c4f16e3dfdd9080d350e6"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\alarm_clock_01\\textures\\alarm_clock_01_arm_2k.jpg",
+      "existe": true,
+      "bytes": 1752727,
+      "modificadoEm": "2026-12-16T14:31:15.478Z",
+      "sha256": "ad695b48ecbf07767653632463c4c5d794eb47420de5a459e5723d5c2e49714d"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\alarm_clock_01\\textures\\alarm_clock_01_diff_2k.jpg",
+      "existe": true,
+      "bytes": 1254506,
+      "modificadoEm": "2026-12-16T14:31:14.372Z",
+      "sha256": "077228e3132c61f92982c06b74fbb59d3e7164c915cdd41577c556322b163a67"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\alarm_clock_01\\textures\\alarm_clock_01_metal_2k.exr",
+      "existe": true,
+      "bytes": 809397,
+      "modificadoEm": "2026-12-16T14:31:13.434Z",
+      "sha256": "1c833c3b0ca1920672e24efb96469a46a05c6d8711670abfd098ba12908cdcca"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\alarm_clock_01\\textures\\alarm_clock_01_nor_gl_2k.exr",
+      "existe": true,
+      "bytes": 2981683,
+      "modificadoEm": "2026-12-16T14:31:13.941Z",
+      "sha256": "e8304d45647452a006fa94f62c0ffd4753a84b35a8d05b23ead32223a5c089d0"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\alarm_clock_01\\textures\\alarm_clock_01_nor_gl_2k.jpg",
+      "existe": true,
+      "bytes": 1386574,
+      "modificadoEm": "2026-12-16T14:31:15.082Z",
+      "sha256": "dcb311b01962916dc43faf9e05a96e98e6e632aa4587e9cd4c9961aea2882398"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\alarm_clock_01\\textures\\alarm_clock_01_rough_2k.exr",
+      "existe": true,
+      "bytes": 1603535,
+      "modificadoEm": "2026-12-16T14:31:14.720Z",
+      "sha256": "84a0cfe958fb3c1c8b4be3b2e141da19798c73bd3f3223d174e4d3832ed8d17b"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\bench_vice_01\\bench_vice_01.bin",
+      "existe": true,
+      "bytes": 131404,
+      "modificadoEm": "2026-12-16T14:31:11.832Z",
+      "sha256": "47b80c649a7791a7f3ea95d3dca929506a8c2e89506d3982a1a3380dcd3333ee"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\bench_vice_01\\bench_vice_01_2k.blend",
+      "existe": true,
+      "bytes": 215338,
+      "modificadoEm": "2026-12-16T14:31:08.456Z",
+      "sha256": "ea86e7bf15e9d72c6d3df1774403536f372ec52f71723ca8ce3c84d771294473"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\bench_vice_01\\bench_vice_01_2k.gltf",
+      "existe": true,
+      "bytes": 13222,
+      "modificadoEm": "2026-12-16T14:31:11.742Z",
+      "sha256": "b5b965f076f5464b91fdb58c11e54f35a9aff9eed2e4c2faddeffe92e3c3dbe5"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\bench_vice_01\\textures\\bench_vice_01_arm_2k.jpg",
+      "existe": true,
+      "bytes": 2624521,
+      "modificadoEm": "2026-12-16T14:31:13.005Z",
+      "sha256": "220b9d0a4fcdbc3354622334e8fa3f87d297979cef0ef334bbfb8146f2ce1583"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\bench_vice_01\\textures\\bench_vice_01_diff_2k.jpg",
+      "existe": true,
+      "bytes": 2680037,
+      "modificadoEm": "2026-12-16T14:31:10.848Z",
+      "sha256": "543227c390f657d5bf9f014a7e9b74f3bbc46b41ce6b4370f445513af419d483"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\bench_vice_01\\textures\\bench_vice_01_metal_2k.exr",
+      "existe": true,
+      "bytes": 4214509,
+      "modificadoEm": "2026-12-16T14:31:11.631Z",
+      "sha256": "452ec37f99f87975b14f81b7f94df23b89bc6dd7a2ec8e4d3b58edc20c2d1101"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\bench_vice_01\\textures\\bench_vice_01_nor_gl_2k.exr",
+      "existe": true,
+      "bytes": 8327750,
+      "modificadoEm": "2026-12-16T14:31:10.383Z",
+      "sha256": "64c646e7b2ee3b6a94e01750f627669eecfbff4a9845fa0e2834fe1477f33aaf"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\bench_vice_01\\textures\\bench_vice_01_nor_gl_2k.jpg",
+      "existe": true,
+      "bytes": 3794078,
+      "modificadoEm": "2026-12-16T14:31:12.504Z",
+      "sha256": "d890d29aa7f508e1be3fe0956ff720c069e192a3b971687214ad765a4ba8be5a"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\bench_vice_01\\textures\\bench_vice_01_rough_2k.exr",
+      "existe": true,
+      "bytes": 3875847,
+      "modificadoEm": "2026-12-16T14:31:09.126Z",
+      "sha256": "488b1a114ac40203331c91a435390da4e14d1646a8b4428af3bb50433b73559b"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\brass_blowtorch\\brass_blowtorch.bin",
+      "existe": true,
+      "bytes": 328420,
+      "modificadoEm": "2026-12-16T14:31:08.254Z",
+      "sha256": "c788d94d011abafba648d5a92fe57652f2f8d166f2bfb4f9bbba7f25db9145ad"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\brass_blowtorch\\brass_blowtorch_2k.blend",
+      "existe": true,
+      "bytes": 391249,
+      "modificadoEm": "2026-12-16T14:31:05.037Z",
+      "sha256": "f48dff9890edeed378522dbed3541d4bece63875f69a4127c9f20575612c5c0b"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\brass_blowtorch\\brass_blowtorch_2k.gltf",
+      "existe": true,
+      "bytes": 2779,
+      "modificadoEm": "2026-12-16T14:31:07.195Z",
+      "sha256": "c89ef1dbd56ac1f2def7b46f741bd556de484a088d0d519d556096f9e501780b"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\brass_blowtorch\\textures\\brass_blowtorch_arm_2k.jpg",
+      "existe": true,
+      "bytes": 2984215,
+      "modificadoEm": "2026-12-16T14:31:08.126Z",
+      "sha256": "b97d51bc8bc5f4af52eb44a4c655a2a9b4b6b3d7f77bdd641dd68c7582724299"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\brass_blowtorch\\textures\\brass_blowtorch_diff_2k.jpg",
+      "existe": true,
+      "bytes": 2296687,
+      "modificadoEm": "2026-12-16T14:31:05.432Z",
+      "sha256": "154a4677c8fa8d5eaeffdd2785ec81220592e81636891e0731f6145344755455"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\brass_blowtorch\\textures\\brass_blowtorch_metal_2k.exr",
+      "existe": true,
+      "bytes": 2433552,
+      "modificadoEm": "2026-12-16T14:31:05.863Z",
+      "sha256": "ee3cba86c87dbf8a6f97ca7ab8f8fc08b6a17bed6ab9714337298904fba8b76a"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\brass_blowtorch\\textures\\brass_blowtorch_nor_gl_2k.exr",
+      "existe": true,
+      "bytes": 5299152,
+      "modificadoEm": "2026-12-16T14:31:06.671Z",
+      "sha256": "27c874ed2fe93603cb6da4778aef7d702a6b9e27b9b4143e277444de31fada07"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\brass_blowtorch\\textures\\brass_blowtorch_nor_gl_2k.jpg",
+      "existe": true,
+      "bytes": 2288522,
+      "modificadoEm": "2026-12-16T14:31:07.628Z",
+      "sha256": "6c4ed764d03865cbb259cb8e30f7ba4df2fe03a3b1f7876328787c853dfed06e"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\brass_blowtorch\\textures\\brass_blowtorch_rough_2k.exr",
+      "existe": true,
+      "bytes": 2424156,
+      "modificadoEm": "2026-12-16T14:31:07.087Z",
+      "sha256": "23d68aad3398e403a993266c51e6afb7aefd4eade098b24bab001773a1453b4f"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\Camera_01.bin",
+      "existe": true,
+      "bytes": 845028,
+      "modificadoEm": "2026-12-16T14:31:03.672Z",
+      "sha256": "d3d2c78458a4823bc9821c2ba3994c95d15b044c7a1444ba089b163f74c3fcf2"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\Camera_01_2k.blend",
+      "existe": true,
+      "bytes": 955188,
+      "modificadoEm": "2026-12-16T14:30:57.110Z",
+      "sha256": "8bb2a85f9bdc4b28abd8b9902f9fe6972db6cbc8d98dd0d47326ef53fa8da05d"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\Camera_01_2k.gltf",
+      "existe": true,
+      "bytes": 9886,
+      "modificadoEm": "2026-12-16T14:31:03.138Z",
+      "sha256": "2240f4af4d7666c4abb14b3edc17f0fb68626932a32c6dc93314b998f97c8490"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\textures\\Camera_01_body_arm_2k.jpg",
+      "existe": true,
+      "bytes": 746442,
+      "modificadoEm": "2026-12-16T14:31:04.836Z",
+      "sha256": "8bc0bf066da00a3710490109016256935f428cce472d53c9f4068ee0d7b83170"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\textures\\Camera_01_body_diff_2k.jpg",
+      "existe": true,
+      "bytes": 535199,
+      "modificadoEm": "2026-12-16T14:31:04.645Z",
+      "sha256": "09c74009499752fd16f7b8d1ae0eda01887caaecaf967cd70ee9eb0e208cbeba"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\textures\\Camera_01_body_diff_2k.png",
+      "existe": true,
+      "bytes": 3072450,
+      "modificadoEm": "2026-12-16T14:30:59.457Z",
+      "sha256": "358942497934c45ac51944deea1058a5550487a4bab2b907e75c11aead4a11e6"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\textures\\Camera_01_body_metallic_2k.png",
+      "existe": true,
+      "bytes": 496312,
+      "modificadoEm": "2026-12-16T14:31:00.854Z",
+      "sha256": "44725f08bf1964fde26d6a21f2382312d897a7992bc7b38b18ce7f9c739804da"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\textures\\Camera_01_body_nor_gl_2k.jpg",
+      "existe": true,
+      "bytes": 910229,
+      "modificadoEm": "2026-12-16T14:31:03.369Z",
+      "sha256": "be9ccc8a41060d515b196cdf6cba2a6caac4f818dd5e45a44d824d5b79954e10"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\textures\\Camera_01_body_nor_gl_2k.png",
+      "existe": true,
+      "bytes": 5680091,
+      "modificadoEm": "2026-12-16T14:31:00.724Z",
+      "sha256": "c1c05fab3be01f2b7e3d54e9d2d1b74c4277a4e76f08e75ef5765b9a73f0f375"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\textures\\Camera_01_body_roughness_2k.png",
+      "existe": true,
+      "bytes": 2167749,
+      "modificadoEm": "2026-12-16T14:31:02.404Z",
+      "sha256": "0cfda9ef8e7411eb4f53a1efdfe90e043ac5102044b2eacf0411c48a12ddbb2f"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\textures\\Camera_01_lens_body_arm_2k.jpg",
+      "existe": true,
+      "bytes": 538324,
+      "modificadoEm": "2026-12-16T14:31:04.300Z",
+      "sha256": "9a1df61eee9800037cd56dde898f85db5300c334cf4818536caa1b626ef28bce"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\textures\\Camera_01_lens_body_diff_2k.jpg",
+      "existe": true,
+      "bytes": 320526,
+      "modificadoEm": "2026-12-16T14:31:03.500Z",
+      "sha256": "f6ceac4d482dc1dd117a1502c4cf4d1546f24d29e06b04df51cce856be3d5e53"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\textures\\Camera_01_lens_body_diff_2k.png",
+      "existe": true,
+      "bytes": 1700670,
+      "modificadoEm": "2026-12-16T14:31:01.526Z",
+      "sha256": "4fc42844ed18a39bea6e38336c5dc112e53d42756f0e64632da480f0ede9159d"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\textures\\Camera_01_lens_body_metallic_2k.png",
+      "existe": true,
+      "bytes": 151698,
+      "modificadoEm": "2026-12-16T14:30:57.206Z",
+      "sha256": "766671287f4a8277ea84be96ed3dc382d33eb04576d5753a48fa46eb4d2bf5bf"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\textures\\Camera_01_lens_body_nor_gl_2k.jpg",
+      "existe": true,
+      "bytes": 490882,
+      "modificadoEm": "2026-12-16T14:31:03.794Z",
+      "sha256": "27dec8a2bc83cfb7c191d5947af4b9eb521396bd8e58ff4fdc3671562525afec"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\textures\\Camera_01_lens_body_nor_gl_2k.png",
+      "existe": true,
+      "bytes": 3940666,
+      "modificadoEm": "2026-12-16T14:31:03.077Z",
+      "sha256": "4eeae2ecf23e472d0ea403b4d89896abd58b9a528c07080bb8c106c3855cdbd2"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\textures\\Camera_01_lens_body_roughness_2k.png",
+      "existe": true,
+      "bytes": 1612834,
+      "modificadoEm": "2026-12-16T14:31:01.189Z",
+      "sha256": "778b31027e5d423e67bcb3827f26fcb79d0bee888b460a67f1fc57130334703a"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\textures\\Camera_01_strap_arm_2k.jpg",
+      "existe": true,
+      "bytes": 570823,
+      "modificadoEm": "2026-12-16T14:31:04.162Z",
+      "sha256": "35d1642705d1b5133deef8622790366d6a6f7fb503bcb2d5443ebfe1b023dece"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\textures\\Camera_01_strap_diff_2k.jpg",
+      "existe": true,
+      "bytes": 412207,
+      "modificadoEm": "2026-12-16T14:31:04.481Z",
+      "sha256": "e17f8a521c30fec4561c08cac93b3986a83609c6ec692a5a421e287566aa53e1"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\textures\\Camera_01_strap_diff_2k.png",
+      "existe": true,
+      "bytes": 3621340,
+      "modificadoEm": "2026-12-16T14:30:58.799Z",
+      "sha256": "2c2ff41acc8944e8443c12510b12f2a8aa1672e8b75c62e19f8e9024f147f463"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\textures\\Camera_01_strap_metallic_2k.png",
+      "existe": true,
+      "bytes": 52268,
+      "modificadoEm": "2026-12-16T14:31:01.628Z",
+      "sha256": "70491afd23f2e2f5a29e2d5feb3c66b570a23543ee81230b706f0c29f8d8aba5"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\textures\\Camera_01_strap_nor_gl_2k.jpg",
+      "existe": true,
+      "bytes": 808423,
+      "modificadoEm": "2026-12-16T14:31:03.993Z",
+      "sha256": "ceaf3ad4703db227e8036d9d7eec6b6ed64dcf60d28cb9d167ffba23c83c1495"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\textures\\Camera_01_strap_nor_gl_2k.png",
+      "existe": true,
+      "bytes": 6050242,
+      "modificadoEm": "2026-12-16T14:30:58.120Z",
+      "sha256": "e5807532ac363828389d34516cfddff72ec5b3b7e4eea6f42cef2030790a3b3a"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\textures\\Camera_01_strap_roughness_2k.png",
+      "existe": true,
+      "bytes": 2153572,
+      "modificadoEm": "2026-12-16T14:31:02.025Z",
+      "sha256": "1c672d5b9c73acc191a41d932bf759e2e32ab2394acdcc82721dc3b8cf3afaec"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\experimentais\\exp1-camera-01.blend",
+      "existe": true,
+      "bytes": 31510934,
+      "modificadoEm": "2026-12-16T14:47:52.133Z",
+      "sha256": "ebaad7785a3f17fe07748cb332924e61728b87b0baacbca267985e0cfa202bd6"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\experimentais\\exp1-camera-01.glb",
+      "existe": true,
+      "bytes": 35621200,
+      "modificadoEm": "2026-12-16T14:48:02.661Z",
+      "sha256": "e4ad920f505ac8a0bd3ffceb7cee2b2d25bf3962bb7c2868c811ae101c39474e"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\experimentais\\exp2-generant-4gdr500b.blend",
+      "existe": true,
+      "bytes": 4355657,
+      "modificadoEm": "2026-12-16T15:19:05.478Z",
+      "sha256": "5ad469f6131865c4011f5f0a7e6f68f311e614225e82c2ccb8d0cfd8e792f37e"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\experimentais\\exp2-generant-4gdr500b.glb",
+      "existe": true,
+      "bytes": 25693008,
+      "modificadoEm": "2026-12-16T15:19:09.086Z",
+      "sha256": "fa98897fa79fe7d2697954ef748248a83cf9bb6236abbb3733cd1928f2a0a5de"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\experimentais\\exp3-valve-upgraded.blend",
+      "existe": true,
+      "bytes": 2463951,
+      "modificadoEm": "2026-12-16T15:46:18.481Z",
+      "sha256": "7e1a89e377b4bb0fe50e4262b40114b130328a295c33b32f5fdd581143c61a80"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\experimentais\\exp3-valve-upgraded.glb",
+      "existe": true,
+      "bytes": 69478040,
+      "modificadoEm": "2026-12-16T15:46:24.555Z",
+      "sha256": "18a8f2b65e1a53767dc022c7e4d37bc6bd3d9e889b105e10c4fa7679d24c7767"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\fabricantes\\generant-4gdr-1000b\\4GDR-1000B.glb",
+      "existe": true,
+      "bytes": 1388180,
+      "modificadoEm": "2026-12-16T14:30:47.408Z",
+      "sha256": "fc695d20c3bac1c08c0754923aa4256ffb3551d3cbf956bbdb25393becd2ffd0"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\fabricantes\\generant-4gdr-1000b\\4GDR-1000B.step",
+      "existe": true,
+      "bytes": 4024658,
+      "modificadoEm": "2026-12-16T14:30:46.175Z",
+      "sha256": "7f4bdd8a96e23b994a6b27133315ebf450d0233ea436007fd5ec0284806694ca"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\fabricantes\\generant-4gdr-500b\\4GDR-500B.glb",
+      "existe": true,
+      "bytes": 1224252,
+      "modificadoEm": "2026-12-16T14:30:43.818Z",
+      "sha256": "584e75d1ebdeff4a93a1908a4b8aba01502593e23541f773dd5b55ebe48bb553"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\fabricantes\\generant-4gdr-500b\\4GDR-500B.step",
+      "existe": true,
+      "bytes": 3952465,
+      "modificadoEm": "2026-12-16T14:30:42.489Z",
+      "sha256": "af84e5cfbc1cfa388ae0cdb4cc17e852970cbb9ef846b183afb1ba2992ea04ef"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\fabricantes\\generant-crv-4\\CRV-4.glb",
+      "existe": true,
+      "bytes": 338104,
+      "modificadoEm": "2026-12-16T14:30:52.274Z",
+      "sha256": "9f27050ebcae936f4ac5b62bfdbec0831622655e4a3733d93ce08e02ece7f904"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\fabricantes\\generant-crv-4\\CRV-4.step",
+      "existe": true,
+      "bytes": 1423125,
+      "modificadoEm": "2026-12-16T14:30:51.353Z",
+      "sha256": "f3b2108b28b361ac92c61b5649e49d64b125dd658878ea61223cba23a433a04d"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\fabricantes\\generant-crv-500b\\CRV-500B.glb",
+      "existe": true,
+      "bytes": 342436,
+      "modificadoEm": "2026-12-16T14:30:49.652Z",
+      "sha256": "18ce39c2931d1429a45e9af413dda72dd502c0436074be8e2981e2bf6a21b417"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\fabricantes\\generant-crv-500b\\CRV-500B.step",
+      "existe": true,
+      "bytes": 1601054,
+      "modificadoEm": "2026-12-16T14:30:48.708Z",
+      "sha256": "a07699fc3b8946163523b33584ae27825164ac777fc14eb7dc3d09f70bded9c2"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\fabricantes\\generant-cv-375\\CV-375.glb",
+      "existe": true,
+      "bytes": 249240,
+      "modificadoEm": "2026-12-16T14:30:56.641Z",
+      "sha256": "b5eaad1f3ffeba7177574dc0702f9f861ee6b6e4fa4a4aabd0806e4e86e3798e"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\fabricantes\\generant-cv-375\\CV-375.step",
+      "existe": true,
+      "bytes": 392207,
+      "modificadoEm": "2026-12-16T14:30:55.725Z",
+      "sha256": "7d8b589e511528d93e7311309cf71f899e618716673dcfe6e69c0f5832687feb"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\fabricantes\\generant-pmv-2f\\PMV-2F.glb",
+      "existe": true,
+      "bytes": 564120,
+      "modificadoEm": "2026-12-16T14:30:54.697Z",
+      "sha256": "b1ff3927103998f17d6a94887b9b13da7c6cf4ba177772869f68214ddee63223"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\fabricantes\\generant-pmv-2f\\PMV-2F.step",
+      "existe": true,
+      "bytes": 1743681,
+      "modificadoEm": "2026-12-16T14:30:53.623Z",
+      "sha256": "462233b2b4b9f2fb28d4fb95f0c6f1b24cca0c212b25956bd6024ad5348a4ecd"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\flange-demo\\source\\flange-demo.FCStd",
+      "existe": true,
+      "bytes": 9244,
+      "modificadoEm": "2026-12-15T20:26:21.054Z",
+      "sha256": "25f677299fed5430aafd1f11b437784f8db433b3cb684026113f5fec1c871394"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\flange-demo\\source\\flange-demo.blend",
+      "existe": true,
+      "bytes": 1644693,
+      "modificadoEm": "2026-12-15T20:26:23.035Z",
+      "sha256": "c89b8d3fc21f16a7447338420bb5427159fa014048f70e8a5f61b2c1f2bf9818"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\flange-demo\\source\\flange-demo.manifest.json",
+      "existe": true,
+      "bytes": 3662,
+      "modificadoEm": "2026-12-15T20:26:21.077Z",
+      "sha256": "91cb0461c8a52b448fd6e6fdb29ff415c79bb0143171748641c6f8491e7f445e"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\flange-demo\\source\\flange-demo.step",
+      "existe": true,
+      "bytes": 57389,
+      "modificadoEm": "2026-12-15T20:26:21.075Z",
+      "sha256": "f44a2e5a43f196e342aa0286748b120f4fbe5f0a1e6e7c2df345e13723b64a1b"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\flange-demo\\source\\mcp-validation-test.blend",
+      "existe": true,
+      "bytes": 93796,
+      "modificadoEm": "2026-12-15T20:21:05.721Z",
+      "sha256": "09b1dda94ac3e7cd9c5b8c8d90ac8888579c64e9276ba853682506215a36329f"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\flange-demo\\source\\mcp-validation-test.glb",
+      "existe": true,
+      "bytes": 9344,
+      "modificadoEm": "2026-12-15T20:21:10.366Z",
+      "sha256": "22b6c29497e106e832be5517211feeb0d6e49d88641b86449cfbc1595439a361"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\flange-demo\\web\\flange-demo.blender-report.json",
+      "existe": true,
+      "bytes": 886,
+      "modificadoEm": "2026-12-15T20:27:05.079Z",
+      "sha256": "0776276dba21d39ba4f778c10ce21dfe410699ef1e69c2926985ea13e05b71bb"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\flange-demo\\web\\flange-demo.glb",
+      "existe": true,
+      "bytes": 2679252,
+      "modificadoEm": "2026-12-15T20:27:05.069Z",
+      "sha256": "85133f52c8fa67317eb2a5c82ca3515e7ff3358970a703d268c5f6f19dcc177f"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\flange-demo\\web\\flange-demo.validation-report.json",
+      "existe": true,
+      "bytes": 1252,
+      "modificadoEm": "2026-12-16T12:40:22.291Z",
+      "sha256": "2f2935dc0e5ee87ef977b30c803ac901706218042d86fbbf221e1e72bc4f0c2c"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\valve-demo-blender-ref\\source\\valve-demo.blend",
+      "existe": true,
+      "bytes": 679523,
+      "modificadoEm": "2026-12-16T11:31:30.552Z",
+      "sha256": "bcf554ba9ddd7db0b98c37cf18b5a3ff1375516f1a6c319229abbf6f970f3e4f"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\valve-demo-blender-ref\\source\\valve-demo.manifest.json",
+      "existe": true,
+      "bytes": 864,
+      "modificadoEm": "2026-12-16T11:32:40.734Z",
+      "sha256": "40cf0c448e45dcdbe7dd98e347d04e17e9ade88295bb1a7bf0da78c8c0edd3fd"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\valve-demo-blender-ref\\web\\valve-demo.glb",
+      "existe": true,
+      "bytes": 960464,
+      "modificadoEm": "2026-12-16T11:32:40.726Z",
+      "sha256": "2016913d8c89533910e76f2df35c7b9ee9fdf702ca732ee212f5ec34dc2824c1"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\valve-demo\\source\\valve-demo.FCStd",
+      "existe": true,
+      "bytes": 105367,
+      "modificadoEm": "2026-12-16T11:52:41.355Z",
+      "sha256": "4bd4280e54113d1078545bc5ced902cf6bacb8af6d531bb64c76f06fb48ed763"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\valve-demo\\source\\valve-demo.blend",
+      "existe": true,
+      "bytes": 2450193,
+      "modificadoEm": "2026-12-16T11:52:46.172Z",
+      "sha256": "7ed35433c14afa0a070c872f811bafc4a3768740f8e30b0356db68ef3abcd39c"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\valve-demo\\source\\valve-demo.manifest.json",
+      "existe": true,
+      "bytes": 10935,
+      "modificadoEm": "2026-12-16T11:52:41.561Z",
+      "sha256": "5d3db95235490c30f50d1a475e3a700dae03d15aa964cbd27ea4cc028dde6373"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\valve-demo\\source\\valve-demo.step",
+      "existe": true,
+      "bytes": 309033,
+      "modificadoEm": "2026-12-16T11:52:41.557Z",
+      "sha256": "3dd6d985fbb839fe16995f1a6bda1bea331b3b3faa8be2b59cc835273a523473"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\valve-demo\\web\\valve-demo.blender-report.json",
+      "existe": true,
+      "bytes": 1178,
+      "modificadoEm": "2026-12-16T11:53:48.040Z",
+      "sha256": "40b1af702ef9e3d91e5f690e723c874698f66f8020ded9d37e7ab00820f86f09"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\valve-demo\\web\\valve-demo.glb",
+      "existe": true,
+      "bytes": 3812800,
+      "modificadoEm": "2026-12-16T11:53:48.031Z",
+      "sha256": "871241092326a5fc8e20902b7788fbd9e0e1b570eb2bc5e5880abc8e1803e0fe"
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\valve-demo\\web\\valve-demo.validation-report.json",
+      "existe": true,
+      "bytes": 1489,
+      "modificadoEm": "2026-12-16T12:40:23.308Z",
+      "sha256": "528c510591f5f3478e37f79a2a772d466828a07765b2c712e00780f7b6c4534b"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\flange-demo\\inox_escovado_normal.png",
+      "existe": true,
+      "bytes": 20726,
+      "modificadoEm": "2026-12-15T20:26:23.008Z",
+      "sha256": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\flange-demo\\inox_escovado_roughness.png",
+      "existe": true,
+      "bytes": 20726,
+      "modificadoEm": "2026-12-15T20:26:22.916Z",
+      "sha256": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\flange-demo\\inox_usinado_normal.png",
+      "existe": true,
+      "bytes": 20726,
+      "modificadoEm": "2026-12-15T20:26:22.860Z",
+      "sha256": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\flange-demo\\inox_usinado_roughness.png",
+      "existe": true,
+      "bytes": 20726,
+      "modificadoEm": "2026-12-15T20:26:22.766Z",
+      "sha256": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal007\\Metal007.png",
+      "existe": true,
+      "bytes": 357428,
+      "modificadoEm": "2026-12-16T14:31:45.223Z",
+      "sha256": "a3f6c993c6e82dad8f819aefaa2c1f728a814249fbf86e2f26279b1aabb16b98"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal007\\Metal007_2K-JPG.blend",
+      "existe": true,
+      "bytes": 1109796,
+      "modificadoEm": "2026-12-16T14:31:45.214Z",
+      "sha256": "0819ebb285c129f4591b3cf18921bb56a1af82fe40a7ec8bb1e66593ea97c484"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal007\\Metal007_2K-JPG_Color.jpg",
+      "existe": true,
+      "bytes": 5561958,
+      "modificadoEm": "2026-12-16T14:31:45.189Z",
+      "sha256": "fee001da2d64801f0edc2a09b3ab6a7753bf28eb4aa28c40f06d81a51174fa59"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal007\\Metal007_2K-JPG_Displacement.jpg",
+      "existe": true,
+      "bytes": 943560,
+      "modificadoEm": "2026-12-16T14:31:45.191Z",
+      "sha256": "0a6e3778b09bea679be8047411b8939fe195dccb957e7e2e624ed92191a692ae"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal007\\Metal007_2K-JPG_Metalness.jpg",
+      "existe": true,
+      "bytes": 177812,
+      "modificadoEm": "2026-12-16T14:31:45.195Z",
+      "sha256": "1019afa4745e66910608d814458820fc5845c5918cad86b8039cff565575c9b8"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal007\\Metal007_2K-JPG_NormalDX.jpg",
+      "existe": true,
+      "bytes": 3373036,
+      "modificadoEm": "2026-12-16T14:31:45.200Z",
+      "sha256": "8e26fcb40736ea50438671c9490652376ca51e88b65997f2dc1fc7221b07db31"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal007\\Metal007_2K-JPG_NormalGL.jpg",
+      "existe": true,
+      "bytes": 3428711,
+      "modificadoEm": "2026-12-16T14:31:45.207Z",
+      "sha256": "f68e025062d34e300f2022e829df2a914eac2e043fd4f2093736e0d8d7f6d4ab"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal007\\Metal007_2K-JPG_Roughness.jpg",
+      "existe": true,
+      "bytes": 2018253,
+      "modificadoEm": "2026-12-16T14:31:45.211Z",
+      "sha256": "9cbd27a1e988d16e85a0c230c800500f458e4c2f0c667880fbae5cd0c433f64d"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal008\\Metal008.png",
+      "existe": true,
+      "bytes": 341611,
+      "modificadoEm": "2026-12-16T14:31:52.601Z",
+      "sha256": "73d6b55078d962a4bce4c2048a5ace43dd9034a378887e2379eafa087abffd68"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal008\\Metal008_2K-JPG.blend",
+      "existe": true,
+      "bytes": 1110004,
+      "modificadoEm": "2026-12-16T14:31:52.593Z",
+      "sha256": "cb93dc9ec7da16a53bac0fbe60f39e3b0f0143b3e0769199eafe5260182d7ab8"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal008\\Metal008_2K-JPG_Color.jpg",
+      "existe": true,
+      "bytes": 5051213,
+      "modificadoEm": "2026-12-16T14:31:52.563Z",
+      "sha256": "8ee42fef3c489daf56b720ab9d94308faf38243eaf1e998238ee740be9906414"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal008\\Metal008_2K-JPG_Displacement.jpg",
+      "existe": true,
+      "bytes": 1093738,
+      "modificadoEm": "2026-12-16T14:31:52.567Z",
+      "sha256": "613c18c81a505bd0d5fa65058ed4289465c5e1984406b0619819e67d947a676a"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal008\\Metal008_2K-JPG_Metalness.jpg",
+      "existe": true,
+      "bytes": 345573,
+      "modificadoEm": "2026-12-16T14:31:52.571Z",
+      "sha256": "9ce3e6c712f1f6be236430d5427b5ad50126b9e8ae424b579c7345644b183425"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal008\\Metal008_2K-JPG_NormalDX.jpg",
+      "existe": true,
+      "bytes": 3819653,
+      "modificadoEm": "2026-12-16T14:31:52.577Z",
+      "sha256": "1a3c3cb33bbc46c5ad83692576f88ef2c2cb935751854b746979ba645258e84e"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal008\\Metal008_2K-JPG_NormalGL.jpg",
+      "existe": true,
+      "bytes": 3864133,
+      "modificadoEm": "2026-12-16T14:31:52.584Z",
+      "sha256": "af24b809e7863e1fa425d5f19edff24f20c113be65a8ebaf0edbb96c624d7bba"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal008\\Metal008_2K-JPG_Roughness.jpg",
+      "existe": true,
+      "bytes": 2107639,
+      "modificadoEm": "2026-12-16T14:31:52.589Z",
+      "sha256": "46960685265bdd477251927fc41cbc7da3973544e529b9be739d9aaedc8de0f3"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal009\\Metal009.png",
+      "existe": true,
+      "bytes": 213941,
+      "modificadoEm": "2026-12-16T14:31:36.342Z",
+      "sha256": "36f5d6048885c882909c1a5181086fe432acdfc2f8b7e878bf36a5c221b208a4"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal009\\Metal009_2K-JPG.blend",
+      "existe": true,
+      "bytes": 1109796,
+      "modificadoEm": "2026-12-16T14:31:36.334Z",
+      "sha256": "a52d602a6883d0e766fbd647954e8921c930b7a4349a89ecc453a2d8f42f61a8"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal009\\Metal009_2K-JPG_Color.jpg",
+      "existe": true,
+      "bytes": 2439272,
+      "modificadoEm": "2026-12-16T14:31:36.294Z",
+      "sha256": "209d3bb050be9f58c5af179d9712fa7799567a4cd50afd338d37674bdcff765b"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal009\\Metal009_2K-JPG_Displacement.jpg",
+      "existe": true,
+      "bytes": 2738842,
+      "modificadoEm": "2026-12-16T14:31:36.299Z",
+      "sha256": "8a7dc69978932952ac0155d7475480b3d9f860cdedd5ccc51db9d202e8f583aa"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal009\\Metal009_2K-JPG_Metalness.jpg",
+      "existe": true,
+      "bytes": 16545,
+      "modificadoEm": "2026-12-16T14:31:36.303Z",
+      "sha256": "b65d6b9091747bd81ee58adedcb6209d8ee21b2bde9298d7216989ada85ef622"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal009\\Metal009_2K-JPG_NormalDX.jpg",
+      "existe": true,
+      "bytes": 4121087,
+      "modificadoEm": "2026-12-16T14:31:36.312Z",
+      "sha256": "4c6fcb10e980b3f73e6e942959d33b90d8f0fdd0191850271ac1cc6de5a91513"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal009\\Metal009_2K-JPG_NormalGL.jpg",
+      "existe": true,
+      "bytes": 4120356,
+      "modificadoEm": "2026-12-16T14:31:36.320Z",
+      "sha256": "8773d9e97a4b057ced3e538d8ecc6069d27c8948191d61daf79b9ad93d93e3b3"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal009\\Metal009_2K-JPG_Roughness.jpg",
+      "existe": true,
+      "bytes": 1891607,
+      "modificadoEm": "2026-12-16T14:31:36.329Z",
+      "sha256": "e802f013b93cb1bd4b55cd91f02a1863233475a7f8bd0e6755cfaa447a729674"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal012\\Metal012.png",
+      "existe": true,
+      "bytes": 322856,
+      "modificadoEm": "2026-12-16T14:32:13.194Z",
+      "sha256": "618d17f35df9c9b92704226b59dca981ed61d1f7195e84fe66a49dc39bc41962"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal012\\Metal012_2K-JPG.blend",
+      "existe": true,
+      "bytes": 1109796,
+      "modificadoEm": "2026-12-16T14:32:13.180Z",
+      "sha256": "722ec121a1eb6f27627c0d3b8e113f7d65bf03c20d850598d6571569bbed496e"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal012\\Metal012_2K-JPG_Color.jpg",
+      "existe": true,
+      "bytes": 1599399,
+      "modificadoEm": "2026-12-16T14:32:13.053Z",
+      "sha256": "9d429c973ff686ea31d64ac6ca804d1d3130a0e06d364a1438934f1d584b9d92"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal012\\Metal012_2K-JPG_Displacement.jpg",
+      "existe": true,
+      "bytes": 2296245,
+      "modificadoEm": "2026-12-16T14:32:13.067Z",
+      "sha256": "1946e5be043db147e06b9eeaea4018a51eaac555293eeec1e8dd3cf77033f179"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal012\\Metal012_2K-JPG_Metalness.jpg",
+      "existe": true,
+      "bytes": 16545,
+      "modificadoEm": "2026-12-16T14:32:13.093Z",
+      "sha256": "b65d6b9091747bd81ee58adedcb6209d8ee21b2bde9298d7216989ada85ef622"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal012\\Metal012_2K-JPG_NormalDX.jpg",
+      "existe": true,
+      "bytes": 2805271,
+      "modificadoEm": "2026-12-16T14:32:13.149Z",
+      "sha256": "50459748b6e4bf6469c6dd851b36236702ee0421fee477f8f8ce9db4ed446156"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal012\\Metal012_2K-JPG_NormalGL.jpg",
+      "existe": true,
+      "bytes": 2954818,
+      "modificadoEm": "2026-12-16T14:32:13.162Z",
+      "sha256": "326b329f83f7466f0a3c29a055e38b6dd00e68994891adb76ede59db8501f8d7"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal012\\Metal012_2K-JPG_Roughness.jpg",
+      "existe": true,
+      "bytes": 1753801,
+      "modificadoEm": "2026-12-16T14:32:13.173Z",
+      "sha256": "4baa2e0d195f056abd3f3aa2c78ee0266e62a3e4856096450a93875d17c5a746"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal027\\Metal027.png",
+      "existe": true,
+      "bytes": 218651,
+      "modificadoEm": "2026-12-16T14:32:30.695Z",
+      "sha256": "e378a352bc3d932f332a113752c1bb9e48dfac5fadff0150d450712bf9123f6d"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal027\\Metal027_2K-JPG.blend",
+      "existe": true,
+      "bytes": 1109796,
+      "modificadoEm": "2026-12-16T14:32:30.689Z",
+      "sha256": "44c13fd6720ef4bb13eac993585cf7586dbffdf94212306e348d61e71de68dff"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal027\\Metal027_2K-JPG_Color.jpg",
+      "existe": true,
+      "bytes": 3659788,
+      "modificadoEm": "2026-12-16T14:32:30.553Z",
+      "sha256": "690e45e89203ab1a1b1863e90197334eb33418cec56db403616cbc0d28fb0294"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal027\\Metal027_2K-JPG_Displacement.jpg",
+      "existe": true,
+      "bytes": 3477078,
+      "modificadoEm": "2026-12-16T14:32:30.558Z",
+      "sha256": "6b46311274affae11e22f0ab99667053e5c5e32043cf7e7eb89579fadf365338"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal027\\Metal027_2K-JPG_Metalness.jpg",
+      "existe": true,
+      "bytes": 16545,
+      "modificadoEm": "2026-12-16T14:32:30.625Z",
+      "sha256": "b65d6b9091747bd81ee58adedcb6209d8ee21b2bde9298d7216989ada85ef622"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal027\\Metal027_2K-JPG_NormalDX.jpg",
+      "existe": true,
+      "bytes": 6821174,
+      "modificadoEm": "2026-12-16T14:32:30.654Z",
+      "sha256": "fbd16934ab0306d5b2735d484432ed77a2524c40348047eddc9cf7d6b736862a"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal027\\Metal027_2K-JPG_NormalGL.jpg",
+      "existe": true,
+      "bytes": 6850809,
+      "modificadoEm": "2026-12-16T14:32:30.664Z",
+      "sha256": "b2a65d05e79b8a1cd327b7d2205314cd4e866680fcb3d0e9aaa2d3e751b3d524"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal027\\Metal027_2K-JPG_Roughness.jpg",
+      "existe": true,
+      "bytes": 2695719,
+      "modificadoEm": "2026-12-16T14:32:30.683Z",
+      "sha256": "e6954bfb0bb8c7d3751e93982d00449681e5b6b3b730e98e5b6430b6d008712d"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal032\\Metal032.png",
+      "existe": true,
+      "bytes": 210838,
+      "modificadoEm": "2026-12-16T14:31:31.278Z",
+      "sha256": "3647fa0bf225ee70fe835fc7c1943fffc8d2f1aef1b836e3a6599eefbe44e798"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal032\\Metal032_2K-JPG.blend",
+      "existe": true,
+      "bytes": 1109172,
+      "modificadoEm": "2026-12-16T14:31:31.271Z",
+      "sha256": "c22cedd9c7f66bb1e61d78737233507be4e5b9085e289795a26055c3a0f0a8fe"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal032\\Metal032_2K-JPG_Color.jpg",
+      "existe": true,
+      "bytes": 3843751,
+      "modificadoEm": "2026-12-16T14:31:31.247Z",
+      "sha256": "f444c07a08de291049d0dda880d6fca9faae4b172f293f604c87e5e96ad30370"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal032\\Metal032_2K-JPG_Displacement.jpg",
+      "existe": true,
+      "bytes": 2588353,
+      "modificadoEm": "2026-12-16T14:31:31.252Z",
+      "sha256": "9df0c2f82662c7e863d17531cbc364f7ea52ad7921f9a547e7357ba29ec2d620"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal032\\Metal032_2K-JPG_Metalness.jpg",
+      "existe": true,
+      "bytes": 16545,
+      "modificadoEm": "2026-12-16T14:31:31.256Z",
+      "sha256": "b65d6b9091747bd81ee58adedcb6209d8ee21b2bde9298d7216989ada85ef622"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal032\\Metal032_2K-JPG_NormalDX.jpg",
+      "existe": true,
+      "bytes": 1580604,
+      "modificadoEm": "2026-12-16T14:31:31.259Z",
+      "sha256": "00fa3111698d0b653a8d47ab180cb0375d6f116355c31ff3659783a75d57de22"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal032\\Metal032_2K-JPG_NormalGL.jpg",
+      "existe": true,
+      "bytes": 1572994,
+      "modificadoEm": "2026-12-16T14:31:31.263Z",
+      "sha256": "b84a0bfe4639b7e3fac36d04adf1844e0e2654f987a36ece5c966ad77921cd27"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal032\\Metal032_2K-JPG_Roughness.jpg",
+      "existe": true,
+      "bytes": 2105192,
+      "modificadoEm": "2026-12-16T14:31:31.268Z",
+      "sha256": "8a0570593c028cf0eca32a0107d7bc936817f0de7076f1b8b8f48ea7745aee27"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal038\\Metal038.png",
+      "existe": true,
+      "bytes": 253636,
+      "modificadoEm": "2026-12-16T14:31:40.877Z",
+      "sha256": "8ec88342835de32a1c148e564a319408e0b4393d41ff5380e25f0ee1b9a775af"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal038\\Metal038_2K-JPG.blend",
+      "existe": true,
+      "bytes": 1109172,
+      "modificadoEm": "2026-12-16T14:31:40.869Z",
+      "sha256": "21dbcda362d93a872a5aa93cf81aa3ccc76b69623f24abbbeaf81350c84f7039"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal038\\Metal038_2K-JPG_Color.jpg",
+      "existe": true,
+      "bytes": 2003658,
+      "modificadoEm": "2026-12-16T14:31:40.813Z",
+      "sha256": "e1e0deda1119497fa419de496019e04a94d281ad470c6595da0100f063aa1f3c"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal038\\Metal038_2K-JPG_Displacement.jpg",
+      "existe": true,
+      "bytes": 1564118,
+      "modificadoEm": "2026-12-16T14:31:40.819Z",
+      "sha256": "2ea7419f1d2f242ccde6d9b453a7a164093ab35018bcbb5a9c484e3ffffb13a9"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal038\\Metal038_2K-JPG_Metalness.jpg",
+      "existe": true,
+      "bytes": 314217,
+      "modificadoEm": "2026-12-16T14:31:40.823Z",
+      "sha256": "6001a5c8c2e74a39754c64b55699dca6f5884f2272845f2a332a2ac76277238e"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal038\\Metal038_2K-JPG_NormalDX.jpg",
+      "existe": true,
+      "bytes": 5959654,
+      "modificadoEm": "2026-12-16T14:31:40.832Z",
+      "sha256": "f859c2196bc022a6c3c5e1a9dfeb20039d4ec0de907eba0db866599f095793fc"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal038\\Metal038_2K-JPG_NormalGL.jpg",
+      "existe": true,
+      "bytes": 5957160,
+      "modificadoEm": "2026-12-16T14:31:40.860Z",
+      "sha256": "a3fbbd22b384bbe94baafa21a01e60f0c27a859a9654637eff18eec5a100127f"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal038\\Metal038_2K-JPG_Roughness.jpg",
+      "existe": true,
+      "bytes": 1117305,
+      "modificadoEm": "2026-12-16T14:31:40.865Z",
+      "sha256": "05b1b86df140c3bace260190af8d64593f95e6f139ed79605c647ea7a6ac0185"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal047b\\Metal047B.png",
+      "existe": true,
+      "bytes": 396905,
+      "modificadoEm": "2026-12-16T14:31:58.909Z",
+      "sha256": "2f68eeec3c6084ece1aca4369e1ad846b75d7f45362bfde043c70b8f63c68571"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal047b\\Metal047B_2K-JPG.blend",
+      "existe": true,
+      "bytes": 1109380,
+      "modificadoEm": "2026-12-16T14:31:58.709Z",
+      "sha256": "b0e25b322f20b5748854dfde8dc3ab7c0497ce99eba56339ef11cca11bd34c10"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal047b\\Metal047B_2K-JPG_Color.jpg",
+      "existe": true,
+      "bytes": 6478883,
+      "modificadoEm": "2026-12-16T14:31:58.666Z",
+      "sha256": "1ea54bcbaae9bed8443ce1fbe7d7ddc59b71018ea1a22eaf3e8add6411650694"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal047b\\Metal047B_2K-JPG_Displacement.jpg",
+      "existe": true,
+      "bytes": 1899020,
+      "modificadoEm": "2026-12-16T14:31:58.673Z",
+      "sha256": "892342859477660374b5e520c49595a87e1fd0cf536b157a3fa92efd9d9e1c4f"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal047b\\Metal047B_2K-JPG_Metalness.jpg",
+      "existe": true,
+      "bytes": 3133799,
+      "modificadoEm": "2026-12-16T14:31:58.683Z",
+      "sha256": "bc3039b034bf883b608303c18609f3aa1596506bd0085d4b36ff5494e4de29c0"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal047b\\Metal047B_2K-JPG_NormalDX.jpg",
+      "existe": true,
+      "bytes": 2916084,
+      "modificadoEm": "2026-12-16T14:31:58.690Z",
+      "sha256": "964c637580b98143f8ae318baa6d61ac8c9f5abb95849bc7f8317784fd5611cc"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal047b\\Metal047B_2K-JPG_NormalGL.jpg",
+      "existe": true,
+      "bytes": 2921988,
+      "modificadoEm": "2026-12-16T14:31:58.695Z",
+      "sha256": "8ee062a263a170c4b564045e3a57225822931e3914e1e573e4dfb1ad5fe623ce"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal047b\\Metal047B_2K-JPG_Roughness.jpg",
+      "existe": true,
+      "bytes": 1882212,
+      "modificadoEm": "2026-12-16T14:31:58.704Z",
+      "sha256": "b31ec5a2b42a1321a0e77852197e0652194e7478fa62c0b9de1d16c94bc3a581"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal048a\\Metal048A.png",
+      "existe": true,
+      "bytes": 195834,
+      "modificadoEm": "2026-12-16T14:31:48.177Z",
+      "sha256": "03fa9376610b1e0bb86d91e0ffda5d16d5bbc3c509ff193cf883d1fe14e88b67"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal048a\\Metal048A_2K-JPG.blend",
+      "existe": true,
+      "bytes": 1109588,
+      "modificadoEm": "2026-12-16T14:31:48.167Z",
+      "sha256": "f5a8e8dacef9fddb30dea43e1e04c5c2b6a21e0d846992d2cde430dcbd9724bb"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal048a\\Metal048A_2K-JPG_Color.jpg",
+      "existe": true,
+      "bytes": 2540321,
+      "modificadoEm": "2026-12-16T14:31:48.112Z",
+      "sha256": "04091139f43a4d59ecfbf8606b748f35b61493c0b3c6172fa73e9db8f1d1c490"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal048a\\Metal048A_2K-JPG_Displacement.jpg",
+      "existe": true,
+      "bytes": 17516,
+      "modificadoEm": "2026-12-16T14:31:48.114Z",
+      "sha256": "cc6af63f697e9f678fca78b354b6fcd13afd5650aa3e030deeefc42c8b83152b"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal048a\\Metal048A_2K-JPG_Metalness.jpg",
+      "existe": true,
+      "bytes": 23766,
+      "modificadoEm": "2026-12-16T14:31:48.116Z",
+      "sha256": "86928dad393b8084db75fa77356ae91c8fd23889c33763789f9dec900266a4f5"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal048a\\Metal048A_2K-JPG_NormalDX.jpg",
+      "existe": true,
+      "bytes": 1038100,
+      "modificadoEm": "2026-12-16T14:31:48.158Z",
+      "sha256": "051d2d14d39492b4335f5d01ecf24dc6732be65cf7751cc1c70ec4b6ec3a14d3"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal048a\\Metal048A_2K-JPG_NormalGL.jpg",
+      "existe": true,
+      "bytes": 1157375,
+      "modificadoEm": "2026-12-16T14:31:48.162Z",
+      "sha256": "ae1865ba7fa35527fb41915ba7dfd0b47c5d6432bc1b09b1d3daec544ae70961"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal048a\\Metal048A_2K-JPG_Roughness.jpg",
+      "existe": true,
+      "bytes": 349602,
+      "modificadoEm": "2026-12-16T14:31:48.165Z",
+      "sha256": "db1f3aba87724dc4de89dea1072c250f4b4c4637e9cc33627b5555bca931c2ec"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal049a\\Metal049A.png",
+      "existe": true,
+      "bytes": 213095,
+      "modificadoEm": "2026-12-16T14:31:27.088Z",
+      "sha256": "6e56c8b2358615582a05d9a0dd74e2e82a7d447bfd611eba808afe31d94bf634"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal049a\\Metal049A_2K-JPG.blend",
+      "existe": true,
+      "bytes": 1109588,
+      "modificadoEm": "2026-12-16T14:31:27.069Z",
+      "sha256": "05801478dc7019a27b1a3900585054afd68200bb0f0fe5ddbf2819faf3a795d1"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal049a\\Metal049A_2K-JPG_Color.jpg",
+      "existe": true,
+      "bytes": 1968543,
+      "modificadoEm": "2026-12-16T14:31:27.026Z",
+      "sha256": "c1a10d52fdff335204c5105531e563f4cb36e48df2cdf2f2be2fa4535a31a658"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal049a\\Metal049A_2K-JPG_Displacement.jpg",
+      "existe": true,
+      "bytes": 17670,
+      "modificadoEm": "2026-12-16T14:31:27.030Z",
+      "sha256": "545f44a28f77ec54e5b22983a051b2fb7ff1cbfe97fc59c05d09e717a52979da"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal049a\\Metal049A_2K-JPG_Metalness.jpg",
+      "existe": true,
+      "bytes": 20213,
+      "modificadoEm": "2026-12-16T14:31:27.035Z",
+      "sha256": "840760dbcea6fb163553d93c1617950f0e190b18ceb0e1c7d7b005f57ffc5b66"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal049a\\Metal049A_2K-JPG_NormalDX.jpg",
+      "existe": true,
+      "bytes": 1250891,
+      "modificadoEm": "2026-12-16T14:31:27.042Z",
+      "sha256": "eeb740fe43e63f4f4698cce884dd9220683145221b249cbbe48de3229939ddf3"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal049a\\Metal049A_2K-JPG_NormalGL.jpg",
+      "existe": true,
+      "bytes": 1291902,
+      "modificadoEm": "2026-12-16T14:31:27.052Z",
+      "sha256": "8c85a1e25aeb40bf8c00d03e2ba7caee6ecc5692a4c33d3b12e80cdc3c1d8113"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal049a\\Metal049A_2K-JPG_Roughness.jpg",
+      "existe": true,
+      "bytes": 1308267,
+      "modificadoEm": "2026-12-16T14:31:27.060Z",
+      "sha256": "037db8698cbb75d85ea377e1ce75ee0b54dcf4d481fe4ca6dfc92202bb02b81c"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal055a\\Metal055A.png",
+      "existe": true,
+      "bytes": 276862,
+      "modificadoEm": "2026-12-16T14:32:09.145Z",
+      "sha256": "451608aa0856eabb9d3bc7fac9a42e66acd59149bdf7c89157fc9f06dac2205a"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal055a\\Metal055A_2K-JPG.blend",
+      "existe": true,
+      "bytes": 1109172,
+      "modificadoEm": "2026-12-16T14:32:09.074Z",
+      "sha256": "67c2bd126d374d93f8eab678f202e2f0bf8f14827a29a846f2db4c8be6bdb1d7"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal055a\\Metal055A_2K-JPG_Color.jpg",
+      "existe": true,
+      "bytes": 3371947,
+      "modificadoEm": "2026-12-16T14:32:09.003Z",
+      "sha256": "89d22cbcfcb93f99d8a701e3a3c5b0f3f4d1ab94111ab5eff57fee3fdded3c13"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal055a\\Metal055A_2K-JPG_Displacement.jpg",
+      "existe": true,
+      "bytes": 1008602,
+      "modificadoEm": "2026-12-16T14:32:09.006Z",
+      "sha256": "398cff6cb2faad671a59a33609057db29132c2312e39dacfd15b8bfb17b44052"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal055a\\Metal055A_2K-JPG_Metalness.jpg",
+      "existe": true,
+      "bytes": 247035,
+      "modificadoEm": "2026-12-16T14:32:09.056Z",
+      "sha256": "2cfd01d8098740b27796d5cdd4202446834821d20b4db6d00190cf3927689ca8"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal055a\\Metal055A_2K-JPG_NormalDX.jpg",
+      "existe": true,
+      "bytes": 2992190,
+      "modificadoEm": "2026-12-16T14:32:09.062Z",
+      "sha256": "5f9a1f5344760fd77648c010c07d0c69c73018c9a0a553a46f0c165f973fed9b"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal055a\\Metal055A_2K-JPG_NormalGL.jpg",
+      "existe": true,
+      "bytes": 2987550,
+      "modificadoEm": "2026-12-16T14:32:09.067Z",
+      "sha256": "58c391df0a2af49b289e21bac5f2b9c14a6b78b0ee8a3aa42aafd2778f2b73d8"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal055a\\Metal055A_2K-JPG_Roughness.jpg",
+      "existe": true,
+      "bytes": 1991438,
+      "modificadoEm": "2026-12-16T14:32:09.070Z",
+      "sha256": "b35d7663ba7a7028d007a667961d72b1ca34a541c10d28d00c833147f3ecebba"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\paintedmetal004\\PaintedMetal004.png",
+      "existe": true,
+      "bytes": 332916,
+      "modificadoEm": "2026-12-16T14:32:22.838Z",
+      "sha256": "c7794d9eab1024a9a3a0fbd46eda0d269b42be34822ba0bc99cab8a13d86ee13"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\paintedmetal004\\PaintedMetal004_2K-JPG.blend",
+      "existe": true,
+      "bytes": 1119764,
+      "modificadoEm": "2026-12-16T14:32:22.799Z",
+      "sha256": "408d9784c313cced4edc43fff94081a3057f85ce2598c2e41beac7813395a503"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\paintedmetal004\\PaintedMetal004_2K-JPG_Color.jpg",
+      "existe": true,
+      "bytes": 5074587,
+      "modificadoEm": "2026-12-16T14:32:22.624Z",
+      "sha256": "8baf917d2c12f96615543638ed69f44fbfded2c365bcacc2e6f9cfa764de97ce"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\paintedmetal004\\PaintedMetal004_2K-JPG_Displacement.jpg",
+      "existe": true,
+      "bytes": 2409924,
+      "modificadoEm": "2026-12-16T14:32:22.634Z",
+      "sha256": "157dd445d1882453b3cd9474f1ee06cd1ceac8af12c31a8697e3b26fc39b21e7"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\paintedmetal004\\PaintedMetal004_2K-JPG_Metalness.jpg",
+      "existe": true,
+      "bytes": 1309330,
+      "modificadoEm": "2026-12-16T14:32:22.672Z",
+      "sha256": "e64dfb24a9da15dac4d1b52b1f20eec7e659d56a1a1957e92656c7e27a511945"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\paintedmetal004\\PaintedMetal004_2K-JPG_NormalDX.jpg",
+      "existe": true,
+      "bytes": 5744696,
+      "modificadoEm": "2026-12-16T14:32:22.719Z",
+      "sha256": "5eaa870c155808b372c7d3f512bb8d97ca1b9b745f1529b8e889678808217ab1"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\paintedmetal004\\PaintedMetal004_2K-JPG_NormalGL.jpg",
+      "existe": true,
+      "bytes": 5695757,
+      "modificadoEm": "2026-12-16T14:32:22.732Z",
+      "sha256": "57d871803c085c223511202de64f4a238288149c837e2156d53c8bc4a98eb2ba"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\paintedmetal004\\PaintedMetal004_2K-JPG_Opacity.jpg",
+      "existe": true,
+      "bytes": 2071603,
+      "modificadoEm": "2026-12-16T14:32:22.737Z",
+      "sha256": "55484f5b14e925eea41034ab6b02f6ce192e6044b7befdd6fcc7e6c6e938d206"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\paintedmetal004\\PaintedMetal004_2K-JPG_Roughness.jpg",
+      "existe": true,
+      "bytes": 1977554,
+      "modificadoEm": "2026-12-16T14:32:22.794Z",
+      "sha256": "4c02c7319692ca8910e2000bea35f06692d3f6dc931d31faac138ad7d0304fa1"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\plastic010\\Plastic010.png",
+      "existe": true,
+      "bytes": 146651,
+      "modificadoEm": "2026-12-16T14:33:04.851Z",
+      "sha256": "202e212011063e44478dab1cff5531afb831c400c8155786b60cb1a9b9044bb0"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\plastic010\\Plastic010_2K-JPG.blend",
+      "existe": true,
+      "bytes": 1098788,
+      "modificadoEm": "2026-12-16T14:33:04.837Z",
+      "sha256": "238cd3ae93bfb74e5583f11fd14d5153ca53cba87cbb1656b3a6555aa590711f"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\plastic010\\Plastic010_2K-JPG_Color.jpg",
+      "existe": true,
+      "bytes": 638778,
+      "modificadoEm": "2026-12-16T14:33:04.772Z",
+      "sha256": "9e966978debc85c05e1e4834e1ac8406d863f9267c396d1580ec2d94fdce9738"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\plastic010\\Plastic010_2K-JPG_Displacement.jpg",
+      "existe": true,
+      "bytes": 2302259,
+      "modificadoEm": "2026-12-16T14:33:04.789Z",
+      "sha256": "9a2b7e0397fd811ac20444aeb33ae3b4057e645c46a292baa33ee18b8dea22df"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\plastic010\\Plastic010_2K-JPG_NormalDX.jpg",
+      "existe": true,
+      "bytes": 3223204,
+      "modificadoEm": "2026-12-16T14:33:04.800Z",
+      "sha256": "7427e4d1ae30d540b6bddd8c580d038ad0e0a2c1c456258d409753fa98560226"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\plastic010\\Plastic010_2K-JPG_NormalGL.jpg",
+      "existe": true,
+      "bytes": 3220864,
+      "modificadoEm": "2026-12-16T14:33:04.810Z",
+      "sha256": "70e36c645d2d6bc9ddc79b86d1275147c52947613fed8ed75dc6aec5d9282187"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\plastic010\\Plastic010_2K-JPG_Roughness.jpg",
+      "existe": true,
+      "bytes": 2011305,
+      "modificadoEm": "2026-12-16T14:33:04.834Z",
+      "sha256": "44a1a3eb43252db6c242cd3e777a2e41819e872058e032e3cf8285cc578f35bb"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\plastic013a\\Plastic013A.png",
+      "existe": true,
+      "bytes": 226045,
+      "modificadoEm": "2026-12-16T14:33:00.838Z",
+      "sha256": "098084454d084d18f61da34b3d8406bc8fbfd1eb6a9ad348f6eac09941307275"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\plastic013a\\Plastic013A_2K-JPG.blend",
+      "existe": true,
+      "bytes": 1098788,
+      "modificadoEm": "2026-12-16T14:33:00.765Z",
+      "sha256": "e8e4c4052c476c7e370ea5893db3f30bddef13dc7253250f650e9032c0e6539b"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\plastic013a\\Plastic013A_2K-JPG_Color.jpg",
+      "existe": true,
+      "bytes": 2020433,
+      "modificadoEm": "2026-12-16T14:33:00.660Z",
+      "sha256": "b2adb24248eeac64141602d3ce17f6a909b6445ed9f4e274cf621aafc551b470"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\plastic013a\\Plastic013A_2K-JPG_Displacement.jpg",
+      "existe": true,
+      "bytes": 3519986,
+      "modificadoEm": "2026-12-16T14:33:00.665Z",
+      "sha256": "8655063a69bb62f95c0f7537c4d14d0112e86355f4e80e85172f83217e8c9b9c"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\plastic013a\\Plastic013A_2K-JPG_NormalDX.jpg",
+      "existe": true,
+      "bytes": 8385390,
+      "modificadoEm": "2026-12-16T14:33:00.690Z",
+      "sha256": "44f0cac7532ce213e2203941ca33faf0c291f9829d9806d4dffbd7fa598150d7"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\plastic013a\\Plastic013A_2K-JPG_NormalGL.jpg",
+      "existe": true,
+      "bytes": 8390187,
+      "modificadoEm": "2026-12-16T14:33:00.701Z",
+      "sha256": "d529500ecf8948aea1ac5aff86c0c2e99af95ee9a40e1a53799701862b38ce88"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\plastic013a\\Plastic013A_2K-JPG_Roughness.jpg",
+      "existe": true,
+      "bytes": 2841399,
+      "modificadoEm": "2026-12-16T14:33:00.762Z",
+      "sha256": "80f0967019261c01d6989b7cedcd48b85daa4cc8c6e521f152cea6054a13cec7"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\rubber001\\Rubber001.png",
+      "existe": true,
+      "bytes": 365748,
+      "modificadoEm": "2026-12-16T14:32:50.855Z",
+      "sha256": "db62868fcabdb964ba06ec3669557e6f57f09859d5ce748c0abdb7f33dd90195"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\rubber001\\Rubber001_2K-JPG.blend",
+      "existe": true,
+      "bytes": 1098996,
+      "modificadoEm": "2026-12-16T14:32:50.608Z",
+      "sha256": "a234a680671cfa84e301b254d1ee775913c58fb149c1b7161edfc8428c6c0930"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\rubber001\\Rubber001_2K-JPG_Color.jpg",
+      "existe": true,
+      "bytes": 4479634,
+      "modificadoEm": "2026-12-16T14:32:50.313Z",
+      "sha256": "d712c25987d3e6f40e3f37fae1ce1a4a4155d5e27cff64dadf2bbe140979dd98"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\rubber001\\Rubber001_2K-JPG_Displacement.jpg",
+      "existe": true,
+      "bytes": 2877480,
+      "modificadoEm": "2026-12-16T14:32:50.326Z",
+      "sha256": "30af687c33651b0fe6a5b9e74dc53c72a1f022c090924b41e24e3b6d61de7790"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\rubber001\\Rubber001_2K-JPG_NormalDX.jpg",
+      "existe": true,
+      "bytes": 9233510,
+      "modificadoEm": "2026-12-16T14:32:50.390Z",
+      "sha256": "eebb36453895f9615f2d07ad3d5fcb549c29adfcbba1e3ce83f1b3f3535ea125"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\rubber001\\Rubber001_2K-JPG_NormalGL.jpg",
+      "existe": true,
+      "bytes": 9238212,
+      "modificadoEm": "2026-12-16T14:32:50.413Z",
+      "sha256": "61bf1b38eae723913275a1de5eb08d4ac543f11e28f4ac6f596a0644169010fc"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\rubber001\\Rubber001_2K-JPG_Roughness.jpg",
+      "existe": true,
+      "bytes": 3042709,
+      "modificadoEm": "2026-12-16T14:32:50.510Z",
+      "sha256": "dc137f95179a4ae42d67819750d78c3fe878d438b789cf96b33947618305a275"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\rubber004\\Rubber004.png",
+      "existe": true,
+      "bytes": 346228,
+      "modificadoEm": "2026-12-16T14:32:40.655Z",
+      "sha256": "b879910c7699d07150c21e1afaaa1a7fddcff53f6a03df86b9486fbb86c28c64"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\rubber004\\Rubber004_2K-JPG.blend",
+      "existe": true,
+      "bytes": 1098996,
+      "modificadoEm": "2026-12-16T14:32:40.587Z",
+      "sha256": "3000aa391a996ea19f92e4b7c96841e9175e5efd6b08caaa9dd6e035b9ea83d9"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\rubber004\\Rubber004_2K-JPG_Color.jpg",
+      "existe": true,
+      "bytes": 4337281,
+      "modificadoEm": "2026-12-16T14:32:40.454Z",
+      "sha256": "9d560551d0beae1726f98c8a72a12441a01e28413417ebd0c8229bcec20dbcfc"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\rubber004\\Rubber004_2K-JPG_Displacement.jpg",
+      "existe": true,
+      "bytes": 2918698,
+      "modificadoEm": "2026-12-16T14:32:40.467Z",
+      "sha256": "de4b3a207b0a6ca65b5ccc57ac5ed547cafd9c5d28da48d54feb25780170f609"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\rubber004\\Rubber004_2K-JPG_NormalDX.jpg",
+      "existe": true,
+      "bytes": 9352711,
+      "modificadoEm": "2026-12-16T14:32:40.551Z",
+      "sha256": "d7cdf99f10958a4c2e53b80deb2c14ee0675f0622dcdc070309559d1da999865"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\rubber004\\Rubber004_2K-JPG_NormalGL.jpg",
+      "existe": true,
+      "bytes": 9352480,
+      "modificadoEm": "2026-12-16T14:32:40.570Z",
+      "sha256": "59242ba156992a6cf9f8cb461be117667f8e14d0aad5a6a801f6fc825223d4df"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\rubber004\\Rubber004_2K-JPG_Roughness.jpg",
+      "existe": true,
+      "bytes": 3071912,
+      "modificadoEm": "2026-12-16T14:32:40.581Z",
+      "sha256": "84486ce9e73fa0dc4c70ec86ab33e94e409ebdd8ad194f164abf554a167ccdc7"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\valve-demo\\cast_bronze_normal.png",
+      "existe": true,
+      "bytes": 20726,
+      "modificadoEm": "2026-12-16T11:52:45.334Z",
+      "sha256": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\valve-demo\\cast_bronze_roughness.png",
+      "existe": true,
+      "bytes": 20726,
+      "modificadoEm": "2026-12-16T11:52:45.217Z",
+      "sha256": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\valve-demo\\epdm_seal_normal.png",
+      "existe": true,
+      "bytes": 20726,
+      "modificadoEm": "2026-12-16T11:52:45.923Z",
+      "sha256": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\valve-demo\\epdm_seal_roughness.png",
+      "existe": true,
+      "bytes": 20726,
+      "modificadoEm": "2026-12-16T11:52:45.827Z",
+      "sha256": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\valve-demo\\grip_rubber_normal.png",
+      "existe": true,
+      "bytes": 20726,
+      "modificadoEm": "2026-12-16T11:52:46.097Z",
+      "sha256": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\valve-demo\\grip_rubber_roughness.png",
+      "existe": true,
+      "bytes": 20726,
+      "modificadoEm": "2026-12-16T11:52:46.004Z",
+      "sha256": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\valve-demo\\inox_escovado_normal.png",
+      "existe": true,
+      "bytes": 20726,
+      "modificadoEm": "2026-12-16T11:52:45.118Z",
+      "sha256": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\valve-demo\\inox_escovado_roughness.png",
+      "existe": true,
+      "bytes": 20726,
+      "modificadoEm": "2026-12-16T11:52:45.013Z",
+      "sha256": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\valve-demo\\inox_polido_normal.png",
+      "existe": true,
+      "bytes": 20726,
+      "modificadoEm": "2026-12-16T11:52:45.746Z",
+      "sha256": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\valve-demo\\inox_polido_roughness.png",
+      "existe": true,
+      "bytes": 20726,
+      "modificadoEm": "2026-12-16T11:52:45.649Z",
+      "sha256": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\valve-demo\\inox_usinado_normal.png",
+      "existe": true,
+      "bytes": 20726,
+      "modificadoEm": "2026-12-16T11:52:44.956Z",
+      "sha256": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\valve-demo\\inox_usinado_roughness.png",
+      "existe": true,
+      "bytes": 20726,
+      "modificadoEm": "2026-12-16T11:52:44.857Z",
+      "sha256": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\valve-demo\\machined_brass_normal.png",
+      "existe": true,
+      "bytes": 20726,
+      "modificadoEm": "2026-12-16T11:52:45.562Z",
+      "sha256": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704"
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\valve-demo\\machined_brass_roughness.png",
+      "existe": true,
+      "bytes": 20726,
+      "modificadoEm": "2026-12-16T11:52:45.443Z",
+      "sha256": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704"
+    },
+    {
+      "arquivo": "biblioteca-3d\\validacao\\blender-art-alarm_clock_01.json",
+      "existe": true,
+      "bytes": 4248,
+      "modificadoEm": "2026-12-16T14:34:59.593Z",
+      "sha256": "c834ba74b8b5743ee5a3b27db749c8495d9eeaf43940bd826588a6768a45ffbb"
+    },
+    {
+      "arquivo": "biblioteca-3d\\validacao\\blender-art-bench_vice_01.json",
+      "existe": true,
+      "bytes": 2513,
+      "modificadoEm": "2026-12-16T14:34:58.265Z",
+      "sha256": "ebe7ba7834bc68c6c825de7900d80b38a119fc9876ba397843b3f9a294796d19"
+    },
+    {
+      "arquivo": "biblioteca-3d\\validacao\\blender-art-brass_blowtorch.json",
+      "existe": true,
+      "bytes": 817,
+      "modificadoEm": "2026-12-16T14:34:56.938Z",
+      "sha256": "fb9cb81a576df5d8cc57ac1bd3c3f4f0c295e01d7eb3fbd336841340522bd52c"
+    },
+    {
+      "arquivo": "biblioteca-3d\\validacao\\blender-art-camera_01.json",
+      "existe": true,
+      "bytes": 1195,
+      "modificadoEm": "2026-12-16T14:34:54.851Z",
+      "sha256": "51d4ada446479754ea750a58032364af6fe5ea3166c4b85778ad8fccd79039e2"
+    },
+    {
+      "arquivo": "biblioteca-3d\\validacao\\blender-cad-generant-4gdr-500b-glb.json",
+      "existe": true,
+      "bytes": 816,
+      "modificadoEm": "2026-12-16T14:35:04.463Z",
+      "sha256": "79544f7a4990a1b1254b0dec723c332caa8d8362fbb64c5ebcfdb1c5196536cf"
+    },
+    {
+      "arquivo": "biblioteca-3d\\validacao\\blender-cad-generant-crv-500b-glb.json",
+      "existe": true,
+      "bytes": 792,
+      "modificadoEm": "2026-12-16T14:35:06.176Z",
+      "sha256": "ab6bd35e8a13d70469bca2746723cd1894b97a9f4916257ff920cad424c30e0c"
+    },
+    {
+      "arquivo": "biblioteca-3d\\validacao\\blender-exp1-glb.json",
+      "existe": true,
+      "bytes": 1191,
+      "modificadoEm": "2026-12-16T15:47:12.204Z",
+      "sha256": "2411edc43f213bbbcf2763ed3663c4cf6b7c7b3a81da0792277acf63f27b9985"
+    },
+    {
+      "arquivo": "biblioteca-3d\\validacao\\blender-exp2-glb.json",
+      "existe": true,
+      "bytes": 2817,
+      "modificadoEm": "2026-12-16T15:47:14.155Z",
+      "sha256": "a500c30d83970ee44f1e29d7e5ec8ae38ed8fa79d7d88571fafdc3c6d8833f13"
+    },
+    {
+      "arquivo": "biblioteca-3d\\validacao\\blender-exp3-glb.json",
+      "existe": true,
+      "bytes": 3440,
+      "modificadoEm": "2026-12-16T15:47:16.004Z",
+      "sha256": "f9e3d5e0e3aca707c4de3f0bf02fdefce6c652733a20d049f24fa1bd4cf735b9"
+    },
+    {
+      "arquivo": "biblioteca-3d\\validacao\\freecad-4gdr-1000b.json",
+      "existe": true,
+      "bytes": 916,
+      "modificadoEm": "2026-12-16T14:34:26.669Z",
+      "sha256": "74bb5bc17f10beacd96e2e1417b29f3ac952b02e963e4d44a0e40261b980d77e"
+    },
+    {
+      "arquivo": "biblioteca-3d\\validacao\\freecad-4gdr-500b.json",
+      "existe": true,
+      "bytes": 908,
+      "modificadoEm": "2026-12-16T14:34:41.901Z",
+      "sha256": "b427064a992472192e4aa7576ce15e4053175dc5cee28b504591074b0cc149a4"
+    },
+    {
+      "arquivo": "biblioteca-3d\\validacao\\freecad-crv-4.json",
+      "existe": true,
+      "bytes": 884,
+      "modificadoEm": "2026-12-16T14:34:44.257Z",
+      "sha256": "50b6a1a67f57aa763434ddd5df514f741a21bdd88cc1ed6f97763ed00b33f5e0"
+    },
+    {
+      "arquivo": "biblioteca-3d\\validacao\\freecad-crv-500b.json",
+      "existe": true,
+      "bytes": 892,
+      "modificadoEm": "2026-12-16T14:34:46.561Z",
+      "sha256": "909b4df08cce69b744fccef34c60d7ccb3a334194917f014abeed8d4af32b020"
+    },
+    {
+      "arquivo": "biblioteca-3d\\validacao\\freecad-cv-375.json",
+      "existe": true,
+      "bytes": 888,
+      "modificadoEm": "2026-12-16T14:34:47.725Z",
+      "sha256": "4ed2bfafe642eddfd6fbdd6ceb2ae3b76da1d66ada252a07f7b4aad591004c85"
+    },
+    {
+      "arquivo": "biblioteca-3d\\validacao\\freecad-pmv-2f.json",
+      "existe": true,
+      "bytes": 890,
+      "modificadoEm": "2026-12-16T14:34:51.882Z",
+      "sha256": "edc2561f7068dfac31b202a2522f2b7be989c1773dc4fd346591b3be82dc0194"
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\gelo\\ice002\\Ice002.png",
+      "existe": true,
+      "bytes": 264215,
+      "modificadoEm": "2026-12-16T14:33:14.750Z",
+      "sha256": "fefe31efb4fe21f6945ab7d8d42370b0761507eec4c698f6334b3f90145d86c7"
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\gelo\\ice002\\Ice002_2K-JPG.blend",
+      "existe": true,
+      "bytes": 1099412,
+      "modificadoEm": "2026-12-16T14:33:14.742Z",
+      "sha256": "cb8117ea1153bc70d4c1b91b03fa2b0d399592746c959ae932e9ca10cea218a7"
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\gelo\\ice002\\Ice002_2K-JPG_Color.jpg",
+      "existe": true,
+      "bytes": 3781125,
+      "modificadoEm": "2026-12-16T14:33:14.711Z",
+      "sha256": "51c8739c243f91a62cdd03d239e7901ff9d6b71fa05f614822baf1905f94ddfe"
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\gelo\\ice002\\Ice002_2K-JPG_Displacement.jpg",
+      "existe": true,
+      "bytes": 2004863,
+      "modificadoEm": "2026-12-16T14:33:14.716Z",
+      "sha256": "3c8357ed17f2f09bba9477203abb3de031fc3057511d3298dae562b27c199ca8"
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\gelo\\ice002\\Ice002_2K-JPG_NormalDX.jpg",
+      "existe": true,
+      "bytes": 5532845,
+      "modificadoEm": "2026-12-16T14:33:14.722Z",
+      "sha256": "2ccf5ca39d7a41fd48c189faa42ad07b5dfe174417cabfda717d9a5f3c7e9bbb"
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\gelo\\ice002\\Ice002_2K-JPG_NormalGL.jpg",
+      "existe": true,
+      "bytes": 5502988,
+      "modificadoEm": "2026-12-16T14:33:14.735Z",
+      "sha256": "f036a5f3b492c1223dd6b63d9ad5eb4bd27c18bd3016491f1e3c0ed1e272cc42"
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\gelo\\ice002\\Ice002_2K-JPG_Roughness.jpg",
+      "existe": true,
+      "bytes": 1619614,
+      "modificadoEm": "2026-12-16T14:33:14.739Z",
+      "sha256": "67e4bdaf10cb286efc3654d157021ee873336adc2259581558c792a393120fe0"
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\gelo\\ice003\\Ice003.png",
+      "existe": true,
+      "bytes": 250960,
+      "modificadoEm": "2026-12-16T14:33:09.243Z",
+      "sha256": "57e8a6c29a472d231bc007059f977ad7d8de0cb41573f8998abd6f08a0c5991c"
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\gelo\\ice003\\Ice003_2K-JPG.blend",
+      "existe": true,
+      "bytes": 1099412,
+      "modificadoEm": "2026-12-16T14:33:09.236Z",
+      "sha256": "bf89ba14242b0134ba8c18ab3d4e1073cffda798cb488ac9fb02b33788c2865a"
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\gelo\\ice003\\Ice003_2K-JPG_Color.jpg",
+      "existe": true,
+      "bytes": 3256448,
+      "modificadoEm": "2026-12-16T14:33:09.083Z",
+      "sha256": "a5cdfc4237fc9c4d0200daa7715f553e6938ee202d1e4eaa2acaf12c3626626b"
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\gelo\\ice003\\Ice003_2K-JPG_Displacement.jpg",
+      "existe": true,
+      "bytes": 1446144,
+      "modificadoEm": "2026-12-16T14:33:09.087Z",
+      "sha256": "e22174c03ead7b594a0ed17d1a883c8ba31f6fdab9e0226dc423f1e5f9fa1255"
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\gelo\\ice003\\Ice003_2K-JPG_NormalDX.jpg",
+      "existe": true,
+      "bytes": 3937877,
+      "modificadoEm": "2026-12-16T14:33:09.093Z",
+      "sha256": "f18a5c53a5ed41a5aa817f4d283faeb10aaad12981b4a550da748b282f31d8e5"
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\gelo\\ice003\\Ice003_2K-JPG_NormalGL.jpg",
+      "existe": true,
+      "bytes": 3915950,
+      "modificadoEm": "2026-12-16T14:33:09.202Z",
+      "sha256": "3194c255600bca13ebe20f66963b2454304429ac79cbd9ba5aef36d1fe22ad5d"
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\gelo\\ice003\\Ice003_2K-JPG_Roughness.jpg",
+      "existe": true,
+      "bytes": 1644779,
+      "modificadoEm": "2026-12-16T14:33:09.211Z",
+      "sha256": "2921af9a0cd4fc8cdc778ab7ea54634b16b675afd8559da2834eb1912aff803e"
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\vapor\\snow014\\Snow014.png",
+      "existe": true,
+      "bytes": 309014,
+      "modificadoEm": "2026-12-16T14:33:22.114Z",
+      "sha256": "6b4b30639bb9cd54d10ab406cf9ebf8511ff587912f55a612cdadaf8d8d25c54"
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\vapor\\snow014\\Snow014_2K-JPG.blend",
+      "existe": true,
+      "bytes": 1110676,
+      "modificadoEm": "2026-12-16T14:33:22.105Z",
+      "sha256": "b3b4d1d02246dc247bbf25bf4ccdead862a659d63f49f66be3810ab939533674"
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\vapor\\snow014\\Snow014_2K-JPG_AmbientOcclusion.jpg",
+      "existe": true,
+      "bytes": 2139341,
+      "modificadoEm": "2026-12-16T14:33:21.926Z",
+      "sha256": "f68c58ff1a5754ea38be82d630984984ba489946c4fecfb9162d54e065adcac4"
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\vapor\\snow014\\Snow014_2K-JPG_Color.jpg",
+      "existe": true,
+      "bytes": 2895289,
+      "modificadoEm": "2026-12-16T14:33:21.931Z",
+      "sha256": "2885af19a9b62859d8f5659ceca1787b505cf02f9cc66c6ebb9c2d25e9a98491"
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\vapor\\snow014\\Snow014_2K-JPG_Displacement.jpg",
+      "existe": true,
+      "bytes": 1329462,
+      "modificadoEm": "2026-12-16T14:33:21.936Z",
+      "sha256": "1ba460b46c9ff06dc0d72a95188319972b2019e1d6c353964fd5cee737718f97"
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\vapor\\snow014\\Snow014_2K-JPG_NormalDX.jpg",
+      "existe": true,
+      "bytes": 7172445,
+      "modificadoEm": "2026-12-16T14:33:22.086Z",
+      "sha256": "311a4b08051bca51783972262b901b5e5c2f31df70f9eaa44b3a7923d6ad9c2c"
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\vapor\\snow014\\Snow014_2K-JPG_NormalGL.jpg",
+      "existe": true,
+      "bytes": 7156989,
+      "modificadoEm": "2026-12-16T14:33:22.096Z",
+      "sha256": "fd12fe765c3b842803fc9f2111a27b58c7236533a54f1a70a670de96f254d720"
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\vapor\\snow014\\Snow014_2K-JPG_Roughness.jpg",
+      "existe": true,
+      "bytes": 3097132,
+      "modificadoEm": "2026-12-16T14:33:22.102Z",
+      "sha256": "cfce4eee9187e57f8ebddd38125d7c12976d57a0a71a48c11c8748088c4d62da"
+    },
+    {
+      "arquivo": "premium-web-lab\\public\\models\\flange-demo.glb",
+      "existe": true,
+      "bytes": 2679252,
+      "modificadoEm": "2026-12-15T20:27:05.069Z",
+      "sha256": "85133f52c8fa67317eb2a5c82ca3515e7ff3358970a703d268c5f6f19dcc177f"
+    },
+    {
+      "arquivo": "premium-web-lab\\public\\models\\valve-demo-blender-ref.glb",
+      "existe": true,
+      "bytes": 960464,
+      "modificadoEm": "2026-12-16T11:32:40.726Z",
+      "sha256": "2016913d8c89533910e76f2df35c7b9ee9fdf702ca732ee212f5ec34dc2824c1"
+    },
+    {
+      "arquivo": "premium-web-lab\\public\\models\\valve-demo.glb",
+      "existe": true,
+      "bytes": 3812800,
+      "modificadoEm": "2026-12-16T11:53:48.031Z",
+      "sha256": "871241092326a5fc8e20902b7788fbd9e0e1b570eb2bc5e5880abc8e1803e0fe"
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\blender\\export_valve_demo.py",
+      "existe": true,
+      "bytes": 6212,
+      "modificadoEm": "2026-12-16T11:30:31.343Z",
+      "sha256": "4adbc2b6829cfffb77caf95e71e260032bf637153566bd4cfad5b515acfbd36b"
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\blender\\import_cad_meshes.py",
+      "existe": true,
+      "bytes": 4455,
+      "modificadoEm": "2026-12-16T11:46:22.934Z",
+      "sha256": "c5cb7126ce5b9a92155f56692f4633146a47ac84aa6ebf62dc1f1d2bc6232a48"
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\blender\\pbr_metals.py",
+      "existe": true,
+      "bytes": 6815,
+      "modificadoEm": "2026-12-15T20:24:57.279Z",
+      "sha256": "00c322895a3a23b9556d161b3b4d7f9b0feaa32fb008ae039a40b744fdc562a2"
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\blender\\process_flange.py",
+      "existe": true,
+      "bytes": 3975,
+      "modificadoEm": "2026-12-15T20:22:21.466Z",
+      "sha256": "a3ab8b5e2b3bfad277a067df6f6eef95b6bf11d628549bf4f9143b83815d8828"
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\blender\\process_valve.py",
+      "existe": true,
+      "bytes": 7064,
+      "modificadoEm": "2026-12-16T11:52:31.394Z",
+      "sha256": "f595414bd6df1c4a2622a0e5d2b10c04bfb812f4b539e2e37972e2874b7b5045"
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\blender\\studio_render.py",
+      "existe": true,
+      "bytes": 5792,
+      "modificadoEm": "2026-12-15T20:24:57.236Z",
+      "sha256": "5aab13da2631e211e1aa7fcd870afee5c128e986ccde09aa07cebb0a06c82284"
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\blender\\valve_materials.py",
+      "existe": true,
+      "bytes": 5123,
+      "modificadoEm": "2026-12-16T11:49:31.140Z",
+      "sha256": "70cf99b60a5ba53d214a0fae9113a1cd20304f22a5c1d162833019a91ada7323"
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\blender\\valve_parts_builder.py",
+      "existe": true,
+      "bytes": 9019,
+      "modificadoEm": "2026-12-16T11:44:49.938Z",
+      "sha256": "6910ff36175665bf19f72af244d6e8377c56d9711398c88bd5a388eb9c87158c"
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\experiments\\exp1_artistic_model.py",
+      "existe": true,
+      "bytes": 6242,
+      "modificadoEm": "2026-12-16T14:37:34.494Z",
+      "sha256": "31d810d5553c79c92c6f9f7b815258728de527ff6414d82e03845f05c0c06887"
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\experiments\\exp2_industrial_cad.py",
+      "existe": true,
+      "bytes": 9374,
+      "modificadoEm": "2026-12-16T15:11:20.285Z",
+      "sha256": "08557f36b69b72aceff0449d4063c8152c8c2d46ba4d27a3948316025e6154d5"
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\experiments\\exp3_valve_upgrade.py",
+      "existe": true,
+      "bytes": 8959,
+      "modificadoEm": "2026-12-16T15:34:53.323Z",
+      "sha256": "a1e63ac2c1103fc4962931a95752107d6c44101f5313dcfba4ffe33f192a9ae7"
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\experiments\\pbr_library_loader.py",
+      "existe": true,
+      "bytes": 4429,
+      "modificadoEm": "2026-12-16T14:57:56.201Z",
+      "sha256": "a0045833edab3ed1a43fe603a3480b95d70ff8350a801a2b268b38d5ef775e60"
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\experiments\\studio_lighting_pro.py",
+      "existe": true,
+      "bytes": 6294,
+      "modificadoEm": "2026-12-16T14:31:18.716Z",
+      "sha256": "5fa8c2208bbb6d40514c89bb0ddce88fe78fe8e0077b93639bf6efb96f0b81b9"
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\freecad\\config_loader.py",
+      "existe": true,
+      "bytes": 1049,
+      "modificadoEm": "2026-12-15T20:20:07.005Z",
+      "sha256": "4bfc3d710de09d8dcdd8fa3f0d508b5d5a7d5ce66b3d74093f4e4cb459ba0aa8"
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\freecad\\export_flange.py",
+      "existe": true,
+      "bytes": 3764,
+      "modificadoEm": "2026-12-15T20:21:14.680Z",
+      "sha256": "694ab89f744ca1b01cf3ee4836e4ff2b1114baf991ce888ef3027bb4b4ff21d9"
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\freecad\\export_valve.py",
+      "existe": true,
+      "bytes": 4147,
+      "modificadoEm": "2026-12-16T11:49:31.100Z",
+      "sha256": "06d586cfca610ef5cbd5a61e53da27881bb77d241445bacadfd93d3bcd2df78d"
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\freecad\\flange_builder.py",
+      "existe": true,
+      "bytes": 5619,
+      "modificadoEm": "2026-12-15T20:20:07.072Z",
+      "sha256": "c741bb3c3f78f360858cc3038aab4ffa1adb750dfc0042cf0f11b48f5bdcc562"
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\freecad\\valve_builder.py",
+      "existe": true,
+      "bytes": 7667,
+      "modificadoEm": "2026-12-16T11:52:31.342Z",
+      "sha256": "b7f673eaadaa86b6945445e9144c825c2d7c6d2e79beef661f0f8c2110b7ce2e"
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\run_pipeline.py",
+      "existe": true,
+      "bytes": 2298,
+      "modificadoEm": "2026-12-16T11:46:44.500Z",
+      "sha256": "3bbfaded0344e4d420c90ba4f26a3b9229456b7b74bac03e55d951ed3c167f37"
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\validation\\capture_fase_a_compare.mjs",
+      "existe": true,
+      "bytes": 3111,
+      "modificadoEm": "2026-12-16T11:13:43.179Z",
+      "sha256": "7c6e0891bb589a8a1bc81115df94d7af70941793d01992dc8028c66eb73321e9"
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\validation\\compare_valve_pipelines.py",
+      "existe": true,
+      "bytes": 5401,
+      "modificadoEm": "2026-12-16T11:52:31.450Z",
+      "sha256": "8da5007b5c5ec638b94c54f7e0e6476b1c7865d9bec4edfe0f1f05062756d982"
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\validation\\mcp_stdio_client.py",
+      "existe": true,
+      "bytes": 4198,
+      "modificadoEm": "2026-12-15T20:19:28.885Z",
+      "sha256": "22fbbf958728e966ed554ead2e41698cfcf958ef7bd0e995c290eb75883fff35"
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\validation\\record_experience_video.mjs",
+      "existe": true,
+      "bytes": 2178,
+      "modificadoEm": "2026-12-16T12:33:25.436Z",
+      "sha256": "ba0659ac6e0db60b49d38865c692f3dd9e29b455f865bdcaea533fd9a0001ab2"
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\validation\\validate_blender_mcp.py",
+      "existe": true,
+      "bytes": 8290,
+      "modificadoEm": "2026-12-15T20:20:48.861Z",
+      "sha256": "b5e4d9bf69df7147ee8e26a804106ed412dd1f51215cc7cdf3429fc711253715"
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\validation\\validate_glb.py",
+      "existe": true,
+      "bytes": 5905,
+      "modificadoEm": "2026-12-16T11:46:44.542Z",
+      "sha256": "4a11733d51280572988bc8bc5a5a639e0dd128ba7d6f417e4eb1c9feb98fe560"
+    },
+    {
+      "arquivo": "3d-toolchain\\configs\\flange-demo.json",
+      "existe": true,
+      "bytes": 1671,
+      "modificadoEm": "2026-12-15T20:23:43.522Z",
+      "sha256": "bffe86618e644659ac8c8fcaf019ec034c49f4d7eccdf027a457d4d7d1322c92"
+    },
+    {
+      "arquivo": "3d-toolchain\\configs\\valve-demo.json",
+      "existe": true,
+      "bytes": 2636,
+      "modificadoEm": "2026-12-16T11:49:30.994Z",
+      "sha256": "ffd1ef736f86319cfcf47cb732e8e6b0e8056655119706663df538bce88c4ee0"
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\00-RESUMO-EXECUTIVO.md",
+      "existe": true,
+      "bytes": 3760,
+      "modificadoEm": "2026-12-16T16:44:02.322Z",
+      "sha256": "f3c37d4bf2efb575b044631fdcc7729e6ee461e77a4edcf2edfc9286e3ac9796"
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\01-ARQUITETURA-REAL.md",
+      "existe": true,
+      "bytes": 3817,
+      "modificadoEm": "2026-12-16T16:40:42.950Z",
+      "sha256": "bd54c4024c31c66045f6d20472547d44b8e67c79b1ba58891d8037594828d5cb"
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\02-AUDITORIA-CAD-BLENDER.md",
+      "existe": true,
+      "bytes": 3637,
+      "modificadoEm": "2026-12-16T16:40:43.044Z",
+      "sha256": "5b3994852c938041bf41528c2c8f31fca0031d693b55456cb122fcb8b4234c4d"
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\03-AUDITORIA-GLB.md",
+      "existe": true,
+      "bytes": 2730,
+      "modificadoEm": "2026-12-16T16:40:43.123Z",
+      "sha256": "1fd33fb9c420c82411114c82ecd4d85b47ddaa0a28e6fd97f47e4765964919e1"
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\04-AUDITORIA-MATERIAIS-PBR.md",
+      "existe": true,
+      "bytes": 3095,
+      "modificadoEm": "2026-12-16T16:41:22.107Z",
+      "sha256": "fb2ddec00b19cc2f045a4aab4e9a50cb9ba0234d4c2f94dd1cd057197e6dc2ff"
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\05-AUDITORIA-WEBGL.md",
+      "existe": true,
+      "bytes": 2629,
+      "modificadoEm": "2026-12-16T16:41:22.215Z",
+      "sha256": "da5da906d78c2837dc033b726d0f4d32c6d548a2250ac4a4546d9b519c4d696c"
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\06-AUDITORIA-ENGINE.md",
+      "existe": true,
+      "bytes": 3330,
+      "modificadoEm": "2026-12-16T16:41:22.291Z",
+      "sha256": "d1c9a74a3374bb2cbb81d6f34289bed8e4b75609afdda589b0c766d41cbbe643"
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\07-AUDITORIA-VISUAL.md",
+      "existe": true,
+      "bytes": 3663,
+      "modificadoEm": "2026-12-16T16:42:20.125Z",
+      "sha256": "5e9f9b04be7ea31a02b221a61b135eee59ff044b37eae62890dd28eb4d262dd3"
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\08-CAUSAS-RAIZ.md",
+      "existe": true,
+      "bytes": 19965,
+      "modificadoEm": "2026-12-16T16:39:55.163Z",
+      "sha256": "98a96f2e61ffb046b0a48afbb9d4895bcdacd598f4a345f12b32379a94940d5e"
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\09-PLANO-DE-OTIMIZACAO.md",
+      "existe": true,
+      "bytes": 3869,
+      "modificadoEm": "2026-12-16T16:42:20.244Z",
+      "sha256": "7b49ed69fe916e862ef28e6b56e58d86107745574243402dcb18164e7b7b7467"
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\10-AUDITORIA-VFX.md",
+      "existe": true,
+      "bytes": 3264,
+      "modificadoEm": "2026-12-16T16:42:20.316Z",
+      "sha256": "896dfeeaec048502b072f965afe755e71ee21767806867790f328467308b8672"
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\11-AUDITORIA-ASSETS.md",
+      "existe": true,
+      "bytes": 3781,
+      "modificadoEm": "2026-12-16T16:42:59.728Z",
+      "sha256": "8cd060baa47a9101d55e892364b5cebd6802cd424afbb75e4238e89fe9ae1ef2"
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\12-ESTRATEGIA-MULTIAGENTE.md",
+      "existe": true,
+      "bytes": 2401,
+      "modificadoEm": "2026-12-16T16:42:59.834Z",
+      "sha256": "713ff0b8b99e36c077b96a740e79db108685e96d7ccbb3ad816ffa37c08cb4b0"
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\13-MCPS-RECOMENDADOS.md",
+      "existe": true,
+      "bytes": 2274,
+      "modificadoEm": "2026-12-16T16:42:59.922Z",
+      "sha256": "70d80d09c9ca654d93a13207fb0c78430d869c085c93d4d105c622d2c9e0f154"
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\14-PLANO-MISSAO-03-1B.md",
+      "existe": true,
+      "bytes": 3265,
+      "modificadoEm": "2026-12-16T16:43:25.408Z",
+      "sha256": "7329a428e6a8235fc2900581e3421fe45bff62aff9c83d2c75c95c7218c86e0a"
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\15-LIMITACOES-E-PENDENCIAS.md",
+      "existe": true,
+      "bytes": 3051,
+      "modificadoEm": "2026-12-16T16:43:25.502Z",
+      "sha256": "3df44191dd6a4c38de6d4f48dfd97327c0d08b3c693a43b769c3fbc9e10398fc"
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\analise-glb.json",
+      "existe": true,
+      "bytes": 149083,
+      "modificadoEm": "2026-12-16T16:26:40.744Z",
+      "sha256": "470d9c3db4ffe5961da9e06f3beba2c436a8e1597eab1354574341cefafa7330"
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\dados\\blender-exp1-camera-01.json",
+      "existe": true,
+      "bytes": 21303,
+      "modificadoEm": "2026-12-16T16:29:31.948Z",
+      "sha256": "b8091aee2e5f281fdcc36332b5ae03fe5b58cb76abf483bbb53a07411d533c67"
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\dados\\blender-exp2-generant-4gdr500b.json",
+      "existe": true,
+      "bytes": 17387,
+      "modificadoEm": "2026-12-16T16:29:36.438Z",
+      "sha256": "9510b87224927a4061831474fe3eff9e35281c67a1b1c2778821300c40258a81"
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\dados\\blender-exp3-valve-upgraded.json",
+      "existe": true,
+      "bytes": 35867,
+      "modificadoEm": "2026-12-16T16:29:42.052Z",
+      "sha256": "1a4c369c841a88109f076292a2506d22d83ee9d96d4a8bfb6cac7fd107513a74"
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\dados\\blender-valve-demo.json",
+      "existe": true,
+      "bytes": 25437,
+      "modificadoEm": "2026-12-16T16:29:44.850Z",
+      "sha256": "da6e54ff4525255d637c0d260d912938bc1103bb8fba509f9dd9d01f54c7b789"
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\dados\\estatisticas-imagens.json",
+      "existe": true,
+      "bytes": 50103,
+      "modificadoEm": "2026-12-16T16:27:16.268Z",
+      "sha256": "edf6632bb66655f0981c7353b63eba0b3f981c15dd952a0a930eafa69fc67159"
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\dados\\qualidade-geometrica.json",
+      "existe": true,
+      "bytes": 27453,
+      "modificadoEm": "2026-12-16T16:27:56.297Z",
+      "sha256": "2106e58f35f3f6859fdbbf903e3b0f77873efd68d6f971f624fa3d4a44a191dc"
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\dados\\teste-compressao.json",
+      "existe": true,
+      "bytes": 1354,
+      "modificadoEm": "2026-12-16T16:38:30.572Z",
+      "sha256": "85da8881e87857ff4272ca515ac57ac078d4cab6e6ba6992b8dffe04cc843038"
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\inventario.json",
+      "existe": true,
+      "bytes": 28585,
+      "modificadoEm": "2026-12-16T16:44:20.395Z",
+      "sha256": "3b5622c16c36a9aa2753dd246953fcbc8b4d555e57e76161d3d077ba738a4cc2"
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\matriz-prioridades.csv",
+      "existe": true,
+      "bytes": 2008,
+      "modificadoEm": "2026-12-16T16:44:26.301Z",
+      "sha256": "8d13fce256adb365ec2b649a622e908ddc1f83c5d6ce2c7a8f16b4618b12b5ac"
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\matriz-problemas.csv",
+      "existe": true,
+      "bytes": 3271,
+      "modificadoEm": "2026-12-16T16:44:26.291Z",
+      "sha256": "e8529c58c772265b7f8f97fb8b66e2ad3b87d6e15d52da7d9bbb6dfc860edaa3"
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\scripts\\analyze_glb.mjs",
+      "existe": true,
+      "bytes": 10722,
+      "modificadoEm": "2026-12-16T16:26:33.187Z",
+      "sha256": "f92bb50e74795218d8c2c66ae5efea5fa7a7d6cf6fc2ee999b6b151145b13eb4"
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\scripts\\blender_inspect.py",
+      "existe": true,
+      "bytes": 5545,
+      "modificadoEm": "2026-12-16T16:29:02.990Z",
+      "sha256": "f2e0bfeb9ae1dc31b9bb28fdf55489e1dcf3b865c685911343f3ea7067d04dd5"
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\scripts\\blender_test_pixels_colorspace.py",
+      "existe": true,
+      "bytes": 1214,
+      "modificadoEm": "2026-12-16T16:30:43.158Z",
+      "sha256": "8e74bca86633f770277417a065e217acf8cc523cf18f682df75d0a4073549469"
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\scripts\\geometry_quality.mjs",
+      "existe": true,
+      "bytes": 5994,
+      "modificadoEm": "2026-12-16T16:27:52.529Z",
+      "sha256": "8c40d61ddc15f3a42160860df45688571ad0f2065effc1799bdfc439303461a4"
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\scripts\\image_stats.mjs",
+      "existe": true,
+      "bytes": 3420,
+      "modificadoEm": "2026-12-16T16:27:08.751Z",
+      "sha256": "132aff7836e191037e1e1e8adc7cf099a575a6a42c546234c2d1ba0239e13f79"
+    }
+  ]
+}

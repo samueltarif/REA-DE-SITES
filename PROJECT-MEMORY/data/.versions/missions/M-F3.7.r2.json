@@ -1,0 +1,35 @@
+{
+  "id": "M-F3.7",
+  "title": "F3.7 — Otimização desktop e mobile",
+  "order": 3.47,
+  "state": "PLANEJADA",
+  "objective": "Otimizar desempenho e responsividade desktop e mobile (produto visível na primeira tela mobile, imagens otimizadas, orçamento de GPU/frame time), aguardando revisão de Samuel antes da F3.8.",
+  "sourceLevel": "PLANEJAMENTO",
+  "agents": [],
+  "historical": false,
+  "dependencies": [
+    "M-F3.6"
+  ],
+  "evidence": [],
+  "conflicts": [],
+  "notes": "NÃO autorizada. Inclui medição em GPU física e validação mobile (ERR-0042, ERR-0054..0056).",
+  "preflightCategories": [
+    "fizzi",
+    "qualidade"
+  ],
+  "relatedErrors": [],
+  "approvalIds": [
+    "APR-0032"
+  ],
+  "humanReview": {
+    "status": "NAO_APLICAVEL"
+  },
+  "authorization": {
+    "status": "APROVADO",
+    "approvalId": "APR-0032"
+  },
+  "technical": {},
+  "rev": 2,
+  "updatedAt": "2026-12-18T15:40:00-03:00",
+  "updatedBy": "Claude Code"
+}

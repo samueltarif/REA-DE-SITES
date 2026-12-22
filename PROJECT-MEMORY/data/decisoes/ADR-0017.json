@@ -1,0 +1,25 @@
+{
+  "id": "ADR-0017",
+  "title": "Memória permanente local (JSON + Markdown + CLI Python stdlib)",
+  "topic": "memoria",
+  "date": "2026-12-16",
+  "problem": "Perda de contexto entre conversas e agentes.",
+  "context": null,
+  "alternatives": null,
+  "criteria": null,
+  "decision": "Registros JSON por arquivo como fonte, documentos gerados, CLI, dashboard estático e pacote ZIP portátil.",
+  "rationale": "Sem dependências, offline, versionável.",
+  "consequences": null,
+  "limitations": "Aguarda revisão humana da Missão 00.1.",
+  "owner": "Claude Code",
+  "status": "PROPOSTA",
+  "evidence": "docs/missao-00-1-project-memory/01-ARQUITETURA-DA-MEMORIA.md",
+  "supersedes": null,
+  "tags": [
+    "governanca"
+  ],
+  "sourceLevel": "CODIGO",
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:50-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

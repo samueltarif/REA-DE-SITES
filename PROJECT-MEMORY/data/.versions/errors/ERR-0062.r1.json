@@ -1,0 +1,55 @@
+{
+  "subcategory": null,
+  "tags": [
+    "estetica,gomas,vidro,liquidos,f3-1a"
+  ],
+  "discoveredAt": "2026-12-17",
+  "originMission": null,
+  "identifiedInMission": "M-F3.1A",
+  "discoveredBy": "Antigravity",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": null,
+  "fixedAt": null,
+  "fixedBy": null,
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": null,
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-17T12:18:03-03:00",
+      "by": "Antigravity",
+      "note": "registro inicial"
+    }
+  ],
+  "fixEvidence": [],
+  "sourceLevel": null,
+  "id": "ERR-0062",
+  "title": "Simplificacao artistica em prototipagem vetorial 2D/SVG (esferas, vidro e liquido sem realismo)",
+  "category": "ESTETICA_3D",
+  "classification": "DEFEITO",
+  "status": "ABERTO",
+  "severity": "P1",
+  "symptoms": "Representacao vetorial apresentou gomas como esferas simples, frasco de vidro sem profundidade/refracao, tampa metalica artificial e liquido sem volume/tensao superficial.",
+  "evidence": [
+    "PRM-0017"
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T12:18:03-03:00",
+  "updatedBy": "Antigravity"
+}

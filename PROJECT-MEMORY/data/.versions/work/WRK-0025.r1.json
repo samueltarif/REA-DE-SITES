@@ -1,0 +1,24 @@
+{
+  "id": "WRK-0025",
+  "agent": "Claude Code",
+  "mission": "M-F4.1",
+  "startedAt": "2026-12-21T12:59:17-03:00",
+  "authorizedPaths": [
+    "premium-react-engine/src/components/lab-criogenico/",
+    "premium-react-engine/src/engine/vfx/",
+    "premium-react-engine/src/app/lab/criogenico/",
+    "premium-react-engine/public/models/s-tarif-criogenico/",
+    "premium-react-engine/public/textures/cryo/",
+    "premium-react-engine/tests/unit/",
+    "experimentos-3d/f4-criogenico/",
+    "docs/missao-f4-1-refinamento-criogenico/",
+    "PROJECT-MEMORY/"
+  ],
+  "responsibilities": "",
+  "dependencies": [],
+  "status": "ATIVO",
+  "source": "registrado pela CLI",
+  "rev": 1,
+  "updatedAt": "2026-12-21T12:59:17-03:00",
+  "updatedBy": "Claude Code"
+}

@@ -1,0 +1,128 @@
+/* Site 02: S. Tarif Industrial (M-F5). A cena escreve --bg, --ink, --cold e --nivel; a página inteira segue a temperatura. */
+.site-industrial {
+  --bg: #12181f; --ink: #eef4f9; --ink-soft: #c4d1dd; --cold: 1; --nivel: 1; --intro: 0; --medidor: 0; --fluxo: 0; --topo: 1;
+  --m: clamp(22px, 4.6vw, 84px);
+  --btn-ink: var(--ink); --btn-text: var(--bg); --btn-fill: #2f5f86; --btn-text-hover: #fff;
+  --loader-bg: #12181f; --loader-ink: #eef4f9;
+  position: relative; color: var(--ink); font-family: var(--font-archivo), system-ui, sans-serif;
+}
+.site-industrial ::selection { background: #2f5f86; color: #fff; }
+.site-industrial :focus-visible { outline: 2px solid currentColor; outline-offset: 5px; border-radius: 2px; }
+.ind-pular { position: fixed; left: var(--m); top: -60px; z-index: 40; padding: 10px 16px; background: var(--ink); color: var(--bg); }
+.ind-pular:focus { top: 14px; }
+
+/* Marca */
+.ind-marca { display: inline-flex; flex-direction: column; line-height: 1.02; font-weight: 560; font-size: 19px; font-stretch: 112%; letter-spacing: -0.02em; }
+.ind-marca-linha { font-weight: 330; font-stretch: 100%; letter-spacing: -0.01em; }
+.ind-marca-grande { font-size: clamp(34px, 4vw, 54px); text-align: left; }
+
+/* Topo */
+.ind-topo { position: fixed; inset: 0 0 auto; z-index: 20; display: flex; justify-content: space-between; align-items: flex-start; padding: 26px var(--m); opacity: calc(var(--intro) * var(--topo)); }
+.ind-topo::before { content: ""; position: absolute; inset: 0 46% -34px 0; z-index: -1; opacity: var(--fluxo); background: linear-gradient(to bottom, var(--bg) 58%, transparent); -webkit-mask-image: linear-gradient(to right, #000 82%, transparent); mask-image: linear-gradient(to right, #000 82%, transparent); pointer-events: none; }
+.ind-topo nav { display: flex; gap: clamp(16px, 2.2vw, 36px); font-size: 15px; font-weight: 420; transition: opacity 0.5s; }
+.ind-topo[data-oculto] nav { opacity: 0; pointer-events: none; }
+.ind-topo nav:focus-within { opacity: 1 !important; pointer-events: auto !important; }
+.ind-topo nav a { position: relative; padding: 4px 0; }
+.ind-topo nav a::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: currentColor; transform: scaleX(0); transform-origin: right; transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.ind-topo nav a:hover::after { transform: scaleX(1); transform-origin: left; }
+
+/* Linha térmica: o número desce a linha conforme esfria */
+.ind-termo { position: fixed; z-index: 15; right: var(--m); top: 17svh; height: 66svh; width: 1px; pointer-events: none; opacity: calc(var(--intro) * var(--medidor)); }
+.ind-termo-linha { position: absolute; inset: 0; background: currentColor; opacity: 0.22; }
+.ind-termo::after { content: ""; position: absolute; left: 0; bottom: 0; width: 1px; height: 100%; background: currentColor; transform: scaleY(calc(1 - var(--nivel))); transform-origin: bottom; }
+.ind-termo-valor { position: absolute; right: 14px; top: calc(var(--nivel) * 100%); transform: translateY(-50%); white-space: nowrap; font-size: 21px; font-weight: 260; font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
+
+/* Véu de atmosfera sob o texto (só em telas em pé): a cena se dissolve no fundo */
+.ind-veu { display: none; }
+
+/* Cenas */
+.ind-cena { position: relative; height: calc(var(--h) * 100svh); }
+.ind-texto { position: fixed; z-index: 3; width: min(43vw, 720px); opacity: 0; pointer-events: none; }
+.ind-left { left: var(--m); bottom: 13svh; }
+.ind-right { right: calc(var(--m) + 104px); bottom: 15svh; width: min(36vw, 600px); }
+.ind-low { left: var(--m); bottom: 9svh; }
+.ind-titulo {
+  font-size: clamp(42px, 6.1vw, 118px); line-height: 0.95; letter-spacing: calc(-0.045em + 0.022em * var(--cold)); word-spacing: calc(0.09em * var(--cold));
+  /* O frio contrai a letra: larga e firme a +20 °C, estreita e fina a −196 °C. */
+  font-weight: calc(560 - 250 * var(--cold)); font-stretch: calc(118% - 44% * var(--cold)); text-wrap: balance;
+}
+.ind-right .ind-titulo { font-size: clamp(38px, 5vw, 96px); }
+.ind-titulo-menor { font-size: clamp(36px, 4.2vw, 76px); line-height: 1; }
+.ind-mascara { display: block; overflow: hidden; padding: 0.04em 0.06em 0.12em 0; margin-bottom: -0.1em; }
+.ind-frase { margin-top: 22px; max-width: 30ch; font-family: var(--font-serif4), Georgia, serif; font-size: clamp(18px, 1.5vw, 25px); line-height: 1.36; color: var(--ink-soft); }
+
+/* Anatomia: uma peça por vez */
+.ind-pecas { position: relative; height: 190px; }
+.ind-pecas li { position: absolute; inset: auto 0 0; opacity: 0; transform: translateY(26px); transition: opacity 0.16s, transform 0.16s; }
+.ind-pecas li[data-ativa] { opacity: 1; transform: none; transition: opacity 0.4s 0.14s, transform 0.7s 0.12s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.ind-peca-nome { display: block; font-size: clamp(52px, 7.6vw, 148px); line-height: 0.94; font-weight: 330; font-stretch: 82%; letter-spacing: -0.03em; }
+.ind-peca-material { display: block; margin-top: 14px; font-family: var(--font-serif4), Georgia, serif; font-size: clamp(18px, 1.5vw, 25px); color: var(--ink-soft); }
+
+/* Dados e contato */
+.ind-fluxo { position: relative; z-index: 3; min-height: 118svh; padding: 20svh var(--m) 12svh; }
+.ind-coluna { width: min(46vw, 640px); }
+.ind-dados { margin: 6svh 0 5svh; }
+.ind-dados > div { display: flex; justify-content: space-between; gap: 28px; padding: 13px 0; }
+.ind-dados dt { font-family: var(--font-serif4), Georgia, serif; font-size: 18px; color: var(--ink-soft); }
+.ind-dados dd { font-size: 18px; font-weight: 480; text-align: right; font-variant-numeric: tabular-nums; }
+.ind-contato { display: flex; flex-direction: column; justify-content: space-between; min-height: 100svh; padding-top: 15svh; padding-bottom: 26px; }
+.ind-form { display: grid; gap: 22px; margin-top: 5svh; max-width: 460px; justify-items: start; }
+.ind-campo { width: 100%; }
+.ind-campo label { display: block; font-size: 15px; color: var(--ink-soft); }
+.ind-campo input, .ind-campo textarea { width: 100%; padding: 8px 0 10px; border: 0; border-bottom: 1px solid var(--ink-soft); border-radius: 0; background: transparent; color: var(--ink); font-size: 18px; resize: none; transition: border-color 0.3s; }
+.ind-campo input:focus, .ind-campo textarea:focus { outline: none; border-color: var(--ink); box-shadow: 0 1px 0 var(--ink); }
+.ind-status { min-height: 1.4em; font-size: 15px; color: var(--ink-soft); }
+.ind-rodape { display: grid; grid-template-columns: auto minmax(0, 46ch) auto; align-items: end; gap: 40px; margin-top: 9svh; font-size: 14px; line-height: 1.45; color: var(--ink-soft); }
+.ind-rodape .ind-marca, .ind-assinatura { color: var(--ink); }
+.ind-assinatura { text-align: right; }
+
+@media (max-width: 1023px), (orientation: portrait) {
+  .ind-cena { height: calc(var(--hm) * 100svh); }
+  .ind-texto, .ind-right { left: var(--m); right: calc(var(--m) + 8px); bottom: 7svh; width: auto; }
+  .ind-titulo, .ind-right .ind-titulo { font-size: clamp(38px, 11vw, 92px); }
+  .ind-titulo-menor { font-size: clamp(34px, 9.4vw, 72px); }
+  .ind-frase { margin-top: 14px; font-size: clamp(17px, 2.4vw, 23px); }
+  .ind-peca-nome { font-size: clamp(50px, 14vw, 120px); }
+  /* No retrato a válvula ocupa o alto do quadro: o menu só aparece no início e no fluxo final. */
+  .site-industrial:not([data-menu]) .ind-topo nav { opacity: 0; pointer-events: none; }
+  .ind-termo { top: auto; bottom: 9svh; height: 23svh; opacity: calc(var(--intro) * var(--medidor) * (1 - var(--fluxo))); }
+  .ind-termo-valor { font-size: 17px; right: 10px; }
+  .ind-veu { display: block; position: fixed; inset: auto 0 0; height: 41svh; z-index: 1; pointer-events: none; opacity: var(--veu, 0); background: linear-gradient(to top, var(--bg) 46%, color-mix(in srgb, var(--bg) 66%, transparent) 70%, transparent); }
+  .ind-fluxo { padding-top: 16svh; min-height: 0; }
+  .ind-contato { padding-top: 10svh; }
+  .ind-coluna { width: 100%; max-width: 640px; }
+  .ind-topo::before { right: 0; -webkit-mask-image: none; mask-image: none; }
+  .ind-rodape { grid-template-columns: 1fr; gap: 14px; margin-top: 56svh; }
+  .ind-assinatura { text-align: left; }
+}
+@media (max-width: 639px) {
+  .ind-topo { padding-top: 18px; }
+  .ind-topo nav { gap: 15px; font-size: 14px; }
+  .ind-marca { font-size: 17px; }
+  .ind-dados dt, .ind-dados dd { font-size: 16px; }
+}
+@media (max-height: 520px) and (orientation: landscape) {
+  .ind-titulo, .ind-right .ind-titulo { font-size: 38px; }
+  .ind-texto { bottom: 9svh; }
+}
+
+/* Sem 3D: as mesmas cenas em imagem, com todo o texto em fluxo */
+.sem-3d .ind-cena { height: 100svh; overflow: hidden; }
+.sem-3d .ind-estatica { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.sem-3d .ind-texto { position: absolute; opacity: 1; pointer-events: auto; }
+.sem-3d .ind-topo { opacity: 1; }
+.sem-3d .ind-termo { display: none; }
+.sem-3d .ind-pecas { height: auto; display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px 28px; }
+.sem-3d .ind-pecas li { position: static; opacity: 1; transform: none; }
+.sem-3d .ind-peca-nome { font-size: 30px; }
+.sem-3d .ind-peca-material { margin-top: 4px; font-size: 16px; }
+
+@media (max-width: 1023px), (orientation: portrait) {
+  .sem-3d #anatomia { height: auto; padding-bottom: 9svh; }
+  .sem-3d #anatomia .ind-estatica { position: relative; height: 84svh; -webkit-mask-image: linear-gradient(#000 82%, transparent); mask-image: linear-gradient(#000 82%, transparent); }
+  .sem-3d #anatomia .ind-texto { position: relative; left: auto; right: auto; bottom: auto; margin: 0 var(--m); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-industrial *, .site-industrial *::after { transition-duration: 0.01ms !important; }
+}

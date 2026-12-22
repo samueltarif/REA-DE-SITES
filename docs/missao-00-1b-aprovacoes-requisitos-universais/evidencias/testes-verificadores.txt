@@ -1,0 +1,14 @@
+test_assinatura_fora_do_rodape_falha (test_verificadores.EstaticoTests.test_assinatura_fora_do_rodape_falha) ... ok
+test_cli_retorna_1_em_falha (test_verificadores.EstaticoTests.test_cli_retorna_1_em_falha) ... ok
+test_componente_Html_do_drei_nao_e_documento (test_verificadores.EstaticoTests.test_componente_Html_do_drei_nao_e_documento) ... ok
+test_idioma_ingles_e_sem_assinatura_falham (test_verificadores.EstaticoTests.test_idioma_ingles_e_sem_assinatura_falham) ... ok
+test_site_conforme_passa (test_verificadores.EstaticoTests.test_site_conforme_passa) ... ok
+test_execucao_assinatura_ilegivel (test_verificadores.ExecucaoTests.test_execucao_assinatura_ilegivel) ... ok
+test_execucao_site_conforme (test_verificadores.ExecucaoTests.test_execucao_site_conforme) ... ok
+test_execucao_site_falha (test_verificadores.ExecucaoTests.test_execucao_site_falha) ... ok
+Ran 8 tests in 9.536s
+OK
+Arquivos analisados: 1 · resultado geral: FAIL
+[FAIL] REQ-IDI-02: index.html: lang="en"
+[FAIL] REQ-ASS-01: texto exato "Design e desenvolvimento por S. Tarif" não encontrado
+VERIFICAÇÃO ESTÁTICA DOS REQUISITOS UNIVERSAIS — D:\REA SITES\ferramentas\verificar-requisitos-site\testes\fixtures\site-ok

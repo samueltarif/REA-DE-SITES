@@ -1,0 +1,359 @@
+{
+  "allGeometryParityOk": true,
+  "models": [
+    {
+      "model": "flange-demo",
+      "geometryParityOk": true,
+      "before": {
+        "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\backups\\library-glb\\flange-demo.glb",
+        "bytes": 2679252,
+        "sha256": "85133f52c8fa67317eb2a5c82ca3515e7ff3358970a703d268c5f6f19dcc177f",
+        "nodeNames": [
+          "Flange_CollarHub",
+          "Flange_Demo_Assembly",
+          "Flange_MachinedRing",
+          "Flange_MainPlate",
+          "Flange_RaisedFace"
+        ],
+        "meshCount": 4,
+        "totalVertices": 47954,
+        "totalTriangles": 49522,
+        "meshes": [
+          {
+            "name": "Flange_CollarHub_Mesh",
+            "vertices": 4497,
+            "triangles": 4412
+          },
+          {
+            "name": "Flange_MachinedRing_Mesh",
+            "vertices": 3824,
+            "triangles": 3780
+          },
+          {
+            "name": "Flange_MainPlate_Mesh",
+            "vertices": 33281,
+            "triangles": 35030
+          },
+          {
+            "name": "Flange_RaisedFace_Mesh",
+            "vertices": 6352,
+            "triangles": 6300
+          }
+        ]
+      },
+      "after": {
+        "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\staging\\flange-demo\\flange-demo.glb",
+        "bytes": 7987240,
+        "sha256": "5b6ba8e568337b5cacdde047fcc1c16a286988d760dbcc18539e235dd10e2880",
+        "nodeNames": [
+          "Flange_CollarHub",
+          "Flange_Demo_Assembly",
+          "Flange_MachinedRing",
+          "Flange_MainPlate",
+          "Flange_RaisedFace"
+        ],
+        "meshCount": 4,
+        "totalVertices": 47954,
+        "totalTriangles": 49522,
+        "meshes": [
+          {
+            "name": "Flange_CollarHub_Mesh",
+            "vertices": 4497,
+            "triangles": 4412
+          },
+          {
+            "name": "Flange_MachinedRing_Mesh",
+            "vertices": 3824,
+            "triangles": 3780
+          },
+          {
+            "name": "Flange_MainPlate_Mesh",
+            "vertices": 33281,
+            "triangles": 35030
+          },
+          {
+            "name": "Flange_RaisedFace_Mesh",
+            "vertices": 6352,
+            "triangles": 6300
+          }
+        ]
+      }
+    },
+    {
+      "model": "valve-demo-blender-ref",
+      "geometryParityOk": true,
+      "before": {
+        "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\backups\\library-glb\\valve-demo-blender-ref.glb",
+        "bytes": 960464,
+        "sha256": "2016913d8c89533910e76f2df35c7b9ee9fdf702ca732ee212f5ec34dc2824c1",
+        "nodeNames": [
+          "Valve_ActuatorWheel",
+          "Valve_BodyCore",
+          "Valve_BonnetGland",
+          "Valve_ControlBall",
+          "Valve_ControlStem",
+          "Valve_CutawayCap",
+          "Valve_Demo_Assembly",
+          "Valve_InletFlange",
+          "Valve_OutletFlange",
+          "Valve_SeatSeal"
+        ],
+        "meshCount": 9,
+        "totalVertices": 16304,
+        "totalTriangles": 21566,
+        "meshes": [
+          {
+            "name": "Valve_ActuatorWheel",
+            "vertices": 1941,
+            "triangles": 1420
+          },
+          {
+            "name": "Valve_BodyCore",
+            "vertices": 2572,
+            "triangles": 3510
+          },
+          {
+            "name": "Valve_BonnetGland",
+            "vertices": 865,
+            "triangles": 1128
+          },
+          {
+            "name": "Valve_ControlBall_Mesh",
+            "vertices": 2386,
+            "triangles": 3816
+          },
+          {
+            "name": "Valve_ControlStem",
+            "vertices": 403,
+            "triangles": 572
+          },
+          {
+            "name": "Valve_CutawayCap",
+            "vertices": 2008,
+            "triangles": 2732
+          },
+          {
+            "name": "Valve_InletFlange",
+            "vertices": 2262,
+            "triangles": 3048
+          },
+          {
+            "name": "Valve_OutletFlange",
+            "vertices": 2247,
+            "triangles": 3036
+          },
+          {
+            "name": "Valve_SeatSeal_Mesh",
+            "vertices": 1620,
+            "triangles": 2304
+          }
+        ]
+      },
+      "after": {
+        "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\staging\\valve-demo-blender-ref\\valve-demo-blender-ref.glb",
+        "bytes": 3314052,
+        "sha256": "44efb9440a2e69d9ac02e4a54cd6f7f19e62f86aa5cb498bd46d34d169231e0e",
+        "nodeNames": [
+          "Valve_ActuatorWheel",
+          "Valve_BodyCore",
+          "Valve_BonnetGland",
+          "Valve_ControlBall",
+          "Valve_ControlStem",
+          "Valve_CutawayCap",
+          "Valve_Demo_Assembly",
+          "Valve_InletFlange",
+          "Valve_OutletFlange",
+          "Valve_SeatSeal"
+        ],
+        "meshCount": 9,
+        "totalVertices": 16304,
+        "totalTriangles": 21566,
+        "meshes": [
+          {
+            "name": "Valve_ActuatorWheel",
+            "vertices": 1941,
+            "triangles": 1420
+          },
+          {
+            "name": "Valve_BodyCore",
+            "vertices": 2572,
+            "triangles": 3510
+          },
+          {
+            "name": "Valve_BonnetGland",
+            "vertices": 865,
+            "triangles": 1128
+          },
+          {
+            "name": "Valve_ControlBall_Mesh",
+            "vertices": 2386,
+            "triangles": 3816
+          },
+          {
+            "name": "Valve_ControlStem",
+            "vertices": 403,
+            "triangles": 572
+          },
+          {
+            "name": "Valve_CutawayCap",
+            "vertices": 2008,
+            "triangles": 2732
+          },
+          {
+            "name": "Valve_InletFlange",
+            "vertices": 2262,
+            "triangles": 3048
+          },
+          {
+            "name": "Valve_OutletFlange",
+            "vertices": 2247,
+            "triangles": 3036
+          },
+          {
+            "name": "Valve_SeatSeal_Mesh",
+            "vertices": 1620,
+            "triangles": 2304
+          }
+        ]
+      }
+    },
+    {
+      "model": "valve-demo",
+      "geometryParityOk": true,
+      "before": {
+        "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\backups\\library-glb\\valve-demo.glb",
+        "bytes": 3812800,
+        "sha256": "871241092326a5fc8e20902b7788fbd9e0e1b570eb2bc5e5880abc8e1803e0fe",
+        "nodeNames": [
+          "Valve_ActuatorWheel",
+          "Valve_BodyCore",
+          "Valve_BonnetGland",
+          "Valve_ControlBall",
+          "Valve_ControlStem",
+          "Valve_CutawayCap",
+          "Valve_Demo_Assembly",
+          "Valve_InletFlange",
+          "Valve_OutletFlange",
+          "Valve_SeatSeal"
+        ],
+        "meshCount": 9,
+        "totalVertices": 64489,
+        "totalTriangles": 80068,
+        "meshes": [
+          {
+            "name": "Valve_ActuatorWheel_Mesh",
+            "vertices": 2206,
+            "triangles": 2464
+          },
+          {
+            "name": "Valve_BodyCore_Mesh",
+            "vertices": 8248,
+            "triangles": 8434
+          },
+          {
+            "name": "Valve_BonnetGland_Mesh",
+            "vertices": 5232,
+            "triangles": 5344
+          },
+          {
+            "name": "Valve_ControlBall_Mesh",
+            "vertices": 17947,
+            "triangles": 33370
+          },
+          {
+            "name": "Valve_ControlStem_Mesh",
+            "vertices": 3408,
+            "triangles": 3372
+          },
+          {
+            "name": "Valve_CutawayCap_Mesh",
+            "vertices": 4552,
+            "triangles": 4492
+          },
+          {
+            "name": "Valve_InletFlange_Mesh",
+            "vertices": 9192,
+            "triangles": 9056
+          },
+          {
+            "name": "Valve_OutletFlange_Mesh",
+            "vertices": 9192,
+            "triangles": 9056
+          },
+          {
+            "name": "Valve_SeatSeal_Mesh",
+            "vertices": 4512,
+            "triangles": 4480
+          }
+        ]
+      },
+      "after": {
+        "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\staging\\valve-demo\\valve-demo.glb",
+        "bytes": 21863652,
+        "sha256": "f1d31c71b786760a32743ee8b4c1817041df9a920b8b530476c2826cdb6314cd",
+        "nodeNames": [
+          "Valve_ActuatorWheel",
+          "Valve_BodyCore",
+          "Valve_BonnetGland",
+          "Valve_ControlBall",
+          "Valve_ControlStem",
+          "Valve_CutawayCap",
+          "Valve_Demo_Assembly",
+          "Valve_InletFlange",
+          "Valve_OutletFlange",
+          "Valve_SeatSeal"
+        ],
+        "meshCount": 9,
+        "totalVertices": 64489,
+        "totalTriangles": 80068,
+        "meshes": [
+          {
+            "name": "Valve_ActuatorWheel_Mesh",
+            "vertices": 2206,
+            "triangles": 2464
+          },
+          {
+            "name": "Valve_BodyCore_Mesh",
+            "vertices": 8248,
+            "triangles": 8434
+          },
+          {
+            "name": "Valve_BonnetGland_Mesh",
+            "vertices": 5232,
+            "triangles": 5344
+          },
+          {
+            "name": "Valve_ControlBall_Mesh",
+            "vertices": 17947,
+            "triangles": 33370
+          },
+          {
+            "name": "Valve_ControlStem_Mesh",
+            "vertices": 3408,
+            "triangles": 3372
+          },
+          {
+            "name": "Valve_CutawayCap_Mesh",
+            "vertices": 4552,
+            "triangles": 4492
+          },
+          {
+            "name": "Valve_InletFlange_Mesh",
+            "vertices": 9192,
+            "triangles": 9056
+          },
+          {
+            "name": "Valve_OutletFlange_Mesh",
+            "vertices": 9192,
+            "triangles": 9056
+          },
+          {
+            "name": "Valve_SeatSeal_Mesh",
+            "vertices": 4512,
+            "triangles": 4480
+          }
+        ]
+      }
+    }
+  ]
+}

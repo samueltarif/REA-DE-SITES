@@ -1,0 +1,98 @@
+{
+  "mode": "antes",
+  "url": "http://127.0.0.1:3147/vitaminas",
+  "loadBreakdown": {
+    "dclMs": 299,
+    "first4FramesMs": 6554,
+    "loaderGoneMs": 8466,
+    "curtainAnimMs": 1912,
+    "marks": {},
+    "glb": [
+      {
+        "name": "s-tarif/s-tarif-desktop.glb",
+        "type": "fetch",
+        "sizeKB": 1247.9,
+        "startMs": 618.5,
+        "durMs": 98.9
+      }
+    ],
+    "hdr": [
+      {
+        "name": "hdr/studio_small_09_1k.hdr",
+        "type": "fetch",
+        "sizeKB": 1577.7,
+        "startMs": 614.7,
+        "durMs": 14
+      }
+    ],
+    "jsTotalKB": 461.4,
+    "longestResources": [
+      {
+        "name": "app/layout-074ca1d959a8553a.js",
+        "type": "script",
+        "sizeKB": 7.4,
+        "startMs": 28,
+        "durMs": 381.7
+      },
+      {
+        "name": "chunks/897-b641d737f2ccdc69.js",
+        "type": "script",
+        "sizeKB": 3.6,
+        "startMs": 28,
+        "durMs": 375.2
+      },
+      {
+        "name": "chunks/454-dc5106b727991dac.js",
+        "type": "script",
+        "sizeKB": 14.1,
+        "startMs": 27.9,
+        "durMs": 334.4
+      },
+      {
+        "name": "chunks/b536a0f1-7376c893d88ce946.js",
+        "type": "script",
+        "sizeKB": 165.3,
+        "startMs": 27.2,
+        "durMs": 333.9
+      },
+      {
+        "name": "chunks/300-1935321d230f77fd.js",
+        "type": "script",
+        "sizeKB": 3.7,
+        "startMs": 27.8,
+        "durMs": 331.6
+      },
+      {
+        "name": "chunks/780-521a6f9fb9ac22ea.js",
+        "type": "script",
+        "sizeKB": 8.9,
+        "startMs": 27.8,
+        "durMs": 310.2
+      }
+    ]
+  },
+  "desktop": {
+    "scrollPerf": {
+      "frames": 247,
+      "medianMs": 33.3,
+      "p99Ms": 50.1,
+      "fpsMedian": 30,
+      "over33": 35,
+      "over50": 6
+    }
+  },
+  "mobile": {
+    "loaderGoneMs": 2886,
+    "scrollPerf": {
+      "frames": 281,
+      "medianMs": 16.7,
+      "p99Ms": 66.6,
+      "fpsMedian": 59.9,
+      "over33": 25,
+      "over50": 6
+    }
+  },
+  "errors": [
+    "TypeError: Failed to execute 'observe' on 'MutationObserver': parameter 1 is not of type 'Node'."
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "ADR-0025",
+  "title": "Requisitos universais de todos os sites: idioma pt-BR e assinatura",
+  "topic": "requisitos-universais-sites",
+  "date": "2026-12-17",
+  "problem": "Garantir idioma e autoria em todos os sites, inclusive demonstrativos, sem que se percam em missões futuras.",
+  "context": null,
+  "alternatives": null,
+  "criteria": null,
+  "decision": "Todo site integralmente em pt-BR (<html lang=\"pt-BR\">; REQ-IDI) e com a assinatura \"Design e desenvolvimento por S. Tarif\" no rodapé, visível em computador e celular, legível, acessível, discreta e preparada para link futuro ao portfólio (REQ-ASS). Verificação preventiva obrigatória: `memoria validate` (presença na memória e nos contextos) e ferramentas/verificar-requisitos-site (no site) antes de pedir aprovação.",
+  "rationale": null,
+  "consequences": "Critério de aprovação de todo site; o premium-react-engine (base Fizzi, em inglês e sem assinatura) só cumpre quando virar o Site 01 autoral (F3).",
+  "limitations": null,
+  "owner": "Samuel Tarif",
+  "status": "ACEITA",
+  "evidence": "Samuel Tarif, PRM-0012 §3 (2026-12-17 08:55 BRT, cmsg_01VV156pVjM3DQV5Rg9qvr8hV2oLy7ezq3DvYGbgGQW7TH): \"Registrar permanentemente os seguintes requisitos na fonte central de dados, nos contextos das IAs, nas regras de desenvolvimento e nos critérios de aprovação.\"",
+  "supersedes": null,
+  "tags": [
+    "ui-comercial",
+    "governanca",
+    "idioma",
+    "assinatura"
+  ],
+  "sourceLevel": "SAMUEL",
+  "rev": 1,
+  "updatedAt": "2026-12-17T09:02:32-03:00",
+  "updatedBy": "Claude Code"
+}

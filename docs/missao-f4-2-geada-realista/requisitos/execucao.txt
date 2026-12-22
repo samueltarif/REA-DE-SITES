@@ -1,0 +1,12 @@
+﻿VERIFICAÇÃO EM EXECUÇÃO DOS REQUISITOS UNIVERSAIS — http://127.0.0.1:3150/lab/criogenico
+Resultado geral: PASS
+[PASS] computador REQ-IDI-02: lang="pt-BR"
+[PASS] computador REQ-ASS-02: dentro do rodapé
+[PASS] computador REQ-ASS-03: visível=true, na tela após rolar=true
+[PASS] computador REQ-ASS-04: fonte 12px, opacidade 1
+[PASS] computador REQ-ASS-04: contraste 7.18:1 (mínimo 4.5:1)
+[PASS] celular REQ-IDI-02: lang="pt-BR"
+[PASS] celular REQ-ASS-02: dentro do rodapé
+[PASS] celular REQ-ASS-03: visível=true, na tela após rolar=true
+[PASS] celular REQ-ASS-04: fonte 12px, opacidade 1
+[PASS] celular REQ-ASS-04: contraste 7.18:1 (mínimo 4.5:1)

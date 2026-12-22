@@ -1,0 +1,56 @@
+{
+  "id": "CKP-0060",
+  "mission": "M-F3.4A",
+  "agent": "Claude Code",
+  "at": "2026-12-18T10:24:26-03:00",
+  "kind": "MANUAL",
+  "step": "Grupos 6-8: desempenho, regressao final e relatorio",
+  "done": [
+    "view offset optico; sombra de contato sem remontagem (vazamento de 2 texturas por troca); HDRI anterior mantido durante carga (evita recompilar 20 shaders); framing/mobile/ciclos PASS; desempenho GPU 6 resolucoes + SwiftShader; videos 1440 e 390"
+  ],
+  "pending": [
+    "auditoria pos, relatorio, memoria, backups"
+  ],
+  "tests": [
+    "tsc PASS",
+    "unit 14/14",
+    "check:lines PASS",
+    "build PASS",
+    "framing 6 res PASS",
+    "mobile PASS",
+    "ciclos 1440 e 390 PASS",
+    "verificar_estatico PASS"
+  ],
+  "resumePoint": "Servidor de producao: npx next start -H 127.0.0.1 -p 3140. Regressao final rodando (npm run test:regressao, log docs/missao-f3-4a-correcoes/logs/regressao-final.log). Falta: preencher secoes 7, 8 e 16 do relatorio 00-RELATORIO-M-F3.4A.md (marcadores REGRESSAO_FINAL, AUTOAUDITORIA, BACKUP_FINAL), pranchas antes/depois, galeria.html, ZIP de evidencias, error solve ERR-0066..0076, mission finish, build, validate, backup, backup de codigo pos-missao.",
+  "notes": "",
+  "activeWork": [
+    "WRK-0017"
+  ],
+  "memoryRevision": 335,
+  "dataHash": "6498af75bc8fbc8c",
+  "files": [
+    {
+      "path": "src/engine/product/ProductStage.tsx",
+      "exists": false
+    },
+    {
+      "path": "src/engine/product/framing.ts",
+      "exists": false
+    },
+    {
+      "path": "src/engine/product/StageCamera.tsx",
+      "exists": false
+    },
+    {
+      "path": "tests/regressao-f3/ciclos.mjs",
+      "exists": false
+    },
+    {
+      "path": "tests/regressao-f3/desempenho.mjs",
+      "exists": false
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-18T10:24:27-03:00",
+  "updatedBy": "Claude Code"
+}

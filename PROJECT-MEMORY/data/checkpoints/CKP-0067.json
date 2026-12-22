@@ -1,0 +1,20 @@
+{
+  "id": "CKP-0067",
+  "mission": "M-F3.5",
+  "agent": "Claude Code",
+  "at": "2026-12-18T12:16:37-03:00",
+  "kind": "MANUAL",
+  "step": "6/6 conclusao tecnica",
+  "done": [],
+  "pending": [],
+  "tests": [],
+  "resumePoint": "Aguardar revisao de Samuel; nao iniciar F3.6; codigo F3.5 sem commit",
+  "notes": "",
+  "activeWork": [],
+  "memoryRevision": 371,
+  "dataHash": "37d81f3fe15825ab",
+  "files": [],
+  "rev": 1,
+  "updatedAt": "2026-12-18T12:16:37-03:00",
+  "updatedBy": "Claude Code"
+}

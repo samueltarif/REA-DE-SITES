@@ -1,0 +1,215 @@
+{
+ "mode": "gpu",
+ "note": "390/360 = emulação de viewport móvel sobre a GPU do notebook; não representa aparelho físico.",
+ "runs": {
+  "768x1024": {
+   "net": {
+    "total": 8513746,
+    "byType": {
+     "html": 10920,
+     "js": 562998,
+     "css": 6572,
+     "woff2": 44844,
+     "svg": 1724,
+     "gltf": 1206,
+     "glb": 1278756,
+     "hdr": 6313247,
+     "bin": 91629,
+     "wasm": 63855,
+     "png": 137995
+    },
+    "files": [
+     [
+      "/_next/static/chunks/b536a0f1-7376c893d88ce946.js",
+      169468
+     ],
+     [
+      "/models/s-tarif/s-tarif-desktop.glb",
+      1278756
+     ],
+     [
+      "/hdr/studio_small_09_2k.hdr",
+      6313247
+     ],
+     [
+      "/models/s-tarif/textures/goma_micro_normal.png",
+      102210
+     ]
+    ],
+    "totalMB": 8.12
+   },
+   "frioCarregamentoMs": 824,
+   "frioModeloVisivelMs": 1085,
+   "frio-primeiros-4s": {
+    "frames": 241,
+    "seconds": 4.02,
+    "fpsAvg": 59.9,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 16.9,
+    "max": 16.9,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 59
+   },
+   "ocioso": {
+    "frames": 479,
+    "seconds": 7.99,
+    "fpsAvg": 59.9,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 16.9,
+    "max": 17.1,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 59
+   },
+   "demonstracao1": {
+    "frames": 459,
+    "seconds": 7.66,
+    "fpsAvg": 59.9,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 16.9,
+    "max": 17.2,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 59
+   },
+   "demonstracao2": {
+    "frames": 459,
+    "seconds": 7.66,
+    "fpsAvg": 59.9,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 16.8,
+    "max": 17.1,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 59
+   },
+   "trocaVioleta": {
+    "frames": 153,
+    "seconds": 2.55,
+    "fpsAvg": 59.9,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 16.8,
+    "max": 16.9,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 59
+   },
+   "trocaPorcelana": {
+    "frames": 200,
+    "seconds": 3.55,
+    "fpsAvg": 56.3,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 17.6,
+    "max": 233.5,
+    "over50": 1,
+    "over100": 1,
+    "worstWindowFps": 46
+   },
+   "voltaLavanda": {
+    "frames": 154,
+    "seconds": 2.57,
+    "fpsAvg": 59.9,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 16.9,
+    "max": 17.5,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 59
+   },
+   "trocaVioleta2": {
+    "frames": 154,
+    "seconds": 2.57,
+    "fpsAvg": 59.9,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 16.8,
+    "max": 16.9,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 59
+   },
+   "trocaPorcelana2": {
+    "frames": 154,
+    "seconds": 2.57,
+    "fpsAvg": 59.9,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 16.9,
+    "max": 16.9,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 59
+   },
+   "voltaLavanda2": {
+    "frames": 151,
+    "seconds": 2.52,
+    "fpsAvg": 59.9,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 16.9,
+    "max": 17,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 59
+   },
+   "renderer": {
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "calls": 193,
+    "triangles": 152924,
+    "geometries": 41,
+    "textures": 20,
+    "programs": 27,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": true,
+    "heapMB": 76.5
+   },
+   "trocaMaster": {
+    "frames": 351,
+    "seconds": 6.07,
+    "fpsAvg": 57.8,
+    "fpsMin1s": null,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 16.9,
+    "max": 233.7,
+    "over50": 1,
+    "over100": 1,
+    "worstWindowFps": 46
+   },
+   "rendererMaster": {
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "calls": 193,
+    "triangles": 237156,
+    "geometries": 68,
+    "textures": 28,
+    "programs": 27,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": true,
+    "heapMB": 72
+   },
+   "errors": []
+  }
+ }
+}

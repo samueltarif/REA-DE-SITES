@@ -1,0 +1,58 @@
+{
+  "subcategory": null,
+  "tags": [
+    "herose",
+    "cad"
+  ],
+  "discoveredAt": "2026-12-21",
+  "originMission": null,
+  "identifiedInMission": "M-F4.2",
+  "discoveredBy": "Claude Code",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": "Referência corrigida para 01321.2533.002 (H 370, solda de topo ISO 1127, sem mola de retenção) em cad_manifest, build_valve_v2.py, cad_manobra.py, cryoValveSpec.ts, page.tsx e manifesto do validador",
+  "fixedAt": "2026-12-21T16:50:57-03:00",
+  "fixedBy": "Claude Code",
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": null,
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-21T16:50:57-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial"
+    }
+  ],
+  "fixEvidence": [
+    "docs/missao-f4-2-geada-realista/RELATORIO-M-F4.2.md"
+  ],
+  "sourceLevel": null,
+  "id": "ERR-0091",
+  "title": "Referência HEROSE errada (.001 H270) no CAD v2 da F4.1",
+  "category": "documentacao",
+  "classification": "DEFEITO",
+  "status": "CORRIGIDO",
+  "severity": "P2",
+  "symptoms": "CAD v2 e textos citavam HEROSE 01321 .001 (H=270 mm); o projeto DN25 é H=370 mm, família 01321.2533.002",
+  "evidence": [
+    "referencias/m-f4-2-geada/HEROSE_CR_01321_en.pdf"
+  ],
+  "rev": 2,
+  "updatedAt": "2026-12-21T16:50:58-03:00",
+  "updatedBy": "Claude Code"
+}

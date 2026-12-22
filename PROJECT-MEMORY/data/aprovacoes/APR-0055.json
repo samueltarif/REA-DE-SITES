@@ -1,0 +1,18 @@
+{
+  "id": "APR-0055",
+  "mission": "M-CAT-09",
+  "scope": "INICIO",
+  "decision": "APROVADO",
+  "planVersion": null,
+  "date": "2026-12-22",
+  "approver": "Samuel Tarif",
+  "approvedScope": "",
+  "evidence": "Samuel Tarif (2026-12-22T14:48:49Z, thread do projeto, cmsg_01VV156pVjM3DQV5Rg9qvr8hSLbe9xBD98hR2yhyVDjPcw, PRM-0032): 'Autorizo o estudo 3D do item 09 — Regulador Generant 4GDR-500B-V-C'",
+  "caveats": "",
+  "pendingRequirements": "",
+  "recordedBy": "Claude Code",
+  "trustNote": "Registro local sem autenticação: válido somente com evidência rastreável da manifestação explícita de Samuel Tarif. Silêncio não é aprovação.",
+  "rev": 1,
+  "updatedAt": "2026-12-22T12:04:02-03:00",
+  "updatedBy": "Claude Code"
+}

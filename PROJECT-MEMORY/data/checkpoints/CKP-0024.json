@@ -1,0 +1,38 @@
+{
+  "id": "CKP-0024",
+  "mission": "M-F1",
+  "agent": "Claude Code",
+  "at": "2026-12-17T10:43:56-03:00",
+  "kind": "MANUAL",
+  "step": "Auditoria tecnica F1 concluida (diff, testes, FPS, achados A-F)",
+  "done": [
+    "diff 21 arquivos revisado",
+    "check:lines/typecheck/test:unit/verificador estatico PASS",
+    "rolagem medida 2x (fria/aquecida, 1440 e 390)",
+    "profiler atribui travamento a getProgramInfoLog"
+  ],
+  "pending": [],
+  "tests": [
+    "medir-rolagem.mjs",
+    "perfilar-travamento.mjs"
+  ],
+  "resumePoint": "Atualizar memoria: erros novos, F3 gomas, marca S. Tarif, direcao artistica, Figma; depois build/validate/backup e relatorio",
+  "notes": "",
+  "activeWork": [
+    "WRK-0008"
+  ],
+  "memoryRevision": 157,
+  "dataHash": "fa639b78ea976b2b",
+  "files": [
+    {
+      "path": "docs/auditoria-f1-claude-code/",
+      "exists": true,
+      "kind": "dir",
+      "files": 5,
+      "sha256": "3501b8e0fb32f912ea7cdcb06255ab8679ce2a265057344bdea189e14a18de77"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T10:43:56-03:00",
+  "updatedBy": "Claude Code"
+}

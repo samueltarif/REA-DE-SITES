@@ -1,0 +1,63 @@
+{
+  "subcategory": null,
+  "tags": [
+    "idioma",
+    "pt-br",
+    "verificador",
+    "svg",
+    "texturas",
+    "req-idi"
+  ],
+  "discoveredAt": "2026-12-17",
+  "originMission": null,
+  "identifiedInMission": "M-F1",
+  "discoveredBy": "Claude Code",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": null,
+  "fixedAt": null,
+  "fixedBy": null,
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": null,
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-17T10:45:22-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial"
+    }
+  ],
+  "fixEvidence": [],
+  "sourceLevel": null,
+  "id": "ERR-0057",
+  "title": "Verificadores de idioma nao cobrem SVG vetorizado, imagens, texturas, canvas e 3D (falso PASS)",
+  "category": "validacao",
+  "classification": "DEFEITO",
+  "status": "ABERTO",
+  "severity": "P1",
+  "symptoms": "CircleText.tsx (rodape) desenha 'Love your gut / Love your life' como contornos <path d=...>; so o <title> foi traduzido. Os 5 rotulos public/labels/*.png aplicados nas latas 3D estao em ingles (Prebiotic Soda, Nutrition Facts, Live Gutsy, Love your gut). verificar_estatico.py procura 19 palavras de interface em nos de texto JSX; verificar_execucao.mjs so confere lang e assinatura. Nenhum dos dois le SVG em contorno, imagens, texturas, canvas ou texto 3D, e o PASS de REQ-IDI-01/11 da M-F1 e falso para esses elementos. Ferramenta criada pelo Claude Code na M-00.1B. Relacionado a ERR-0052.",
+  "evidence": [
+    "premium-react-engine/src/components/CircleText.tsx",
+    "premium-react-engine/public/labels/cherry.png",
+    "ferramentas/verificar-requisitos-site/verificar_estatico.py",
+    "docs/auditoria-f1-claude-code/00-RELATORIO-AUDITORIA-F1.md"
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T10:45:22-03:00",
+  "updatedBy": "Claude Code"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "ADR-0010",
+  "title": "Validação independente de GLBs (quem implementa não aprova)",
+  "topic": "validacao",
+  "date": "2026-12-16",
+  "problem": "Assets defeituosos chegaram à produção.",
+  "context": null,
+  "alternatives": null,
+  "criteria": null,
+  "decision": "Validador técnico 03.1B.1 como portão antes de promover GLB; revisão cruzada entre agentes.",
+  "rationale": "P0 de texturas pretas passou sem detecção.",
+  "consequences": null,
+  "limitations": null,
+  "owner": "Samuel Tarif",
+  "status": "ACEITA",
+  "evidence": "docs/missao-03-1b-1-validator/00-RESUMO-EXECUTIVO.md",
+  "supersedes": null,
+  "tags": [
+    "validacao",
+    "pbr",
+    "otimizacao"
+  ],
+  "sourceLevel": "TESTE",
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:50-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

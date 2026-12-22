@@ -1,0 +1,1617 @@
+{
+  "models": {
+    "flange-demo": [
+      {
+        "name": "inox_escovado_normal.png",
+        "before": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\backups\\textures\\flange-demo\\inox_escovado_normal.png",
+          "bytes": 20726,
+          "sha256": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "std": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "min": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "max": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "blackRgbPct": 100.0,
+          "distinctRgb": 1
+        },
+        "after": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\staging\\flange-demo\\textures\\inox_escovado_normal.png",
+          "bytes": 1804134,
+          "sha256": "7dad9b9f15bcb61680ce2715e371635b638ce3e06f8e8821847a06517b6dd9cf",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.498,
+            0.4983,
+            0.9789,
+            1.0
+          ],
+          "std": [
+            0.0143,
+            0.1338,
+            0.0219,
+            0.0
+          ],
+          "min": [
+            108,
+            36,
+            216,
+            255
+          ],
+          "max": [
+            145,
+            215,
+            255,
+            255
+          ],
+          "blackRgbPct": 0.0,
+          "distinctRgb": 5779
+        }
+      },
+      {
+        "name": "inox_escovado_roughness.png",
+        "before": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\backups\\textures\\flange-demo\\inox_escovado_roughness.png",
+          "bytes": 20726,
+          "sha256": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "std": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "min": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "max": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "blackRgbPct": 100.0,
+          "distinctRgb": 1
+        },
+        "after": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\staging\\flange-demo\\textures\\inox_escovado_roughness.png",
+          "bytes": 582103,
+          "sha256": "c932be63ca69f081bc4369605452ec7f3a3c5e1d67045a9f0b5cb593ef3af63d",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.2865,
+            0.2865,
+            0.2865,
+            1.0
+          ],
+          "std": [
+            0.023,
+            0.023,
+            0.023,
+            0.0
+          ],
+          "min": [
+            52,
+            52,
+            52,
+            255
+          ],
+          "max": [
+            93,
+            93,
+            93,
+            255
+          ],
+          "blackRgbPct": 0.0,
+          "distinctRgb": 42
+        }
+      },
+      {
+        "name": "inox_usinado_normal.png",
+        "before": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\backups\\textures\\flange-demo\\inox_usinado_normal.png",
+          "bytes": 20726,
+          "sha256": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "std": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "min": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "max": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "blackRgbPct": 100.0,
+          "distinctRgb": 1
+        },
+        "after": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\staging\\flange-demo\\textures\\inox_usinado_normal.png",
+          "bytes": 2226196,
+          "sha256": "39fad15a7630af6abdbc5acb4d2c766a350b914b8b265cbb7f89080ddcd34df3",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.498,
+            0.498,
+            0.9819,
+            1.0
+          ],
+          "std": [
+            0.0883,
+            0.0883,
+            0.0125,
+            0.0
+          ],
+          "min": [
+            74,
+            74,
+            237,
+            255
+          ],
+          "max": [
+            180,
+            180,
+            255,
+            255
+          ],
+          "blackRgbPct": 0.0,
+          "distinctRgb": 13366
+        }
+      },
+      {
+        "name": "inox_usinado_roughness.png",
+        "before": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\backups\\textures\\flange-demo\\inox_usinado_roughness.png",
+          "bytes": 20726,
+          "sha256": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "std": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "min": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "max": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "blackRgbPct": 100.0,
+          "distinctRgb": 1
+        },
+        "after": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\staging\\flange-demo\\textures\\inox_usinado_roughness.png",
+          "bytes": 779573,
+          "sha256": "8a429e32be115f01d9f5069714aec81e4f11051940cbca5c17aa76e089856df0",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.2079,
+            0.2079,
+            0.2079,
+            1.0
+          ],
+          "std": [
+            0.0145,
+            0.0145,
+            0.0145,
+            0.0
+          ],
+          "min": [
+            45,
+            45,
+            45,
+            255
+          ],
+          "max": [
+            61,
+            61,
+            61,
+            255
+          ],
+          "blackRgbPct": 0.0,
+          "distinctRgb": 17
+        }
+      }
+    ],
+    "valve-demo-blender-ref": [
+      {
+        "name": "inox_escovado_normal.png",
+        "before": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\backups\\textures\\flange-demo\\inox_escovado_normal.png",
+          "bytes": 20726,
+          "sha256": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "std": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "min": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "max": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "blackRgbPct": 100.0,
+          "distinctRgb": 1
+        },
+        "after": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\staging\\valve-demo-blender-ref\\textures\\inox_escovado_normal.png",
+          "bytes": 1804134,
+          "sha256": "7dad9b9f15bcb61680ce2715e371635b638ce3e06f8e8821847a06517b6dd9cf",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.498,
+            0.4983,
+            0.9789,
+            1.0
+          ],
+          "std": [
+            0.0143,
+            0.1338,
+            0.0219,
+            0.0
+          ],
+          "min": [
+            108,
+            36,
+            216,
+            255
+          ],
+          "max": [
+            145,
+            215,
+            255,
+            255
+          ],
+          "blackRgbPct": 0.0,
+          "distinctRgb": 5779
+        }
+      },
+      {
+        "name": "inox_escovado_roughness.png",
+        "before": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\backups\\textures\\flange-demo\\inox_escovado_roughness.png",
+          "bytes": 20726,
+          "sha256": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "std": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "min": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "max": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "blackRgbPct": 100.0,
+          "distinctRgb": 1
+        },
+        "after": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\staging\\valve-demo-blender-ref\\textures\\inox_escovado_roughness.png",
+          "bytes": 582103,
+          "sha256": "c932be63ca69f081bc4369605452ec7f3a3c5e1d67045a9f0b5cb593ef3af63d",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.2865,
+            0.2865,
+            0.2865,
+            1.0
+          ],
+          "std": [
+            0.023,
+            0.023,
+            0.023,
+            0.0
+          ],
+          "min": [
+            52,
+            52,
+            52,
+            255
+          ],
+          "max": [
+            93,
+            93,
+            93,
+            255
+          ],
+          "blackRgbPct": 0.0,
+          "distinctRgb": 42
+        }
+      },
+      {
+        "name": "inox_usinado_normal.png",
+        "before": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\backups\\textures\\flange-demo\\inox_usinado_normal.png",
+          "bytes": 20726,
+          "sha256": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "std": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "min": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "max": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "blackRgbPct": 100.0,
+          "distinctRgb": 1
+        },
+        "after": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\staging\\valve-demo-blender-ref\\textures\\inox_usinado_normal.png",
+          "bytes": 2226196,
+          "sha256": "39fad15a7630af6abdbc5acb4d2c766a350b914b8b265cbb7f89080ddcd34df3",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.498,
+            0.498,
+            0.9819,
+            1.0
+          ],
+          "std": [
+            0.0883,
+            0.0883,
+            0.0125,
+            0.0
+          ],
+          "min": [
+            74,
+            74,
+            237,
+            255
+          ],
+          "max": [
+            180,
+            180,
+            255,
+            255
+          ],
+          "blackRgbPct": 0.0,
+          "distinctRgb": 13366
+        }
+      },
+      {
+        "name": "inox_usinado_roughness.png",
+        "before": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\backups\\textures\\flange-demo\\inox_usinado_roughness.png",
+          "bytes": 20726,
+          "sha256": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "std": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "min": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "max": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "blackRgbPct": 100.0,
+          "distinctRgb": 1
+        },
+        "after": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\staging\\valve-demo-blender-ref\\textures\\inox_usinado_roughness.png",
+          "bytes": 779573,
+          "sha256": "8a429e32be115f01d9f5069714aec81e4f11051940cbca5c17aa76e089856df0",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.2079,
+            0.2079,
+            0.2079,
+            1.0
+          ],
+          "std": [
+            0.0145,
+            0.0145,
+            0.0145,
+            0.0
+          ],
+          "min": [
+            45,
+            45,
+            45,
+            255
+          ],
+          "max": [
+            61,
+            61,
+            61,
+            255
+          ],
+          "blackRgbPct": 0.0,
+          "distinctRgb": 17
+        }
+      }
+    ],
+    "valve-demo": [
+      {
+        "name": "cast_bronze_normal.png",
+        "before": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\backups\\textures\\valve-demo\\cast_bronze_normal.png",
+          "bytes": 20726,
+          "sha256": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "std": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "min": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "max": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "blackRgbPct": 100.0,
+          "distinctRgb": 1
+        },
+        "after": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\staging\\valve-demo\\textures\\cast_bronze_normal.png",
+          "bytes": 2649235,
+          "sha256": "2e4e1cab3caba67fa37094383891f5137fbb29537c80af62df859873651547dd",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.498,
+            0.498,
+            0.9772,
+            1.0
+          ],
+          "std": [
+            0.0999,
+            0.1,
+            0.0185,
+            0.0
+          ],
+          "min": [
+            38,
+            37,
+            211,
+            255
+          ],
+          "max": [
+            218,
+            221,
+            255,
+            255
+          ],
+          "blackRgbPct": 0.0,
+          "distinctRgb": 26630
+        }
+      },
+      {
+        "name": "cast_bronze_roughness.png",
+        "before": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\backups\\textures\\valve-demo\\cast_bronze_roughness.png",
+          "bytes": 20726,
+          "sha256": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "std": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "min": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "max": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "blackRgbPct": 100.0,
+          "distinctRgb": 1
+        },
+        "after": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\staging\\valve-demo\\textures\\cast_bronze_roughness.png",
+          "bytes": 990170,
+          "sha256": "deec9e4006915e52773051108e58f62ba5a5657630dd977e678d8e7a5b44957a",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.4081,
+            0.4081,
+            0.4081,
+            1.0
+          ],
+          "std": [
+            0.0146,
+            0.0146,
+            0.0146,
+            0.0
+          ],
+          "min": [
+            89,
+            89,
+            89,
+            255
+          ],
+          "max": [
+            119,
+            119,
+            119,
+            255
+          ],
+          "blackRgbPct": 0.0,
+          "distinctRgb": 31
+        }
+      },
+      {
+        "name": "epdm_seal_normal.png",
+        "before": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\backups\\textures\\valve-demo\\epdm_seal_normal.png",
+          "bytes": 20726,
+          "sha256": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "std": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "min": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "max": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "blackRgbPct": 100.0,
+          "distinctRgb": 1
+        },
+        "after": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\staging\\valve-demo\\textures\\epdm_seal_normal.png",
+          "bytes": 2498091,
+          "sha256": "d07b2d97816f79a9de1f4b60991cf23e4e92287c742d9a309e641eeef818e8b9",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.498,
+            0.498,
+            0.9875,
+            1.0
+          ],
+          "std": [
+            0.0713,
+            0.0713,
+            0.0097,
+            0.0
+          ],
+          "min": [
+            54,
+            50,
+            226,
+            255
+          ],
+          "max": [
+            201,
+            198,
+            255,
+            255
+          ],
+          "blackRgbPct": 0.0,
+          "distinctRgb": 15450
+        }
+      },
+      {
+        "name": "epdm_seal_roughness.png",
+        "before": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\backups\\textures\\valve-demo\\epdm_seal_roughness.png",
+          "bytes": 20726,
+          "sha256": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "std": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "min": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "max": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "blackRgbPct": 100.0,
+          "distinctRgb": 1
+        },
+        "after": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\staging\\valve-demo\\textures\\epdm_seal_roughness.png",
+          "bytes": 931686,
+          "sha256": "21fabee3e7ca52c772fa7be0ca95b5127dedeea9b264e94f9b0e757f4324ae76",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.878,
+            0.878,
+            0.878,
+            1.0
+          ],
+          "std": [
+            0.0106,
+            0.0106,
+            0.0106,
+            0.0
+          ],
+          "min": [
+            211,
+            211,
+            211,
+            255
+          ],
+          "max": [
+            236,
+            236,
+            236,
+            255
+          ],
+          "blackRgbPct": 0.0,
+          "distinctRgb": 26
+        }
+      },
+      {
+        "name": "grip_rubber_normal.png",
+        "before": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\backups\\textures\\valve-demo\\grip_rubber_normal.png",
+          "bytes": 20726,
+          "sha256": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "std": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "min": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "max": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "blackRgbPct": 100.0,
+          "distinctRgb": 1
+        },
+        "after": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\staging\\valve-demo\\textures\\grip_rubber_normal.png",
+          "bytes": 2376482,
+          "sha256": "7de55bce3b58bff656117f1b81ffd4ce4d391c96d2a2db4fcd444383b20dcd3d",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.498,
+            0.498,
+            0.9913,
+            1.0
+          ],
+          "std": [
+            0.0571,
+            0.0568,
+            0.0062,
+            0.0
+          ],
+          "min": [
+            66,
+            66,
+            237,
+            255
+          ],
+          "max": [
+            189,
+            189,
+            255,
+            255
+          ],
+          "blackRgbPct": 0.0,
+          "distinctRgb": 10586
+        }
+      },
+      {
+        "name": "grip_rubber_roughness.png",
+        "before": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\backups\\textures\\valve-demo\\grip_rubber_roughness.png",
+          "bytes": 20726,
+          "sha256": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "std": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "min": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "max": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "blackRgbPct": 100.0,
+          "distinctRgb": 1
+        },
+        "after": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\staging\\valve-demo\\textures\\grip_rubber_roughness.png",
+          "bytes": 888662,
+          "sha256": "859f67c74343e2d7986ff6328f59743d0715f86a2f52c0e1d267cc719669ac3b",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.698,
+            0.698,
+            0.698,
+            1.0
+          ],
+          "std": [
+            0.0102,
+            0.0102,
+            0.0102,
+            0.0
+          ],
+          "min": [
+            167,
+            167,
+            167,
+            255
+          ],
+          "max": [
+            191,
+            191,
+            191,
+            255
+          ],
+          "blackRgbPct": 0.0,
+          "distinctRgb": 25
+        }
+      },
+      {
+        "name": "inox_escovado_normal.png",
+        "before": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\backups\\textures\\valve-demo\\inox_escovado_normal.png",
+          "bytes": 20726,
+          "sha256": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "std": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "min": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "max": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "blackRgbPct": 100.0,
+          "distinctRgb": 1
+        },
+        "after": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\staging\\valve-demo\\textures\\inox_escovado_normal.png",
+          "bytes": 1804134,
+          "sha256": "7dad9b9f15bcb61680ce2715e371635b638ce3e06f8e8821847a06517b6dd9cf",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.498,
+            0.4983,
+            0.9789,
+            1.0
+          ],
+          "std": [
+            0.0143,
+            0.1338,
+            0.0219,
+            0.0
+          ],
+          "min": [
+            108,
+            36,
+            216,
+            255
+          ],
+          "max": [
+            145,
+            215,
+            255,
+            255
+          ],
+          "blackRgbPct": 0.0,
+          "distinctRgb": 5779
+        }
+      },
+      {
+        "name": "inox_escovado_roughness.png",
+        "before": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\backups\\textures\\valve-demo\\inox_escovado_roughness.png",
+          "bytes": 20726,
+          "sha256": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "std": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "min": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "max": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "blackRgbPct": 100.0,
+          "distinctRgb": 1
+        },
+        "after": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\staging\\valve-demo\\textures\\inox_escovado_roughness.png",
+          "bytes": 582103,
+          "sha256": "c932be63ca69f081bc4369605452ec7f3a3c5e1d67045a9f0b5cb593ef3af63d",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.2865,
+            0.2865,
+            0.2865,
+            1.0
+          ],
+          "std": [
+            0.023,
+            0.023,
+            0.023,
+            0.0
+          ],
+          "min": [
+            52,
+            52,
+            52,
+            255
+          ],
+          "max": [
+            93,
+            93,
+            93,
+            255
+          ],
+          "blackRgbPct": 0.0,
+          "distinctRgb": 42
+        }
+      },
+      {
+        "name": "inox_polido_normal.png",
+        "before": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\backups\\textures\\valve-demo\\inox_polido_normal.png",
+          "bytes": 20726,
+          "sha256": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "std": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "min": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "max": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "blackRgbPct": 100.0,
+          "distinctRgb": 1
+        },
+        "after": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\staging\\valve-demo\\textures\\inox_polido_normal.png",
+          "bytes": 1683821,
+          "sha256": "50d3441fe8777cb5c828ae75e1a693f40b3aeeb6a8593e3025d9b03f9e9bd38e",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.498,
+            0.498,
+            0.9956,
+            1.0
+          ],
+          "std": [
+            0.0367,
+            0.0127,
+            0.0016,
+            0.0
+          ],
+          "min": [
+            89,
+            112,
+            248,
+            255
+          ],
+          "max": [
+            166,
+            143,
+            255,
+            255
+          ],
+          "blackRgbPct": 0.0,
+          "distinctRgb": 1865
+        }
+      },
+      {
+        "name": "inox_polido_roughness.png",
+        "before": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\backups\\textures\\valve-demo\\inox_polido_roughness.png",
+          "bytes": 20726,
+          "sha256": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "std": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "min": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "max": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "blackRgbPct": 100.0,
+          "distinctRgb": 1
+        },
+        "after": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\staging\\valve-demo\\textures\\inox_polido_roughness.png",
+          "bytes": 577683,
+          "sha256": "4c585ff8e9ef6f4830d1b0d4451ae154fb5c2e6918735048d9c80319b712e232",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.1779,
+            0.1779,
+            0.1779,
+            1.0
+          ],
+          "std": [
+            0.0059,
+            0.0059,
+            0.0059,
+            0.0
+          ],
+          "min": [
+            39,
+            39,
+            39,
+            255
+          ],
+          "max": [
+            52,
+            52,
+            52,
+            255
+          ],
+          "blackRgbPct": 0.0,
+          "distinctRgb": 14
+        }
+      },
+      {
+        "name": "inox_usinado_normal.png",
+        "before": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\backups\\textures\\valve-demo\\inox_usinado_normal.png",
+          "bytes": 20726,
+          "sha256": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "std": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "min": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "max": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "blackRgbPct": 100.0,
+          "distinctRgb": 1
+        },
+        "after": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\staging\\valve-demo\\textures\\inox_usinado_normal.png",
+          "bytes": 2226196,
+          "sha256": "39fad15a7630af6abdbc5acb4d2c766a350b914b8b265cbb7f89080ddcd34df3",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.498,
+            0.498,
+            0.9819,
+            1.0
+          ],
+          "std": [
+            0.0883,
+            0.0883,
+            0.0125,
+            0.0
+          ],
+          "min": [
+            74,
+            74,
+            237,
+            255
+          ],
+          "max": [
+            180,
+            180,
+            255,
+            255
+          ],
+          "blackRgbPct": 0.0,
+          "distinctRgb": 13366
+        }
+      },
+      {
+        "name": "inox_usinado_roughness.png",
+        "before": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\backups\\textures\\valve-demo\\inox_usinado_roughness.png",
+          "bytes": 20726,
+          "sha256": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "std": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "min": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "max": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "blackRgbPct": 100.0,
+          "distinctRgb": 1
+        },
+        "after": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\staging\\valve-demo\\textures\\inox_usinado_roughness.png",
+          "bytes": 779573,
+          "sha256": "8a429e32be115f01d9f5069714aec81e4f11051940cbca5c17aa76e089856df0",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.2079,
+            0.2079,
+            0.2079,
+            1.0
+          ],
+          "std": [
+            0.0145,
+            0.0145,
+            0.0145,
+            0.0
+          ],
+          "min": [
+            45,
+            45,
+            45,
+            255
+          ],
+          "max": [
+            61,
+            61,
+            61,
+            255
+          ],
+          "blackRgbPct": 0.0,
+          "distinctRgb": 17
+        }
+      },
+      {
+        "name": "machined_brass_normal.png",
+        "before": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\backups\\textures\\valve-demo\\machined_brass_normal.png",
+          "bytes": 20726,
+          "sha256": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "std": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "min": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "max": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "blackRgbPct": 100.0,
+          "distinctRgb": 1
+        },
+        "after": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\staging\\valve-demo\\textures\\machined_brass_normal.png",
+          "bytes": 2456895,
+          "sha256": "c01ab62bbbb7d3756da7aa42632b985d65b4996f0e8037b1fddc240525a7e83f",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.498,
+            0.498,
+            0.98,
+            1.0
+          ],
+          "std": [
+            0.0933,
+            0.0933,
+            0.0137,
+            0.0
+          ],
+          "min": [
+            60,
+            59,
+            229,
+            255
+          ],
+          "max": [
+            198,
+            194,
+            255,
+            255
+          ],
+          "blackRgbPct": 0.0,
+          "distinctRgb": 17426
+        }
+      },
+      {
+        "name": "machined_brass_roughness.png",
+        "before": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\backups\\textures\\valve-demo\\machined_brass_roughness.png",
+          "bytes": 20726,
+          "sha256": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "std": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "min": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "max": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "blackRgbPct": 100.0,
+          "distinctRgb": 1
+        },
+        "after": {
+          "file": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\staging\\valve-demo\\textures\\machined_brass_roughness.png",
+          "bytes": 873328,
+          "sha256": "1cdbe9abdbab9fb29e0381733279da5e42387e166307c06356011675b8faa013",
+          "size": [
+            1024,
+            1024
+          ],
+          "mean": [
+            0.278,
+            0.278,
+            0.278,
+            1.0
+          ],
+          "std": [
+            0.0132,
+            0.0132,
+            0.0132,
+            0.0
+          ],
+          "min": [
+            61,
+            61,
+            61,
+            255
+          ],
+          "max": [
+            82,
+            82,
+            82,
+            255
+          ],
+          "blackRgbPct": 0.0,
+          "distinctRgb": 22
+        }
+      }
+    ]
+  },
+  "totalRegeneratedPngs": 22
+}

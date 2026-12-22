@@ -1,0 +1,37 @@
+{
+  "file": "biblioteca-3d/modelos/artisticos/brass_blowtorch/brass_blowtorch_2k.blend",
+  "blenderVersion": "5.3.1",
+  "meshCount": 1,
+  "materialCount": 1,
+  "imageCount": 5,
+  "missingImages": [],
+  "totalVertices": 5989,
+  "totalTriangles": 11750,
+  "nonManifoldEdges": 216,
+  "allMeshesHaveUv": true,
+  "boundsM": {
+    "width": 0.1294,
+    "depth": 0.2593,
+    "height": 0.2106
+  },
+  "webglCostEstimate": "BAIXO",
+  "suitableForCutaway": false,
+  "parts": [
+    {
+      "name": "brass_blowtorch",
+      "parent": null,
+      "locationM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 5989,
+      "triangles": 11750,
+      "hasUv": true,
+      "nonManifoldEdges": 216,
+      "materials": [
+        "brass_blowtorch"
+      ]
+    }
+  ]
+}

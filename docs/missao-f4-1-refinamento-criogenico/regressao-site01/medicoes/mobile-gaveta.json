@@ -1,0 +1,648 @@
+{
+ "fails": [
+  {
+   "tag": "844x390",
+   "name": "open: produto fora da gaveta",
+   "detail": 401
+  },
+  {
+   "tag": "844x390",
+   "name": "demoOpen: produto fora da gaveta",
+   "detail": 818
+  }
+ ],
+ "R": {
+  "390x844": {
+   "closed": {
+    "ndc": {
+     "top": 0.596,
+     "bottom": -0.404,
+     "left": -0.791,
+     "right": 0.831,
+     "lidTop": 0.43
+    },
+    "cutTop": false,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidOverTitlePx": 0,
+    "productUnderPanelPx": 0,
+    "lidY": 1.044,
+    "gumTopY": 1.075,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0,
+    "rootTilt": 0,
+    "cam": [
+     -0.018,
+     0.871,
+     6.388
+    ],
+    "target": [
+     -0.018,
+     0.817,
+     0.092
+    ],
+    "camDist": 6.296,
+    "fov": 36.316483719503296
+   },
+   "open": {
+    "ndc": {
+     "top": 0.792,
+     "bottom": 0.266,
+     "left": -0.43,
+     "right": 0.443,
+     "lidTop": 0.702
+    },
+    "cutTop": false,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidOverTitlePx": 0,
+    "productUnderPanelPx": 0,
+    "lidY": 1.044,
+    "gumTopY": 1.075,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0,
+    "rootTilt": 0,
+    "cam": [
+     -0.018,
+     0.917,
+     11.752
+    ],
+    "target": [
+     -0.018,
+     0.816,
+     0.092
+    ],
+    "camDist": 11.66,
+    "fov": 48.79019554286601
+   },
+   "drawer": {
+    "layout": "drawer",
+    "top": 435,
+    "bottom": 815,
+    "h": 380,
+    "vh": 844,
+    "ratio": 0.45,
+    "scrollable": true,
+    "controls": 32,
+    "below44": 0,
+    "footerTop": 815,
+    "overlapsFooter": false
+   },
+   "scrollDidNotRotate": true,
+   "scrolledTo": 400,
+   "demoOpen": {
+    "ndc": {
+     "top": 0.8,
+     "bottom": 0.265,
+     "left": -0.474,
+     "right": 0.496,
+     "lidTop": 0.756
+    },
+    "cutTop": false,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidOverTitlePx": 0,
+    "productUnderPanelPx": 0,
+    "lidY": 1.283,
+    "gumTopY": 1.959,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0.09,
+    "rootTilt": 0,
+    "cam": [
+     0.032,
+     1.06,
+     13.098
+    ],
+    "target": [
+     0.032,
+     0.947,
+     -0.063
+    ],
+    "camDist": 13.161,
+    "fov": 48.79030376031349
+   },
+   "afterClose": {
+    "ndc": {
+     "top": 0.448,
+     "bottom": -0.427,
+     "left": -0.827,
+     "right": 0.583,
+     "lidTop": 0.448
+    },
+    "cutTop": false,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidOverTitlePx": 0,
+    "productUnderPanelPx": 0,
+    "lidY": 1.331,
+    "gumTopY": 1.075,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0,
+    "rootTilt": 0,
+    "cam": [
+     0.172,
+     0.911,
+     7.378
+    ],
+    "target": [
+     0.172,
+     0.848,
+     0.046
+    ],
+    "camDist": 7.333,
+    "fov": 33.76709895101174
+   },
+   "errors": []
+  },
+  "360x800": {
+   "closed": {
+    "ndc": {
+     "top": 0.637,
+     "bottom": -0.417,
+     "left": -0.788,
+     "right": 0.828,
+     "lidTop": 0.464
+    },
+    "cutTop": false,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidOverTitlePx": 0,
+    "productUnderPanelPx": 0,
+    "lidY": 1.044,
+    "gumTopY": 1.075,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0,
+    "rootTilt": 0,
+    "cam": [
+     -0.018,
+     0.869,
+     6.075
+    ],
+    "target": [
+     -0.018,
+     0.817,
+     0.092
+    ],
+    "camDist": 5.983,
+    "fov": 36.79425554098167
+   },
+   "open": {
+    "ndc": {
+     "top": 0.78,
+     "bottom": 0.364,
+     "left": -0.324,
+     "right": 0.332,
+     "lidTop": 0.707
+    },
+    "cutTop": false,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidOverTitlePx": 0,
+    "productUnderPanelPx": 0,
+    "lidY": 1.044,
+    "gumTopY": 1.075,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0,
+    "rootTilt": 0,
+    "cam": [
+     -0.018,
+     0.943,
+     14.756
+    ],
+    "target": [
+     -0.018,
+     0.816,
+     0.092
+    ],
+    "camDist": 14.664,
+    "fov": 49.94720564469581
+   },
+   "drawer": {
+    "layout": "drawer",
+    "top": 411,
+    "bottom": 771,
+    "h": 360,
+    "vh": 800,
+    "ratio": 0.45,
+    "scrollable": true,
+    "controls": 32,
+    "below44": 0,
+    "footerTop": 771,
+    "overlapsFooter": false
+   },
+   "scrollDidNotRotate": true,
+   "scrolledTo": 400,
+   "demoOpen": {
+    "ndc": {
+     "top": 0.792,
+     "bottom": 0.355,
+     "left": -0.368,
+     "right": 0.383,
+     "lidTop": 0.756
+    },
+    "cutTop": false,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidOverTitlePx": 0,
+    "productUnderPanelPx": 0,
+    "lidY": 1.283,
+    "gumTopY": 1.959,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0.09,
+    "rootTilt": 0,
+    "cam": [
+     0.032,
+     1.084,
+     15.937
+    ],
+    "target": [
+     0.032,
+     0.947,
+     -0.063
+    ],
+    "camDist": 16,
+    "fov": 49.94729962862252
+   },
+   "afterClose": {
+    "ndc": {
+     "top": 0.476,
+     "bottom": -0.449,
+     "left": -0.825,
+     "right": 0.583,
+     "lidTop": 0.476
+    },
+    "cutTop": false,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidOverTitlePx": 0,
+    "productUnderPanelPx": 0,
+    "lidY": 1.331,
+    "gumTopY": 1.075,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0,
+    "rootTilt": 0,
+    "cam": [
+     0.172,
+     0.908,
+     7.011
+    ],
+    "target": [
+     0.172,
+     0.848,
+     0.046
+    ],
+    "camDist": 6.966,
+    "fov": 33.87850066855633
+   },
+   "errors": []
+  },
+  "768x1024": {
+   "closed": {
+    "ndc": {
+     "top": 0.64,
+     "bottom": -0.729,
+     "left": -0.746,
+     "right": 0.75,
+     "lidTop": 0.41
+    },
+    "cutTop": false,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidOverTitlePx": 0,
+    "productUnderPanelPx": 0,
+    "lidY": 1.044,
+    "gumTopY": 1.063,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0,
+    "rootTilt": 0,
+    "cam": [
+     -0.272,
+     1.071,
+     5.288
+    ],
+    "target": [
+     -0.001,
+     0.8,
+     0.094
+    ],
+    "camDist": 5.208,
+    "fov": 30.92049687260217
+   },
+   "open": {
+    "ndc": {
+     "top": 0.735,
+     "bottom": 0.14,
+     "left": -0.343,
+     "right": 0.333,
+     "lidTop": 0.63
+    },
+    "cutTop": false,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidOverTitlePx": 0,
+    "productUnderPanelPx": 0,
+    "lidY": 1.044,
+    "gumTopY": 1.063,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0,
+    "rootTilt": 0,
+    "cam": [
+     -0.595,
+     1.395,
+     11.589
+    ],
+    "target": [
+     0.005,
+     0.795,
+     0.094
+    ],
+    "camDist": 11.526,
+    "fov": 42.08939612683048
+   },
+   "drawer": {
+    "layout": "drawer",
+    "top": 530,
+    "bottom": 991,
+    "h": 461,
+    "vh": 1024,
+    "ratio": 0.45,
+    "scrollable": true,
+    "controls": 32,
+    "below44": 0,
+    "footerTop": 991,
+    "overlapsFooter": false
+   },
+   "scrollDidNotRotate": true,
+   "scrolledTo": 400,
+   "demoOpen": {
+    "ndc": {
+     "top": 0.744,
+     "bottom": 0.142,
+     "left": -0.38,
+     "right": 0.381,
+     "lidTop": 0.697
+    },
+    "cutTop": false,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidOverTitlePx": 0,
+    "productUnderPanelPx": 0,
+    "lidY": 1.283,
+    "gumTopY": 1.95,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0.09,
+    "rootTilt": 0,
+    "cam": [
+     -0.605,
+     1.577,
+     12.81
+    ],
+    "target": [
+     0.066,
+     0.905,
+     -0.052
+    ],
+    "camDist": 12.897,
+    "fov": 42.089482927244426
+   },
+   "afterClose": {
+    "ndc": {
+     "top": 0.568,
+     "bottom": -0.678,
+     "left": -0.818,
+     "right": 0.546,
+     "lidTop": 0.534
+    },
+    "cutTop": false,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidOverTitlePx": 0,
+    "productUnderPanelPx": 0,
+    "lidY": 1.292,
+    "gumTopY": 1.063,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0,
+    "rootTilt": 0,
+    "cam": [
+     -0.109,
+     1.116,
+     5.779
+    ],
+    "target": [
+     0.19,
+     0.816,
+     0.047
+    ],
+    "camDist": 5.748,
+    "fov": 30.920697259781736
+   },
+   "errors": []
+  },
+  "844x390": {
+   "closed": {
+    "ndc": {
+     "top": 0.313,
+     "bottom": -0.504,
+     "left": -0.149,
+     "right": 0.155,
+     "lidTop": 0.176
+    },
+    "cutTop": false,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidOverTitlePx": 0,
+    "productUnderPanelPx": 0,
+    "lidY": 1.044,
+    "gumTopY": 1.075,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0,
+    "rootTilt": 0,
+    "cam": [
+     -0.018,
+     0.883,
+     7.721
+    ],
+    "target": [
+     -0.018,
+     0.817,
+     0.092
+    ],
+    "camDist": 7.629,
+    "fov": 35.748036517905
+   },
+   "open": {
+    "ndc": {
+     "top": 0.471,
+     "bottom": 0.09,
+     "left": -0.072,
+     "right": 0.073,
+     "lidTop": 0.404
+    },
+    "cutTop": false,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidOverTitlePx": 0,
+    "productUnderPanelPx": 401,
+    "lidY": 1.044,
+    "gumTopY": 1.075,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0,
+    "rootTilt": 0,
+    "cam": [
+     -0.018,
+     0.954,
+     16.091
+    ],
+    "target": [
+     -0.018,
+     0.816,
+     0.092
+    ],
+    "camDist": 16,
+    "fov": 41.54787552065108
+   },
+   "drawer": {
+    "layout": "drawer",
+    "top": 182,
+    "bottom": 357,
+    "h": 176,
+    "vh": 390,
+    "ratio": 0.45,
+    "scrollable": true,
+    "controls": 32,
+    "below44": 0,
+    "footerTop": 357,
+    "overlapsFooter": false
+   },
+   "scrollDidNotRotate": true,
+   "scrolledTo": 400,
+   "demoOpen": {
+    "ndc": {
+     "top": 0.5,
+     "bottom": 0.063,
+     "left": -0.088,
+     "right": 0.092,
+     "lidTop": 0.465
+    },
+    "cutTop": false,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidOverTitlePx": 0,
+    "productUnderPanelPx": 818,
+    "lidY": 1.283,
+    "gumTopY": 1.958,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0.09,
+    "rootTilt": 0,
+    "cam": [
+     0.032,
+     1.084,
+     15.937
+    ],
+    "target": [
+     0.032,
+     0.947,
+     -0.063
+    ],
+    "camDist": 16,
+    "fov": 41.54791881353064
+   },
+   "afterClose": {
+    "ndc": {
+     "top": 0.312,
+     "bottom": -0.518,
+     "left": -0.179,
+     "right": 0.153,
+     "lidTop": 0.312
+    },
+    "cutTop": false,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidOverTitlePx": 0,
+    "productUnderPanelPx": 0,
+    "lidY": 1.318,
+    "gumTopY": 1.075,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0,
+    "rootTilt": 0,
+    "cam": [
+     0.172,
+     0.917,
+     7.752
+    ],
+    "target": [
+     0.172,
+     0.85,
+     0.046
+    ],
+    "camDist": 7.706,
+    "fov": 35.748147902405236
+   },
+   "errors": []
+  }
+ }
+}

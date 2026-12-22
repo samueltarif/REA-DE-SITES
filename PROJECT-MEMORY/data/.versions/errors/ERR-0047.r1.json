@@ -1,0 +1,56 @@
+{
+  "subcategory": null,
+  "tags": [
+    "governanca",
+    "agentes"
+  ],
+  "discoveredAt": "2026-12-17",
+  "originMission": "M-00.1A",
+  "identifiedInMission": "M-00.1A",
+  "discoveredBy": "Claude Code",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": "Executar o roteiro de teste de recuperação de contexto (docs/missao-00-1a-sincronizacao-memoria/04-TESTE-DE-NOVA-SESSAO-POR-AGENTE.md) numa sessão nova.",
+  "appliedFix": null,
+  "fixedAt": null,
+  "fixedBy": null,
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": null,
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-17T08:20:16-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial"
+    }
+  ],
+  "fixEvidence": [],
+  "sourceLevel": "RELATORIO",
+  "id": "ERR-0047",
+  "title": "Integração da memória com nova sessão do Antigravity não testada",
+  "category": "governanca",
+  "classification": "REQUISITO_PENDENTE",
+  "status": "ABERTO",
+  "severity": "P2",
+  "symptoms": "A M-03.1C não usou a CLI da memória (pediu consolidação manual no doc 16) e o trabalho WRK-0002 ficou ATIVO após o fim da M-03.1B.2. Nenhuma sessão nova do Antigravity executou o protocolo até 2026-12-17.",
+  "evidence": [
+    "docs/missao-03-1c-fizzi-engine/16-INTEGRACAO-COM-MEMORIA-PERMANENTE.md"
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T08:20:16-03:00",
+  "updatedBy": "Claude Code"
+}

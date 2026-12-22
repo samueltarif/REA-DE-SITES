@@ -1,0 +1,53 @@
+{
+  "$schema": "../schemas/manifest.schema.json",
+  "descricao": "Experimento 2: Generant 4GDR-500B (CAD do fabricante) com materiais CC0.",
+  "match": {
+    "fileNames": [
+      "exp2-generant-4gdr500b.glb"
+    ]
+  },
+  "materials": {
+    "Mat_CAD_BrassBody": {
+      "profile": "latao",
+      "source": "blender-exp2-generant-4gdr500b.json (Blender 5.3.1)",
+      "expectedBaseColor": "#d4b37a",
+      "notaCor": "Nó Mix (fator 0.72) sobre textura: não exportável para glTF sem bake.",
+      "roughnessRange": [
+        0.18,
+        0.34
+      ],
+      "notaRoughness": "Nó MapRange: faixa pretendida no Blender, não exportável sem bake.",
+      "metallicRange": [
+        0.95,
+        1
+      ]
+    },
+    "Mat_CAD_Inox": {
+      "profile": "aco_inox_escovado",
+      "source": "blender-exp2-generant-4gdr500b.json (Blender 5.3.1)",
+      "roughnessRange": [
+        0.22,
+        0.38
+      ],
+      "notaRoughness": "Nó MapRange: faixa pretendida no Blender, não exportável sem bake.",
+      "metallicRange": [
+        0.95,
+        1
+      ]
+    }
+  },
+  "budget": {
+    "targetBytes": [
+      4000000,
+      7000000
+    ],
+    "source": "Meta de investigação \"Generant 4–7 MB\"."
+  },
+  "license": {
+    "catalogIds": [
+      "cad-generant-4gdr-500b-step",
+      "acg-metal008",
+      "acg-metal049a"
+    ]
+  }
+}

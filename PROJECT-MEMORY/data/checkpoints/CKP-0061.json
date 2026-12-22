@@ -1,0 +1,29 @@
+{
+  "id": "CKP-0061",
+  "mission": "M-F3.4A",
+  "agent": "Claude Code",
+  "at": "2026-12-18T11:15:14-03:00",
+  "kind": "MANUAL",
+  "step": "Entrega: relatorio, galeria, ZIP, backups e memoria",
+  "done": [
+    "regressao final PASS; autoauditoria com scripts originais; vazamento da sombra (resolucao por qualidade) corrigido; backup pos-missao 1B2186EA..; ZIP evidencias E48270AD.."
+  ],
+  "pending": [
+    "revisao humana; ERR-0072/0073/0075 parciais; ERR-0074 aberto"
+  ],
+  "tests": [
+    "npm run test:regressao PASS",
+    "unit 14/14"
+  ],
+  "resumePoint": "Missao concluida pelo executor; aguardando revisao de Samuel. Nao iniciar F3.5. Servidor: npx next start -H 127.0.0.1 -p 3140 em premium-react-engine.",
+  "notes": "Licao: ContactShadows do drei nao descarta render targets ao remontar nem ao mudar cor/resolucao (useMemo); manter montada com props fixas. Suspense com fallback de Environment diferente recompila todos os shaders: manter o HDRI anterior como fallback.",
+  "activeWork": [
+    "WRK-0017"
+  ],
+  "memoryRevision": 347,
+  "dataHash": "442df4ff035123ec",
+  "files": [],
+  "rev": 1,
+  "updatedAt": "2026-12-18T11:15:17-03:00",
+  "updatedBy": "Claude Code"
+}

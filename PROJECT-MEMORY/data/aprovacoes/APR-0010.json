@@ -1,0 +1,18 @@
+{
+  "id": "APR-0010",
+  "mission": "M-00.1C",
+  "scope": "INICIO",
+  "decision": "APROVADO",
+  "planVersion": null,
+  "date": "2026-12-17T09:18:36-03:00",
+  "approver": "Samuel Tarif",
+  "approvedScope": "Itens 1 a 10 do PRM-0013, restritos à memória permanente e ao prompt de transferência.",
+  "evidence": "Mensagem de Samuel Tarif no projeto REA SITES (cmsg_01VV156pVjM3DQV5Rg9qvr8hEFUSTGE9vEnR4GMev1p8L4, 2026-12-17 09:18 BRT), texto integral em prompts/PRM-0013/texto-original.md, itens 1-10: \"Sua responsabilidade neste momento é exclusivamente: 1. Atualizar oficialmente o roadmap. ... 10. Preparar o contexto de transferência da F1\"",
+  "caveats": "Não executar a F1, não alterar o motor gráfico, não promover GLBs, não atualizar dependências, sem deploy ou push, não autorizar a F3.",
+  "pendingRequirements": "",
+  "recordedBy": "Claude Code",
+  "trustNote": "Registro local sem autenticação: válido somente com evidência rastreável da manifestação explícita de Samuel Tarif. Silêncio não é aprovação.",
+  "rev": 1,
+  "updatedAt": "2026-12-17T09:20:28-03:00",
+  "updatedBy": "Claude Code"
+}

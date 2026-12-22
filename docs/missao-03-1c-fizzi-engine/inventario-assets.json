@@ -1,0 +1,85 @@
+{
+  "generatedAt": "2026-12-16T20:23:49.574Z",
+  "assets": [
+    {
+      "path": "public\\draco\\draco_decoder.js",
+      "bytes": 512465,
+      "sha256": "8625489da79a805f4f2a7d511c3e52d8b4085608a9d2a4d5f4f9de5db0aea04f"
+    },
+    {
+      "path": "public\\draco\\draco_decoder.wasm",
+      "bytes": 192420,
+      "sha256": "a680d927bed9cb864ddbd63521868891af2bfbe755092761b4837487618df8ac"
+    },
+    {
+      "path": "public\\draco\\draco_encoder.js",
+      "bytes": 954360,
+      "sha256": "6d4132d7b68d26d20a43a1ed59ff4b4a694fbaad41b339158db050dbd0e68f56"
+    },
+    {
+      "path": "public\\draco\\draco_wasm_wrapper.js",
+      "bytes": 58456,
+      "sha256": "8bb2952d2ba7d67e1414f8df819410cb0434a666be53f671fff75f68843d76f6"
+    },
+    {
+      "path": "public\\fonts\\Alpino-Variable.woff",
+      "bytes": 33668,
+      "sha256": "2b2e522058cc10c7d9b2798e28b8417f6d964737102048b683b373a8f8964871"
+    },
+    {
+      "path": "public\\fonts\\Alpino-Variable.woff2",
+      "bytes": 44544,
+      "sha256": "663b116eff9cc1544042000edcbb3ce28fb038fb33cf46b7e2e0cd74ee1164ec"
+    },
+    {
+      "path": "public\\hdr\\field.hdr",
+      "bytes": 25680,
+      "sha256": "99a8caa929f90d9c740f12d1304150032b48faaf2c02cfaa534ddd2e684c1a3e"
+    },
+    {
+      "path": "public\\hdr\\lobby.hdr",
+      "bytes": 24759,
+      "sha256": "9b005e477d27293230a0a2ee13e27526fc3b0cfb6d986a81e9533b949ad4a364"
+    },
+    {
+      "path": "public\\images\\all-cans-bunched.png",
+      "bytes": 2091717,
+      "sha256": "9b9d16fb05ccb69691cb8e9a5f74a6ddd46b0c9196d2c7aa4928a4bcaf794a49"
+    },
+    {
+      "path": "public\\labels\\cherry.png",
+      "bytes": 90789,
+      "sha256": "c4f7ff4addb488877e09b41cde733b3dafb39d5cd6e5688630d52898ed480d34"
+    },
+    {
+      "path": "public\\labels\\grape.png",
+      "bytes": 86876,
+      "sha256": "bccdd8410ee3316fa56a602178c739ff9b976708ccc81d296d92a2c9d766d54e"
+    },
+    {
+      "path": "public\\labels\\lemon-lime.png",
+      "bytes": 94959,
+      "sha256": "0a80dd8b43ad9729590e87e02a0ae9ac5778fd1e5ede76430125549b6c9eb516"
+    },
+    {
+      "path": "public\\labels\\strawberry.png",
+      "bytes": 88421,
+      "sha256": "be0a2056a9897451e6ceb44b161b0c559260d032181920c9503af5b837ff5fdb"
+    },
+    {
+      "path": "public\\labels\\watermelon.png",
+      "bytes": 88979,
+      "sha256": "8680ad906ffcc7d7a71245128be7a335977b8addaa00c3c7d35aa90f334d8085"
+    },
+    {
+      "path": "public\\Soda-can.bin",
+      "bytes": 91332,
+      "sha256": "fa26b842a9fdcf8ff603760ef879ac0e8a53cec21b73e18962bb8efd0dfc130b"
+    },
+    {
+      "path": "public\\Soda-can.gltf",
+      "bytes": 3393,
+      "sha256": "b0d70d4e61e1f9919849928bc3e69906e9ec29e5c409d4fee11c5fe189313fca"
+    }
+  ]
+}

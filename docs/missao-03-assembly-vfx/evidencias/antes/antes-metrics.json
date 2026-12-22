@@ -1,0 +1,8 @@
+{
+  "phase": "antes",
+  "capturedAt": "2026-12-16T11:14:03.346Z",
+  "telemetry": {
+    "wireframeCalls": "24 draws",
+    "wireframeTopBar": "■ OBSIDIAN STUDIO LAB\nHub\nLighting Lab\nMaterial Lab\nGeometry Lab\nCAD Showcase\n4.4 FPS\n228.6 ms (p95 250.0)\n24 draws\n48 tris\nDPR 0.85\nShadow 1024 · MSAA 0x\nQUALIDADE\nAutomático\nEconômico\nAlto\nUltra\nAuto -> Aplicado: Econômico"
+  }
+}

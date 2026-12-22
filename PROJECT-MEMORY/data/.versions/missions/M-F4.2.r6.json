@@ -1,0 +1,61 @@
+{
+  "id": "M-F4.2",
+  "title": "F4.2 — Realismo fotorrealista da geada criogênica",
+  "order": 4.2,
+  "state": "CONCLUIDA_TECNICAMENTE",
+  "objective": "Geada contínua, compacta e volumétrica fiel à foto de referência de Samuel; progressão/degelo; névoa; fluxo interno; correção HEROSE 01321.2533.002*; desempenho",
+  "sourceLevel": "PLANEJAMENTO",
+  "agents": [],
+  "historical": false,
+  "dependencies": [
+    "M-F4.1"
+  ],
+  "evidence": [
+    "docs/missao-f4-2-geada-realista/RELATORIO-M-F4.2.md",
+    "docs/missao-f4-2-geada-realista/comparativos/00-foto-x-f41-x-f42.jpg"
+  ],
+  "conflicts": [],
+  "notes": "",
+  "preflightCategories": [],
+  "relatedErrors": [],
+  "approvalIds": [
+    "APR-0043"
+  ],
+  "humanReview": {
+    "status": "PENDENTE"
+  },
+  "authorization": {
+    "status": "APROVADO",
+    "approvalId": "APR-0043"
+  },
+  "technical": {
+    "completedAt": "2026-12-21T16:51:08-03:00",
+    "summary": "Geada contínua em 4 camadas, gravação removida (GLB v3), HEROSE 01321.2533.002, preset Macro Geada Realista, névoa e fluxo refinados; aguardando revisão estética de Samuel"
+  },
+  "rev": 6,
+  "updatedAt": "2026-12-21T16:51:08-03:00",
+  "updatedBy": "Claude Code",
+  "stateHistory": [
+    {
+      "from": "PLANEJADA",
+      "to": "AUTORIZADA",
+      "at": "2026-12-21T15:39:12-03:00",
+      "by": "Claude Code",
+      "note": "autorização registrada"
+    },
+    {
+      "from": "AUTORIZADA",
+      "to": "EM_EXECUCAO",
+      "at": "2026-12-21T15:39:13-03:00",
+      "by": "Claude Code",
+      "note": "início da execução"
+    },
+    {
+      "from": "EM_EXECUCAO",
+      "to": "CONCLUIDA_TECNICAMENTE",
+      "at": "2026-12-21T16:51:07-03:00",
+      "by": "Claude Code",
+      "note": "Geada contínua em 4 camadas, gravação removida (GLB v3), HEROSE 01321.2533.002, preset Macro Geada Realista, névoa e fluxo refinados; aguardando revisão estética de Samuel"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "WRK-0002",
+  "agent": "Antigravity",
+  "mission": "M-03.1B.2",
+  "startedAt": "INFERIDA 2026-12-16",
+  "authorizedPaths": [
+    "3d-toolchain/scripts/blender/",
+    "3d-toolchain/scripts/validation/",
+    "3d-toolchain/tests/",
+    "docs/missao-03-1b-2-pbr-fix/",
+    "biblioteca-3d/",
+    "premium-web-lab/public/models/"
+  ],
+  "responsibilities": "Correção das texturas PBR pretas",
+  "dependencies": [
+    "M-03.1B.1"
+  ],
+  "status": "ATIVO",
+  "source": "INFERIDO pelo Claude Code: arquivos alterados em 2026-12-16 até 15:06 BRT; escopo não declarado",
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:54-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

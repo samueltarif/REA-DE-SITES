@@ -1,0 +1,18 @@
+{
+  "id": "PRM-0009",
+  "mission": "M-03.1B.1",
+  "version": "1",
+  "date": "DESCONHECIDA",
+  "agent": "Claude Code",
+  "author": "Samuel Tarif / ChatGPT (não confirmado)",
+  "objective": "Validador técnico de GLB",
+  "textStatus": "RECONSTRUCAO_DOCUMENTAL",
+  "textFile": null,
+  "result": "ver missão M-03.1B.1",
+  "status": "HISTORICO",
+  "changes": [],
+  "reconstruction": "Resumo reconstruído a partir do relatório da missão; NÃO é transcrição.",
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:54-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

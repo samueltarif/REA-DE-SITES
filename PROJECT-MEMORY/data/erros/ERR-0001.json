@@ -1,0 +1,83 @@
+{
+  "subcategory": "colorspace",
+  "tags": [
+    "pbr",
+    "texturas",
+    "normal-map",
+    "colorspace",
+    "blender",
+    "gltf"
+  ],
+  "discoveredAt": "2026-12-16",
+  "originMission": "M-02.5",
+  "identifiedInMission": "M-03.1B.0",
+  "discoveredBy": "Claude Code",
+  "files": [
+    "3d-toolchain/scripts/blender/pbr_metals.py",
+    "3d-toolchain/scripts/blender/valve_materials.py"
+  ],
+  "functions": [
+    "_save_array_png"
+  ],
+  "toolVersions": "Blender 5.3.1",
+  "rootCause": "colorspace_settings.name definido depois de pixels.foreach_set: o Blender 5.3 regenera o buffer e descarta os pixels.",
+  "confidence": "ALTA (reproduzido: média 0,0 vs 0,502)",
+  "reproduction": "docs/auditoria-claude-03-1b/scripts/blender_test_pixels_colorspace.py",
+  "proposedFix": "Definir colorspace antes de foreach_set; validar canais após salvar; regenerar texturas e GLBs.",
+  "appliedFix": "Em andamento pelo Antigravity (M-03.1B.2): script alterado e GLBs regenerados em staging; GLBs públicos ainda não promovidos.",
+  "fixedAt": null,
+  "fixedBy": null,
+  "testsRun": [
+    "docs/missao-03-1b-2-pbr-fix/testes/regressao-depois-sucesso.txt"
+  ],
+  "resultBefore": "9 FAIL P0 NORMAL_MAP_INVALID (validador, perfil DEVELOPMENT)",
+  "resultAfter": "Staging: 0 P0 em flange-demo, valve-demo e valve-demo-blender-ref (comparacao-p0-p1.csv)",
+  "recurrenceRisk": "Alto se qualquer gerador de textura voltar a trocar colorspace após escrever pixels.",
+  "prevention": "REG-0001: colorspace antes dos pixels; portão do validador (NORMAL_MAP_INVALID) antes de promover GLB.",
+  "regressionTests": [
+    "TST-0001",
+    "TST-0006"
+  ],
+  "checkpoint": "premium-web-lab 78d4707",
+  "rollback": "docs/missao-03-1b-2-pbr-fix/backups/",
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [
+    "Achado extra P0 (08-CAUSAS-RAIZ)",
+    "F1 (engine)",
+    "NORMAL_MAP_INVALID",
+    "MR_ROUGHNESS_ZERO"
+  ],
+  "occurrences": [
+    {
+      "at": "2026-12-16T18:30:00-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial a partir da documentação histórica"
+    }
+  ],
+  "fixEvidence": [],
+  "sourceLevel": "TESTE",
+  "id": "ERR-0001",
+  "title": "Texturas PBR procedurais pretas (normal map e metallic-roughness zerados)",
+  "category": "materiais",
+  "classification": "DEFEITO",
+  "status": "EM_CORRECAO",
+  "severity": "P0",
+  "symptoms": "valve-demo.glb e flange-demo.glb com normal maps RGB=0 e roughness 0: borracha e metal viram espelho.",
+  "evidence": [
+    "docs/auditoria-claude-03-1b/08-CAUSAS-RAIZ.md",
+    "docs/auditoria-claude-03-1b/dados/estatisticas-imagens.json",
+    "docs/missao-03-1b-1-validator/03-RESULTADOS-DOS-MODELOS-REAIS.md",
+    "docs/missao-03-1b-2-pbr-fix/comparacao-p0-p1.csv"
+  ],
+  "samuelItems": [
+    9,
+    10,
+    11
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:44-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

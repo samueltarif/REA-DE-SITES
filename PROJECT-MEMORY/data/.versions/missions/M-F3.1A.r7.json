@@ -1,0 +1,79 @@
+{
+  "id": "M-F3.1A",
+  "title": "F3.1A — Laboratório de Realismo e Produção Artística 3D",
+  "order": 3.415,
+  "state": "AGUARDANDO_REVISAO_HUMANA",
+  "objective": "Produzir prova de conceito 3D em Blender Cycles/AgX com qualidade de fotografia publicitária para S. Tarif — Vitaminas em Gomas: frasco ampulheta com rosca real, tampa cromada e acetinada, 4x3 gomas orgânicas SSS, rótulo metálico UV, frutas realistas, água/respingos 3D, 3 iluminações e 16 renders em ciclos de refinamento.",
+  "sourceLevel": "PLANEJAMENTO",
+  "agents": [],
+  "historical": false,
+  "dependencies": [
+    "M-F3.1"
+  ],
+  "evidence": [
+    "docs/missao-f3-1a-realismo-3d/00-RESUMO-EXECUTIVO.md",
+    "docs/missao-f3-1a-realismo-3d/01-PESQUISA-E-HARDWARE.md",
+    "docs/missao-f3-1a-realismo-3d/02-CICLOS-E-DEFEITOS-CORRIGIDOS.md",
+    "docs/missao-f3-1a-realismo-3d/03-AVALIACAO-WEBGL-E-LICENCAS.md",
+    "docs/missao-f3-1a-realismo-3d/galeria.html",
+    "docs/missao-f3-1a-realismo-3d/renders/15-composicao-publicitaria-completa.png",
+    "docs/missao-f3-1a-realismo-3d/renders/16-composicao-vertical-celular.png",
+    "experimentos-3d/f3-1a-realismo/blend/ciclo04_composicao_publicitaria_mestre.blend"
+  ],
+  "conflicts": [],
+  "notes": "Missão experimental autorizada (PRM-0017 / APR-0016) após feedback sobre simplificação vetorial da Proposta D. Mantém M-F3.1 aguardando revisão visual e F3.2 NÃO autorizada.",
+  "preflightCategories": [
+    "fizzi",
+    "camera",
+    "qualidade",
+    "ui-comercial"
+  ],
+  "relatedErrors": [],
+  "approvalIds": [
+    "APR-0016"
+  ],
+  "humanReview": {
+    "status": "PENDENTE"
+  },
+  "authorization": {
+    "status": "APROVADO",
+    "approvalId": "APR-0016"
+  },
+  "technical": {
+    "completedAt": "2026-12-17T13:31:53-03:00",
+    "summary": "Concluida tecnicamente a prova de conceito 3D M-F3.1A (S. Tarif — Vitaminas em Gomas) em Blender 5.3.1 Cycles/AgX em 4 ciclos iterativos inspecionados visualmente: 13 scripts modulares (<=196 linhas), 4 arquivos .blend mestres, 16 renders obrigatorios (desktop 1920x1080 e mobile 1080x1920), 5 comparativos antes/depois e galeria HTML navegavel em pt-BR sem moldura retangular. Aguarda revisao visual de Samuel; F3.2 nao iniciada."
+  },
+  "rev": 7,
+  "updatedAt": "2026-12-17T13:31:53-03:00",
+  "updatedBy": "Antigravity",
+  "stateHistory": [
+    {
+      "from": "PLANEJADA",
+      "to": "AUTORIZADA",
+      "at": "2026-12-17T12:16:03-03:00",
+      "by": "Antigravity",
+      "note": "Autorização APR-0016 (PRM-0017) registrada para missão experimental M-F3.1A."
+    },
+    {
+      "from": "AUTORIZADA",
+      "to": "EM_EXECUCAO",
+      "at": "2026-12-17T12:16:03-03:00",
+      "by": "Antigravity",
+      "note": "início da execução"
+    },
+    {
+      "from": "EM_EXECUCAO",
+      "to": "CONCLUIDA_TECNICAMENTE",
+      "at": "2026-12-17T13:31:53-03:00",
+      "by": "Antigravity",
+      "note": "Concluida tecnicamente a prova de conceito 3D M-F3.1A (S. Tarif — Vitaminas em Gomas) em Blender 5.3.1 Cycles/AgX em 4 ciclos iterativos inspecionados visualmente: 13 scripts modulares (<=196 linhas), 4 arquivos .blend mestres, 16 renders obrigatorios (desktop 1920x1080 e mobile 1080x1920), 5 comparativos antes/depois e galeria HTML navegavel em pt-BR sem moldura retangular. Aguarda revisao visual de Samuel; F3.2 nao iniciada."
+    },
+    {
+      "from": "CONCLUIDA_TECNICAMENTE",
+      "to": "AGUARDANDO_REVISAO_HUMANA",
+      "at": "2026-12-17T13:31:53-03:00",
+      "by": "Antigravity",
+      "note": "aguardando revisão humana obrigatória"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+Asset: studio_small_08
+Platform: Poly Haven HDRI
+License: CC0 1.0 Universal (Public Domain)
+License URL: https://polyhaven.com/license
+Source Page: https://polyhaven.com/a/studio_small_08

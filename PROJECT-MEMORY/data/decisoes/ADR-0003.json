@@ -1,0 +1,27 @@
+{
+  "id": "ADR-0003",
+  "title": "Blender como ferramenta de produção de assets",
+  "topic": "dcc",
+  "date": "2026-12-15",
+  "problem": "Ferramenta de materiais/render/export?",
+  "context": null,
+  "alternatives": null,
+  "criteria": null,
+  "decision": "Blender 5.3.1 local (workspace.config.json) com Blender MCP.",
+  "rationale": "Gratuito, scriptável e exporta glTF.",
+  "consequences": null,
+  "limitations": null,
+  "owner": "Samuel Tarif",
+  "status": "ACEITA",
+  "evidence": "docs/missao-02-5/00-RESUMO-EXECUTIVO.md",
+  "supersedes": null,
+  "tags": [
+    "pbr",
+    "materiais",
+    "cad"
+  ],
+  "sourceLevel": "RELATORIO",
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:50-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

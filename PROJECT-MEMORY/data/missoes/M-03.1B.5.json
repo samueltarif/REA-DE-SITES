@@ -1,0 +1,47 @@
+{
+  "id": "M-03.1B.5",
+  "title": "Baking e transferência de materiais Blender -> WebGL",
+  "order": 3.25,
+  "state": "PLANEJADA",
+  "objective": "Bake de cor/roughness; eliminar perdas de ShaderNodeMix, MapRange e projeção BOX.",
+  "agents": [
+    "Antigravity",
+    "Claude Code"
+  ],
+  "sourceLevel": "PLANEJAMENTO",
+  "dependencies": [
+    "M-03.1B.4"
+  ],
+  "evidence": [],
+  "technical": {},
+  "humanReview": {
+    "status": "NAO_APLICAVEL"
+  },
+  "authorization": {
+    "status": "NAO_AUTORIZADA",
+    "note": "Planejada. Exige revisão do plano com Samuel antes de executar."
+  },
+  "conflicts": [],
+  "notes": "Etapa 3 do plano 03.1B (doc 14 da auditoria).",
+  "preflightCategories": [
+    "pbr",
+    "materiais",
+    "texturas",
+    "gltf"
+  ],
+  "relatedErrors": [
+    "ERR-0007",
+    "ERR-0011",
+    "ERR-0012"
+  ],
+  "approvalIds": [],
+  "requirementGroups": [],
+  "plan": {
+    "doc": "docs/auditoria-claude-03-1b/14-PLANO-MISSAO-03-1B.md",
+    "version": "1",
+    "versions": []
+  },
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:43-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

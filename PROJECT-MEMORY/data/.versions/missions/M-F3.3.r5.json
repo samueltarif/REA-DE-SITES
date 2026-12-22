@@ -1,0 +1,62 @@
+{
+  "id": "M-F3.3",
+  "title": "F3.3 — Modelagem tridimensional do frasco",
+  "order": 3.43,
+  "state": "CONCLUIDA_TECNICAMENTE",
+  "objective": "Modelar no Blender o frasco transparente autoral e a tampa com rosca animada (abertura e fechamento), com evidências visuais para revisão de Samuel antes da F3.4.",
+  "sourceLevel": "PLANEJAMENTO",
+  "agents": [],
+  "historical": false,
+  "dependencies": [
+    "M-F3.2"
+  ],
+  "evidence": [
+    "PRM-0019",
+    "D:\\REA SITES\\docs\\missao-f3-3-webgl\\00-RESUMO-EXECUTIVO.md",
+    "D:\\REA SITES\\docs\\missao-f3-3-webgl\\galeria.html",
+    "D:\\REA SITES\\docs\\missao-f3-3-webgl\\S-Tarif-F3-3-Entregas-Portatil.zip"
+  ],
+  "conflicts": [],
+  "notes": "NÃO autorizada. Exige revisão visual de Samuel após a etapa anterior.",
+  "preflightCategories": [
+    "qualidade"
+  ],
+  "relatedErrors": [],
+  "approvalIds": [
+    "APR-0022"
+  ],
+  "humanReview": {
+    "status": "NAO_APLICAVEL"
+  },
+  "authorization": {
+    "status": "APROVADO",
+    "approvalId": "APR-0022"
+  },
+  "technical": {},
+  "rev": 5,
+  "updatedAt": "2026-12-17T15:35:27-03:00",
+  "updatedBy": "Antigravity",
+  "stateHistory": [
+    {
+      "from": "PLANEJADA",
+      "to": "AUTORIZADA",
+      "at": "2026-12-17T14:49:10-03:00",
+      "by": "Antigravity",
+      "note": "Autorizada por Samuel Tarif (APR-0022 / PRM-0019)."
+    },
+    {
+      "from": "AUTORIZADA",
+      "to": "EM_EXECUCAO",
+      "at": "2026-12-17T14:49:11-03:00",
+      "by": "Antigravity",
+      "note": "início da execução"
+    },
+    {
+      "from": "EM_EXECUCAO",
+      "to": "CONCLUIDA_TECNICAMENTE",
+      "at": "2026-12-17T15:35:27-03:00",
+      "by": "Antigravity",
+      "note": "Execucao tecnica concluida: GLBs Master/Desktop/Mobile exportados com pivos preservados e validados (exit 0), laboratorio interativo /lab/vitaminas entregue em pt-BR, 9 comparativos Blender x WebGL e video gravados. Aguarda aprovacao visual de Samuel Tarif; F3.4 nao iniciada."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "CKP-0027",
+  "mission": "M-F3.1",
+  "agent": "Antigravity",
+  "at": "2026-12-17T11:05:09-03:00",
+  "kind": "MANUAL",
+  "step": "M-F1 aprovada com ressalvas (APR-0012), commit local 34a0f04 concluído, ADR-0030/ADR-0031 aceitas (APR-0013), F3.1-F3.9 registradas e M-F3.1 autorizada (APR-0014).",
+  "done": [
+    "APR-0012 M-F1",
+    "APR-0013 ADR-0030/0031",
+    "APR-0014 M-F3.1",
+    "Git 34a0f04",
+    "M-F3.1..M-F3.9"
+  ],
+  "pending": [
+    "Briefing artístico de Samuel para F3.1",
+    "Revisão visual por subetapa F3.1..F3.9"
+  ],
+  "tests": [],
+  "resumePoint": "Aguardar o briefing artístico de Samuel Tarif antes de iniciar qualquer criação no Figma/Blender ou produção da F3.1.",
+  "notes": "",
+  "activeWork": [],
+  "memoryRevision": 191,
+  "dataHash": "823e060d25be4098",
+  "files": [
+    {
+      "path": "PROJECT-MEMORY/data/project.json",
+      "exists": true,
+      "kind": "file",
+      "bytes": 42332,
+      "sha256": "b7ccd873155dd1df6391ffa27f311278b658c44876e2fc12626248a8762b3fcc"
+    },
+    {
+      "path": "PROJECT-MEMORY/planos-futuros/F3-VITAMINAS-EM-GOMAS.md",
+      "exists": true,
+      "kind": "file",
+      "bytes": 5233,
+      "sha256": "b5de519b77ad55c5a8ec8e15bbad935a9c914288dad2f4c54487056bba21dc0a"
+    },
+    {
+      "path": "PROJECT-MEMORY/05-FERRAMENTAS-E-MCPS.md",
+      "exists": true,
+      "kind": "file",
+      "bytes": 3995,
+      "sha256": "3a84383866d8391a5cfa15180e2cfe0c26c469584dea9d5dff5bdc0fd54764fd"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T11:05:10-03:00",
+  "updatedBy": "Antigravity"
+}

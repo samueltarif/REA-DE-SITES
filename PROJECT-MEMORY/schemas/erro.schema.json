@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Registro de erro",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "category",
+    "classification",
+    "status",
+    "severity",
+    "symptoms",
+    "evidence"
+  ],
+  "properties": {
+    "id": {},
+    "title": {},
+    "category": {},
+    "classification": {
+      "enum": [
+        "DEFEITO",
+        "HIPOTESE",
+        "RISCO",
+        "LIMITACAO_EXTERNA",
+        "REQUISITO_PENDENTE",
+        "DECISAO_DE_DESIGN",
+        "NAO_IMPLEMENTADO"
+      ]
+    },
+    "status": {
+      "enum": [
+        "ABERTO",
+        "EM_CORRECAO",
+        "PARCIALMENTE_CORRIGIDO",
+        "CORRIGIDO",
+        "REABERTO",
+        "MONITORADO",
+        "NAO_VERIFICADO"
+      ]
+    },
+    "severity": {
+      "enum": [
+        "P0",
+        "P1",
+        "P2",
+        "P3"
+      ]
+    },
+    "symptoms": {},
+    "evidence": {}
+  },
+  "additionalProperties": true
+}

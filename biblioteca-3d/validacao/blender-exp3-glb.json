@@ -1,0 +1,165 @@
+{
+  "file": "biblioteca-3d/modelos/experimentais/exp3-valve-upgraded.glb",
+  "blenderVersion": "5.3.1",
+  "meshCount": 9,
+  "materialCount": 6,
+  "imageCount": 18,
+  "missingImages": [],
+  "totalVertices": 64489,
+  "totalTriangles": 80068,
+  "nonManifoldEdges": 47914,
+  "allMeshesHaveUv": true,
+  "boundsM": {
+    "width": 0.227,
+    "depth": 0.104,
+    "height": 0.17
+  },
+  "webglCostEstimate": "MODERADO",
+  "suitableForCutaway": true,
+  "parts": [
+    {
+      "name": "Valve_ActuatorWheel",
+      "parent": "Valve_Demo_Assembly",
+      "locationM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 2206,
+      "triangles": 2464,
+      "hasUv": true,
+      "nonManifoldEdges": 1928,
+      "materials": [
+        "CC0_RedGrip"
+      ]
+    },
+    {
+      "name": "Valve_BodyCore",
+      "parent": "Valve_Demo_Assembly",
+      "locationM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 8248,
+      "triangles": 8434,
+      "hasUv": true,
+      "nonManifoldEdges": 7754,
+      "materials": [
+        "CC0_CastBronze"
+      ]
+    },
+    {
+      "name": "Valve_BonnetGland",
+      "parent": "Valve_Demo_Assembly",
+      "locationM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 5232,
+      "triangles": 5344,
+      "hasUv": true,
+      "nonManifoldEdges": 4876,
+      "materials": [
+        "CC0_MachinedBrass"
+      ]
+    },
+    {
+      "name": "Valve_ControlBall",
+      "parent": "Valve_Demo_Assembly",
+      "locationM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 17947,
+      "triangles": 33370,
+      "hasUv": true,
+      "nonManifoldEdges": 2500,
+      "materials": [
+        "CC0_InoxPolished"
+      ]
+    },
+    {
+      "name": "Valve_ControlStem",
+      "parent": "Valve_Demo_Assembly",
+      "locationM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 3408,
+      "triangles": 3372,
+      "hasUv": true,
+      "nonManifoldEdges": 3408,
+      "materials": [
+        "CC0_InoxPolished"
+      ]
+    },
+    {
+      "name": "Valve_CutawayCap",
+      "parent": "Valve_Demo_Assembly",
+      "locationM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 4552,
+      "triangles": 4492,
+      "hasUv": true,
+      "nonManifoldEdges": 4552,
+      "materials": [
+        "CC0_CastBronze"
+      ]
+    },
+    {
+      "name": "Valve_InletFlange",
+      "parent": "Valve_Demo_Assembly",
+      "locationM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 9192,
+      "triangles": 9056,
+      "hasUv": true,
+      "nonManifoldEdges": 9192,
+      "materials": [
+        "CC0_InoxBrushed"
+      ]
+    },
+    {
+      "name": "Valve_OutletFlange",
+      "parent": "Valve_Demo_Assembly",
+      "locationM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 9192,
+      "triangles": 9056,
+      "hasUv": true,
+      "nonManifoldEdges": 9192,
+      "materials": [
+        "CC0_InoxBrushed"
+      ]
+    },
+    {
+      "name": "Valve_SeatSeal",
+      "parent": "Valve_Demo_Assembly",
+      "locationM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 4512,
+      "triangles": 4480,
+      "hasUv": true,
+      "nonManifoldEdges": 4512,
+      "materials": [
+        "CC0_EPDMSeal"
+      ]
+    }
+  ]
+}

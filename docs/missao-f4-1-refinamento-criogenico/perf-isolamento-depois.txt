@@ -1,0 +1,6 @@
+{"fps":46,"dpr":0.76,"gl":0.76}
+tudo (estável, 10 s) 44.7 dpr 0.6993055555555555
+sem nevoa 1 48.1
+sem cristais 5 56
+sem cascas 5 59
+{"meshes":34,"dpr":1,"canvas":[1180,642]}

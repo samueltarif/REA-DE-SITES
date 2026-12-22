@@ -1,0 +1,22 @@
+{
+  "id": "WRK-0021",
+  "agent": "Antigravity",
+  "mission": "M-F3.7A",
+  "startedAt": "2026-12-21T08:10:29-03:00",
+  "authorizedPaths": [
+    "premium-react-engine/src/components/site-vitaminas/",
+    "premium-react-engine/src/app/vitaminas/",
+    "premium-react-engine/src/engine/site/",
+    "docs/missao-f3-7a-transicoes-auditoria/",
+    "PROJECT-MEMORY/",
+    "backups-codigo/"
+  ],
+  "responsibilities": "",
+  "dependencies": [],
+  "status": "CONCLUIDO",
+  "source": "registrado pela CLI",
+  "rev": 2,
+  "updatedAt": "2026-12-21T08:58:52-03:00",
+  "updatedBy": "Antigravity",
+  "finishedAt": "2026-12-21T08:58:52-03:00"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "CKP-0056",
+  "mission": "M-F3.4",
+  "agent": "Claude Code",
+  "at": "2026-12-18T08:32:27-03:00",
+  "kind": "MANUAL",
+  "step": "Auditoria F3.1-F3.4 concluida: relatorio, galeria, 11 erros novos (ERR-0066..0076), reincidencias ERR-0054/ERR-0004, validacao PARCIAL",
+  "done": [],
+  "pending": [],
+  "tests": [],
+  "resumePoint": "Aguardar revisao de Samuel do relatorio docs/auditoria-f3-claude-code; nao iniciar F3.5; correcoes cabem ao Antigravity se Samuel autorizar",
+  "notes": "",
+  "activeWork": [
+    "WRK-0016"
+  ],
+  "memoryRevision": 324,
+  "dataHash": "c7bcaaac0e1643b9",
+  "files": [
+    {
+      "path": "docs/auditoria-f3-claude-code/",
+      "exists": true,
+      "kind": "dir",
+      "files": 133,
+      "sha256": "9948e3c9e4a854c31fb015e2c0d920568840771d05348a99c99608a117e7ab92"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-18T08:32:32-03:00",
+  "updatedBy": "Claude Code"
+}

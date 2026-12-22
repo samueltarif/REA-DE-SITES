@@ -1,0 +1,380 @@
+{
+  "url": "http://127.0.0.1:3120/",
+  "quando": "2026-12-17T13:36:30.390Z",
+  "longTasks": [
+    {
+      "t": 4278.60000000149,
+      "d": 202,
+      "y": 2360
+    }
+  ],
+  "secoes": [
+    {
+      "cls": "px-4 first:pt-10 md:px-6 hero opacity-0",
+      "top": 0
+    },
+    {
+      "cls": "px-4 first:pt-10 md:px-6 skydive h-screen",
+      "top": 3840
+    },
+    {
+      "cls": "carousel relative grid h-screen grid-rows-[auto,4fr,auto] ju",
+      "top": 4740
+    },
+    {
+      "cls": "px-4 first:pt-10 md:px-6 alternating-text-container relative",
+      "top": 5640
+    },
+    {
+      "cls": "min-h-screen w-full overflow-hidden bg-[#FE6334] text-[#FEE8",
+      "top": 8340
+    }
+  ],
+  "topSelfTime": [
+    {
+      "funcao": "getProgramInfoLog @ :-1",
+      "selfMs": 229.3,
+      "pilha": [
+        "getProgramInfoLog::-1",
+        "P:b536a0f1-7608d1db9283843d.js:205",
+        "getUniforms:b536a0f1-7608d1db9283843d.js:205",
+        "(anon):b536a0f1-7608d1db9283843d.js:229",
+        "renderBufferDirect:b536a0f1-7608d1db9283843d.js:229",
+        "eq:b536a0f1-7608d1db9283843d.js:229",
+        "ej:b536a0f1-7608d1db9283843d.js:229",
+        "ek:b536a0f1-7608d1db9283843d.js:229",
+        "render:b536a0f1-7608d1db9283843d.js:229",
+        "(anon):300-37d392efd42bd6e8.js:0",
+        "ei:191-26989c7cbd7c3bf7.js:0",
+        "i:191-26989c7cbd7c3bf7.js:0",
+        "(root)::-1"
+      ]
+    },
+    {
+      "funcao": "getBoundingClientRect @ :-1",
+      "selfMs": 185.1,
+      "pilha": [
+        "getBoundingClientRect::-1",
+        "(anon):300-37d392efd42bd6e8.js:0",
+        "ei:191-26989c7cbd7c3bf7.js:0",
+        "i:191-26989c7cbd7c3bf7.js:0",
+        "(root)::-1"
+      ]
+    },
+    {
+      "funcao": "(anônima) @ 890-9da3fe9a5ac347e1.js:0",
+      "selfMs": 103.7,
+      "pilha": [
+        "(anon):890-9da3fe9a5ac347e1.js:0",
+        "r:890-9da3fe9a5ac347e1.js:0",
+        "tz:890-9da3fe9a5ac347e1.js:0",
+        "tb:890-9da3fe9a5ac347e1.js:0",
+        "(root)::-1"
+      ]
+    },
+    {
+      "funcao": "(garbage collector) @ :-1",
+      "selfMs": 20.2,
+      "pilha": [
+        "(garbage collector)::-1",
+        "(root)::-1"
+      ]
+    },
+    {
+      "funcao": "e @ 890-9da3fe9a5ac347e1.js:0",
+      "selfMs": 19.1,
+      "pilha": [
+        "e:890-9da3fe9a5ac347e1.js:0",
+        "ed:890-9da3fe9a5ac347e1.js:0",
+        "et:890-9da3fe9a5ac347e1.js:0",
+        "init:890-9da3fe9a5ac347e1.js:0",
+        "t:c15bf2b0-19ff368ffb2158b2.js:0",
+        "tX:c15bf2b0-19ff368ffb2158b2.js:0",
+        "r.render:c15bf2b0-19ff368ffb2158b2.js:0",
+        "r.render:c15bf2b0-19ff368ffb2158b2.js:0",
+        "r.render:c15bf2b0-19ff368ffb2158b2.js:0",
+        "r.render:c15bf2b0-19ff368ffb2158b2.js:0",
+        "tR:c15bf2b0-19ff368ffb2158b2.js:0",
+        "e.totalTime:c15bf2b0-19ff368ffb2158b2.js:0",
+        "r.totalTime:c15bf2b0-19ff368ffb2158b2.js:0",
+        "e.totalProgress:c15bf2b0-19ff368ffb2158b2.js:0"
+      ]
+    },
+    {
+      "funcao": "r.render @ c15bf2b0-19ff368ffb2158b2.js:0",
+      "selfMs": 18.5,
+      "pilha": [
+        "r.render:c15bf2b0-19ff368ffb2158b2.js:0",
+        "tR:c15bf2b0-19ff368ffb2158b2.js:0",
+        "e.updateRoot:c15bf2b0-19ff368ffb2158b2.js:0",
+        "t:c15bf2b0-19ff368ffb2158b2.js:0",
+        "(root)::-1"
+      ]
+    },
+    {
+      "funcao": "texSubImage2D @ :-1",
+      "selfMs": 17.8,
+      "pilha": [
+        "texSubImage2D::-1",
+        "texSubImage2D:b536a0f1-7608d1db9283843d.js:205",
+        "I:b536a0f1-7608d1db9283843d.js:205",
+        "w:b536a0f1-7608d1db9283843d.js:205",
+        "sR:b536a0f1-7608d1db9283843d.js:185",
+        "upload:b536a0f1-7608d1db9283843d.js:185",
+        "(anon):b536a0f1-7608d1db9283843d.js:229",
+        "renderBufferDirect:b536a0f1-7608d1db9283843d.js:229",
+        "eq:b536a0f1-7608d1db9283843d.js:229",
+        "ej:b536a0f1-7608d1db9283843d.js:229",
+        "ek:b536a0f1-7608d1db9283843d.js:229",
+        "render:b536a0f1-7608d1db9283843d.js:229",
+        "(anon):300-37d392efd42bd6e8.js:0",
+        "ei:191-26989c7cbd7c3bf7.js:0"
+      ]
+    },
+    {
+      "funcao": "(anônima) @ 623-2ed4909f81b41f96.js:7",
+      "selfMs": 17,
+      "pilha": [
+        "(anon):623-2ed4909f81b41f96.js:7",
+        "ei:191-26989c7cbd7c3bf7.js:0",
+        "i:191-26989c7cbd7c3bf7.js:0",
+        "(root)::-1"
+      ]
+    },
+    {
+      "funcao": "setAttribute @ :-1",
+      "selfMs": 11.7,
+      "pilha": [
+        "setAttribute::-1",
+        "ex:890-9da3fe9a5ac347e1.js:0",
+        "render:890-9da3fe9a5ac347e1.js:0",
+        "r.render:c15bf2b0-19ff368ffb2158b2.js:0",
+        "r.render:c15bf2b0-19ff368ffb2158b2.js:0",
+        "tR:c15bf2b0-19ff368ffb2158b2.js:0",
+        "e.updateRoot:c15bf2b0-19ff368ffb2158b2.js:0",
+        "t:c15bf2b0-19ff368ffb2158b2.js:0",
+        "(root)::-1"
+      ]
+    },
+    {
+      "funcao": "ei @ 191-26989c7cbd7c3bf7.js:0",
+      "selfMs": 8.9,
+      "pilha": [
+        "ei:191-26989c7cbd7c3bf7.js:0",
+        "i:191-26989c7cbd7c3bf7.js:0",
+        "(root)::-1"
+      ]
+    },
+    {
+      "funcao": "requestAnimationFrame @ :-1",
+      "selfMs": 8.6,
+      "pilha": [
+        "requestAnimationFrame::-1",
+        "e:890-9da3fe9a5ac347e1.js:0",
+        "(root)::-1"
+      ]
+    },
+    {
+      "funcao": "(anônima) @ 432-e9e1821003ec01ce.js:0",
+      "selfMs": 8.2,
+      "pilha": [
+        "(anon):432-e9e1821003ec01ce.js:0",
+        "ei:191-26989c7cbd7c3bf7.js:0",
+        "i:191-26989c7cbd7c3bf7.js:0",
+        "(root)::-1"
+      ]
+    },
+    {
+      "funcao": "matchMedia @ :-1",
+      "selfMs": 8,
+      "pilha": [
+        "matchMedia::-1",
+        "(anon):432-e9e1821003ec01ce.js:0",
+        "ei:191-26989c7cbd7c3bf7.js:0",
+        "i:191-26989c7cbd7c3bf7.js:0",
+        "(root)::-1"
+      ]
+    },
+    {
+      "funcao": "(anônima) @ b536a0f1-7608d1db9283843d.js:229",
+      "selfMs": 7.9,
+      "pilha": [
+        "(anon):b536a0f1-7608d1db9283843d.js:229",
+        "renderBufferDirect:b536a0f1-7608d1db9283843d.js:229",
+        "eq:b536a0f1-7608d1db9283843d.js:229",
+        "ej:b536a0f1-7608d1db9283843d.js:229",
+        "ek:b536a0f1-7608d1db9283843d.js:229",
+        "render:b536a0f1-7608d1db9283843d.js:229",
+        "(anon):300-37d392efd42bd6e8.js:0",
+        "ei:191-26989c7cbd7c3bf7.js:0",
+        "i:191-26989c7cbd7c3bf7.js:0",
+        "(root)::-1"
+      ]
+    },
+    {
+      "funcao": "scrollBy @ :-1",
+      "selfMs": 7.4,
+      "pilha": [
+        "scrollBy::-1",
+        "(anon)::2",
+        "(root)::-1"
+      ]
+    },
+    {
+      "funcao": "e4 @ c15bf2b0-19ff368ffb2158b2.js:0",
+      "selfMs": 6.8,
+      "pilha": [
+        "e4:c15bf2b0-19ff368ffb2158b2.js:0",
+        "P:890-9da3fe9a5ac347e1.js:0",
+        "render:890-9da3fe9a5ac347e1.js:0",
+        "r.render:c15bf2b0-19ff368ffb2158b2.js:0",
+        "r.render:c15bf2b0-19ff368ffb2158b2.js:0",
+        "tR:c15bf2b0-19ff368ffb2158b2.js:0",
+        "e.updateRoot:c15bf2b0-19ff368ffb2158b2.js:0",
+        "t:c15bf2b0-19ff368ffb2158b2.js:0",
+        "(root)::-1"
+      ]
+    },
+    {
+      "funcao": "tR @ c15bf2b0-19ff368ffb2158b2.js:0",
+      "selfMs": 6.2,
+      "pilha": [
+        "tR:c15bf2b0-19ff368ffb2158b2.js:0",
+        "e.totalTime:c15bf2b0-19ff368ffb2158b2.js:0",
+        "r.totalTime:c15bf2b0-19ff368ffb2158b2.js:0",
+        "e.totalProgress:c15bf2b0-19ff368ffb2158b2.js:0",
+        "e7:c15bf2b0-19ff368ffb2158b2.js:0",
+        "ri:c15bf2b0-19ff368ffb2158b2.js:0",
+        "r.render:c15bf2b0-19ff368ffb2158b2.js:0",
+        "r.resetTo:c15bf2b0-19ff368ffb2158b2.js:0",
+        "tM.update:890-9da3fe9a5ac347e1.js:0",
+        "tz:890-9da3fe9a5ac347e1.js:0",
+        "tb:890-9da3fe9a5ac347e1.js:0",
+        "(root)::-1"
+      ]
+    },
+    {
+      "funcao": "renderBufferDirect @ b536a0f1-7608d1db9283843d.js:229",
+      "selfMs": 6.2,
+      "pilha": [
+        "renderBufferDirect:b536a0f1-7608d1db9283843d.js:229",
+        "eq:b536a0f1-7608d1db9283843d.js:229",
+        "ej:b536a0f1-7608d1db9283843d.js:229",
+        "ek:b536a0f1-7608d1db9283843d.js:229",
+        "render:b536a0f1-7608d1db9283843d.js:229",
+        "(anon):300-37d392efd42bd6e8.js:0",
+        "ei:191-26989c7cbd7c3bf7.js:0",
+        "i:191-26989c7cbd7c3bf7.js:0",
+        "(root)::-1"
+      ]
+    },
+    {
+      "funcao": "update @ b536a0f1-7608d1db9283843d.js:185",
+      "selfMs": 6.1,
+      "pilha": [
+        "update:b536a0f1-7608d1db9283843d.js:185",
+        "update:b536a0f1-7608d1db9283843d.js:185",
+        "eB:b536a0f1-7608d1db9283843d.js:229",
+        "eB:b536a0f1-7608d1db9283843d.js:229",
+        "eB:b536a0f1-7608d1db9283843d.js:229",
+        "eB:b536a0f1-7608d1db9283843d.js:229",
+        "eB:b536a0f1-7608d1db9283843d.js:229",
+        "eB:b536a0f1-7608d1db9283843d.js:229",
+        "eB:b536a0f1-7608d1db9283843d.js:229",
+        "eB:b536a0f1-7608d1db9283843d.js:229",
+        "render:b536a0f1-7608d1db9283843d.js:229",
+        "(anon):300-37d392efd42bd6e8.js:0",
+        "ei:191-26989c7cbd7c3bf7.js:0",
+        "i:191-26989c7cbd7c3bf7.js:0"
+      ]
+    },
+    {
+      "funcao": "ey @ 890-9da3fe9a5ac347e1.js:0",
+      "selfMs": 5.5,
+      "pilha": [
+        "ey:890-9da3fe9a5ac347e1.js:0",
+        "render:890-9da3fe9a5ac347e1.js:0",
+        "r.render:c15bf2b0-19ff368ffb2158b2.js:0",
+        "r.render:c15bf2b0-19ff368ffb2158b2.js:0",
+        "r.render:c15bf2b0-19ff368ffb2158b2.js:0",
+        "r.render:c15bf2b0-19ff368ffb2158b2.js:0",
+        "tR:c15bf2b0-19ff368ffb2158b2.js:0",
+        "e.totalTime:c15bf2b0-19ff368ffb2158b2.js:0",
+        "r.totalTime:c15bf2b0-19ff368ffb2158b2.js:0",
+        "e.totalProgress:c15bf2b0-19ff368ffb2158b2.js:0",
+        "e7:c15bf2b0-19ff368ffb2158b2.js:0",
+        "ri:c15bf2b0-19ff368ffb2158b2.js:0",
+        "r.render:c15bf2b0-19ff368ffb2158b2.js:0",
+        "r.render:c15bf2b0-19ff368ffb2158b2.js:0"
+      ]
+    },
+    {
+      "funcao": "render @ b536a0f1-7608d1db9283843d.js:229",
+      "selfMs": 5.2,
+      "pilha": [
+        "render:b536a0f1-7608d1db9283843d.js:229",
+        "(anon):300-37d392efd42bd6e8.js:0",
+        "ei:191-26989c7cbd7c3bf7.js:0",
+        "i:191-26989c7cbd7c3bf7.js:0",
+        "(root)::-1"
+      ]
+    },
+    {
+      "funcao": "n @ b536a0f1-7608d1db9283843d.js:229",
+      "selfMs": 5,
+      "pilha": [
+        "n:b536a0f1-7608d1db9283843d.js:229",
+        "refreshMaterialUniforms:b536a0f1-7608d1db9283843d.js:229",
+        "(anon):b536a0f1-7608d1db9283843d.js:229",
+        "renderBufferDirect:b536a0f1-7608d1db9283843d.js:229",
+        "eq:b536a0f1-7608d1db9283843d.js:229",
+        "ej:b536a0f1-7608d1db9283843d.js:229",
+        "ek:b536a0f1-7608d1db9283843d.js:229",
+        "render:b536a0f1-7608d1db9283843d.js:229",
+        "(anon):300-37d392efd42bd6e8.js:0",
+        "ei:191-26989c7cbd7c3bf7.js:0",
+        "i:191-26989c7cbd7c3bf7.js:0",
+        "(root)::-1"
+      ]
+    },
+    {
+      "funcao": "setFromEuler @ b536a0f1-7608d1db9283843d.js:0",
+      "selfMs": 4.9,
+      "pilha": [
+        "setFromEuler:b536a0f1-7608d1db9283843d.js:0",
+        "(anon):b536a0f1-7608d1db9283843d.js:0",
+        "set y:b536a0f1-7608d1db9283843d.js:0",
+        "e4:c15bf2b0-19ff368ffb2158b2.js:0",
+        "ri:c15bf2b0-19ff368ffb2158b2.js:0",
+        "r.render:c15bf2b0-19ff368ffb2158b2.js:0",
+        "r.render:c15bf2b0-19ff368ffb2158b2.js:0",
+        "tR:c15bf2b0-19ff368ffb2158b2.js:0",
+        "e.updateRoot:c15bf2b0-19ff368ffb2158b2.js:0",
+        "t:c15bf2b0-19ff368ffb2158b2.js:0",
+        "(root)::-1"
+      ]
+    },
+    {
+      "funcao": "render @ 890-9da3fe9a5ac347e1.js:0",
+      "selfMs": 4.8,
+      "pilha": [
+        "render:890-9da3fe9a5ac347e1.js:0",
+        "r.render:c15bf2b0-19ff368ffb2158b2.js:0",
+        "r.render:c15bf2b0-19ff368ffb2158b2.js:0",
+        "tR:c15bf2b0-19ff368ffb2158b2.js:0",
+        "e.updateRoot:c15bf2b0-19ff368ffb2158b2.js:0",
+        "t:c15bf2b0-19ff368ffb2158b2.js:0",
+        "(root)::-1"
+      ]
+    },
+    {
+      "funcao": "(anônima) @ :2",
+      "selfMs": 4.7,
+      "pilha": [
+        "(anon)::2",
+        "(root)::-1"
+      ]
+    }
+  ],
+  "idleMs": 3876.6
+}

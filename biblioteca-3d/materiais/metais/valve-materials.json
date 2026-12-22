@@ -1,0 +1,50 @@
+{
+  "pipeline": "freecad-blender-pbr-1024",
+  "materials": [
+    {
+      "id": "Mat_Valve_CastBronze",
+      "metallic": 0.92,
+      "roughnessRange": [
+        0.35,
+        0.47
+      ],
+      "anisotropy": 0.08
+    },
+    {
+      "id": "Mat_Valve_MachinedBrass",
+      "metallic": 1.0,
+      "roughnessRange": [
+        0.23,
+        0.34
+      ],
+      "anisotropy": 0.35
+    },
+    {
+      "id": "Mat_Inox_Polido",
+      "metallic": 1.0,
+      "roughnessRange": [
+        0.14,
+        0.22
+      ],
+      "anisotropy": 0.22
+    },
+    {
+      "id": "Mat_Valve_Elastomer",
+      "metallic": 0.0,
+      "roughnessRange": [
+        0.83,
+        0.93
+      ],
+      "anisotropy": 0.0
+    },
+    {
+      "id": "Mat_Valve_GripRubber",
+      "metallic": 0.0,
+      "roughnessRange": [
+        0.64,
+        0.76
+      ],
+      "anisotropy": 0.0
+    }
+  ]
+}

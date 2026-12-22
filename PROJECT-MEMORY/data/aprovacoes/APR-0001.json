@@ -1,0 +1,18 @@
+{
+  "id": "APR-0001",
+  "mission": "M-00.1",
+  "scope": "INICIO",
+  "decision": "APROVADO",
+  "planVersion": "1",
+  "date": "2026-12-16T15:11:58-03:00",
+  "approver": "Samuel Tarif",
+  "approvedScope": "Implementar integralmente a Missão 00.1 nos diretórios autorizados (§6).",
+  "evidence": "Prompt da Missão 00.1 (PRM-0001, §38): \"Você está autorizado a implementar integralmente esta Missão 00.1 dentro do escopo definido.\"",
+  "caveats": "Não autoriza missões futuras nem commits.",
+  "pendingRequirements": "",
+  "recordedBy": "Claude Code",
+  "trustNote": "Registro local sem autenticação; evidência literal no prompt preservado.",
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:54-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Válvula 01331.2533.000 em 3D</title>
+<meta name="claude:search" content="Visualizador 3D interativo da válvula globo HEROSE 01331.2533.000, DN25, solda de topo. Permite girar o modelo, abrir e fechar a válvula, separar as peças, mostrar a plaqueta e alternar entre os modelos de computador e celular. Tela única com o modelo em destaque e controles embaixo.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e4e0da,#24211f);--barra:light-dark(#fff,#171514);--ink:light-dark(#211c18,#f3eee8);--fraco:light-dark(#645a51,#b9aea4);--linha:light-dark(#cfc7be,#453e39);--cobre:light-dark(#8f4a1d,#e39a66)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;display:flex;flex-direction:column;background:var(--bg);color:var(--ink);font:16px/1.45 "Segoe UI",system-ui,sans-serif;overflow-x:clip}
+#palco{position:relative;flex:1 1 0;min-height:300px;overflow:hidden}
+canvas{display:block;position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+canvas:active{cursor:grabbing}
+header{padding:14px 16px 8px}
+h1{margin:0;font-size:clamp(20px,3.4vw,30px);line-height:1.1;font-weight:650}
+header p{margin:4px 0 0;color:var(--fraco);font-size:14px}
+#aviso{position:absolute;left:16px;right:16px;top:50%;text-align:center;font-size:17px}
+#painel{background:var(--barra);padding:12px 16px 10px;border-top:1px solid var(--linha)}
+.linha{display:flex;flex-wrap:wrap;gap:8px 24px;max-width:1200px;margin:0 auto 8px}
+.faixa{flex:1 1 260px}
+.faixa label{display:flex;justify-content:space-between;gap:12px;font-size:15px}
+output{color:var(--fraco);font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;height:36px;margin:0;accent-color:var(--cobre)}
+button{min-height:44px;padding:0 14px;border:1px solid var(--linha);border-radius:6px;background:none;color:inherit;font:inherit;font-size:15px;cursor:pointer}
+button[aria-pressed=true]{background:var(--cobre);border-color:var(--cobre);color:var(--barra)}
+:focus-visible{outline:3px solid var(--cobre);outline-offset:2px}
+.linha.b{gap:8px}
+footer{max-width:1200px;margin:0 auto;color:var(--fraco);font-size:13px}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.167.1/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.167.1/examples/jsm/"}}</script>
+</head><body>
+<header><h1>HEROSE 01331.2533.000</h1><p>Globo DN25, haste curta, solda de topo. Arraste para girar; role ou use dois dedos para aproximar.</p></header>
+<div id="palco">
+  <div id="aviso" role="status">Carregando o modelo…</div>
+</div>
+<div id="painel">
+  <div class="linha">
+    <div class="faixa"><label for="abre"><span>Abertura</span><output id="vAbre">fechada</output></label><input id="abre" type="range" min="0" max="100" value="0"></div>
+    <div class="faixa"><label for="separa"><span>Separar as peças</span><output id="vSepara">montada</output></label><input id="separa" type="range" min="0" max="100" value="0"></div>
+  </div>
+  <div class="linha b" id="botoes">
+    <button id="v-foto" data-vista="foto">Ângulo da foto</button><button id="v-perfil" data-vista="perfil">Perfil</button><button id="v-topo" data-vista="topo">Topo</button><button id="v-boca" data-vista="boca">Pela boca</button>
+    <button id="placa" aria-pressed="false">Plaqueta</button><button id="m-desktop" data-modelo="desktop" aria-pressed="false">Modelo de computador</button><button id="m-mobile" data-modelo="mobile" aria-pressed="false">Modelo de celular</button>
+  </div>
+  <footer>H = 140 mm é a dimensão nominal documentada. Altura fechada, curso e peças internas são hipóteses visuais do modelo, não dados do fabricante. Uso em revisão privada, não serve para fabricação ou instalação. Design e desenvolvimento por S. Tarif.</footer>
+</div>
+<script type="module" src="visualizador.js"></script>
+</body></html>

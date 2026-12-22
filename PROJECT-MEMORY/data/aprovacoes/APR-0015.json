@@ -1,0 +1,18 @@
+{
+  "id": "APR-0015",
+  "mission": "M-F3.1",
+  "scope": "VISUAL",
+  "decision": "REPROVADO",
+  "planVersion": null,
+  "date": "2026-12-17T11:46:55-03:00",
+  "approver": "Samuel Tarif",
+  "approvedScope": "Rodada 01 da M-F3.1 (Propostas A, B e C) reprovada visualmente quanto ao uso de fotografia retangular com fundo proprio em volta do produto.",
+  "evidence": "Feedback visual de Samuel Tarif em 2026-12-17 (PRM-0016, print docs/missao-f3-1-direcao-artistica/referencias/feedback-samuel-reprovacao-fundo-retangular.jpg): 'O produto aparece dentro de uma fotografia retangular com fundo proprio, claramente separado do ambiente visual da pagina. Essa composicao e REPROVADA.'",
+  "caveats": "Propostas A, B e C preservadas como historico visual sem aprovacao. F3.2 segue NAO autorizada.",
+  "pendingRequirements": "",
+  "recordedBy": "Antigravity",
+  "trustNote": "Registro local sem autenticação: válido somente com evidência rastreável da manifestação explícita de Samuel Tarif. Silêncio não é aprovação.",
+  "rev": 1,
+  "updatedAt": "2026-12-17T11:46:55-03:00",
+  "updatedBy": "Antigravity"
+}

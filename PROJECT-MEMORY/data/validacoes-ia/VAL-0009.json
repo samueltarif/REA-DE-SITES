@@ -1,0 +1,16 @@
+{
+  "id": "VAL-0009",
+  "mission": "M-F3.4",
+  "agent": "Claude Code",
+  "date": "2026-12-18T08:32:25-03:00",
+  "result": "PARCIAL",
+  "evidence": [
+    "D:\\REA SITES\\docs\\auditoria-f3-claude-code\\00-RELATORIO-AUDITORIA-F3.md",
+    "D:\\REA SITES\\docs\\auditoria-f3-claude-code\\galeria.html"
+  ],
+  "summary": "Auditoria independente F3.1-F3.4 (nao e aprovacao de Samuel): build/tsc/linhas/unit PASS; asset-validator 0 FAIL reproduzido; 10 ciclos da demo retornam exatamente a pose base. Reprovada como entrega final: P0 ERR-0066 (camera sem alvo, tampa cortada) e ERR-0067 (demo fora do quadro); P1 ERR-0068..0076. Recomendacao: aprovar com ressalvas condicionada as correcoes 1-6 do relatorio; F3.5 nao pronta.",
+  "isHumanApproval": false,
+  "rev": 1,
+  "updatedAt": "2026-12-18T08:32:25-03:00",
+  "updatedBy": "Claude Code"
+}

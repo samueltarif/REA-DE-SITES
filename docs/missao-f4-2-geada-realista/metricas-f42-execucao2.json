@@ -1,0 +1,181 @@
+{
+  "at": "2026-12-21T19:30:31.838Z",
+  "base": "http://127.0.0.1:3150",
+  "viewport": "1440x900 DPR1 (desktop), 390x844 DPR2 (celular)",
+  "dinamica": {
+    "loadMs": 3096,
+    "repouso": {
+      "frames": 241,
+      "fpsMedian": 60,
+      "fpsMean": 60.1,
+      "p95Ms": 16.8,
+      "gt33ms": 0,
+      "dprFinal": 0.9800000000000002,
+      "calls": 17,
+      "tris": 110677,
+      "geometries": 27,
+      "textures": 29,
+      "programs": 32
+    },
+    "congelada": {
+      "frames": 241,
+      "fpsMedian": 60,
+      "fpsMean": 60,
+      "p95Ms": 16.8,
+      "gt33ms": 0,
+      "dprFinal": 1,
+      "calls": 29,
+      "tris": 247993,
+      "geometries": 34,
+      "textures": 29,
+      "programs": 34
+    },
+    "closeCongeladoEscuro": {
+      "frames": 241,
+      "fpsMedian": 60,
+      "fpsMean": 60,
+      "p95Ms": 16.7,
+      "gt33ms": 0,
+      "dprFinal": 0.9800000000000002,
+      "calls": 19,
+      "tris": 197033,
+      "geometries": 35,
+      "textures": 31,
+      "programs": 45
+    },
+    "macroGeadaRealista": {
+      "frames": 225,
+      "fpsMedian": 60,
+      "fpsMean": 56.1,
+      "p95Ms": 16.8,
+      "gt33ms": 2,
+      "dprFinal": 0.8600000000000001,
+      "calls": 19,
+      "tris": 197033,
+      "geometries": 35,
+      "textures": 31,
+      "programs": 45
+    },
+    "fluxo": {
+      "frames": 241,
+      "fpsMedian": 60,
+      "fpsMean": 60.1,
+      "p95Ms": 16.7,
+      "gt33ms": 0,
+      "dprFinal": 1,
+      "calls": 24,
+      "tris": 80387,
+      "geometries": 50,
+      "textures": 33,
+      "programs": 46
+    },
+    "demo": {
+      "frames": 478,
+      "fpsMedian": 60,
+      "fpsMean": 59.7,
+      "p95Ms": 16.7,
+      "gt33ms": 1
+    },
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  },
+  "fixa": {
+    "loadMs": 3048,
+    "repouso": {
+      "frames": 241,
+      "fpsMedian": 60,
+      "fpsMean": 60.1,
+      "p95Ms": 16.8,
+      "gt33ms": 0,
+      "dprFinal": 1,
+      "calls": 17,
+      "tris": 110677,
+      "geometries": 27,
+      "textures": 29,
+      "programs": 32
+    },
+    "congelada": {
+      "frames": 241,
+      "fpsMedian": 60,
+      "fpsMean": 60.1,
+      "p95Ms": 16.8,
+      "gt33ms": 0,
+      "dprFinal": 1,
+      "calls": 29,
+      "tris": 247993,
+      "geometries": 34,
+      "textures": 29,
+      "programs": 34
+    },
+    "closeCongeladoEscuro": {
+      "frames": 241,
+      "fpsMedian": 60,
+      "fpsMean": 60.1,
+      "p95Ms": 16.7,
+      "gt33ms": 0,
+      "dprFinal": 1,
+      "calls": 19,
+      "tris": 197033,
+      "geometries": 35,
+      "textures": 31,
+      "programs": 45
+    },
+    "macroGeadaRealista": {
+      "frames": 234,
+      "fpsMedian": 60,
+      "fpsMean": 58.3,
+      "p95Ms": 16.8,
+      "gt33ms": 3,
+      "dprFinal": 1,
+      "calls": 19,
+      "tris": 197033,
+      "geometries": 35,
+      "textures": 31,
+      "programs": 45
+    },
+    "fluxo": {
+      "frames": 220,
+      "fpsMedian": 60,
+      "fpsMean": 54.9,
+      "p95Ms": 33.3,
+      "gt33ms": 6,
+      "dprFinal": 1,
+      "calls": 24,
+      "tris": 80387,
+      "geometries": 50,
+      "textures": 33,
+      "programs": 46
+    },
+    "demo": {
+      "frames": 469,
+      "fpsMedian": 60,
+      "fpsMean": 58.6,
+      "p95Ms": 16.8,
+      "gt33ms": 4
+    },
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  },
+  "celular": {
+    "repouso": {
+      "frames": 175,
+      "fpsMedian": 60,
+      "fpsMean": 58.3,
+      "p95Ms": 16.8,
+      "gt33ms": 2
+    },
+    "congelada": {
+      "frames": 178,
+      "fpsMedian": 60,
+      "fpsMean": 59.1,
+      "p95Ms": 16.7,
+      "gt33ms": 1
+    },
+    "info": {
+      "calls": 29,
+      "tris": 247993,
+      "geometries": 34,
+      "textures": 29,
+      "programs": 34,
+      "dpr": 1.5
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "subcategory": null,
+  "tags": [
+    "sobreposicao",
+    "camera",
+    "desktop",
+    "progress-rail"
+  ],
+  "discoveredAt": "2026-12-21",
+  "originMission": null,
+  "identifiedInMission": "M-F3.9",
+  "discoveredBy": "Antigravity",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": null,
+  "fixedAt": null,
+  "fixedBy": null,
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": null,
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-21T10:42:13-03:00",
+      "by": "Antigravity",
+      "note": "registro inicial"
+    }
+  ],
+  "fixEvidence": [],
+  "sourceLevel": null,
+  "id": "ERR-0080",
+  "title": "Morango e folha invadem titulo 'Uma experiencia a cada mordida' e ProgressRail encosta em colunas a direita",
+  "category": "layout",
+  "classification": "DEFEITO",
+  "status": "ABERTO",
+  "severity": "P1",
+  "symptoms": "Em navegacao-desktop-f3-9.webm (~11.7s, s=3.66..4.55), morango e folha cruzam 'Uma experiencia a cada mordida', transicao 4->5 leva morango fatiado sobre 'Macias por dentro' e o trilho lateral xl sobrepoe cabecalhos a direita.",
+  "evidence": [
+    "D:\\REA SITES\\docs\\missao-f3-8-f3-9-finalizacao\\videos\\navegacao-desktop-f3-9.webm"
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-21T10:42:13-03:00",
+  "updatedBy": "Antigravity"
+}

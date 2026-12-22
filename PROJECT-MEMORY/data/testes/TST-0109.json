@@ -1,0 +1,12 @@
+{
+  "id": "TST-0109",
+  "title": "Requisitos universais presentes na fonte, contextos, regras, critérios e instruções",
+  "status": "EXISTENTE",
+  "command": "& \"D:\\REA SITES\\PROJECT-MEMORY\\memoria.cmd\" validate  (verificação requisitos-universais) · memoria site-reqs",
+  "errors": [],
+  "evidence": "docs/missao-00-1b-aprovacoes-requisitos-universais/",
+  "notes": "M-00.1B (PRM-0012 §3)",
+  "rev": 1,
+  "updatedAt": "2026-12-17T09:02:32-03:00",
+  "updatedBy": "Claude Code"
+}

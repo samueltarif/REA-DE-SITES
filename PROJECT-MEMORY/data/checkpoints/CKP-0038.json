@@ -1,0 +1,48 @@
+{
+  "id": "CKP-0038",
+  "mission": "M-F3.1A",
+  "agent": "Antigravity",
+  "at": "2026-12-17T12:59:17-03:00",
+  "kind": "MANUAL",
+  "step": "Ciclo 03 concluido (iluminacao A/B/C, aberto com rosca, dispersao, frutas, agua 3D); iniciando Ciclo 04 final",
+  "done": [
+    "Ciclo 03 renders 09..14, comparativos frutas/agua, galeria.html, 03-AVALIACAO-WEBGL-E-LICENCAS.md"
+  ],
+  "pending": [
+    "Executar run_ciclo4.py, inspecionar 15/16, testar galeria.html e encerrar memoria"
+  ],
+  "tests": [],
+  "resumePoint": "Inspecionar os renders finais 15 (1920x1080) e 16 (1080x1920), verificar galeria HTML e concluir fechamento.",
+  "notes": "",
+  "activeWork": [
+    "WRK-0012"
+  ],
+  "memoryRevision": 232,
+  "dataHash": "2d97dc1a0d508783",
+  "files": [
+    {
+      "path": "docs/missao-f3-1a-realismo-3d/renders/14-frasco-agua-e-respingos.png",
+      "exists": true,
+      "kind": "file",
+      "bytes": 755139,
+      "sha256": "1cd4969d9fe3c96a7b4760e579453da5fdf92c3ed1e15e52727f16c906e0542f"
+    },
+    {
+      "path": "docs/missao-f3-1a-realismo-3d/galeria.html",
+      "exists": true,
+      "kind": "file",
+      "bytes": 12969,
+      "sha256": "e794e00f6b4944d6fba20d809c389f83bc1013d64780a1794adc071f9d6803aa"
+    },
+    {
+      "path": "docs/missao-f3-1a-realismo-3d/03-AVALIACAO-WEBGL-E-LICENCAS.md",
+      "exists": true,
+      "kind": "file",
+      "bytes": 4947,
+      "sha256": "217807a358c927755d327ea4cc236ffceb6f00d57f6077bdc10f20cb3aa94944"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T12:59:20-03:00",
+  "updatedBy": "Antigravity"
+}

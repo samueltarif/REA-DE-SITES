@@ -1,0 +1,33 @@
+{
+  "id": "ADR-0023",
+  "title": "Portfólio demonstrativo de 4 sites, ordem e referências estéticas",
+  "topic": "portfolio-demonstrativo",
+  "date": "2026-12-17",
+  "problem": "Quais sites demonstrativos produzir e em que ordem?",
+  "context": null,
+  "alternatives": null,
+  "criteria": null,
+  "decision": "Site 01 Bebida (referência estética Fizzi); Site 02 Industrial (Lumette Calibre); Site 03 Perfumes e cosméticos (Copper & Main e Nadir); Site 04 Açaí (Lumette Sola). Identidade visual original em todos. Os 28 requisitos da M-05.2 (REQ-ACAI) preservados integralmente. Todos em pt-BR e com a assinatura \"Design e desenvolvimento por S. Tarif\" (ADR-0025).",
+  "rationale": null,
+  "consequences": null,
+  "limitations": "Aprovação do planejamento; não autoriza iniciar nenhum site (cada fase exige autorização INICIO).",
+  "owner": "Samuel Tarif",
+  "status": "ACEITA",
+  "evidence": "Mensagem de Samuel Tarif no projeto REA SITES (cmsg_01VV156pVjM3DQV5Rg9qvr8hV2oLy7ezq3DvYGbgGQW7TH, 2026-12-17 08:55 BRT), texto integral em prompts/PRM-0012/texto-original.md, item 1 (APR-0007).",
+  "supersedes": null,
+  "tags": [
+    "ui-comercial"
+  ],
+  "sourceLevel": "SAMUEL",
+  "rev": 2,
+  "updatedAt": "2026-12-17T09:01:52-03:00",
+  "updatedBy": "Claude Code",
+  "approvalId": "APR-0007",
+  "acceptedAt": "2026-12-17T09:01:52-03:00",
+  "previous": {
+    "status": "PROPOSTA",
+    "decision": "Site 01 Bebida (qualidade do Fizzi); Site 02 Produto industrial (montagem, desmontagem, metais, líquidos e gases); Site 03 Cosméticos ou perfumes (vidro, transparência, refração, iluminação cinematográfica); Site 04 Açaí (qualidade estética do Sola, REQ-ACAI integral). Identidade visual original em todos.",
+    "title": "Portfólio demonstrativo de 4 sites e sua ordem",
+    "owner": "Samuel Tarif"
+  }
+}

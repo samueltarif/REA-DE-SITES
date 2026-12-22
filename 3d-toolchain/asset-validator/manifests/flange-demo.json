@@ -1,0 +1,37 @@
+{
+  "$schema": "../schemas/manifest.schema.json",
+  "descricao": "Flange de demonstração.",
+  "match": {
+    "paths": [
+      "biblioteca-3d/modelos/flange-demo/web/flange-demo.glb",
+      "premium-web-lab/public/models/flange-demo.glb"
+    ]
+  },
+  "materials": {
+    "Mat_Inox_Escovado": {
+      "profile": "aco_inox_escovado",
+      "expectedBaseColor": "#c5cad1",
+      "roughnessRange": [
+        0.2,
+        0.42
+      ],
+      "source": "biblioteca-3d/materiais/metais/inox-escovado.json"
+    },
+    "Mat_Inox_Usinado": {
+      "profile": "aco_inox_escovado",
+      "expectedBaseColor": "#d4d8de",
+      "roughnessRange": [
+        0.14,
+        0.3
+      ],
+      "source": "biblioteca-3d/materiais/metais/inox-usinado.json"
+    }
+  },
+  "license": {
+    "declared": {
+      "classificacao": "INTERNO",
+      "origem": "Geometria gerada pelos scripts do workspace (3d-toolchain/scripts/blender/process_flange.py).",
+      "observacao": "Declaração de procedência do manifesto do validador; não catalogado em biblioteca-3d/catalogos. Confirmar com o responsável."
+    }
+  }
+}

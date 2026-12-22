@@ -1,0 +1,22 @@
+{
+  "id": "CKP-0097",
+  "mission": "M-F4.2",
+  "agent": "Claude Code",
+  "at": "2026-12-21T15:46:19-03:00",
+  "kind": "MANUAL",
+  "step": "1-2/8 gravação removida (build_cryo_glbs_v3.py, GLBs sem Placa_*: 3,39/2,48 MB) e HEROSE corrigido para 01321.2533.002 (PDF salvo em referencias/m-f4-2-geada)",
+  "done": [],
+  "pending": [],
+  "tests": [],
+  "resumePoint": "reescrever frostGlsl/frostShell: casca opaca com normais suavizadas, microgranulação",
+  "notes": "",
+  "activeWork": [
+    "WRK-0026"
+  ],
+  "memoryRevision": 516,
+  "dataHash": "89d33df2bb1411f0",
+  "files": [],
+  "rev": 1,
+  "updatedAt": "2026-12-21T15:46:19-03:00",
+  "updatedBy": "Claude Code"
+}

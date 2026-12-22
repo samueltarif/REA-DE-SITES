@@ -1,0 +1,18 @@
+{
+  "id": "PRM-0018",
+  "mission": "M-F3.2",
+  "version": "1",
+  "date": "2026-12-17T13:47:56-03:00",
+  "agent": "Antigravity",
+  "author": "Samuel Tarif",
+  "objective": "Encerramento com ressalvas da M-F3.1A, consolidação da F3.1 (composição D + modelos reais Blender), autorização e execução da M-F3.2 (ajustes prioritários gomas/vidro/tampa/luz + duas identidades S. Tarif + preparação de pivôs/hierarquia + backlog de refinamentos adiados).",
+  "textStatus": "ORIGINAL",
+  "textFile": "prompts/PRM-0018/texto-original.md",
+  "result": "Em execução",
+  "status": "EM_USO",
+  "changes": [],
+  "evidenceDocs": [],
+  "rev": 1,
+  "updatedAt": "2026-12-17T13:48:00-03:00",
+  "updatedBy": "Antigravity"
+}

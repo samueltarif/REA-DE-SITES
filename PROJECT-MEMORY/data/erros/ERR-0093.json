@@ -1,0 +1,59 @@
+{
+  "subcategory": null,
+  "tags": [
+    "site-02",
+    "desempenho"
+  ],
+  "discoveredAt": "2026-12-22",
+  "originMission": null,
+  "identifiedInMission": "M-F5.1",
+  "discoveredBy": "Claude Code",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": null,
+  "fixedAt": null,
+  "fixedBy": null,
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": null,
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-22T11:02:00-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial"
+    }
+  ],
+  "fixEvidence": [],
+  "sourceLevel": null,
+  "id": "ERR-0093",
+  "title": "Site 02: travada isolada na vista explodida e GLB mais pesado",
+  "category": "desempenho",
+  "classification": "RISCO",
+  "status": "ABERTO",
+  "severity": "P2",
+  "symptoms": "Pior quadro de 317 ms, uma vez em 3 rodadas, na cena 9 (modelo antigo: 50 ms); p95 acima de 33 ms em 6 de 33 medidas (antes 4 de 33). GLB 3308 para 3702 KB no computador e 2420 para 3027 KB no celular. Causa não investigada; medido em Intel UHD com o computador oscilando.",
+  "evidence": [
+    "docs/missao-f5-1-volante/RELATORIO-M-F5.1.md",
+    "docs/missao-f5-1-volante/metricas/ab-novo-1.json",
+    "docs/missao-f5-1-volante/metricas/ab-novo-2.json",
+    "docs/missao-f5-1-volante/metricas/ab-novo-3.json"
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-22T11:02:00-03:00",
+  "updatedBy": "Claude Code"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "TST-0001",
+  "title": "Validador de assets GLB (58 testes; portão NORMAL_MAP_INVALID, licença, orçamento)",
+  "status": "EXISTENTE",
+  "command": "cd \"D:\\REA SITES\\3d-toolchain\\asset-validator\"; npm test",
+  "errors": [
+    "ERR-0001",
+    "ERR-0010",
+    "ERR-0031"
+  ],
+  "evidence": "docs/missao-03-1b-1-validator/04-TESTES-AUTOMATIZADOS.md",
+  "notes": "",
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:54-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

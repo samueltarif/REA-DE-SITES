@@ -1,0 +1,18 @@
+{
+  "id": "APR-0034",
+  "mission": "M-F3.7A",
+  "scope": "INICIO",
+  "decision": "APROVADO",
+  "planVersion": null,
+  "date": "2026-12-21T08:10:28-03:00",
+  "approver": "Samuel Tarif",
+  "approvedScope": "Refinamento de transicoes visuais de /vitaminas, auditoria independente da F3.7 e auditoria de reutilizacao do motor. Sem aprovar F3.7 ou F3.7A, sem push/deploy.",
+  "evidence": "PRM-0025 (Samuel Tarif, 2026-12-21): Samuel Tarif autoriza a execucao desta missao.",
+  "caveats": "",
+  "pendingRequirements": "",
+  "recordedBy": "Antigravity",
+  "trustNote": "Registro local sem autenticação: válido somente com evidência rastreável da manifestação explícita de Samuel Tarif. Silêncio não é aprovação.",
+  "rev": 1,
+  "updatedAt": "2026-12-21T08:10:28-03:00",
+  "updatedBy": "Antigravity"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "CKP-0033",
+  "mission": "M-F3.1",
+  "agent": "Antigravity",
+  "at": "2026-12-17T11:59:00-03:00",
+  "kind": "MANUAL",
+  "step": "M-F3.1 Rodada 02 concluída tecnicamente: Proposta D (sem fundo retangular), 20 capturas validadas, galeria HTML testada (20/20 OK), ERR-0061/REQ-AMB/REG-0006 e plano R3F gravados.",
+  "done": [
+    "ERR-0061",
+    "REQ-AMB",
+    "REG-0006",
+    "ADR-0033 PROPOSTA",
+    "20 capturas Proposta D",
+    "Galeria HTML verificada 20/20"
+  ],
+  "pending": [
+    "Revisão visual humana de Samuel Tarif",
+    "Autorização eventual da F3.2"
+  ],
+  "tests": [
+    "Playwright 20/20 capturas OK",
+    "Galeria 20/20 imgs + modal OK",
+    "unittest 61/61 OK",
+    "memoria validate 0 FAIL"
+  ],
+  "resumePoint": "Aguardar revisão visual de Samuel Tarif na galeria comparativa e decisão sobre aprovação da Proposta D e início da F3.2.",
+  "notes": "",
+  "activeWork": [],
+  "memoryRevision": 218,
+  "dataHash": "1d9f8e6d6eb10e0d",
+  "files": [
+    {
+      "path": "docs/missao-f3-1-direcao-artistica/galeria-comparativa.html",
+      "exists": true,
+      "kind": "file",
+      "bytes": 11397,
+      "sha256": "481df65e41a6c9078c74c88654cc29256cd80fd5ad95f4d1847a76aa772eb50b"
+    },
+    {
+      "path": "docs/missao-f3-1-direcao-artistica/06-PROPOSTA-D-DIRECAO-FINAL.md",
+      "exists": true,
+      "kind": "file",
+      "bytes": 2416,
+      "sha256": "14a92a56f8fd5776bd85944ecc3aa6c17c8d534ad33ef6830395de446661221c"
+    },
+    {
+      "path": "docs/missao-f3-1-direcao-artistica/05-PLANEJAMENTO-TECNICO-VIABILIDADE-R3F.md",
+      "exists": true,
+      "kind": "file",
+      "bytes": 5599,
+      "sha256": "a67e548999cf86a1de24c44f6e21bcc4599d6fe333d4bf50e37dc6f640e06463"
+    },
+    {
+      "path": "PROJECT-MEMORY/data/project.json",
+      "exists": true,
+      "kind": "file",
+      "bytes": 43018,
+      "sha256": "6a60fc5ceb427a37cd9c74cc31288ad5b32733bc982ee209709d64913d737886"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T11:59:00-03:00",
+  "updatedBy": "Antigravity"
+}

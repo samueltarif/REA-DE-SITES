@@ -1,0 +1,105 @@
+{
+  "capturedAt": "2026-12-16T15:53:57.089Z",
+  "errors": [],
+  "results": [
+    {
+      "model": "exp1",
+      "mode": "raw",
+      "label": "Exp 1: Camera_01 (CC0)",
+      "loadMs": 1299,
+      "triangles": 26987,
+      "drawCalls": 10,
+      "gpuRenderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "isSwiftShader": true,
+      "screenshot": "D:\\REA SITES\\docs\\missao-03-1a-asset-research\\evidencias\\navegador\\exp1-webgl-raw.png"
+    },
+    {
+      "model": "exp1",
+      "mode": "lit",
+      "label": "Exp 1: Camera_01 (CC0)",
+      "loadMs": 14839,
+      "triangles": 26987,
+      "drawCalls": 15,
+      "gpuRenderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "isSwiftShader": true,
+      "screenshot": "D:\\REA SITES\\docs\\missao-03-1a-asset-research\\evidencias\\navegador\\exp1-webgl-lit.png"
+    },
+    {
+      "model": "exp1",
+      "mode": "optimized",
+      "label": "Exp 1: Camera_01 (CC0)",
+      "loadMs": 11570,
+      "triangles": 26987,
+      "drawCalls": 15,
+      "gpuRenderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "isSwiftShader": true,
+      "screenshot": "D:\\REA SITES\\docs\\missao-03-1a-asset-research\\evidencias\\navegador\\exp1-webgl-optimized.png"
+    },
+    {
+      "model": "exp2",
+      "mode": "raw",
+      "label": "Exp 2: Generant 4GDR-500B",
+      "loadMs": 625,
+      "triangles": 81996,
+      "drawCalls": 7,
+      "gpuRenderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "isSwiftShader": true,
+      "screenshot": "D:\\REA SITES\\docs\\missao-03-1a-asset-research\\evidencias\\navegador\\exp2-webgl-raw.png"
+    },
+    {
+      "model": "exp2",
+      "mode": "lit",
+      "label": "Exp 2: Generant 4GDR-500B",
+      "loadMs": 966,
+      "triangles": 81996,
+      "drawCalls": 14,
+      "gpuRenderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "isSwiftShader": true,
+      "screenshot": "D:\\REA SITES\\docs\\missao-03-1a-asset-research\\evidencias\\navegador\\exp2-webgl-lit.png"
+    },
+    {
+      "model": "exp2",
+      "mode": "optimized",
+      "label": "Exp 2: Generant 4GDR-500B",
+      "loadMs": 831,
+      "triangles": 81996,
+      "drawCalls": 14,
+      "gpuRenderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "isSwiftShader": true,
+      "screenshot": "D:\\REA SITES\\docs\\missao-03-1a-asset-research\\evidencias\\navegador\\exp2-webgl-optimized.png"
+    },
+    {
+      "model": "exp3",
+      "mode": "raw",
+      "label": "Exp 3: Válvula V-08 Upgrade",
+      "loadMs": 2622,
+      "triangles": 80068,
+      "drawCalls": 9,
+      "gpuRenderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "isSwiftShader": true,
+      "screenshot": "D:\\REA SITES\\docs\\missao-03-1a-asset-research\\evidencias\\navegador\\exp3-webgl-raw.png"
+    },
+    {
+      "model": "exp3",
+      "mode": "lit",
+      "label": "Exp 3: Válvula V-08 Upgrade",
+      "loadMs": 13851,
+      "triangles": 80068,
+      "drawCalls": 18,
+      "gpuRenderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "isSwiftShader": true,
+      "screenshot": "D:\\REA SITES\\docs\\missao-03-1a-asset-research\\evidencias\\navegador\\exp3-webgl-lit.png"
+    },
+    {
+      "model": "exp3",
+      "mode": "optimized",
+      "label": "Exp 3: Válvula V-08 Upgrade",
+      "loadMs": 14349,
+      "triangles": 80068,
+      "drawCalls": 18,
+      "gpuRenderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "isSwiftShader": true,
+      "screenshot": "D:\\REA SITES\\docs\\missao-03-1a-asset-research\\evidencias\\navegador\\exp3-webgl-optimized.png"
+    }
+  ]
+}

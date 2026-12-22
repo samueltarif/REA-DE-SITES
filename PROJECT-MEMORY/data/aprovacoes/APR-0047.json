@@ -1,0 +1,18 @@
+{
+  "id": "APR-0047",
+  "mission": "M-F2",
+  "scope": "INICIO",
+  "decision": "APROVADO",
+  "planVersion": null,
+  "date": "2026-12-22",
+  "approver": "Samuel Tarif",
+  "approvedScope": "",
+  "evidence": "Samuel Tarif (2026-12-22T10:54:38Z, thread do projeto, cmsg_01VV156pVjM3DQV5Rg9qvr8hXukUVJMgdyp2JMw5cXmHmo): 'Autorizo a M-F2 consolidada, limitada à válvula v3, substituindo a execução das missões M-03.1B.3 a M-03.1B.8 exclusivamente para o Site 02. Os modelos antigos permanecem sem promoção.' 'Autorizo a promoção da válvula v3 se todos os critérios técnicos da seção 2 forem cumpridos e comprovados.' 'Autorizo commits locais de checkpoint das missões F2 e F5, com backups verificados.'",
+  "caveats": "Promoção condicionada a todos os critérios da seção 2 comprovados. Sem push nem deploy.",
+  "pendingRequirements": "",
+  "recordedBy": "Claude Code",
+  "trustNote": "Registro local sem autenticação: válido somente com evidência rastreável da manifestação explícita de Samuel Tarif. Silêncio não é aprovação.",
+  "rev": 1,
+  "updatedAt": "2026-12-22T07:54:58-03:00",
+  "updatedBy": "Claude Code"
+}

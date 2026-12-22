@@ -1,0 +1,34 @@
+{
+  "id": "ADR-0038",
+  "title": "Generant 4GDR-500B como padrao minimo de qualidade do catalogo 3D",
+  "topic": "Qualidade do catalogo",
+  "date": "2026-12-22",
+  "problem": "Qual nivel de qualidade todo produto do catalogo deve atingir?",
+  "context": null,
+  "alternatives": null,
+  "criteria": null,
+  "decision": "O Generant 4GDR-500B-V-C (M-CAT-09) e o padrao minimo do catalogo. Todo produto novo segue docs/catalogo-3d/METODO-PADRAO-DE-PRODUTO.md: CAD oficial primeiro, fidelidade geometrica medida, forjado e usinado distintos, funcionamento mecanico coerente e o visualizador completo do laboratorio. O Generant fica congelado.",
+  "rationale": null,
+  "consequences": null,
+  "limitations": "Nao autoriza iniciar produto, publicar, nem usar comercialmente geometria SOMENTE_ESTUDO.",
+  "owner": "Samuel Tarif",
+  "status": "ACEITA",
+  "evidence": "Samuel Tarif (2026-12-22T15:54:50Z, PRM-0033): 'Esse será o novo padrão mínimo de qualidade para todos os produtos do catálogo.'",
+  "supersedes": null,
+  "tags": [
+    "catalogo",
+    "qualidade"
+  ],
+  "sourceLevel": "SAMUEL",
+  "rev": 2,
+  "updatedAt": "2026-12-22T12:56:08-03:00",
+  "updatedBy": "Claude Code",
+  "approvalId": "APR-0056",
+  "acceptedAt": "2026-12-22T12:56:08-03:00",
+  "previous": {
+    "status": "PROPOSTA",
+    "decision": "O Generant 4GDR-500B-V-C (M-CAT-09) e o padrao minimo do catalogo. Todo produto novo segue docs/catalogo-3d/METODO-PADRAO-DE-PRODUTO.md: CAD oficial primeiro, fidelidade geometrica medida, forjado e usinado distintos, funcionamento mecanico coerente e o visualizador completo do laboratorio. O Generant fica congelado.",
+    "title": "Generant 4GDR-500B como padrao minimo de qualidade do catalogo 3D",
+    "owner": "Samuel Tarif"
+  }
+}

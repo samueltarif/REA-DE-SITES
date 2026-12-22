@@ -1,0 +1,46 @@
+{
+  "id": "M-F3.2",
+  "title": "F3.2 — Identidade visual, logotipo e embalagem",
+  "order": 3.42,
+  "state": "AUTORIZADA",
+  "objective": "Criar identidade visual original, logotipo S. Tarif, embalagem e rótulos/texturas em pt-BR para o Site 01, aguardando revisão visual de Samuel antes da F3.3.",
+  "sourceLevel": "PLANEJAMENTO",
+  "agents": [],
+  "historical": false,
+  "dependencies": [
+    "M-F3.1"
+  ],
+  "evidence": [
+    "PRM-0018"
+  ],
+  "conflicts": [],
+  "notes": "NÃO autorizada. Exige aprovação da F3.1 e autorização própria.",
+  "preflightCategories": [
+    "ui-comercial",
+    "qualidade"
+  ],
+  "relatedErrors": [],
+  "approvalIds": [
+    "APR-0018"
+  ],
+  "humanReview": {
+    "status": "NAO_APLICAVEL"
+  },
+  "authorization": {
+    "status": "APROVADO",
+    "approvalId": "APR-0018"
+  },
+  "technical": {},
+  "rev": 3,
+  "updatedAt": "2026-12-17T13:49:53-03:00",
+  "updatedBy": "Antigravity",
+  "stateHistory": [
+    {
+      "from": "PLANEJADA",
+      "to": "AUTORIZADA",
+      "at": "2026-12-17T13:49:53-03:00",
+      "by": "Antigravity",
+      "note": "Autorizada por Samuel Tarif (PRM-0018)."
+    }
+  ]
+}

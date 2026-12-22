@@ -1,0 +1,25 @@
+{
+  "id": "ADR-0018",
+  "title": "Adoção de WebGPU",
+  "topic": "renderer-webgpu",
+  "date": "2026-12-16",
+  "problem": "Usar WebGPU?",
+  "context": null,
+  "alternatives": null,
+  "criteria": null,
+  "decision": "Avaliar quando pertinente; não adotado.",
+  "rationale": "Referências não usam WebGPU em produção.",
+  "consequences": null,
+  "limitations": null,
+  "owner": "Samuel Tarif",
+  "status": "PROPOSTA",
+  "evidence": "Prompt Missão 00.1 (Samuel Tarif, 2026-12-16) §11",
+  "supersedes": null,
+  "tags": [
+    "engine"
+  ],
+  "sourceLevel": "PLANEJAMENTO",
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:50-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

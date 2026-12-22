@@ -1,0 +1,20 @@
+{
+  "id": "CKP-0120",
+  "mission": "M-CAT-09.1",
+  "agent": "Claude Code",
+  "at": "2026-12-22T13:57:36-03:00",
+  "kind": "AUTO_MISSION_FINISH",
+  "step": "conclusão técnica",
+  "done": [],
+  "pending": [],
+  "tests": [],
+  "resumePoint": "aguardar revisão humana de Samuel; não iniciar a missão seguinte",
+  "notes": "",
+  "activeWork": [],
+  "memoryRevision": 660,
+  "dataHash": "dd8ccbce2e64b00f",
+  "files": [],
+  "rev": 1,
+  "updatedAt": "2026-12-22T13:57:36-03:00",
+  "updatedBy": "Claude Code"
+}

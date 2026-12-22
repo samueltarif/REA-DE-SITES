@@ -1,0 +1,18 @@
+{
+  "id": "APR-0049",
+  "mission": "M-F5.1",
+  "scope": "INICIO",
+  "decision": "APROVADO",
+  "planVersion": null,
+  "date": "2026-12-22",
+  "approver": "Samuel Tarif",
+  "approvedScope": "",
+  "evidence": "Samuel Tarif (2026-12-22T13:01:31Z, thread do projeto, cmsg_01VV156pVjM3DQV5Rg9qvr8hDcJUsGEMBtiGubmYGUtXRt, PRM-0028): 'Faça uma única revisão local'. Pedido explícito com escopo e execução.",
+  "caveats": "Registro retroativo, feito em 2026-12-22 após a entrega, por instrução de Samuel na PRM-0029. Na época o pedido orientava a não registrar aprovação, por isso a missão foi executada com o estado PLANEJADA.",
+  "pendingRequirements": "",
+  "recordedBy": "Claude Code",
+  "trustNote": "Registro local sem autenticação: válido somente com evidência rastreável da manifestação explícita de Samuel Tarif. Silêncio não é aprovação.",
+  "rev": 1,
+  "updatedAt": "2026-12-22T11:01:58-03:00",
+  "updatedBy": "Claude Code"
+}

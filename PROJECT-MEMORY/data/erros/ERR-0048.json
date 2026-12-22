@@ -1,0 +1,59 @@
+{
+  "subcategory": null,
+  "tags": [
+    "build",
+    "isolamento",
+    "fizzi"
+  ],
+  "discoveredAt": "2026-12-16",
+  "originMission": "M-03.1C",
+  "identifiedInMission": "M-00.1A",
+  "discoveredBy": "Claude Code",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": "correção declarada pelo executor; não reverificada pelo Claude Code",
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": "baseUrl '.' e typeRoots locais no tsconfig; resolve.modules local e fallback.process=false no next.config.mjs.",
+  "fixedAt": "2026-12-16",
+  "fixedBy": "Antigravity",
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": null,
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-17T08:20:16-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial"
+    }
+  ],
+  "fixEvidence": [
+    "docs/missao-03-1c-fizzi-engine/16-INTEGRACAO-COM-MEMORIA-PERMANENTE.md"
+  ],
+  "sourceLevel": "RELATORIO",
+  "id": "ERR-0048",
+  "title": "Resolução de módulos e tipos fora do projeto (D:\\node_modules)",
+  "category": "engine",
+  "classification": "DEFEITO",
+  "status": "CORRIGIDO",
+  "severity": "P2",
+  "symptoms": "tsc e webpack buscavam @types e process fora de premium-react-engine.",
+  "evidence": [
+    "docs/missao-03-1c-fizzi-engine/16-INTEGRACAO-COM-MEMORIA-PERMANENTE.md"
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T08:20:16-03:00",
+  "updatedBy": "Claude Code"
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Registro de decisao",
+  "type": "object",
+  "required": [
+    "id",
+    "date",
+    "problem",
+    "decision",
+    "status",
+    "evidence"
+  ],
+  "properties": {
+    "id": {},
+    "date": {},
+    "problem": {},
+    "decision": {},
+    "status": {
+      "enum": [
+        "ACEITA",
+        "PROPOSTA",
+        "SUBSTITUIDA",
+        "REJEITADA"
+      ]
+    },
+    "evidence": {}
+  },
+  "additionalProperties": true
+}

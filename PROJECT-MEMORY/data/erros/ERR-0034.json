@@ -1,0 +1,58 @@
+{
+  "subcategory": null,
+  "tags": [
+    "mcp"
+  ],
+  "discoveredAt": "2026-12-16",
+  "originMission": null,
+  "identifiedInMission": null,
+  "discoveredBy": null,
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": "Substituído por Playwright + Vitest locais.",
+  "fixedAt": null,
+  "fixedBy": null,
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": null,
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-16T18:30:00-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial a partir da documentação histórica"
+    }
+  ],
+  "fixEvidence": [],
+  "sourceLevel": "RELATORIO",
+  "id": "ERR-0034",
+  "title": "TestSprite MCP indisponível (credencial inválida)",
+  "category": "ferramentas",
+  "classification": "LIMITACAO_EXTERNA",
+  "status": "MONITORADO",
+  "severity": "P3",
+  "symptoms": "Invalid TestSprite API Key.",
+  "evidence": [
+    "docs/missao-02-5/08-LIMITACOES-E-PENDENCIAS.md"
+  ],
+  "samuelItems": [
+    58
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:44-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

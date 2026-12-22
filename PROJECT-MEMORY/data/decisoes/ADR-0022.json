@@ -1,0 +1,25 @@
+{
+  "id": "ADR-0022",
+  "title": "Objetivos artísticos permanentes",
+  "topic": "objetivos-artisticos",
+  "date": "2026-12-17",
+  "problem": "Quais objetivos artísticos são obrigatórios?",
+  "context": null,
+  "alternatives": null,
+  "criteria": null,
+  "decision": "Sites comerciais premium 3D. Direção artística original. Experiências inspiradas na qualidade dos projetos Lumette (sem copiar código, marcas ou recursos). Modelagem industrial e orgânica. Materiais PBR realistas. Animações cinematográficas. Montagem e desmontagem. Animações sincronizadas ao scroll. Líquidos, gases, vapor e partículas. Fluidos viscosos. Frutas e alimentos tridimensionais. Embalagens e identidade visual. Configuradores interativos. Otimização para computadores e celulares. Recursos gratuitos, produzidos internamente ou devidamente licenciados. Os 28 requisitos da Missão 05.2 (REQ-ACAI) preservados integralmente. A experiência original de açaí é prova de conceito obrigatória da evolução artística.",
+  "rationale": null,
+  "consequences": null,
+  "limitations": null,
+  "owner": "Samuel Tarif",
+  "status": "ACEITA",
+  "evidence": "Mensagem de Samuel Tarif, 2026-12-17 08:06 BRT, texto integral em prompts/PRM-0011 (Missão 00.1A §5).",
+  "supersedes": null,
+  "tags": [
+    "direcao-visual"
+  ],
+  "sourceLevel": "SAMUEL",
+  "rev": 1,
+  "updatedAt": "2026-12-17T08:22:36-03:00",
+  "updatedBy": "Claude Code"
+}

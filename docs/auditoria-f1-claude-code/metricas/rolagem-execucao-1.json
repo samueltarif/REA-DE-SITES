@@ -1,0 +1,260 @@
+{
+  "url": "http://127.0.0.1:3120/",
+  "quando": "2026-12-17T13:34:38.623Z",
+  "ferramenta": "Playwright 1.66 Chromium com janela (GPU física)",
+  "cenarios": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "mobile": false,
+      "runs": [
+        {
+          "label": "1a-navegacao-descida",
+          "frames": 296,
+          "durationMs": 5223,
+          "fpsAvg": 56.7,
+          "frameMsP50": 16.7,
+          "frameMsP95": 16.8,
+          "frameMsP99": 33.5,
+          "frameMsMax": 217,
+          "fpsMinInstant": 4.6,
+          "framesOver33ms": 4,
+          "framesOver50ms": 2,
+          "bodyBgAtEnd": "rgb(192, 240, 245)",
+          "hitches": [
+            {
+              "frameMs": 66.7,
+              "scrollY": 2280,
+              "glCompileMs": 0,
+              "glLinkMs": 0,
+              "glLinkStatusWaitMs": 0.6,
+              "texUploadMs": 0,
+              "programsLinked": 1,
+              "longTaskMs": 56
+            },
+            {
+              "frameMs": 217,
+              "scrollY": 2320,
+              "glCompileMs": 0,
+              "glLinkMs": 0.1,
+              "glLinkStatusWaitMs": 0.5,
+              "texUploadMs": 0,
+              "programsLinked": 2,
+              "longTaskMs": 226
+            }
+          ]
+        },
+        {
+          "label": "1a-navegacao-subida",
+          "frames": 298,
+          "durationMs": 4989,
+          "fpsAvg": 59.7,
+          "frameMsP50": 16.7,
+          "frameMsP95": 16.8,
+          "frameMsP99": 16.9,
+          "frameMsMax": 33.3,
+          "fpsMinInstant": 30,
+          "framesOver33ms": 0,
+          "framesOver50ms": 0,
+          "bodyBgAtEnd": "rgb(253, 224, 71)",
+          "hitches": []
+        },
+        {
+          "label": "2a-passada-descida",
+          "frames": 296,
+          "durationMs": 4939,
+          "fpsAvg": 59.9,
+          "frameMsP50": 16.7,
+          "frameMsP95": 16.8,
+          "frameMsP99": 16.8,
+          "frameMsMax": 16.9,
+          "fpsMinInstant": 59.2,
+          "framesOver33ms": 0,
+          "framesOver50ms": 0,
+          "bodyBgAtEnd": "rgb(192, 240, 245)",
+          "hitches": []
+        },
+        {
+          "label": "2a-passada-subida",
+          "frames": 593,
+          "durationMs": 4939,
+          "fpsAvg": 120.1,
+          "frameMsP50": 0,
+          "frameMsP95": 16.8,
+          "frameMsP99": 16.8,
+          "frameMsMax": 16.9,
+          "fpsMinInstant": 59.2,
+          "framesOver33ms": 0,
+          "framesOver50ms": 0,
+          "bodyBgAtEnd": "rgb(253, 224, 71)",
+          "hitches": []
+        },
+        {
+          "label": "recarga-aquecida-descida",
+          "frames": 295,
+          "durationMs": 4922,
+          "fpsAvg": 59.9,
+          "frameMsP50": 16.7,
+          "frameMsP95": 16.8,
+          "frameMsP99": 16.9,
+          "frameMsMax": 18.6,
+          "fpsMinInstant": 53.8,
+          "framesOver33ms": 0,
+          "framesOver50ms": 0,
+          "bodyBgAtEnd": "rgb(192, 240, 245)",
+          "hitches": []
+        },
+        {
+          "label": "recarga-aquecida-subida",
+          "frames": 296,
+          "durationMs": 4972,
+          "fpsAvg": 59.5,
+          "frameMsP50": 16.7,
+          "frameMsP95": 16.8,
+          "frameMsP99": 24.4,
+          "frameMsMax": 33.6,
+          "fpsMinInstant": 29.8,
+          "framesOver33ms": 1,
+          "framesOver50ms": 0,
+          "bodyBgAtEnd": "rgb(253, 224, 71)",
+          "hitches": []
+        }
+      ],
+      "loadMs": 670,
+      "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "glAtLoad": {
+        "programsLinked": 10,
+        "compileMs": 2.7
+      }
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mobile": true,
+      "runs": [
+        {
+          "label": "1a-navegacao-descida",
+          "frames": 289,
+          "durationMs": 5039,
+          "fpsAvg": 57.4,
+          "frameMsP50": 16.7,
+          "frameMsP95": 16.8,
+          "frameMsP99": 20.4,
+          "frameMsMax": 216.9,
+          "fpsMinInstant": 4.6,
+          "framesOver33ms": 1,
+          "framesOver50ms": 1,
+          "bodyBgAtEnd": "rgb(192, 240, 245)",
+          "hitches": [
+            {
+              "frameMs": 216.9,
+              "scrollY": 2280,
+              "glCompileMs": 0,
+              "glLinkMs": 0,
+              "glLinkStatusWaitMs": 0.7,
+              "texUploadMs": 0,
+              "programsLinked": 2,
+              "longTaskMs": 207
+            }
+          ]
+        },
+        {
+          "label": "1a-navegacao-subida",
+          "frames": 575,
+          "durationMs": 4789,
+          "fpsAvg": 120.1,
+          "frameMsP50": 0,
+          "frameMsP95": 16.8,
+          "frameMsP99": 16.8,
+          "frameMsMax": 16.9,
+          "fpsMinInstant": 59.2,
+          "framesOver33ms": 0,
+          "framesOver50ms": 0,
+          "bodyBgAtEnd": "rgb(253, 224, 71)",
+          "hitches": []
+        },
+        {
+          "label": "2a-passada-descida",
+          "frames": 287,
+          "durationMs": 4855,
+          "fpsAvg": 59.1,
+          "frameMsP50": 16.7,
+          "frameMsP95": 16.8,
+          "frameMsP99": 33.2,
+          "frameMsMax": 50.3,
+          "fpsMinInstant": 19.9,
+          "framesOver33ms": 2,
+          "framesOver50ms": 1,
+          "bodyBgAtEnd": "rgb(192, 240, 245)",
+          "hitches": [
+            {
+              "frameMs": 50.3,
+              "scrollY": 40,
+              "glCompileMs": 0,
+              "glLinkMs": 0,
+              "glLinkStatusWaitMs": 0,
+              "texUploadMs": 0,
+              "programsLinked": 0,
+              "longTaskMs": 0
+            }
+          ]
+        },
+        {
+          "label": "2a-passada-subida",
+          "frames": 569,
+          "durationMs": 4789,
+          "fpsAvg": 118.8,
+          "frameMsP50": 0,
+          "frameMsP95": 16.8,
+          "frameMsP99": 19.3,
+          "frameMsMax": 33.3,
+          "fpsMinInstant": 30,
+          "framesOver33ms": 0,
+          "framesOver50ms": 0,
+          "bodyBgAtEnd": "rgb(253, 224, 71)",
+          "hitches": []
+        },
+        {
+          "label": "recarga-aquecida-descida",
+          "frames": 288,
+          "durationMs": 4805,
+          "fpsAvg": 59.9,
+          "frameMsP50": 16.7,
+          "frameMsP95": 16.8,
+          "frameMsP99": 16.8,
+          "frameMsMax": 17.9,
+          "fpsMinInstant": 55.9,
+          "framesOver33ms": 0,
+          "framesOver50ms": 0,
+          "bodyBgAtEnd": "rgb(192, 240, 245)",
+          "hitches": []
+        },
+        {
+          "label": "recarga-aquecida-subida",
+          "frames": 287,
+          "durationMs": 4789,
+          "fpsAvg": 59.9,
+          "frameMsP50": 16.7,
+          "frameMsP95": 16.8,
+          "frameMsP99": 16.9,
+          "frameMsMax": 16.9,
+          "fpsMinInstant": 59.2,
+          "framesOver33ms": 0,
+          "framesOver50ms": 0,
+          "bodyBgAtEnd": "rgb(253, 224, 71)",
+          "hitches": []
+        }
+      ],
+      "loadMs": 594,
+      "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "glAtLoad": {
+        "programsLinked": 9,
+        "compileMs": 3.4
+      }
+    }
+  ]
+}

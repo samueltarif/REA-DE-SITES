@@ -1,0 +1,18 @@
+{
+  "id": "PRM-0019",
+  "mission": "M-F3.3",
+  "version": "1",
+  "date": "2026-12-17T14:48:19-03:00",
+  "agent": "Antigravity",
+  "author": "Samuel Tarif",
+  "objective": "Aprovar M-F3.2 com ressalvas (Identidade A + contraste/legibilidade da categoria da proposta B) e autorizar M-F3.3 (preparação Blender->GLB em 3 variantes, validação asset-validator, laboratório /lab/vitaminas no premium-react-engine, comparação Blender x navegador e capturas em 6 resoluções).",
+  "textStatus": "ORIGINAL",
+  "textFile": "prompts/PRM-0019/texto-original.md",
+  "result": "Em execução",
+  "status": "EM_USO",
+  "changes": [],
+  "evidenceDocs": [],
+  "rev": 1,
+  "updatedAt": "2026-12-17T14:49:00-03:00",
+  "updatedBy": "Antigravity"
+}

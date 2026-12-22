@@ -1,0 +1,25 @@
+{
+  "id": "ADR-0008",
+  "title": "Separação futura entre laboratório e site comercial",
+  "topic": "laboratorio-x-site",
+  "date": "2026-12-16",
+  "problem": "Interfaces de laboratório foram apresentadas como site comercial.",
+  "context": null,
+  "alternatives": null,
+  "criteria": null,
+  "decision": "Sites comerciais terão interface própria, sem controles técnicos de laboratório.",
+  "rationale": "Samuel rejeitou interfaces de laboratório como site comercial.",
+  "consequences": null,
+  "limitations": "Implementação futura (ainda não separada no código).",
+  "owner": "Samuel Tarif",
+  "status": "ACEITA",
+  "evidence": "Prompt Missão 00.1 (Samuel Tarif, 2026-12-16) §10 e §21",
+  "supersedes": null,
+  "tags": [
+    "ui-comercial"
+  ],
+  "sourceLevel": "SAMUEL",
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:50-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

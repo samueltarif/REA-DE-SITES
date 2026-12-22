@@ -1,0 +1,58 @@
+{
+  "subcategory": null,
+  "tags": [
+    "ui-comercial",
+    "fizzi"
+  ],
+  "discoveredAt": "2026-12-16",
+  "originMission": "M-03.1C",
+  "identifiedInMission": "M-00.1A",
+  "discoveredBy": "Claude Code",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": "correção declarada pelo executor; não reverificada pelo Claude Code",
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": "w-full nos slices e overflow-x-hidden em html/body.",
+  "fixedAt": "2026-12-16",
+  "fixedBy": "Antigravity",
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": null,
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-17T08:20:16-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial"
+    }
+  ],
+  "fixEvidence": [
+    "docs/missao-03-1c-fizzi-engine/16-INTEGRACAO-COM-MEMORIA-PERMANENTE.md"
+  ],
+  "sourceLevel": "RELATORIO",
+  "id": "ERR-0051",
+  "title": "Overflow horizontal por w-screen (100vw) no Windows",
+  "category": "ui-comercial",
+  "classification": "DEFEITO",
+  "status": "CORRIGIDO",
+  "severity": "P3",
+  "symptoms": "scrollWidth maior que innerWidth com barra de rolagem vertical.",
+  "evidence": [
+    "docs/missao-03-1c-fizzi-engine/16-INTEGRACAO-COM-MEMORIA-PERMANENTE.md"
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T08:20:16-03:00",
+  "updatedBy": "Claude Code"
+}

@@ -1,0 +1,31 @@
+{
+  "descricao": "Intenção de materiais extraída da cena Blender exp1-camera-01.blend.",
+  "match": {},
+  "source": "D:\\REA SITES\\docs\\auditoria-claude-03-1b\\dados\\blender-exp1-camera-01.json",
+  "materials": {
+    "Camera_01_lens": {
+      "source": "blender-exp1-camera-01.json (Blender 5.3.1)",
+      "expectedBaseColor": "#e7e7e7",
+      "roughnessRange": [
+        0,
+        0.05
+      ],
+      "metallicRange": [
+        0,
+        0.05
+      ]
+    },
+    "Mat_Cyclorama.002": {
+      "source": "blender-exp1-camera-01.json (Blender 5.3.1)",
+      "expectedBaseColor": "#1d1f24",
+      "roughnessRange": [
+        0.67,
+        0.77
+      ],
+      "metallicRange": [
+        0,
+        0.05
+      ]
+    }
+  }
+}

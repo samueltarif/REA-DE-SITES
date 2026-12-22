@@ -1,0 +1,32 @@
+{
+  "sourceStep": "biblioteca-3d/modelos/fabricantes/generant-cv-375/CV-375.step",
+  "freecadVersion": "26.3.0",
+  "solidCount": 1,
+  "shellCount": 1,
+  "faceCount": 177,
+  "isValid": true,
+  "hasSeparateSolids": false,
+  "internalPartsNote": "Envelope único / subconjunto fundido (1 sólido no STEP; sem peças internas separadas)",
+  "globalBoundsMm": {
+    "width": 61.913,
+    "depth": 32.385,
+    "height": 32.385
+  },
+  "totalVolumeMm3": 34594.339,
+  "solids": [
+    {
+      "index": 1,
+      "volumeMm3": 34594.339,
+      "faces": 177,
+      "edges": 376,
+      "isValid": true,
+      "boundsMm": {
+        "width": 61.913,
+        "depth": 32.385,
+        "height": 32.385
+      },
+      "meshObj": "biblioteca-3d/modelos/experimentais/cad-cv-375/meshes/cv-375_solid_01.obj",
+      "facets": 41308
+    }
+  ]
+}

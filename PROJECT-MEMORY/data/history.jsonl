@@ -1,0 +1,1031 @@
+{"at": "2026-12-16T15:38:43-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "M-01", "summary": "carga inicial M-01"}
+{"at": "2026-12-16T15:38:43-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "M-02", "summary": "carga inicial M-02"}
+{"at": "2026-12-16T15:38:43-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "M-ORG", "summary": "carga inicial M-ORG"}
+{"at": "2026-12-16T15:38:44-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "M-02.5", "summary": "carga inicial M-02.5"}
+{"at": "2026-12-16T15:38:44-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "M-03", "summary": "carga inicial M-03"}
+{"at": "2026-12-16T15:38:44-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "M-03.1A", "summary": "carga inicial M-03.1A"}
+{"at": "2026-12-16T15:38:44-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "M-03.1B.0", "summary": "carga inicial M-03.1B.0"}
+{"at": "2026-12-16T15:38:44-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "M-03.1B.1", "summary": "carga inicial M-03.1B.1"}
+{"at": "2026-12-16T15:38:44-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "M-03.1B.2", "summary": "carga inicial M-03.1B.2"}
+{"at": "2026-12-16T15:38:44-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "M-00.1", "summary": "carga inicial M-00.1"}
+{"at": "2026-12-16T15:38:44-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "M-03.1B.3", "summary": "carga inicial M-03.1B.3"}
+{"at": "2026-12-16T15:38:44-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "M-03.1B.4", "summary": "carga inicial M-03.1B.4"}
+{"at": "2026-12-16T15:38:44-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "M-03.1B.5", "summary": "carga inicial M-03.1B.5"}
+{"at": "2026-12-16T15:38:44-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "M-03.1B.6", "summary": "carga inicial M-03.1B.6"}
+{"at": "2026-12-16T15:38:44-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "M-03.1B.7", "summary": "carga inicial M-03.1B.7"}
+{"at": "2026-12-16T15:38:44-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "M-03.1B.8", "summary": "carga inicial M-03.1B.8"}
+{"at": "2026-12-16T15:38:44-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "M-PILOTO", "summary": "carga inicial M-PILOTO"}
+{"at": "2026-12-16T15:38:44-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "M-03.2", "summary": "carga inicial M-03.2"}
+{"at": "2026-12-16T15:38:44-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "M-04", "summary": "carga inicial M-04"}
+{"at": "2026-12-16T15:38:44-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "M-05", "summary": "carga inicial M-05"}
+{"at": "2026-12-16T15:38:44-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "M-05.1", "summary": "carga inicial M-05.1"}
+{"at": "2026-12-16T15:38:44-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "M-05.2", "summary": "carga inicial M-05.2"}
+{"at": "2026-12-16T15:38:44-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "M-06", "summary": "carga inicial M-06"}
+{"at": "2026-12-16T15:38:44-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "M-07", "summary": "carga inicial M-07"}
+{"at": "2026-12-16T15:38:44-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "M-08", "summary": "carga inicial M-08"}
+{"at": "2026-12-16T15:38:44-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "M-09", "summary": "carga inicial M-09"}
+{"at": "2026-12-16T15:38:44-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "M-10", "summary": "carga inicial M-10"}
+{"at": "2026-12-16T15:38:44-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ERR-0001", "summary": "carga inicial ERR-0001"}
+{"at": "2026-12-16T15:38:45-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ERR-0002", "summary": "carga inicial ERR-0002"}
+{"at": "2026-12-16T15:38:45-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ERR-0003", "summary": "carga inicial ERR-0003"}
+{"at": "2026-12-16T15:38:45-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ERR-0004", "summary": "carga inicial ERR-0004"}
+{"at": "2026-12-16T15:38:45-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ERR-0005", "summary": "carga inicial ERR-0005"}
+{"at": "2026-12-16T15:38:45-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ERR-0006", "summary": "carga inicial ERR-0006"}
+{"at": "2026-12-16T15:38:45-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ERR-0007", "summary": "carga inicial ERR-0007"}
+{"at": "2026-12-16T15:38:45-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ERR-0008", "summary": "carga inicial ERR-0008"}
+{"at": "2026-12-16T15:38:45-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ERR-0009", "summary": "carga inicial ERR-0009"}
+{"at": "2026-12-16T15:38:45-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ERR-0010", "summary": "carga inicial ERR-0010"}
+{"at": "2026-12-16T15:38:45-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ERR-0011", "summary": "carga inicial ERR-0011"}
+{"at": "2026-12-16T15:38:45-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ERR-0012", "summary": "carga inicial ERR-0012"}
+{"at": "2026-12-16T15:38:45-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ERR-0013", "summary": "carga inicial ERR-0013"}
+{"at": "2026-12-16T15:38:45-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ERR-0014", "summary": "carga inicial ERR-0014"}
+{"at": "2026-12-16T15:38:45-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ERR-0015", "summary": "carga inicial ERR-0015"}
+{"at": "2026-12-16T15:38:45-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ERR-0016", "summary": "carga inicial ERR-0016"}
+{"at": "2026-12-16T15:38:45-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ERR-0017", "summary": "carga inicial ERR-0017"}
+{"at": "2026-12-16T15:38:45-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ERR-0018", "summary": "carga inicial ERR-0018"}
+{"at": "2026-12-16T15:38:45-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ERR-0019", "summary": "carga inicial ERR-0019"}
+{"at": "2026-12-16T15:38:45-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ERR-0020", "summary": "carga inicial ERR-0020"}
+{"at": "2026-12-16T15:38:45-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ERR-0021", "summary": "carga inicial ERR-0021"}
+{"at": "2026-12-16T15:38:45-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ERR-0022", "summary": "carga inicial ERR-0022"}
+{"at": "2026-12-16T15:38:45-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ERR-0023", "summary": "carga inicial ERR-0023"}
+{"at": "2026-12-16T15:38:45-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ERR-0024", "summary": "carga inicial ERR-0024"}
+{"at": "2026-12-16T15:38:45-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ERR-0025", "summary": "carga inicial ERR-0025"}
+{"at": "2026-12-16T15:38:46-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ERR-0026", "summary": "carga inicial ERR-0026"}
+{"at": "2026-12-16T15:38:46-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ERR-0027", "summary": "carga inicial ERR-0027"}
+{"at": "2026-12-16T15:38:46-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ERR-0028", "summary": "carga inicial ERR-0028"}
+{"at": "2026-12-16T15:38:46-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ERR-0029", "summary": "carga inicial ERR-0029"}
+{"at": "2026-12-16T15:38:46-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ERR-0030", "summary": "carga inicial ERR-0030"}
+{"at": "2026-12-16T15:38:46-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ERR-0031", "summary": "carga inicial ERR-0031"}
+{"at": "2026-12-16T15:38:46-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ERR-0032", "summary": "carga inicial ERR-0032"}
+{"at": "2026-12-16T15:38:46-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ERR-0033", "summary": "carga inicial ERR-0033"}
+{"at": "2026-12-16T15:38:46-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ERR-0034", "summary": "carga inicial ERR-0034"}
+{"at": "2026-12-16T15:38:46-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ERR-0035", "summary": "carga inicial ERR-0035"}
+{"at": "2026-12-16T15:38:46-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ERR-0036", "summary": "carga inicial ERR-0036"}
+{"at": "2026-12-16T15:38:46-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ERR-0037", "summary": "carga inicial ERR-0037"}
+{"at": "2026-12-16T15:38:46-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ERR-0038", "summary": "carga inicial ERR-0038"}
+{"at": "2026-12-16T15:38:49-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "REQ-RND", "summary": "carga inicial REQ-RND"}
+{"at": "2026-12-16T15:38:49-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "REQ-INT", "summary": "carga inicial REQ-INT"}
+{"at": "2026-12-16T15:38:49-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "REQ-VFX", "summary": "carga inicial REQ-VFX"}
+{"at": "2026-12-16T15:38:49-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "REQ-ABD", "summary": "carga inicial REQ-ABD"}
+{"at": "2026-12-16T15:38:49-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "REQ-VIS", "summary": "carga inicial REQ-VIS"}
+{"at": "2026-12-16T15:38:49-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "REQ-DEV", "summary": "carga inicial REQ-DEV"}
+{"at": "2026-12-16T15:38:49-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "REQ-GOV", "summary": "carga inicial REQ-GOV"}
+{"at": "2026-12-16T15:38:49-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "REQ-AUT", "summary": "carga inicial REQ-AUT"}
+{"at": "2026-12-16T15:38:49-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "REQ-ACAI", "summary": "carga inicial REQ-ACAI"}
+{"at": "2026-12-16T15:38:50-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ADR-0001", "summary": "carga inicial ADR-0001"}
+{"at": "2026-12-16T15:38:50-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ADR-0002", "summary": "carga inicial ADR-0002"}
+{"at": "2026-12-16T15:38:50-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ADR-0003", "summary": "carga inicial ADR-0003"}
+{"at": "2026-12-16T15:38:50-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ADR-0004", "summary": "carga inicial ADR-0004"}
+{"at": "2026-12-16T15:38:50-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ADR-0005", "summary": "carga inicial ADR-0005"}
+{"at": "2026-12-16T15:38:51-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ADR-0006", "summary": "carga inicial ADR-0006"}
+{"at": "2026-12-16T15:38:51-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ADR-0007", "summary": "carga inicial ADR-0007"}
+{"at": "2026-12-16T15:38:51-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ADR-0008", "summary": "carga inicial ADR-0008"}
+{"at": "2026-12-16T15:38:51-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ADR-0009", "summary": "carga inicial ADR-0009"}
+{"at": "2026-12-16T15:38:51-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ADR-0010", "summary": "carga inicial ADR-0010"}
+{"at": "2026-12-16T15:38:51-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ADR-0011", "summary": "carga inicial ADR-0011"}
+{"at": "2026-12-16T15:38:51-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ADR-0012", "summary": "carga inicial ADR-0012"}
+{"at": "2026-12-16T15:38:51-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ADR-0013", "summary": "carga inicial ADR-0013"}
+{"at": "2026-12-16T15:38:51-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ADR-0014", "summary": "carga inicial ADR-0014"}
+{"at": "2026-12-16T15:38:51-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ADR-0015", "summary": "carga inicial ADR-0015"}
+{"at": "2026-12-16T15:38:51-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ADR-0016", "summary": "carga inicial ADR-0016"}
+{"at": "2026-12-16T15:38:51-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ADR-0017", "summary": "carga inicial ADR-0017"}
+{"at": "2026-12-16T15:38:52-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "ADR-0018", "summary": "carga inicial ADR-0018"}
+{"at": "2026-12-16T15:38:52-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "REG-0001", "summary": "carga inicial REG-0001"}
+{"at": "2026-12-16T15:38:52-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "REG-0002", "summary": "carga inicial REG-0002"}
+{"at": "2026-12-16T15:38:52-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "REG-0003", "summary": "carga inicial REG-0003"}
+{"at": "2026-12-16T15:38:52-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "REG-0004", "summary": "carga inicial REG-0004"}
+{"at": "2026-12-16T15:38:52-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "REG-0005", "summary": "carga inicial REG-0005"}
+{"at": "2026-12-16T15:38:52-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "REG-0006", "summary": "carga inicial REG-0006"}
+{"at": "2026-12-16T15:38:52-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "REG-0007", "summary": "carga inicial REG-0007"}
+{"at": "2026-12-16T15:38:52-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "REG-0008", "summary": "carga inicial REG-0008"}
+{"at": "2026-12-16T15:38:52-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "REG-0009", "summary": "carga inicial REG-0009"}
+{"at": "2026-12-16T15:38:52-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "REG-0010", "summary": "carga inicial REG-0010"}
+{"at": "2026-12-16T15:38:52-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "REG-0011", "summary": "carga inicial REG-0011"}
+{"at": "2026-12-16T15:38:52-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "REG-0012", "summary": "carga inicial REG-0012"}
+{"at": "2026-12-16T15:38:54-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "TST-0001", "summary": "carga inicial TST-0001"}
+{"at": "2026-12-16T15:38:54-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "TST-0002", "summary": "carga inicial TST-0002"}
+{"at": "2026-12-16T15:38:54-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "TST-0003", "summary": "carga inicial TST-0003"}
+{"at": "2026-12-16T15:38:54-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "TST-0004", "summary": "carga inicial TST-0004"}
+{"at": "2026-12-16T15:38:54-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "TST-0005", "summary": "carga inicial TST-0005"}
+{"at": "2026-12-16T15:38:54-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "TST-0006", "summary": "carga inicial TST-0006"}
+{"at": "2026-12-16T15:38:54-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "TST-0007", "summary": "carga inicial TST-0007"}
+{"at": "2026-12-16T15:38:54-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "TST-0101", "summary": "carga inicial TST-0101"}
+{"at": "2026-12-16T15:38:54-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "TST-0102", "summary": "carga inicial TST-0102"}
+{"at": "2026-12-16T15:38:54-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "TST-0103", "summary": "carga inicial TST-0103"}
+{"at": "2026-12-16T15:38:54-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "TST-0104", "summary": "carga inicial TST-0104"}
+{"at": "2026-12-16T15:38:55-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "TST-0105", "summary": "carga inicial TST-0105"}
+{"at": "2026-12-16T15:38:55-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "TST-0106", "summary": "carga inicial TST-0106"}
+{"at": "2026-12-16T15:38:55-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "TST-0107", "summary": "carga inicial TST-0107"}
+{"at": "2026-12-16T15:38:55-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "TST-0108", "summary": "carga inicial TST-0108"}
+{"at": "2026-12-16T15:38:55-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "APR-0001", "summary": "carga inicial APR-0001"}
+{"at": "2026-12-16T15:38:55-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "APR-0002", "summary": "carga inicial APR-0002"}
+{"at": "2026-12-16T15:38:55-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "VAL-0001", "summary": "carga inicial VAL-0001"}
+{"at": "2026-12-16T15:38:55-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "VAL-0002", "summary": "carga inicial VAL-0002"}
+{"at": "2026-12-16T15:38:55-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "VAL-0003", "summary": "carga inicial VAL-0003"}
+{"at": "2026-12-16T15:38:55-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "PRM-0001", "summary": "carga inicial PRM-0001"}
+{"at": "2026-12-16T15:38:55-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "PRM-0002", "summary": "carga inicial PRM-0002"}
+{"at": "2026-12-16T15:38:55-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "PRM-0003", "summary": "carga inicial PRM-0003"}
+{"at": "2026-12-16T15:38:55-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "PRM-0004", "summary": "carga inicial PRM-0004"}
+{"at": "2026-12-16T15:38:55-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "PRM-0005", "summary": "carga inicial PRM-0005"}
+{"at": "2026-12-16T15:38:55-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "PRM-0006", "summary": "carga inicial PRM-0006"}
+{"at": "2026-12-16T15:38:55-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "PRM-0007", "summary": "carga inicial PRM-0007"}
+{"at": "2026-12-16T15:38:55-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "PRM-0008", "summary": "carga inicial PRM-0008"}
+{"at": "2026-12-16T15:38:55-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "PRM-0009", "summary": "carga inicial PRM-0009"}
+{"at": "2026-12-16T15:38:55-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "PRM-0010", "summary": "carga inicial PRM-0010"}
+{"at": "2026-12-16T15:38:55-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "CON-0001", "summary": "carga inicial CON-0001"}
+{"at": "2026-12-16T15:38:55-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "CON-0002", "summary": "carga inicial CON-0002"}
+{"at": "2026-12-16T15:38:55-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "CON-0003", "summary": "carga inicial CON-0003"}
+{"at": "2026-12-16T15:38:55-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "AG-SAMUEL", "summary": "carga inicial AG-SAMUEL"}
+{"at": "2026-12-16T15:38:55-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "AG-CHATGPT", "summary": "carga inicial AG-CHATGPT"}
+{"at": "2026-12-16T15:38:55-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "AG-CLAUDE", "summary": "carga inicial AG-CLAUDE"}
+{"at": "2026-12-16T15:38:55-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "AG-ANTIGRAVITY", "summary": "carga inicial AG-ANTIGRAVITY"}
+{"at": "2026-12-16T15:38:55-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "WRK-0001", "summary": "carga inicial WRK-0001"}
+{"at": "2026-12-16T15:38:55-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "WRK-0002", "summary": "carga inicial WRK-0002"}
+{"at": "2026-12-16T15:38:55-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "REF-0001", "summary": "carga inicial REF-0001"}
+{"at": "2026-12-16T15:38:55-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "REF-0002", "summary": "carga inicial REF-0002"}
+{"at": "2026-12-16T15:38:55-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "REF-0003", "summary": "carga inicial REF-0003"}
+{"at": "2026-12-16T15:38:55-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "REF-0004", "summary": "carga inicial REF-0004"}
+{"at": "2026-12-16T15:38:55-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "REF-0005", "summary": "carga inicial REF-0005"}
+{"at": "2026-12-16T15:38:55-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "REF-0006", "summary": "carga inicial REF-0006"}
+{"at": "2026-12-16T15:38:55-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "REF-0007", "summary": "carga inicial REF-0007"}
+{"at": "2026-12-16T15:38:55-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "REF-0008", "summary": "carga inicial REF-0008"}
+{"at": "2026-12-16T15:38:55-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "REF-0009", "summary": "carga inicial REF-0009"}
+{"at": "2026-12-16T15:38:55-03:00", "action": "SEED", "agent": "Claude Code (carga inicial M-00.1)", "id": "REF-0010", "summary": "carga inicial REF-0010"}
+{"at": "2026-12-16T15:39:33-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "102 arquivos gerados"}
+{"at": "2026-12-16T15:42:43-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "99 arquivos gerados"}
+{"at": "2026-12-16T15:46:01-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "99 arquivos gerados"}
+{"at": "2026-12-17T07:50:48-03:00", "action": "SAVE", "agent": "Claude Code", "id": "M-03.1B.2", "summary": "SAVE M-03.1B.2"}
+{"at": "2026-12-17T07:51:00-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-03.1B.2", "summary": "M-03.1B.2: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE"}
+{"at": "2026-12-17T07:51:00-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-03.1B.2", "summary": "M-03.1B.2: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA"}
+{"at": "2026-12-17T07:53:07-03:00", "action": "WORK_FINISH", "agent": "Claude Code", "id": "WRK-0001", "summary": "WRK-0001 CONCLUIDO"}
+{"at": "2026-12-17T07:53:07-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-00.1", "summary": "M-00.1: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE"}
+{"at": "2026-12-17T07:53:07-03:00", "action": "MISSION_FINISH", "agent": "Claude Code", "id": "M-00.1", "summary": "M-00.1 concluída tecnicamente"}
+{"at": "2026-12-17T07:53:07-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-00.1", "summary": "M-00.1: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA"}
+{"at": "2026-12-17T07:53:07-03:00", "action": "REVIEW_REQUEST", "agent": "Claude Code", "id": "M-00.1", "summary": "M-00.1 revisão de encerramento"}
+{"at": "2026-12-17T07:53:08-03:00", "action": "REVIEW_REQUEST", "agent": "Claude Code", "id": "M-00.1", "summary": "M-00.1 revisão de encerramento"}
+{"at": "2026-12-17T07:53:10-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "102 arquivos gerados"}
+{"at": "2026-12-17T07:53:16-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "99 arquivos gerados"}
+{"at": "2026-12-17T07:53:17-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-17-0753.zip (330 arquivos)"}
+{"at": "2026-12-17T07:54:22-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "99 arquivos gerados"}
+{"at": "2026-12-17T07:54:23-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "99 arquivos gerados"}
+{"at": "2026-12-17T07:54:24-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-17-0754.zip (330 arquivos)"}
+{"at": "2026-12-17T08:09:49-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "99 arquivos gerados"}
+{"at": "2026-12-17T08:09:49-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-17-0809.zip (330 arquivos)"}
+{"at": "2026-12-17T08:16:23-03:00", "action": "MISSION_REGISTER", "agent": "Claude Code", "id": "M-00.1A", "summary": "M-00.1A registrada (PLANEJADA)"}
+{"at": "2026-12-17T08:16:23-03:00", "action": "HUMAN_APPROVAL", "agent": "Claude Code", "id": "APR-0003", "summary": "APR-0003 INICIO APROVADO M-00.1A"}
+{"at": "2026-12-17T08:16:23-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Claude Code", "id": "M-00.1A", "summary": "M-00.1A <- APR-0003"}
+{"at": "2026-12-17T08:16:23-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-00.1A", "summary": "M-00.1A: PLANEJADA -> AUTORIZADA"}
+{"at": "2026-12-17T08:16:23-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-00.1A", "summary": "M-00.1A: AUTORIZADA -> EM_EXECUCAO"}
+{"at": "2026-12-17T08:16:23-03:00", "action": "WORK_START", "agent": "Claude Code", "id": "WRK-0003", "summary": "Claude Code iniciou M-00.1A"}
+{"at": "2026-12-17T08:16:23-03:00", "action": "PROMPT_ADD", "agent": "Claude Code", "id": "PRM-0011", "summary": "PRM-0011 preservado"}
+{"at": "2026-12-17T08:16:23-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0001", "summary": "CKP-0001 M-00.1A: backup feito, CLI estendida e testada; início do registro de dados"}
+{"at": "2026-12-17T08:20:15-03:00", "action": "MISSION_REGISTER", "agent": "Claude Code", "id": "M-03.1C", "summary": "M-03.1C registrada (AGUARDANDO_REVISAO_HUMANA)"}
+{"at": "2026-12-17T08:20:15-03:00", "action": "MISSION_RECONCILE", "agent": "Claude Code", "id": "M-03.1C", "summary": "M-03.1C reconciliada (M-00.1A)"}
+{"at": "2026-12-17T08:20:15-03:00", "action": "MISSION_RECONCILE", "agent": "Claude Code", "id": "M-03.1B.2", "summary": "M-03.1B.2 reconciliada (M-00.1A)"}
+{"at": "2026-12-17T08:20:15-03:00", "action": "MISSION_RECONCILE", "agent": "Claude Code", "id": "M-03.1B.1", "summary": "M-03.1B.1 reconciliada (M-00.1A)"}
+{"at": "2026-12-17T08:20:15-03:00", "action": "WORK_FINISH", "agent": "Claude Code", "id": "WRK-0002", "summary": "WRK-0002 CONCLUIDO"}
+{"at": "2026-12-17T08:20:15-03:00", "action": "WORK_NOTE", "agent": "Claude Code", "id": "WRK-0002", "summary": "WRK-0002 nota"}
+{"at": "2026-12-17T08:20:15-03:00", "action": "WORK_HISTORICAL", "agent": "Claude Code", "id": "WRK-0004", "summary": "WRK M-03.1C histórico"}
+{"at": "2026-12-17T08:20:16-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0039", "summary": "53 vulnerabilidades npm audit no premium-react-engine (4 críticas, 23 altas)"}
+{"at": "2026-12-17T08:20:16-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0040", "summary": "Possível inconsistência de cor de fundo ao voltar ao início da página comercial"}
+{"at": "2026-12-17T08:20:16-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0041", "summary": "FPS da página comercial / sem medição em GPU física"}
+{"at": "2026-12-17T08:20:16-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0042", "summary": "Experiência mobile da base Fizzi limitada e sem medição em aparelho real"}
+{"at": "2026-12-17T08:20:16-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0043", "summary": "Comparativo Blender × R3F da M-03.1C sem condições equivalentes"}
+{"at": "2026-12-17T08:20:16-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0044", "summary": "Licenças individuais dos recursos artísticos do Fizzi não verificadas"}
+{"at": "2026-12-17T08:20:16-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0045", "summary": "Testes declarados da M-03.1C sem evidência individual por item"}
+{"at": "2026-12-17T08:20:16-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0046", "summary": "premium-react-engine sem nenhum commit Git (sem checkpoint recuperável)"}
+{"at": "2026-12-17T08:20:16-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0047", "summary": "Integração da memória com nova sessão do Antigravity não testada"}
+{"at": "2026-12-17T08:20:16-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0048", "summary": "Resolução de módulos e tipos fora do projeto (D:\\node_modules)"}
+{"at": "2026-12-17T08:20:16-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0049", "summary": "ERR_INVALID_URL no PrismicNextImage com caminho local"}
+{"at": "2026-12-17T08:20:16-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0050", "summary": "Telemetria R3F com ContactShadows exibia Draws 1 / Tris 2"}
+{"at": "2026-12-17T08:20:16-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0051", "summary": "Overflow horizontal por w-screen (100vw) no Windows"}
+{"at": "2026-12-17T08:20:16-03:00", "action": "ERROR_OCCURRENCE", "agent": "Claude Code", "id": "ERR-0033", "summary": "ERR-0033 reincidência"}
+{"at": "2026-12-17T08:20:17-03:00", "action": "MISSION_RECONCILE", "agent": "Claude Code", "id": "M-03.1C", "summary": "M-03.1C reconciliada (M-00.1A)"}
+{"at": "2026-12-17T08:20:17-03:00", "action": "MISSION_RECONCILE", "agent": "Claude Code", "id": "M-00.1A", "summary": "M-00.1A reconciliada (M-00.1A)"}
+{"at": "2026-12-17T08:22:36-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0002", "summary": "CKP-0002 M-00.1A: reconciliação histórica e riscos registrados (ERR-0039..0051)"}
+{"at": "2026-12-17T08:22:36-03:00", "action": "DECISION_ADD", "agent": "Claude Code", "id": "ADR-0019", "summary": "ADR-0019 Arquitetura Fizzi como referência tecnológica principal [ACEITA]"}
+{"at": "2026-12-17T08:22:36-03:00", "action": "DECISION_ADD", "agent": "Claude Code", "id": "ADR-0020", "summary": "ADR-0020 Prioridade: sites demonstrativos antes da revisão completa de segurança [ACEITA]"}
+{"at": "2026-12-17T08:22:36-03:00", "action": "DECISION_ADD", "agent": "Claude Code", "id": "ADR-0021", "summary": "ADR-0021 Memória universal, checkpoints e protocolo obrigatório para qualquer IA [ACEITA]"}
+{"at": "2026-12-17T08:22:36-03:00", "action": "DECISION_ADD", "agent": "Claude Code", "id": "ADR-0022", "summary": "ADR-0022 Objetivos artísticos permanentes [ACEITA]"}
+{"at": "2026-12-17T08:22:36-03:00", "action": "DECISION_ADD", "agent": "Claude Code", "id": "ADR-0023", "summary": "ADR-0023 Portfólio demonstrativo de 4 sites e sua ordem [PROPOSTA]"}
+{"at": "2026-12-17T08:22:36-03:00", "action": "DECISION_ADD", "agent": "Claude Code", "id": "ADR-0024", "summary": "ADR-0024 Roadmap proposto v1 (fases F0–F9) e matriz com o planejamento oficial [PROPOSTA]"}
+{"at": "2026-12-17T08:22:36-03:00", "action": "PROJECT_UPDATE", "agent": "Claude Code", "id": null, "summary": "project.json: diretrizes de 2026-12-17, propostas, protocolo universal (M-00.1A); versão anterior em .versions/project/"}
+{"at": "2026-12-17T08:22:38-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "122 arquivos gerados"}
+{"at": "2026-12-17T08:22:51-03:00", "action": "PROJECT_UPDATE", "agent": "Claude Code", "id": null, "summary": "project.json: referências corrigidas (portfólio=ADR-0023, roadmap=ADR-0024)"}
+{"at": "2026-12-17T08:22:55-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "122 arquivos gerados"}
+{"at": "2026-12-17T08:23:01-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0003", "summary": "CKP-0003 M-00.1A: ADR-0019..0024 registradas e project.json atualizado (diretrizes, propostas, protocolo)"}
+{"at": "2026-12-17T08:24:00-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0004", "summary": "CKP-0004 M-00.1A: instruções compartilhadas atualizadas (AGENTS 5.1, CLAUDE, SKILL, 00, README; BOM removido)"}
+{"at": "2026-12-17T08:25:25-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "122 arquivos gerados"}
+{"at": "2026-12-17T08:25:50-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0005", "summary": "CKP-0005 M-00.1A: docs 01-04 da missão escritos"}
+{"at": "2026-12-17T08:25:50-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "122 arquivos gerados"}
+{"at": "2026-12-17T08:26:59-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0006", "summary": "CKP-0006 M-00.1A: validação: 55/55 testes, validate 0 FAIL, simulação de interrupção 9/9 (corrigido evento do próprio checkpoint)"}
+{"at": "2026-12-17T08:27:00-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "122 arquivos gerados"}
+{"at": "2026-12-17T08:27:01-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "118 arquivos gerados"}
+{"at": "2026-12-17T08:27:01-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-17-0827.zip (401 arquivos)"}
+{"at": "2026-12-17T08:28:43-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-00.1A", "summary": "M-00.1A: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE"}
+{"at": "2026-12-17T08:28:43-03:00", "action": "MISSION_FINISH", "agent": "Claude Code", "id": "M-00.1A", "summary": "M-00.1A concluída tecnicamente"}
+{"at": "2026-12-17T08:28:43-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-00.1A", "summary": "M-00.1A: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA"}
+{"at": "2026-12-17T08:28:44-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0007", "summary": "CKP-0007 M-00.1A: conclusão técnica"}
+{"at": "2026-12-17T08:28:44-03:00", "action": "REVIEW_REQUEST", "agent": "Claude Code", "id": "M-00.1A", "summary": "M-00.1A revisão de encerramento"}
+{"at": "2026-12-17T08:29:10-03:00", "action": "REVIEW_REQUEST", "agent": "Claude Code", "id": "M-00.1A", "summary": "M-00.1A revisão de encerramento"}
+{"at": "2026-12-17T08:29:15-03:00", "action": "WORK_FINISH", "agent": "Claude Code", "id": "WRK-0003", "summary": "WRK-0003 CONCLUIDO"}
+{"at": "2026-12-17T08:29:19-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "122 arquivos gerados"}
+{"at": "2026-12-17T08:29:37-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "118 arquivos gerados"}
+{"at": "2026-12-17T08:29:39-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-17-0829.zip (407 arquivos)"}
+{"at": "2026-12-17T08:57:58-03:00", "action": "MISSION_REGISTER", "agent": "Claude Code", "id": "M-00.1B", "summary": "M-00.1B registrada (PLANEJADA)"}
+{"at": "2026-12-17T08:58:13-03:00", "action": "HUMAN_APPROVAL", "agent": "Claude Code", "id": "APR-0004", "summary": "APR-0004 INICIO APROVADO M-00.1B"}
+{"at": "2026-12-17T08:58:13-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Claude Code", "id": "M-00.1B", "summary": "M-00.1B <- APR-0004"}
+{"at": "2026-12-17T08:58:13-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-00.1B", "summary": "M-00.1B: PLANEJADA -> AUTORIZADA"}
+{"at": "2026-12-17T08:58:13-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-00.1B", "summary": "M-00.1B: AUTORIZADA -> EM_EXECUCAO"}
+{"at": "2026-12-17T08:58:20-03:00", "action": "WORK_START", "agent": "Claude Code", "id": "WRK-0005", "summary": "Claude Code iniciou M-00.1B"}
+{"at": "2026-12-17T08:58:21-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0008", "summary": "CKP-0008 M-00.1B: escopo WRK-0005 declarado"}
+{"at": "2026-12-17T09:01:51-03:00", "action": "PROMPT_ADD", "agent": "Claude Code", "id": "PRM-0012", "summary": "PRM-0012 preservado (aprovações de 2026-12-17)"}
+{"at": "2026-12-17T09:01:51-03:00", "action": "HUMAN_APPROVAL", "agent": "Claude Code", "id": "APR-0005", "summary": "APR-0005 PLANEJAMENTO APROVADO M-00.1"}
+{"at": "2026-12-17T09:01:52-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Claude Code", "id": "M-00.1", "summary": "M-00.1 <- APR-0005"}
+{"at": "2026-12-17T09:01:52-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-00.1", "summary": "M-00.1: AGUARDANDO_REVISAO_HUMANA -> APROVADA"}
+{"at": "2026-12-17T09:01:52-03:00", "action": "HUMAN_APPROVAL", "agent": "Claude Code", "id": "APR-0006", "summary": "APR-0006 PLANEJAMENTO APROVADO M-00.1A"}
+{"at": "2026-12-17T09:01:52-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Claude Code", "id": "M-00.1A", "summary": "M-00.1A <- APR-0006"}
+{"at": "2026-12-17T09:01:52-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-00.1A", "summary": "M-00.1A: AGUARDANDO_REVISAO_HUMANA -> APROVADA"}
+{"at": "2026-12-17T09:01:52-03:00", "action": "HUMAN_APPROVAL", "agent": "Claude Code", "id": "APR-0007", "summary": "APR-0007 PLANEJAMENTO APROVADO M-00.1A"}
+{"at": "2026-12-17T09:01:52-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Claude Code", "id": "M-00.1A", "summary": "M-00.1A <- APR-0007"}
+{"at": "2026-12-17T09:01:52-03:00", "action": "HUMAN_APPROVAL", "agent": "Claude Code", "id": "APR-0008", "summary": "APR-0008 PLANEJAMENTO APROVADO M-00.1A"}
+{"at": "2026-12-17T09:01:52-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Claude Code", "id": "M-00.1A", "summary": "M-00.1A <- APR-0008"}
+{"at": "2026-12-17T09:01:52-03:00", "action": "HUMAN_APPROVAL", "agent": "Claude Code", "id": "APR-0009", "summary": "APR-0009 REFERENCIA APROVADO M-00.1A"}
+{"at": "2026-12-17T09:01:52-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Claude Code", "id": "M-00.1A", "summary": "M-00.1A <- APR-0009"}
+{"at": "2026-12-17T09:01:52-03:00", "action": "DECISION_ACCEPT", "agent": "Claude Code", "id": "ADR-0023", "summary": "ADR-0023 ACEITA por Samuel (APR-0007)"}
+{"at": "2026-12-17T09:01:52-03:00", "action": "DECISION_ACCEPT", "agent": "Claude Code", "id": "ADR-0024", "summary": "ADR-0024 ACEITA por Samuel (APR-0008)"}
+{"at": "2026-12-17T09:01:52-03:00", "action": "REFERENCE_APPROVE", "agent": "Claude Code", "id": "REF-0001", "summary": "REF-0001 aprovada por Samuel (APR-0009)"}
+{"at": "2026-12-17T09:01:52-03:00", "action": "REFERENCE_APPROVE", "agent": "Claude Code", "id": "REF-0002", "summary": "REF-0002 aprovada por Samuel (APR-0009)"}
+{"at": "2026-12-17T09:01:52-03:00", "action": "REFERENCE_APPROVE", "agent": "Claude Code", "id": "REF-0005", "summary": "REF-0005 aprovada por Samuel (APR-0009)"}
+{"at": "2026-12-17T09:01:52-03:00", "action": "REFERENCE_APPROVE", "agent": "Claude Code", "id": "REF-0006", "summary": "REF-0006 aprovada por Samuel (APR-0009)"}
+{"at": "2026-12-17T09:01:52-03:00", "action": "REFERENCE_APPROVE", "agent": "Claude Code", "id": "REF-0011", "summary": "REF-0011 aprovada por Samuel (APR-0009)"}
+{"at": "2026-12-17T09:01:58-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0009", "summary": "CKP-0009 M-00.1B: aprovações registradas"}
+{"at": "2026-12-17T09:02:32-03:00", "action": "REQUIREMENT_ADD", "agent": "Claude Code", "id": "REQ-IDI", "summary": "REQ-IDI registrado (16 itens obrigatórios)"}
+{"at": "2026-12-17T09:02:32-03:00", "action": "REQUIREMENT_ADD", "agent": "Claude Code", "id": "REQ-ASS", "summary": "REQ-ASS registrado (6 itens obrigatórios)"}
+{"at": "2026-12-17T09:02:32-03:00", "action": "BASELINE_ADD", "agent": "Claude Code", "id": null, "summary": "baseline: +22 requisitos universais (REQ-IDI, REQ-ASS)"}
+{"at": "2026-12-17T09:02:32-03:00", "action": "DECISION_ADD", "agent": "Claude Code", "id": "ADR-0025", "summary": "ADR-0025 Requisitos universais de todos os sites: idioma pt-BR e assinatura [ACEITA]"}
+{"at": "2026-12-17T09:02:32-03:00", "action": "DECISION_ADD", "agent": "Claude Code", "id": "ADR-0026", "summary": "ADR-0026 Decisões complementares de 2026-12-17 (Prismic, staging, Nuxt, validador, segurança, isolamento) [ACEITA]"}
+{"at": "2026-12-17T09:02:32-03:00", "action": "DECISION_ADD", "agent": "Claude Code", "id": "ADR-0027", "summary": "ADR-0027 Commit LOCAL inicial do premium-react-engine como ponto de recuperação [ACEITA]"}
+{"at": "2026-12-17T09:02:32-03:00", "action": "TEST_ADD", "agent": "Claude Code", "id": "TST-0109", "summary": "TST-0109 Requisitos universais presentes na fonte, contextos, regras, critérios e instruções"}
+{"at": "2026-12-17T09:02:32-03:00", "action": "TEST_ADD", "agent": "Claude Code", "id": "TST-0110", "summary": "TST-0110 Verificador estático do site: <html lang=\"pt-BR\"> e assinatura no rodapé"}
+{"at": "2026-12-17T09:02:32-03:00", "action": "TEST_ADD", "agent": "Claude Code", "id": "TST-0111", "summary": "TST-0111 Verificador em execução: lang, assinatura no rodapé visível e legível em desktop e celular"}
+{"at": "2026-12-17T09:02:32-03:00", "action": "TEST_ADD", "agent": "Claude Code", "id": "TST-0112", "summary": "TST-0112 Testes unitários dos requisitos universais (memória e verificadores)"}
+{"at": "2026-12-17T09:02:32-03:00", "action": "RULE_ADD", "agent": "Claude Code", "id": "REG-0013", "summary": "REG-0013 requisitos universais dos sites"}
+{"at": "2026-12-17T09:03:04-03:00", "action": "PROJECT_UPDATE", "agent": "Claude Code", "id": null, "summary": "project.json: aprovações de 2026-12-17 (ADR-0023/0024), requisitos universais, decisões complementares, próxima fase F1 (M-00.1B); versão anterior em .versions/project/"}
+{"at": "2026-12-17T09:03:36-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "125 arquivos gerados"}
+{"at": "2026-12-17T09:08:47-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0052", "summary": "premium-react-engine (base Fizzi) não cumpre os requisitos universais: lang=\"en\" e sem assinatura"}
+{"at": "2026-12-17T09:08:52-03:00", "action": "ERROR_LINK_TEST", "agent": "Claude Code", "id": "ERR-0052", "summary": "ERR-0052 <- TST-0110"}
+{"at": "2026-12-17T09:08:53-03:00", "action": "ERROR_LINK_TEST", "agent": "Claude Code", "id": "ERR-0052", "summary": "ERR-0052 <- TST-0111"}
+{"at": "2026-12-17T09:08:54-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0010", "summary": "CKP-0010 M-00.1B: requisitos universais e verificações preventivas"}
+{"at": "2026-12-17T09:10:20-03:00", "action": "ERROR_SOLVE", "agent": "Claude Code", "id": "ERR-0046", "summary": "ERR-0046 -> CORRIGIDO"}
+{"at": "2026-12-17T09:10:28-03:00", "action": "TEST_ADD", "agent": "Claude Code", "id": "TST-0113", "summary": "TST-0113 checkpoint Git do premium-react-engine"}
+{"at": "2026-12-17T09:10:28-03:00", "action": "ERROR_LINK_TEST", "agent": "Claude Code", "id": "ERR-0046", "summary": "ERR-0046: teste preventivo TST-0113 (corrige vínculo com TST-0112)"}
+{"at": "2026-12-17T09:10:44-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "126 arquivos gerados"}
+{"at": "2026-12-17T09:12:14-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-00.1B", "summary": "M-00.1B: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE"}
+{"at": "2026-12-17T09:12:14-03:00", "action": "MISSION_FINISH", "agent": "Claude Code", "id": "M-00.1B", "summary": "M-00.1B concluída tecnicamente"}
+{"at": "2026-12-17T09:12:14-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-00.1B", "summary": "M-00.1B: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA"}
+{"at": "2026-12-17T09:12:14-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0011", "summary": "CKP-0011 M-00.1B: conclusão técnica"}
+{"at": "2026-12-17T09:12:14-03:00", "action": "REVIEW_REQUEST", "agent": "Claude Code", "id": "M-00.1B", "summary": "M-00.1B revisão de encerramento"}
+{"at": "2026-12-17T09:12:14-03:00", "action": "WORK_FINISH", "agent": "Claude Code", "id": "WRK-0005", "summary": "WRK-0005 CONCLUIDO"}
+{"at": "2026-12-17T09:12:17-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "126 arquivos gerados"}
+{"at": "2026-12-17T09:12:18-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "122 arquivos gerados"}
+{"at": "2026-12-17T09:12:22-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-17-0912.zip (468 arquivos)"}
+{"at": "2026-12-17T09:13:19-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0012", "summary": "CKP-0012 M-00.1B: encerramento"}
+{"at": "2026-12-17T09:13:20-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "126 arquivos gerados"}
+{"at": "2026-12-17T09:13:22-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "122 arquivos gerados"}
+{"at": "2026-12-17T09:13:23-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-17-0913.zip (469 arquivos)"}
+{"at": "2026-12-17T09:20:28-03:00", "action": "MISSION_REGISTER", "agent": "Claude Code", "id": "M-00.1C", "summary": "M-00.1C registrada (PLANEJADA)"}
+{"at": "2026-12-17T09:20:28-03:00", "action": "HUMAN_APPROVAL", "agent": "Claude Code", "id": "APR-0010", "summary": "APR-0010 INICIO APROVADO M-00.1C"}
+{"at": "2026-12-17T09:20:28-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Claude Code", "id": "M-00.1C", "summary": "M-00.1C <- APR-0010"}
+{"at": "2026-12-17T09:20:31-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-00.1C", "summary": "M-00.1C: PLANEJADA -> AUTORIZADA"}
+{"at": "2026-12-17T09:20:31-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-00.1C", "summary": "M-00.1C: AUTORIZADA -> EM_EXECUCAO"}
+{"at": "2026-12-17T09:20:31-03:00", "action": "WORK_START", "agent": "Claude Code", "id": "WRK-0006", "summary": "Claude Code iniciou M-00.1C"}
+{"at": "2026-12-17T09:20:31-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0013", "summary": "CKP-0013 M-00.1C: escopo WRK-0006 declarado"}
+{"at": "2026-12-17T09:20:45-03:00", "action": "MISSION_REGISTER", "agent": "Claude Code", "id": "M-F1", "summary": "M-F1 registrada (PLANEJADA)"}
+{"at": "2026-12-17T09:20:45-03:00", "action": "HUMAN_APPROVAL", "agent": "Claude Code", "id": "APR-0011", "summary": "APR-0011 INICIO APROVADO M-F1"}
+{"at": "2026-12-17T09:20:45-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Claude Code", "id": "M-F1", "summary": "M-F1 <- APR-0011"}
+{"at": "2026-12-17T09:20:53-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-F1", "summary": "M-F1: PLANEJADA -> AUTORIZADA"}
+{"at": "2026-12-17T09:20:53-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0014", "summary": "CKP-0014 M-00.1C: PRM-0013 preservado; M-00.1C (APR-0010) em execução; M-F1 registrada e AUTORIZADA (APR-0011, executor Antigravity)"}
+{"at": "2026-12-17T09:21:10-03:00", "action": "DECISION_ADD", "agent": "Claude Code", "id": "ADR-0028", "summary": "ADR-0028 Roadmap oficial F0→F1→F3→F4→F2→F5→F6→F7→F8→F9 e início da F1 pelo Antigravity [PROPOSTA]"}
+{"at": "2026-12-17T09:21:10-03:00", "action": "DECISION_ADD", "agent": "Claude Code", "id": "ADR-0029", "summary": "ADR-0029 Figma como ferramenta de direção artística e planejamento visual (MCP em validação) [PROPOSTA]"}
+{"at": "2026-12-17T09:21:19-03:00", "action": "DECISION_ACCEPT", "agent": "Claude Code", "id": "ADR-0028", "summary": "ADR-0028 ACEITA por Samuel (APR-0011)"}
+{"at": "2026-12-17T09:21:20-03:00", "action": "DECISION_ACCEPT", "agent": "Claude Code", "id": "ADR-0029", "summary": "ADR-0029 ACEITA por Samuel (APR-0010)"}
+{"at": "2026-12-17T09:22:28-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "128 arquivos gerados"}
+{"at": "2026-12-17T09:22:53-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0015", "summary": "CKP-0015 M-00.1C: ADR-0028/0029 ACEITAS; project.json com roadmap oficial, F1 autorizada e Figma; renderização por fase na CLI; build rev 126; validate 0 FAIL; testes 61/61"}
+{"at": "2026-12-17T09:24:04-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "128 arquivos gerados"}
+{"at": "2026-12-17T09:24:40-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-00.1C", "summary": "M-00.1C: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE"}
+{"at": "2026-12-17T09:24:40-03:00", "action": "MISSION_FINISH", "agent": "Claude Code", "id": "M-00.1C", "summary": "M-00.1C concluída tecnicamente"}
+{"at": "2026-12-17T09:24:40-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-00.1C", "summary": "M-00.1C: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA"}
+{"at": "2026-12-17T09:24:40-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0016", "summary": "CKP-0016 M-00.1C: conclusão técnica"}
+{"at": "2026-12-17T09:24:40-03:00", "action": "REVIEW_REQUEST", "agent": "Claude Code", "id": "M-00.1C", "summary": "M-00.1C revisão de encerramento"}
+{"at": "2026-12-17T09:24:46-03:00", "action": "WORK_FINISH", "agent": "Claude Code", "id": "WRK-0006", "summary": "WRK-0006 CONCLUIDO"}
+{"at": "2026-12-17T09:24:46-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0017", "summary": "CKP-0017 M-00.1C: encerramento"}
+{"at": "2026-12-17T09:24:47-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "128 arquivos gerados"}
+{"at": "2026-12-17T09:24:50-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "124 arquivos gerados"}
+{"at": "2026-12-17T09:24:51-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-17-0924.zip (498 arquivos)"}
+{"at": "2026-12-17T09:33:16-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F1", "summary": "M-F1: AUTORIZADA -> EM_EXECUCAO"}
+{"at": "2026-12-17T09:33:17-03:00", "action": "WORK_START", "agent": "Antigravity", "id": "WRK-0007", "summary": "Antigravity iniciou M-F1"}
+{"at": "2026-12-17T09:33:17-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0018", "summary": "CKP-0018 M-F1: escopo WRK-0007 declarado"}
+{"at": "2026-12-17T09:33:53-03:00", "action": "ERROR_SOLVE", "agent": "Antigravity", "id": "ERR-0047", "summary": "ERR-0047 -> CORRIGIDO"}
+{"at": "2026-12-17T09:33:54-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0019", "summary": "CKP-0019 M-F1: inicio-e-validacao-protocolo"}
+{"at": "2026-12-17T10:03:25-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0020", "summary": "CKP-0020 M-F1: diagnostico-gpu-e-reproducao-err0040"}
+{"at": "2026-12-17T10:05:50-03:00", "action": "ERROR_OCCURRENCE", "agent": "Antigravity", "id": "ERR-0033", "summary": "ERR-0033 reincidência"}
+{"at": "2026-12-17T10:05:51-03:00", "action": "ERROR_OCCURRENCE", "agent": "Antigravity", "id": "ERR-0040", "summary": "ERR-0040 reincidência"}
+{"at": "2026-12-17T10:05:51-03:00", "action": "ERROR_ADD", "agent": "Antigravity", "id": "ERR-0053", "summary": "SkyDive Clouds busca cloud.png em CDN externo (rawcdn.githack.com)"}
+{"at": "2026-12-17T10:05:52-03:00", "action": "ERROR_SOLVE", "agent": "Antigravity", "id": "ERR-0044", "summary": "ERR-0044 -> CORRIGIDO"}
+{"at": "2026-12-17T10:22:12-03:00", "action": "ERROR_SOLVE", "agent": "Antigravity", "id": "ERR-0040", "summary": "ERR-0040 -> CORRIGIDO"}
+{"at": "2026-12-17T10:22:12-03:00", "action": "ERROR_SOLVE", "agent": "Antigravity", "id": "ERR-0053", "summary": "ERR-0053 -> CORRIGIDO"}
+{"at": "2026-12-17T10:22:13-03:00", "action": "ERROR_SOLVE", "agent": "Antigravity", "id": "ERR-0052", "summary": "ERR-0052 -> CORRIGIDO"}
+{"at": "2026-12-17T10:22:13-03:00", "action": "ERROR_SOLVE", "agent": "Antigravity", "id": "ERR-0045", "summary": "ERR-0045 -> CORRIGIDO"}
+{"at": "2026-12-17T10:22:14-03:00", "action": "ERROR_SOLVE", "agent": "Antigravity", "id": "ERR-0041", "summary": "ERR-0041 -> CORRIGIDO"}
+{"at": "2026-12-17T10:22:14-03:00", "action": "ERROR_OCCURRENCE", "agent": "Antigravity", "id": "ERR-0042", "summary": "ERR-0042 reincidência"}
+{"at": "2026-12-17T10:22:35-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0021", "summary": "CKP-0021 M-F1: conclusao-tecnica-f1"}
+{"at": "2026-12-17T10:22:35-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F1", "summary": "M-F1: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE"}
+{"at": "2026-12-17T10:22:35-03:00", "action": "MISSION_FINISH", "agent": "Antigravity", "id": "M-F1", "summary": "M-F1 concluída tecnicamente"}
+{"at": "2026-12-17T10:22:35-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F1", "summary": "M-F1: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA"}
+{"at": "2026-12-17T10:22:35-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0022", "summary": "CKP-0022 M-F1: conclusão técnica"}
+{"at": "2026-12-17T10:22:35-03:00", "action": "REVIEW_REQUEST", "agent": "Antigravity", "id": "M-F1", "summary": "M-F1 revisão de encerramento"}
+{"at": "2026-12-17T10:22:36-03:00", "action": "WORK_FINISH", "agent": "Antigravity", "id": "WRK-0007", "summary": "WRK-0007 CONCLUIDO"}
+{"at": "2026-12-17T10:22:55-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "129 arquivos gerados"}
+{"at": "2026-12-17T10:23:00-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "125 arquivos gerados"}
+{"at": "2026-12-17T10:23:05-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-17-1023.zip (522 arquivos)"}
+{"at": "2026-12-17T10:43:25-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "125 arquivos gerados"}
+{"at": "2026-12-17T10:43:30-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-17-1043.zip (522 arquivos)"}
+{"at": "2026-12-17T10:43:51-03:00", "action": "WORK_START", "agent": "Claude Code", "id": "WRK-0008", "summary": "Claude Code iniciou M-F1"}
+{"at": "2026-12-17T10:43:51-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0023", "summary": "CKP-0023 M-F1: escopo WRK-0008 declarado"}
+{"at": "2026-12-17T10:43:57-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0024", "summary": "CKP-0024 M-F1: Auditoria tecnica F1 concluida (diff, testes, FPS, achados A-F)"}
+{"at": "2026-12-17T10:45:21-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0054", "summary": "Travamento de 100 a 217 ms na primeira entrada da rolagem (compilacao sincrona de shaders)"}
+{"at": "2026-12-17T10:45:21-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0055", "summary": "Abertura mobile sem o produto 3D na primeira tela"}
+{"at": "2026-12-17T10:45:22-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0056", "summary": "Imagem alternativa mobile all-cans-bunched.png com 2.091.717 bytes"}
+{"at": "2026-12-17T10:45:22-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0057", "summary": "Verificadores de idioma nao cobrem SVG vetorizado, imagens, texturas, canvas e 3D (falso PASS)"}
+{"at": "2026-12-17T10:45:22-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0058", "summary": "Licenca dos HDRIs lobby.hdr e field.hdr apenas presumida"}
+{"at": "2026-12-17T10:45:32-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0059", "summary": "Textos herdados do Fizzi com alegacoes de saude e nutricao"}
+{"at": "2026-12-17T10:45:32-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0060", "summary": "Licenca GSAP restringe uso em ferramenta visual sem codigo concorrente da Webflow"}
+{"at": "2026-12-17T10:46:35-03:00", "action": "DECISION_ADD", "agent": "Claude Code", "id": "ADR-0030", "summary": "ADR-0030 F3 passa a ser vitaminas em gomas e todos os produtos demonstrativos usam so a marca S. Tarif [PROPOSTA]"}
+{"at": "2026-12-17T10:46:35-03:00", "action": "DECISION_ADD", "agent": "Claude Code", "id": "ADR-0031", "summary": "ADR-0031 Direcao artistica universal de todos os sites [PROPOSTA]"}
+{"at": "2026-12-17T10:48:11-03:00", "action": "AI_VALIDATION", "agent": "Claude Code", "id": "VAL-0004", "summary": "VAL-0004 APROVADO_COM_RESSALVAS_TECNICAS M-F1"}
+{"at": "2026-12-17T10:48:11-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0025", "summary": "CKP-0025 M-F1: Memoria atualizada (PRM-0014, ERR-0054..0060, ADR-0030/0031 PROPOSTA, F3 vitaminas, Figma 3 niveis, relatorio)"}
+{"at": "2026-12-17T10:48:13-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "136 arquivos gerados"}
+{"at": "2026-12-17T10:48:23-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "136 arquivos gerados"}
+{"at": "2026-12-17T10:49:01-03:00", "action": "WORK_FINISH", "agent": "Claude Code", "id": "WRK-0008", "summary": "WRK-0008 CONCLUIDO"}
+{"at": "2026-12-17T10:49:02-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "136 arquivos gerados"}
+{"at": "2026-12-17T10:49:04-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "132 arquivos gerados"}
+{"at": "2026-12-17T10:49:06-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-17-1049.zip (548 arquivos)"}
+{"at": "2026-12-17T10:59:58-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "132 arquivos gerados"}
+{"at": "2026-12-17T11:00:02-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-17-1059.zip (548 arquivos)"}
+{"at": "2026-12-17T11:01:59-03:00", "action": "WORK_START", "agent": "Antigravity", "id": "WRK-0009", "summary": "Antigravity iniciou M-F1"}
+{"at": "2026-12-17T11:02:01-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0026", "summary": "CKP-0026 M-F1: escopo WRK-0009 declarado"}
+{"at": "2026-12-17T11:03:48-03:00", "action": "MISSION_REGISTER", "agent": "Antigravity", "id": "M-F3.1", "summary": "M-F3.1 registrada (PLANEJADA)"}
+{"at": "2026-12-17T11:03:48-03:00", "action": "MISSION_REGISTER", "agent": "Antigravity", "id": "M-F3.2", "summary": "M-F3.2 registrada (PLANEJADA)"}
+{"at": "2026-12-17T11:03:49-03:00", "action": "MISSION_REGISTER", "agent": "Antigravity", "id": "M-F3.3", "summary": "M-F3.3 registrada (PLANEJADA)"}
+{"at": "2026-12-17T11:03:49-03:00", "action": "MISSION_REGISTER", "agent": "Antigravity", "id": "M-F3.4", "summary": "M-F3.4 registrada (PLANEJADA)"}
+{"at": "2026-12-17T11:03:50-03:00", "action": "MISSION_REGISTER", "agent": "Antigravity", "id": "M-F3.5", "summary": "M-F3.5 registrada (PLANEJADA)"}
+{"at": "2026-12-17T11:03:50-03:00", "action": "MISSION_REGISTER", "agent": "Antigravity", "id": "M-F3.6", "summary": "M-F3.6 registrada (PLANEJADA)"}
+{"at": "2026-12-17T11:03:51-03:00", "action": "MISSION_REGISTER", "agent": "Antigravity", "id": "M-F3.7", "summary": "M-F3.7 registrada (PLANEJADA)"}
+{"at": "2026-12-17T11:03:52-03:00", "action": "MISSION_REGISTER", "agent": "Antigravity", "id": "M-F3.8", "summary": "M-F3.8 registrada (PLANEJADA)"}
+{"at": "2026-12-17T11:03:53-03:00", "action": "MISSION_REGISTER", "agent": "Antigravity", "id": "M-F3.9", "summary": "M-F3.9 registrada (PLANEJADA)"}
+{"at": "2026-12-17T11:04:16-03:00", "action": "HUMAN_APPROVAL", "agent": "Antigravity", "id": "APR-0012", "summary": "APR-0012 VISUAL APROVADO_COM_RESSALVAS M-F1"}
+{"at": "2026-12-17T11:04:16-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Antigravity", "id": "M-F1", "summary": "M-F1 <- APR-0012"}
+{"at": "2026-12-17T11:04:17-03:00", "action": "HUMAN_APPROVAL", "agent": "Antigravity", "id": "APR-0013", "summary": "APR-0013 PLANEJAMENTO APROVADO M-F1"}
+{"at": "2026-12-17T11:04:17-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Antigravity", "id": "M-F1", "summary": "M-F1 <- APR-0013"}
+{"at": "2026-12-17T11:04:17-03:00", "action": "DECISION_ACCEPT", "agent": "Antigravity", "id": "ADR-0030", "summary": "ADR-0030 ACEITA por Samuel (APR-0013)"}
+{"at": "2026-12-17T11:04:18-03:00", "action": "DECISION_ACCEPT", "agent": "Antigravity", "id": "ADR-0031", "summary": "ADR-0031 ACEITA por Samuel (APR-0013)"}
+{"at": "2026-12-17T11:04:18-03:00", "action": "HUMAN_APPROVAL", "agent": "Antigravity", "id": "APR-0014", "summary": "APR-0014 INICIO APROVADO M-F3.1"}
+{"at": "2026-12-17T11:04:18-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Antigravity", "id": "M-F3.1", "summary": "M-F3.1 <- APR-0014"}
+{"at": "2026-12-17T11:04:19-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F1", "summary": "M-F1: AGUARDANDO_REVISAO_HUMANA -> APROVADA"}
+{"at": "2026-12-17T11:04:20-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F3.1", "summary": "M-F3.1: PLANEJADA -> AUTORIZADA"}
+{"at": "2026-12-17T11:05:10-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0027", "summary": "CKP-0027 M-F3.1: M-F1 aprovada com ressalvas (APR-0012), commit local 34a0f04 concluído, ADR-0030/ADR-0031 aceitas (APR-0013), F3.1-F3.9 registradas e M-F3.1 autorizada (APR-0014)."}
+{"at": "2026-12-17T11:05:11-03:00", "action": "WORK_FINISH", "agent": "Antigravity", "id": "WRK-0009", "summary": "WRK-0009 CONCLUIDO"}
+{"at": "2026-12-17T11:05:17-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "145 arquivos gerados"}
+{"at": "2026-12-17T11:05:54-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "141 arquivos gerados"}
+{"at": "2026-12-17T11:05:57-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-17-1105.zip (582 arquivos)"}
+{"at": "2026-12-17T11:11:12-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F3.1", "summary": "M-F3.1: AUTORIZADA -> EM_EXECUCAO"}
+{"at": "2026-12-17T11:11:12-03:00", "action": "WORK_START", "agent": "Antigravity", "id": "WRK-0010", "summary": "Antigravity iniciou M-F3.1"}
+{"at": "2026-12-17T11:11:12-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0028", "summary": "CKP-0028 M-F3.1: escopo WRK-0010 declarado"}
+{"at": "2026-12-17T11:27:04-03:00", "action": "DECISION_ADD", "agent": "Antigravity", "id": "ADR-0032", "summary": "ADR-0032 Proposta artística do Site 01 (S. Tarif — Vitaminas em Gomas): Pureza, Prisma (recomendada) e Fluidez [PROPOSTA]"}
+{"at": "2026-12-17T11:27:05-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F3.1", "summary": "M-F3.1: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE"}
+{"at": "2026-12-17T11:27:05-03:00", "action": "MISSION_FINISH", "agent": "Antigravity", "id": "M-F3.1", "summary": "M-F3.1 concluída tecnicamente"}
+{"at": "2026-12-17T11:27:05-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F3.1", "summary": "M-F3.1: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA"}
+{"at": "2026-12-17T11:27:07-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0029", "summary": "CKP-0029 M-F3.1: conclusão técnica"}
+{"at": "2026-12-17T11:27:07-03:00", "action": "REVIEW_REQUEST", "agent": "Antigravity", "id": "M-F3.1", "summary": "M-F3.1 revisão de encerramento"}
+{"at": "2026-12-17T11:27:08-03:00", "action": "WORK_FINISH", "agent": "Antigravity", "id": "WRK-0010", "summary": "WRK-0010 CONCLUIDO"}
+{"at": "2026-12-17T11:27:12-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "145 arquivos gerados"}
+{"at": "2026-12-17T11:27:36-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "141 arquivos gerados"}
+{"at": "2026-12-17T11:27:40-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-17-1127.zip (592 arquivos)"}
+{"at": "2026-12-17T11:44:46-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "141 arquivos gerados"}
+{"at": "2026-12-17T11:44:49-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-17-1144.zip (592 arquivos)"}
+{"at": "2026-12-17T11:46:55-03:00", "action": "HUMAN_APPROVAL", "agent": "Antigravity", "id": "APR-0015", "summary": "APR-0015 VISUAL REPROVADO M-F3.1"}
+{"at": "2026-12-17T11:46:55-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Antigravity", "id": "M-F3.1", "summary": "M-F3.1 <- APR-0015"}
+{"at": "2026-12-17T11:46:56-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F3.1", "summary": "M-F3.1: AGUARDANDO_REVISAO_HUMANA -> EM_REVISAO"}
+{"at": "2026-12-17T11:46:56-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F3.1", "summary": "M-F3.1: EM_REVISAO -> AUTORIZADA"}
+{"at": "2026-12-17T11:46:57-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F3.1", "summary": "M-F3.1: AUTORIZADA -> EM_EXECUCAO"}
+{"at": "2026-12-17T11:46:57-03:00", "action": "WORK_START", "agent": "Antigravity", "id": "WRK-0011", "summary": "Antigravity iniciou M-F3.1"}
+{"at": "2026-12-17T11:46:57-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0030", "summary": "CKP-0030 M-F3.1: escopo WRK-0011 declarado"}
+{"at": "2026-12-17T11:46:58-03:00", "action": "ERROR_ADD", "agent": "Antigravity", "id": "ERR-0061", "summary": "Produto tridimensional apresentado dentro de uma fotografia retangular desconectada do ambiente"}
+{"at": "2026-12-17T11:50:20-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0031", "summary": "CKP-0031 M-F3.1: Rodada 02 iniciada: ERR-0061, REQ-AMB (baseline) e REG-0006 registrados; Figma verificado no limite Starter."}
+{"at": "2026-12-17T11:56:29-03:00", "action": "DECISION_ADD", "agent": "Antigravity", "id": "ADR-0033", "summary": "ADR-0033 Proposta D — Fusão Fluida Integrada (60% Fluidez, 30% Pureza, 10% Prisma) para o Site 01 S. Tarif [PROPOSTA]"}
+{"at": "2026-12-17T11:56:29-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F3.1", "summary": "M-F3.1: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE"}
+{"at": "2026-12-17T11:56:29-03:00", "action": "MISSION_FINISH", "agent": "Antigravity", "id": "M-F3.1", "summary": "M-F3.1 concluída tecnicamente"}
+{"at": "2026-12-17T11:56:30-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F3.1", "summary": "M-F3.1: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA"}
+{"at": "2026-12-17T11:56:30-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0032", "summary": "CKP-0032 M-F3.1: conclusão técnica"}
+{"at": "2026-12-17T11:56:30-03:00", "action": "REVIEW_REQUEST", "agent": "Antigravity", "id": "M-F3.1", "summary": "M-F3.1 revisão de encerramento"}
+{"at": "2026-12-17T11:56:30-03:00", "action": "WORK_FINISH", "agent": "Antigravity", "id": "WRK-0011", "summary": "WRK-0011 CONCLUIDO"}
+{"at": "2026-12-17T11:57:27-03:00", "action": "ERROR_PROPOSE", "agent": "Antigravity", "id": "ERR-0061", "summary": "ERR-0061 solução proposta"}
+{"at": "2026-12-17T11:57:28-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "147 arquivos gerados"}
+{"at": "2026-12-17T11:57:48-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "143 arquivos gerados"}
+{"at": "2026-12-17T11:57:49-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-17-1157.zip (613 arquivos)"}
+{"at": "2026-12-17T11:59:00-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0033", "summary": "CKP-0033 M-F3.1: M-F3.1 Rodada 02 concluída tecnicamente: Proposta D (sem fundo retangular), 20 capturas validadas, galeria HTML testada (20/20 OK), ERR-0061/REQ-AMB/REG-0006 e plano R3F gravados."}
+{"at": "2026-12-17T11:59:01-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "147 arquivos gerados"}
+{"at": "2026-12-17T11:59:05-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "143 arquivos gerados"}
+{"at": "2026-12-17T11:59:08-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-17-1159.zip (614 arquivos)"}
+{"at": "2026-12-17T12:14:15-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "143 arquivos gerados"}
+{"at": "2026-12-17T12:14:16-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-17-1214.zip (614 arquivos)"}
+{"at": "2026-12-17T12:16:02-03:00", "action": "MISSION_REGISTER", "agent": "Antigravity", "id": "M-F3.1A", "summary": "M-F3.1A registrada (PLANEJADA)"}
+{"at": "2026-12-17T12:16:02-03:00", "action": "HUMAN_APPROVAL", "agent": "Antigravity", "id": "APR-0016", "summary": "APR-0016 INICIO APROVADO M-F3.1A"}
+{"at": "2026-12-17T12:16:02-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Antigravity", "id": "M-F3.1A", "summary": "M-F3.1A <- APR-0016"}
+{"at": "2026-12-17T12:16:03-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F3.1A", "summary": "M-F3.1A: PLANEJADA -> AUTORIZADA"}
+{"at": "2026-12-17T12:16:03-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F3.1A", "summary": "M-F3.1A: AUTORIZADA -> EM_EXECUCAO"}
+{"at": "2026-12-17T12:16:04-03:00", "action": "WORK_START", "agent": "Antigravity", "id": "WRK-0012", "summary": "Antigravity iniciou M-F3.1A"}
+{"at": "2026-12-17T12:16:04-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0034", "summary": "CKP-0034 M-F3.1A: escopo WRK-0012 declarado"}
+{"at": "2026-12-17T12:17:45-03:00", "action": "HUMAN_APPROVAL", "agent": "Antigravity", "id": "APR-0017", "summary": "APR-0017 VISUAL REPROVADO M-F3.1"}
+{"at": "2026-12-17T12:17:45-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Antigravity", "id": "M-F3.1", "summary": "M-F3.1 <- APR-0017"}
+{"at": "2026-12-17T12:18:04-03:00", "action": "ERROR_ADD", "agent": "Antigravity", "id": "ERR-0062", "summary": "Simplificacao artistica em prototipagem vetorial 2D/SVG (esferas, vidro e liquido sem realismo)"}
+{"at": "2026-12-17T12:18:37-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0035", "summary": "CKP-0035 M-F3.1A: ERR-0062 e APR-0017 registrados; iniciando Ciclo 01 (geometria do frasco e rosca)"}
+{"at": "2026-12-17T12:23:57-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0036", "summary": "CKP-0036 M-F3.1A: Ciclo 01 concluido e inspecionado (antes/depois clay + rosca); iniciando Ciclo 02"}
+{"at": "2026-12-17T12:47:01-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0037", "summary": "CKP-0037 M-F3.1A: Ciclo 02 concluido e validado visualmente (vidro, cromo/acetinado, gomas 4x3, rotulo, morango); iniciando Ciclo 03"}
+{"at": "2026-12-17T12:59:20-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0038", "summary": "CKP-0038 M-F3.1A: Ciclo 03 concluido (iluminacao A/B/C, aberto com rosca, dispersao, frutas, agua 3D); iniciando Ciclo 04 final"}
+{"at": "2026-12-17T13:31:21-03:00", "action": "DECISION_ADD", "agent": "Antigravity", "id": "ADR-0034", "summary": "ADR-0034 Direcao artistica 3D realista S. Tarif (Cycles/AgX, Luz B hero e pipeline WebGL) [PROPOSTA]"}
+{"at": "2026-12-17T13:31:22-03:00", "action": "AI_VALIDATION", "agent": "Antigravity", "id": "VAL-0005", "summary": "VAL-0005 PASS M-F3.1A"}
+{"at": "2026-12-17T13:31:53-03:00", "action": "ERROR_SOLVE", "agent": "Antigravity", "id": "ERR-0062", "summary": "ERR-0062 -> CORRIGIDO"}
+{"at": "2026-12-17T13:31:53-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F3.1A", "summary": "M-F3.1A: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE"}
+{"at": "2026-12-17T13:31:53-03:00", "action": "MISSION_FINISH", "agent": "Antigravity", "id": "M-F3.1A", "summary": "M-F3.1A concluída tecnicamente"}
+{"at": "2026-12-17T13:31:53-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F3.1A", "summary": "M-F3.1A: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA"}
+{"at": "2026-12-17T13:31:55-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0039", "summary": "CKP-0039 M-F3.1A: conclusão técnica"}
+{"at": "2026-12-17T13:31:55-03:00", "action": "REVIEW_REQUEST", "agent": "Antigravity", "id": "M-F3.1A", "summary": "M-F3.1A revisão de encerramento"}
+{"at": "2026-12-17T13:31:56-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0040", "summary": "CKP-0040 M-F3.1A: M-F3.1A finalizada tecnicamente (4 ciclos, 16 renders, galeria HTML, memoria validada e backup gerado)"}
+{"at": "2026-12-17T13:32:02-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "149 arquivos gerados"}
+{"at": "2026-12-17T13:32:06-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "145 arquivos gerados"}
+{"at": "2026-12-17T13:32:13-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-17-1332.zip (641 arquivos)"}
+{"at": "2026-12-17T13:32:50-03:00", "action": "WORK_FINISH", "agent": "Claude Code", "id": "WRK-0012", "summary": "WRK-0012 CONCLUIDO"}
+{"at": "2026-12-17T13:32:51-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "149 arquivos gerados"}
+{"at": "2026-12-17T13:32:54-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "145 arquivos gerados"}
+{"at": "2026-12-17T13:32:57-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-17-1332.zip (642 arquivos)"}
+{"at": "2026-12-17T13:48:48-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "145 arquivos gerados"}
+{"at": "2026-12-17T13:48:51-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-17-1348.zip (642 arquivos)"}
+{"at": "2026-12-17T13:49:52-03:00", "action": "HUMAN_APPROVAL", "agent": "Antigravity", "id": "APR-0018", "summary": "APR-0018 INICIO APROVADO M-F3.2"}
+{"at": "2026-12-17T13:49:52-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Antigravity", "id": "M-F3.2", "summary": "M-F3.2 <- APR-0018"}
+{"at": "2026-12-17T13:49:53-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F3.2", "summary": "M-F3.2: PLANEJADA -> AUTORIZADA"}
+{"at": "2026-12-17T13:50:21-03:00", "action": "HUMAN_APPROVAL", "agent": "Antigravity", "id": "APR-0019", "summary": "APR-0019 VISUAL APROVADO_COM_RESSALVAS M-F3.1A"}
+{"at": "2026-12-17T13:50:21-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Antigravity", "id": "M-F3.1A", "summary": "M-F3.1A <- APR-0019"}
+{"at": "2026-12-17T13:50:21-03:00", "action": "HUMAN_APPROVAL", "agent": "Antigravity", "id": "APR-0020", "summary": "APR-0020 VISUAL APROVADO_COM_RESSALVAS M-F3.1"}
+{"at": "2026-12-17T13:50:21-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Antigravity", "id": "M-F3.1", "summary": "M-F3.1 <- APR-0020"}
+{"at": "2026-12-17T13:50:22-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F3.1A", "summary": "M-F3.1A: AGUARDANDO_REVISAO_HUMANA -> APROVADA"}
+{"at": "2026-12-17T13:50:22-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F3.1", "summary": "M-F3.1: AGUARDANDO_REVISAO_HUMANA -> APROVADA"}
+{"at": "2026-12-17T13:50:23-03:00", "action": "DECISION_ACCEPT", "agent": "Antigravity", "id": "ADR-0033", "summary": "ADR-0033 ACEITA por Samuel (APR-0020)"}
+{"at": "2026-12-17T13:50:23-03:00", "action": "DECISION_ACCEPT", "agent": "Antigravity", "id": "ADR-0034", "summary": "ADR-0034 ACEITA por Samuel (APR-0019)"}
+{"at": "2026-12-17T13:50:24-03:00", "action": "DECISION_ADD", "agent": "Antigravity", "id": "ADR-0035", "summary": "ADR-0035 Priorizacao de entrega funcional web e backlog de 9 refinamentos artisticos adiados [PROPOSTA]"}
+{"at": "2026-12-17T13:50:24-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F3.2", "summary": "M-F3.2: AUTORIZADA -> EM_EXECUCAO"}
+{"at": "2026-12-17T13:50:25-03:00", "action": "WORK_START", "agent": "Antigravity", "id": "WRK-0013", "summary": "Antigravity iniciou M-F3.2"}
+{"at": "2026-12-17T13:50:25-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0041", "summary": "CKP-0041 M-F3.2: escopo WRK-0013 declarado"}
+{"at": "2026-12-17T13:51:07-03:00", "action": "DECISION_ACCEPT", "agent": "Antigravity", "id": "ADR-0035", "summary": "ADR-0035 ACEITA por Samuel (APR-0018)"}
+{"at": "2026-12-17T13:51:08-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0042", "summary": "CKP-0042 M-F3.2: M-F3.1A encerrada (APR-0019), F3.1 consolidada (APR-0020) e M-F3.2 iniciada (APR-0018, WRK-0013)"}
+{"at": "2026-12-17T14:02:46-03:00", "action": "ERROR_ADD", "agent": "Antigravity", "id": "ERR-0063", "summary": "Reaparentamento no Blender Python sem view_layer.update zera matrix_world e duplica pivo"}
+{"at": "2026-12-17T14:02:48-03:00", "action": "ERROR_SOLVE", "agent": "Antigravity", "id": "ERR-0063", "summary": "ERR-0063 -> CORRIGIDO"}
+{"at": "2026-12-17T14:20:05-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0043", "summary": "CKP-0043 M-F3.2: Ajustes prioritarios e prévias 02..05 inspecionados (identidades A e B, pivos 3D, lavanda perolada, gomas rubi)"}
+{"at": "2026-12-17T14:40:11-03:00", "action": "AI_VALIDATION", "agent": "Antigravity", "id": "VAL-0006", "summary": "VAL-0006 PASS M-F3.2"}
+{"at": "2026-12-17T14:40:12-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F3.2", "summary": "M-F3.2: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE"}
+{"at": "2026-12-17T14:40:12-03:00", "action": "MISSION_FINISH", "agent": "Antigravity", "id": "M-F3.2", "summary": "M-F3.2 concluída tecnicamente"}
+{"at": "2026-12-17T14:40:12-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F3.2", "summary": "M-F3.2: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA"}
+{"at": "2026-12-17T14:40:13-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0044", "summary": "CKP-0044 M-F3.2: conclusão técnica"}
+{"at": "2026-12-17T14:40:14-03:00", "action": "REVIEW_REQUEST", "agent": "Antigravity", "id": "M-F3.2", "summary": "M-F3.2 revisão de encerramento"}
+{"at": "2026-12-17T14:40:14-03:00", "action": "WORK_FINISH", "agent": "Claude Code", "id": "WRK-0013", "summary": "WRK-0013 CONCLUIDO"}
+{"at": "2026-12-17T14:40:15-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0045", "summary": "CKP-0045 M-F3.2: M-F3.2 encerrada tecnicamente (8 renders, galeria HTML embutida, ZIP portatil, pivos 3D, memoria validada e backup)"}
+{"at": "2026-12-17T14:40:22-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "150 arquivos gerados"}
+{"at": "2026-12-17T14:40:26-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "146 arquivos gerados"}
+{"at": "2026-12-17T14:40:31-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-17-1440.zip (673 arquivos)"}
+{"at": "2026-12-17T14:49:09-03:00", "action": "HUMAN_APPROVAL", "agent": "Antigravity", "id": "APR-0021", "summary": "APR-0021 VISUAL APROVADO_COM_RESSALVAS M-F3.2"}
+{"at": "2026-12-17T14:49:09-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Antigravity", "id": "M-F3.2", "summary": "M-F3.2 <- APR-0021"}
+{"at": "2026-12-17T14:49:09-03:00", "action": "HUMAN_APPROVAL", "agent": "Antigravity", "id": "APR-0022", "summary": "APR-0022 INICIO APROVADO M-F3.3"}
+{"at": "2026-12-17T14:49:09-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Antigravity", "id": "M-F3.3", "summary": "M-F3.3 <- APR-0022"}
+{"at": "2026-12-17T14:49:09-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F3.2", "summary": "M-F3.2: AGUARDANDO_REVISAO_HUMANA -> APROVADA"}
+{"at": "2026-12-17T14:49:10-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F3.3", "summary": "M-F3.3: PLANEJADA -> AUTORIZADA"}
+{"at": "2026-12-17T14:49:11-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F3.3", "summary": "M-F3.3: AUTORIZADA -> EM_EXECUCAO"}
+{"at": "2026-12-17T14:49:12-03:00", "action": "WORK_START", "agent": "Antigravity", "id": "WRK-0014", "summary": "Antigravity iniciou M-F3.3"}
+{"at": "2026-12-17T14:49:12-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0046", "summary": "CKP-0046 M-F3.3: escopo WRK-0014 declarado"}
+{"at": "2026-12-17T14:49:13-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "150 arquivos gerados"}
+{"at": "2026-12-17T14:49:15-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-17-1449.zip (684 arquivos)"}
+{"at": "2026-12-17T15:09:46-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0047", "summary": "CKP-0047 M-F3.3: Rota /lab/vitaminas implementada, asset-validator 4 relatorios emitidos, Playwright em execucao"}
+{"at": "2026-12-17T15:34:45-03:00", "action": "ERROR_OCCURRENCE", "agent": "Antigravity", "id": "ERR-0033", "summary": "ERR-0033 reincidência"}
+{"at": "2026-12-17T15:34:46-03:00", "action": "ERROR_ADD", "agent": "Antigravity", "id": "ERR-0064", "summary": "Three.js WebGL: objetos internos com transmission>0 somem atras de frasco transmissivo"}
+{"at": "2026-12-17T15:35:26-03:00", "action": "ERROR_SOLVE", "agent": "Antigravity", "id": "ERR-0064", "summary": "ERR-0064 -> CORRIGIDO"}
+{"at": "2026-12-17T15:35:27-03:00", "action": "AI_VALIDATION", "agent": "Antigravity", "id": "VAL-0007", "summary": "VAL-0007 PASS M-F3.3"}
+{"at": "2026-12-17T15:35:27-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F3.3", "summary": "M-F3.3: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE"}
+{"at": "2026-12-17T15:35:27-03:00", "action": "MISSION_FINISH", "agent": "Antigravity", "id": "M-F3.3", "summary": "M-F3.3 concluída tecnicamente"}
+{"at": "2026-12-17T15:35:27-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F3.3", "summary": "M-F3.3: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA"}
+{"at": "2026-12-17T15:35:29-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0048", "summary": "CKP-0048 M-F3.3: conclusão técnica"}
+{"at": "2026-12-17T15:35:29-03:00", "action": "REVIEW_REQUEST", "agent": "Antigravity", "id": "M-F3.3", "summary": "M-F3.3 revisão de encerramento"}
+{"at": "2026-12-17T15:35:29-03:00", "action": "WORK_FINISH", "agent": "Antigravity", "id": "WRK-0014", "summary": "WRK-0014 CONCLUIDO"}
+{"at": "2026-12-17T15:35:30-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0049", "summary": "CKP-0049 M-F3.3: M-F3.3 concluida tecnicamente; aguardando revisao visual de Samuel Tarif"}
+{"at": "2026-12-17T15:35:34-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "151 arquivos gerados"}
+{"at": "2026-12-17T15:35:38-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "147 arquivos gerados"}
+{"at": "2026-12-17T15:35:44-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-17-1535.zip (697 arquivos)"}
+{"at": "2026-12-17T16:25:45-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "147 arquivos gerados"}
+{"at": "2026-12-17T16:25:49-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-17-1625.zip (697 arquivos)"}
+{"at": "2026-12-17T16:26:33-03:00", "action": "HUMAN_APPROVAL", "agent": "Antigravity", "id": "APR-0023", "summary": "APR-0023 VISUAL APROVADO_COM_RESSALVAS M-F3.3"}
+{"at": "2026-12-17T16:26:34-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Antigravity", "id": "M-F3.3", "summary": "M-F3.3 <- APR-0023"}
+{"at": "2026-12-17T16:26:34-03:00", "action": "HUMAN_APPROVAL", "agent": "Antigravity", "id": "APR-0024", "summary": "APR-0024 INICIO APROVADO M-F3.4"}
+{"at": "2026-12-17T16:26:34-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Antigravity", "id": "M-F3.4", "summary": "M-F3.4 <- APR-0024"}
+{"at": "2026-12-17T16:26:35-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F3.4", "summary": "M-F3.4: PLANEJADA -> AUTORIZADA"}
+{"at": "2026-12-17T16:26:35-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F3.4", "summary": "M-F3.4: AUTORIZADA -> EM_EXECUCAO"}
+{"at": "2026-12-17T16:26:35-03:00", "action": "WORK_START", "agent": "Antigravity", "id": "WRK-0015", "summary": "Antigravity iniciou M-F3.4"}
+{"at": "2026-12-17T16:26:36-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0050", "summary": "CKP-0050 M-F3.4: escopo WRK-0015 declarado"}
+{"at": "2026-12-17T16:26:38-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "151 arquivos gerados"}
+{"at": "2026-12-17T17:01:25-03:00", "action": "ERROR_ADD", "agent": "Antigravity", "id": "ERR-0065", "summary": "Morango cortado sem UV e gomas/tampa lavadas em WebGL (testes humanos M-F3.3 -> M-F3.4)"}
+{"at": "2026-12-17T17:02:07-03:00", "action": "ERROR_SOLVE", "agent": "Antigravity", "id": "ERR-0065", "summary": "ERR-0065 -> CORRIGIDO"}
+{"at": "2026-12-17T17:02:07-03:00", "action": "AI_VALIDATION", "agent": "Antigravity", "id": "VAL-0008", "summary": "VAL-0008 PASS M-F3.4"}
+{"at": "2026-12-17T17:02:08-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F3.4", "summary": "M-F3.4: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE"}
+{"at": "2026-12-17T17:02:08-03:00", "action": "MISSION_FINISH", "agent": "Antigravity", "id": "M-F3.4", "summary": "M-F3.4 concluída tecnicamente"}
+{"at": "2026-12-17T17:02:08-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F3.4", "summary": "M-F3.4: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA"}
+{"at": "2026-12-17T17:02:11-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0051", "summary": "CKP-0051 M-F3.4: conclusão técnica"}
+{"at": "2026-12-17T17:02:11-03:00", "action": "REVIEW_REQUEST", "agent": "Antigravity", "id": "M-F3.4", "summary": "M-F3.4 revisão de encerramento"}
+{"at": "2026-12-17T17:02:11-03:00", "action": "WORK_FINISH", "agent": "Antigravity", "id": "WRK-0015", "summary": "WRK-0015 CONCLUIDO"}
+{"at": "2026-12-17T17:02:12-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0052", "summary": "CKP-0052 M-F3.4: M-F3.4 concluida tecnicamente; aguardando revisao visual de Samuel Tarif"}
+{"at": "2026-12-17T17:02:16-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "152 arquivos gerados"}
+{"at": "2026-12-17T17:02:19-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "148 arquivos gerados"}
+{"at": "2026-12-17T17:02:24-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-17-1702.zip (718 arquivos)"}
+{"at": "2026-12-18T07:48:03-03:00", "action": "WORK_START", "agent": "Claude Code", "id": "WRK-0016", "summary": "Claude Code iniciou M-F3.4"}
+{"at": "2026-12-18T07:48:03-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0053", "summary": "CKP-0053 M-F3.4: escopo WRK-0016 declarado"}
+{"at": "2026-12-18T07:48:18-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0054", "summary": "CKP-0054 M-F3.4: Auditoria F3.1-F3.4: leitura da memoria e relatorios F3.3/F3.4 concluida"}
+{"at": "2026-12-18T07:53:12-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0055", "summary": "CKP-0055 M-F3.4: Auditoria: codigo lido, validator reexecutado (0 FAIL; strict exit 1 por WARN), check:lines/tsc/unit/build PASS"}
+{"at": "2026-12-18T08:32:10-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0066", "summary": "Camera do /lab/vitaminas olha para o chao: CameraRig encerra a transicao antes de mover o alvo (tampa e frasco cortados em repouso)"}
+{"at": "2026-12-18T08:32:10-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0067", "summary": "Demonstracao de 8 etapas acontece fora do quadro (abertura da tampa, saida e suspensao das gomas)"}
+{"at": "2026-12-18T08:32:11-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0068", "summary": "Gomas atravessam a tampa erguida na demonstracao (neckTarget dentro do volume da tampa)"}
+{"at": "2026-12-18T08:32:11-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0069", "summary": "Inclinacao da demo aplicada a Produto_S_Tarif_Root inclina o piso de agua de 12,4 m e as frutas"}
+{"at": "2026-12-18T08:32:11-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0070", "summary": "Controle manual durante demo pausada deixa frasco inclinado e frutas deslocadas (duas fontes de verdade sobre os mesmos nos)"}
+{"at": "2026-12-18T08:32:12-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0071", "summary": "Painel de controles no celular cobre o produto e tem alvos de toque pequenos"}
+{"at": "2026-12-18T08:32:12-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0072", "summary": "Travamento de 0,5 a 1,2 s ao trocar iluminacao (materiais recriados e recompilados)"}
+{"at": "2026-12-18T08:32:12-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0073", "summary": "Carga de 12,5 MB no celular: HDRI 2K de 6,2 MB e GLB Desktop pre-carregado sem uso"}
+{"at": "2026-12-18T08:32:12-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0074", "summary": "Trabalho F3.3/F3.4 do premium-react-engine sem checkpoint Git e fora de qualquer backup"}
+{"at": "2026-12-18T08:32:13-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0075", "summary": "Vidro e agua ilegiveis sobre fundo claro (Lavanda/Porcelana)"}
+{"at": "2026-12-18T08:32:13-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0076", "summary": "Produto parece flutuar na demonstracao: ContactShadows desligado durante a demo e assado uma unica vez"}
+{"at": "2026-12-18T08:32:25-03:00", "action": "ERROR_OCCURRENCE", "agent": "Claude Code", "id": "ERR-0054", "summary": "ERR-0054 reincidência"}
+{"at": "2026-12-18T08:32:25-03:00", "action": "ERROR_OCCURRENCE", "agent": "Claude Code", "id": "ERR-0004", "summary": "ERR-0004 reincidência"}
+{"at": "2026-12-18T08:32:25-03:00", "action": "AI_VALIDATION", "agent": "Claude Code", "id": "VAL-0009", "summary": "VAL-0009 PARCIAL M-F3.4"}
+{"at": "2026-12-18T08:32:32-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0056", "summary": "CKP-0056 M-F3.4: Auditoria F3.1-F3.4 concluida: relatorio, galeria, 11 erros novos (ERR-0066..0076), reincidencias ERR-0054/ERR-0004, validacao PARCIAL"}
+{"at": "2026-12-18T08:32:32-03:00", "action": "WORK_FINISH", "agent": "Claude Code", "id": "WRK-0016", "summary": "WRK-0016 CONCLUIDO"}
+{"at": "2026-12-18T08:32:39-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "163 arquivos gerados"}
+{"at": "2026-12-18T08:32:45-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "159 arquivos gerados"}
+{"at": "2026-12-18T08:32:51-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-18-0832.zip (749 arquivos)"}
+{"at": "2026-12-18T08:41:46-03:00", "action": "MISSION_REGISTER", "agent": "Claude Code", "id": "M-F3.4A", "summary": "M-F3.4A registrada (PLANEJADA)"}
+{"at": "2026-12-18T08:41:52-03:00", "action": "HUMAN_APPROVAL", "agent": "Claude Code", "id": "APR-0025", "summary": "APR-0025 INICIO APROVADO M-F3.4A"}
+{"at": "2026-12-18T08:41:52-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Claude Code", "id": "M-F3.4A", "summary": "M-F3.4A <- APR-0025"}
+{"at": "2026-12-18T08:41:52-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-F3.4A", "summary": "M-F3.4A: PLANEJADA -> AUTORIZADA"}
+{"at": "2026-12-18T08:41:52-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-F3.4A", "summary": "M-F3.4A: AUTORIZADA -> EM_EXECUCAO"}
+{"at": "2026-12-18T08:41:52-03:00", "action": "WORK_START", "agent": "Claude Code", "id": "WRK-0017", "summary": "Claude Code iniciou M-F3.4A"}
+{"at": "2026-12-18T08:41:52-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0057", "summary": "CKP-0057 M-F3.4A: escopo WRK-0017 declarado"}
+{"at": "2026-12-18T08:42:37-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0058", "summary": "CKP-0058 M-F3.4A: Grupo 0: autorizacao registrada (PRM-0021, APR-0025, WRK-0017) e backup independente do codigo verificado"}
+{"at": "2026-12-18T09:10:41-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0059", "summary": "CKP-0059 M-F3.4A: Grupos 1-5 implementados: engine/product (framing, productPose, progressDriver, StageCamera, ProductStage, EnvWarmup, useSafeInsets), trajetorias e compositor unico no lab-vitaminas, gaveta mobile, materiais sem recriacao, sombra dinamica, vidro/agua"}
+{"at": "2026-12-18T10:24:28-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0060", "summary": "CKP-0060 M-F3.4A: Grupos 6-8: desempenho, regressao final e relatorio"}
+{"at": "2026-12-18T11:15:00-03:00", "action": "ERROR_SOLVE", "agent": "Claude Code", "id": "ERR-0066", "summary": "ERR-0066 -> CORRIGIDO"}
+{"at": "2026-12-18T11:15:01-03:00", "action": "ERROR_SOLVE", "agent": "Claude Code", "id": "ERR-0067", "summary": "ERR-0067 -> CORRIGIDO"}
+{"at": "2026-12-18T11:15:01-03:00", "action": "ERROR_SOLVE", "agent": "Claude Code", "id": "ERR-0068", "summary": "ERR-0068 -> CORRIGIDO"}
+{"at": "2026-12-18T11:15:01-03:00", "action": "ERROR_SOLVE", "agent": "Claude Code", "id": "ERR-0069", "summary": "ERR-0069 -> CORRIGIDO"}
+{"at": "2026-12-18T11:15:02-03:00", "action": "ERROR_SOLVE", "agent": "Claude Code", "id": "ERR-0070", "summary": "ERR-0070 -> CORRIGIDO"}
+{"at": "2026-12-18T11:15:02-03:00", "action": "ERROR_SOLVE", "agent": "Claude Code", "id": "ERR-0071", "summary": "ERR-0071 -> CORRIGIDO"}
+{"at": "2026-12-18T11:15:03-03:00", "action": "ERROR_SOLVE", "agent": "Claude Code", "id": "ERR-0076", "summary": "ERR-0076 -> CORRIGIDO"}
+{"at": "2026-12-18T11:15:03-03:00", "action": "ERROR_SOLVE", "agent": "Claude Code", "id": "ERR-0072", "summary": "ERR-0072 -> PARCIALMENTE_CORRIGIDO"}
+{"at": "2026-12-18T11:15:03-03:00", "action": "ERROR_SOLVE", "agent": "Claude Code", "id": "ERR-0073", "summary": "ERR-0073 -> PARCIALMENTE_CORRIGIDO"}
+{"at": "2026-12-18T11:15:04-03:00", "action": "ERROR_SOLVE", "agent": "Claude Code", "id": "ERR-0075", "summary": "ERR-0075 -> PARCIALMENTE_CORRIGIDO"}
+{"at": "2026-12-18T11:15:12-03:00", "action": "AI_VALIDATION", "agent": "Claude Code", "id": "VAL-0010", "summary": "VAL-0010 PARCIAL M-F3.4A"}
+{"at": "2026-12-18T11:15:17-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0061", "summary": "CKP-0061 M-F3.4A: Entrega: relatorio, galeria, ZIP, backups e memoria"}
+{"at": "2026-12-18T11:15:21-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-F3.4A", "summary": "M-F3.4A: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE"}
+{"at": "2026-12-18T11:15:21-03:00", "action": "MISSION_FINISH", "agent": "Claude Code", "id": "M-F3.4A", "summary": "M-F3.4A concluída tecnicamente"}
+{"at": "2026-12-18T11:15:21-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-F3.4A", "summary": "M-F3.4A: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA"}
+{"at": "2026-12-18T11:15:21-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0062", "summary": "CKP-0062 M-F3.4A: conclusão técnica"}
+{"at": "2026-12-18T11:15:21-03:00", "action": "REVIEW_REQUEST", "agent": "Claude Code", "id": "M-F3.4A", "summary": "M-F3.4A revisão de encerramento"}
+{"at": "2026-12-18T11:15:24-03:00", "action": "WORK_FINISH", "agent": "Claude Code", "id": "WRK-0017", "summary": "WRK-0017 CONCLUIDO"}
+{"at": "2026-12-18T11:15:39-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "164 arquivos gerados"}
+{"at": "2026-12-18T11:15:44-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "160 arquivos gerados"}
+{"at": "2026-12-18T11:15:51-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-18-1115.zip (780 arquivos)"}
+{"at": "2026-12-18T11:27:10-03:00", "action": "HUMAN_APPROVAL", "agent": "Claude Code", "id": "APR-0026", "summary": "APR-0026 VISUAL APROVADO_COM_RESSALVAS M-F3.4"}
+{"at": "2026-12-18T11:27:10-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Claude Code", "id": "M-F3.4", "summary": "M-F3.4 <- APR-0026"}
+{"at": "2026-12-18T11:27:10-03:00", "action": "HUMAN_APPROVAL", "agent": "Claude Code", "id": "APR-0027", "summary": "APR-0027 VISUAL APROVADO_COM_RESSALVAS M-F3.4A"}
+{"at": "2026-12-18T11:27:10-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Claude Code", "id": "M-F3.4A", "summary": "M-F3.4A <- APR-0027"}
+{"at": "2026-12-18T11:27:10-03:00", "action": "HUMAN_APPROVAL", "agent": "Claude Code", "id": "APR-0028", "summary": "APR-0028 INICIO APROVADO M-F3.5"}
+{"at": "2026-12-18T11:27:11-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Claude Code", "id": "M-F3.5", "summary": "M-F3.5 <- APR-0028"}
+{"at": "2026-12-18T11:27:14-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-F3.5", "summary": "M-F3.5: PLANEJADA -> AUTORIZADA"}
+{"at": "2026-12-18T11:27:14-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-F3.5", "summary": "M-F3.5: AUTORIZADA -> EM_EXECUCAO"}
+{"at": "2026-12-18T11:27:23-03:00", "action": "WORK_START", "agent": "Claude Code", "id": "WRK-0018", "summary": "Claude Code iniciou M-F3.5"}
+{"at": "2026-12-18T11:27:23-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0063", "summary": "CKP-0063 M-F3.5: escopo WRK-0018 declarado"}
+{"at": "2026-12-18T11:31:00-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0064", "summary": "CKP-0064 M-F3.5: 1/6 contexto, commit 36c2d31, aprovacoes APR-0026..0028, missao iniciada"}
+{"at": "2026-12-18T11:48:25-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0065", "summary": "CKP-0065 M-F3.5: 3/6 VFX implementados; unit 23 PASS; vfx.mjs PASS 1440 e 390"}
+{"at": "2026-12-18T12:16:22-03:00", "action": "AI_VALIDATION", "agent": "Claude Code", "id": "VAL-0011", "summary": "VAL-0011 PASS M-F3.5"}
+{"at": "2026-12-18T12:16:22-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-F3.5", "summary": "M-F3.5: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE"}
+{"at": "2026-12-18T12:16:23-03:00", "action": "MISSION_FINISH", "agent": "Claude Code", "id": "M-F3.5", "summary": "M-F3.5 concluída tecnicamente"}
+{"at": "2026-12-18T12:16:23-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-F3.5", "summary": "M-F3.5: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA"}
+{"at": "2026-12-18T12:16:29-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0066", "summary": "CKP-0066 M-F3.5: conclusão técnica"}
+{"at": "2026-12-18T12:16:29-03:00", "action": "REVIEW_REQUEST", "agent": "Claude Code", "id": "M-F3.5", "summary": "M-F3.5 revisão de encerramento"}
+{"at": "2026-12-18T12:16:36-03:00", "action": "WORK_FINISH", "agent": "Claude Code", "id": "WRK-0018", "summary": "WRK-0018 CONCLUIDO"}
+{"at": "2026-12-18T12:16:37-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0067", "summary": "CKP-0067 M-F3.5: 6/6 conclusao tecnica"}
+{"at": "2026-12-18T12:16:45-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "164 arquivos gerados"}
+{"at": "2026-12-18T12:16:50-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "160 arquivos gerados"}
+{"at": "2026-12-18T12:16:57-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-18-1216.zip (802 arquivos)"}
+{"at": "2026-12-18T13:28:58-03:00", "action": "HUMAN_APPROVAL", "agent": "Claude Code", "id": "APR-0029", "summary": "APR-0029 VISUAL APROVADO_COM_RESSALVAS M-F3.5"}
+{"at": "2026-12-18T13:28:59-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Claude Code", "id": "M-F3.5", "summary": "M-F3.5 <- APR-0029"}
+{"at": "2026-12-18T13:28:59-03:00", "action": "HUMAN_APPROVAL", "agent": "Claude Code", "id": "APR-0030", "summary": "APR-0030 INICIO APROVADO M-F3.6"}
+{"at": "2026-12-18T13:28:59-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Claude Code", "id": "M-F3.6", "summary": "M-F3.6 <- APR-0030"}
+{"at": "2026-12-18T13:29:14-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-F3.6", "summary": "M-F3.6: PLANEJADA -> AUTORIZADA"}
+{"at": "2026-12-18T13:29:14-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-F3.6", "summary": "M-F3.6: AUTORIZADA -> EM_EXECUCAO"}
+{"at": "2026-12-18T13:29:14-03:00", "action": "WORK_START", "agent": "Claude Code", "id": "WRK-0019", "summary": "Claude Code iniciou M-F3.6"}
+{"at": "2026-12-18T13:29:15-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0068", "summary": "CKP-0068 M-F3.6: escopo WRK-0019 declarado"}
+{"at": "2026-12-18T13:32:48-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0069", "summary": "CKP-0069 M-F3.6: 1/6 autorizacoes e commit F3.5"}
+{"at": "2026-12-18T14:09:36-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0070", "summary": "CKP-0070 M-F3.6: 4/6 site implementado e testado"}
+{"at": "2026-12-18T14:57:13-03:00", "action": "AI_VALIDATION", "agent": "Claude Code", "id": "VAL-0012", "summary": "VAL-0012 PASS M-F3.6"}
+{"at": "2026-12-18T14:57:14-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-F3.6", "summary": "M-F3.6: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE"}
+{"at": "2026-12-18T14:57:14-03:00", "action": "MISSION_FINISH", "agent": "Claude Code", "id": "M-F3.6", "summary": "M-F3.6 concluída tecnicamente"}
+{"at": "2026-12-18T14:57:14-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-F3.6", "summary": "M-F3.6: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA"}
+{"at": "2026-12-18T14:57:19-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0071", "summary": "CKP-0071 M-F3.6: conclusão técnica"}
+{"at": "2026-12-18T14:57:19-03:00", "action": "REVIEW_REQUEST", "agent": "Claude Code", "id": "M-F3.6", "summary": "M-F3.6 revisão de encerramento"}
+{"at": "2026-12-18T14:57:19-03:00", "action": "WORK_FINISH", "agent": "Claude Code", "id": "WRK-0019", "summary": "WRK-0019 CONCLUIDO"}
+{"at": "2026-12-18T14:57:20-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0072", "summary": "CKP-0072 M-F3.6: 6/6 conclusao tecnica"}
+{"at": "2026-12-18T14:57:27-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "164 arquivos gerados"}
+{"at": "2026-12-18T14:57:31-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "160 arquivos gerados"}
+{"at": "2026-12-18T14:57:36-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-18-1457.zip (823 arquivos)"}
+{"at": "2026-12-18T15:40:00-03:00", "action": "HUMAN_APPROVAL", "agent": "Claude Code", "id": "APR-0031", "summary": "APR-0031 VISUAL APROVADO_COM_RESSALVAS M-F3.6"}
+{"at": "2026-12-18T15:40:00-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Claude Code", "id": "M-F3.6", "summary": "M-F3.6 <- APR-0031"}
+{"at": "2026-12-18T15:40:00-03:00", "action": "HUMAN_APPROVAL", "agent": "Claude Code", "id": "APR-0032", "summary": "APR-0032 INICIO APROVADO M-F3.7"}
+{"at": "2026-12-18T15:40:00-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Claude Code", "id": "M-F3.7", "summary": "M-F3.7 <- APR-0032"}
+{"at": "2026-12-18T15:40:07-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-F3.7", "summary": "M-F3.7: PLANEJADA -> AUTORIZADA"}
+{"at": "2026-12-18T15:40:07-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-F3.7", "summary": "M-F3.7: AUTORIZADA -> EM_EXECUCAO"}
+{"at": "2026-12-18T15:40:07-03:00", "action": "WORK_START", "agent": "Claude Code", "id": "WRK-0020", "summary": "Claude Code iniciou M-F3.7"}
+{"at": "2026-12-18T15:40:08-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0073", "summary": "CKP-0073 M-F3.7: escopo WRK-0020 declarado"}
+{"at": "2026-12-18T15:40:20-03:00", "action": "DECISION_ADD", "agent": "Claude Code", "id": "ADR-0036", "summary": "ADR-0036 Diretriz universal de conteudo comercial e direcao artistica dos sites demonstrativos [PROPOSTA]"}
+{"at": "2026-12-18T15:40:33-03:00", "action": "HUMAN_APPROVAL", "agent": "Claude Code", "id": "APR-0033", "summary": "APR-0033 ALTERACAO_REQUISITO APROVADO M-F3.7"}
+{"at": "2026-12-18T15:40:33-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Claude Code", "id": "M-F3.7", "summary": "M-F3.7 <- APR-0033"}
+{"at": "2026-12-18T15:40:33-03:00", "action": "DECISION_ACCEPT", "agent": "Claude Code", "id": "ADR-0036", "summary": "ADR-0036 ACEITA por Samuel (APR-0033)"}
+{"at": "2026-12-18T15:40:39-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0074", "summary": "CKP-0074 M-F3.7: 1/7 autorizacoes, commit F3.6 09063c3, ADR-0036"}
+{"at": "2026-12-18T15:57:49-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0075", "summary": "CKP-0075 M-F3.7: 2/7 conteudo comercial reescrito (ids sabor/ingredientes/experiencia/kits), productImpulse"}
+{"at": "2026-12-18T17:44:18-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0076", "summary": "CKP-0076 M-F3.7: 3/7 enquadramentos: auditor de pixels (colisao.py) + passagens 0.55/1.27/1.52/3.56/5.5/6.5/7.62; MOBILE_PASSAGE_Y"}
+{"at": "2026-12-18T19:35:59-03:00", "action": "AI_VALIDATION", "agent": "Claude Code", "id": "VAL-0013", "summary": "VAL-0013 PASS_COM_RESSALVAS M-F3.7"}
+{"at": "2026-12-18T19:36:13-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0077", "summary": "CKP-0077 M-F3.7: 7/7 entrega: testes, videos, relatorio, VAL-0013"}
+{"at": "2026-12-18T19:36:14-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-F3.7", "summary": "M-F3.7: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE"}
+{"at": "2026-12-18T19:36:14-03:00", "action": "MISSION_FINISH", "agent": "Claude Code", "id": "M-F3.7", "summary": "M-F3.7 concluída tecnicamente"}
+{"at": "2026-12-18T19:36:14-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-F3.7", "summary": "M-F3.7: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA"}
+{"at": "2026-12-18T19:36:14-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0078", "summary": "CKP-0078 M-F3.7: conclusão técnica"}
+{"at": "2026-12-18T19:36:14-03:00", "action": "REVIEW_REQUEST", "agent": "Claude Code", "id": "M-F3.7", "summary": "M-F3.7 revisão de encerramento"}
+{"at": "2026-12-18T19:36:19-03:00", "action": "WORK_FINISH", "agent": "Claude Code", "id": "WRK-0020", "summary": "WRK-0020 CONCLUIDO"}
+{"at": "2026-12-18T19:36:22-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "164 arquivos gerados"}
+{"at": "2026-12-18T19:36:34-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "160 arquivos gerados"}
+{"at": "2026-12-18T19:36:39-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-18-1936.zip (848 arquivos)"}
+{"at": "2026-12-18T19:37:07-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "160 arquivos gerados"}
+{"at": "2026-12-18T19:37:09-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-18-1937.zip (848 arquivos)"}
+{"at": "2026-12-18T19:37:25-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "164 arquivos gerados"}
+{"at": "2026-12-18T19:37:27-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "160 arquivos gerados"}
+{"at": "2026-12-18T19:37:28-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-18-1937.zip (848 arquivos)"}
+{"at": "2026-12-21T08:10:27-03:00", "action": "MISSION_REGISTER", "agent": "Antigravity", "id": "M-F3.7A", "summary": "M-F3.7A registrada (PLANEJADA)"}
+{"at": "2026-12-21T08:10:28-03:00", "action": "HUMAN_APPROVAL", "agent": "Antigravity", "id": "APR-0034", "summary": "APR-0034 INICIO APROVADO M-F3.7A"}
+{"at": "2026-12-21T08:10:28-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Antigravity", "id": "M-F3.7A", "summary": "M-F3.7A <- APR-0034"}
+{"at": "2026-12-21T08:10:29-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F3.7A", "summary": "M-F3.7A: PLANEJADA -> AUTORIZADA"}
+{"at": "2026-12-21T08:10:29-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F3.7A", "summary": "M-F3.7A: AUTORIZADA -> EM_EXECUCAO"}
+{"at": "2026-12-21T08:10:29-03:00", "action": "WORK_START", "agent": "Antigravity", "id": "WRK-0021", "summary": "Antigravity iniciou M-F3.7A"}
+{"at": "2026-12-21T08:10:29-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0079", "summary": "CKP-0079 M-F3.7A: escopo WRK-0021 declarado"}
+{"at": "2026-12-21T08:10:32-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "165 arquivos gerados"}
+{"at": "2026-12-21T08:10:39-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-21-0810.zip (858 arquivos)"}
+{"at": "2026-12-21T08:58:24-03:00", "action": "ERROR_ADD", "agent": "Antigravity", "id": "ERR-0077", "summary": "Divisoes horizontais abruptas nos veus mobile, borda do rodape e trilho tecnico em /vitaminas"}
+{"at": "2026-12-21T08:58:24-03:00", "action": "ERROR_ADD", "agent": "Antigravity", "id": "ERR-0078", "summary": "Abertura desktop ~8s (5.5s GPU/PMREM/shaders + 1.92s cortina) e mediana ~30 FPS em Intel UHD 1440x900"}
+{"at": "2026-12-21T08:58:45-03:00", "action": "ERROR_SOLVE", "agent": "Antigravity", "id": "ERR-0077", "summary": "ERR-0077 -> CORRIGIDO"}
+{"at": "2026-12-21T08:58:46-03:00", "action": "AI_VALIDATION", "agent": "Antigravity", "id": "VAL-0014", "summary": "VAL-0014 PASS M-F3.7A"}
+{"at": "2026-12-21T08:58:47-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F3.7A", "summary": "M-F3.7A: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE"}
+{"at": "2026-12-21T08:58:47-03:00", "action": "MISSION_FINISH", "agent": "Antigravity", "id": "M-F3.7A", "summary": "M-F3.7A concluída tecnicamente"}
+{"at": "2026-12-21T08:58:47-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F3.7A", "summary": "M-F3.7A: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA"}
+{"at": "2026-12-21T08:58:51-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0080", "summary": "CKP-0080 M-F3.7A: conclusão técnica"}
+{"at": "2026-12-21T08:58:52-03:00", "action": "REVIEW_REQUEST", "agent": "Antigravity", "id": "M-F3.7A", "summary": "M-F3.7A revisão de encerramento"}
+{"at": "2026-12-21T08:58:52-03:00", "action": "WORK_FINISH", "agent": "Antigravity", "id": "WRK-0021", "summary": "WRK-0021 CONCLUIDO"}
+{"at": "2026-12-21T08:58:57-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "167 arquivos gerados"}
+{"at": "2026-12-21T08:59:04-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "163 arquivos gerados"}
+{"at": "2026-12-21T08:59:12-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-21-0859.zip (870 arquivos)"}
+{"at": "2026-12-21T09:10:23-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "163 arquivos gerados"}
+{"at": "2026-12-21T09:10:29-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-21-0910.zip (870 arquivos)"}
+{"at": "2026-12-21T09:11:07-03:00", "action": "HUMAN_APPROVAL", "agent": "Antigravity", "id": "APR-0035", "summary": "APR-0035 VISUAL APROVADO_COM_RESSALVAS M-F3.7"}
+{"at": "2026-12-21T09:11:07-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Antigravity", "id": "M-F3.7", "summary": "M-F3.7 <- APR-0035"}
+{"at": "2026-12-21T09:11:08-03:00", "action": "HUMAN_APPROVAL", "agent": "Antigravity", "id": "APR-0036", "summary": "APR-0036 VISUAL APROVADO_COM_RESSALVAS M-F3.7A"}
+{"at": "2026-12-21T09:11:08-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Antigravity", "id": "M-F3.7A", "summary": "M-F3.7A <- APR-0036"}
+{"at": "2026-12-21T09:11:09-03:00", "action": "HUMAN_APPROVAL", "agent": "Antigravity", "id": "APR-0037", "summary": "APR-0037 INICIO APROVADO M-F3.8"}
+{"at": "2026-12-21T09:11:09-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Antigravity", "id": "M-F3.8", "summary": "M-F3.8 <- APR-0037"}
+{"at": "2026-12-21T09:11:09-03:00", "action": "HUMAN_APPROVAL", "agent": "Antigravity", "id": "APR-0038", "summary": "APR-0038 INICIO APROVADO M-F3.9"}
+{"at": "2026-12-21T09:11:09-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Antigravity", "id": "M-F3.9", "summary": "M-F3.9 <- APR-0038"}
+{"at": "2026-12-21T09:11:10-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F3.8", "summary": "M-F3.8: PLANEJADA -> AUTORIZADA"}
+{"at": "2026-12-21T09:11:10-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F3.8", "summary": "M-F3.8: AUTORIZADA -> EM_EXECUCAO"}
+{"at": "2026-12-21T09:11:11-03:00", "action": "WORK_START", "agent": "Antigravity", "id": "WRK-0022", "summary": "Antigravity iniciou M-F3.8"}
+{"at": "2026-12-21T09:11:11-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0081", "summary": "CKP-0081 M-F3.8: escopo WRK-0022 declarado"}
+{"at": "2026-12-21T10:03:12-03:00", "action": "ERROR_SOLVE", "agent": "Antigravity", "id": "ERR-0078", "summary": "ERR-0078 -> PARCIALMENTE_CORRIGIDO"}
+{"at": "2026-12-21T10:03:13-03:00", "action": "AI_VALIDATION", "agent": "Antigravity", "id": "VAL-0015", "summary": "VAL-0015 PASS M-F3.8"}
+{"at": "2026-12-21T10:03:14-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F3.8", "summary": "M-F3.8: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE"}
+{"at": "2026-12-21T10:03:14-03:00", "action": "MISSION_FINISH", "agent": "Antigravity", "id": "M-F3.8", "summary": "M-F3.8 concluída tecnicamente"}
+{"at": "2026-12-21T10:03:14-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F3.8", "summary": "M-F3.8: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA"}
+{"at": "2026-12-21T10:03:21-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0082", "summary": "CKP-0082 M-F3.8: conclusão técnica"}
+{"at": "2026-12-21T10:03:21-03:00", "action": "REVIEW_REQUEST", "agent": "Antigravity", "id": "M-F3.8", "summary": "M-F3.8 revisão de encerramento"}
+{"at": "2026-12-21T10:03:21-03:00", "action": "WORK_FINISH", "agent": "Antigravity", "id": "WRK-0022", "summary": "WRK-0022 CONCLUIDO"}
+{"at": "2026-12-21T10:03:22-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F3.9", "summary": "M-F3.9: PLANEJADA -> AUTORIZADA"}
+{"at": "2026-12-21T10:03:22-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F3.9", "summary": "M-F3.9: AUTORIZADA -> EM_EXECUCAO"}
+{"at": "2026-12-21T10:03:23-03:00", "action": "WORK_START", "agent": "Antigravity", "id": "WRK-0023", "summary": "Antigravity iniciou M-F3.9"}
+{"at": "2026-12-21T10:03:23-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0083", "summary": "CKP-0083 M-F3.9: escopo WRK-0023 declarado"}
+{"at": "2026-12-21T10:03:23-03:00", "action": "AI_VALIDATION", "agent": "Antigravity", "id": "VAL-0016", "summary": "VAL-0016 PASS M-F3.9"}
+{"at": "2026-12-21T10:03:24-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F3.9", "summary": "M-F3.9: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE"}
+{"at": "2026-12-21T10:03:24-03:00", "action": "MISSION_FINISH", "agent": "Antigravity", "id": "M-F3.9", "summary": "M-F3.9 concluída tecnicamente"}
+{"at": "2026-12-21T10:03:24-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F3.9", "summary": "M-F3.9: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA"}
+{"at": "2026-12-21T10:03:24-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0084", "summary": "CKP-0084 M-F3.9: conclusão técnica"}
+{"at": "2026-12-21T10:03:24-03:00", "action": "REVIEW_REQUEST", "agent": "Antigravity", "id": "M-F3.9", "summary": "M-F3.9 revisão de encerramento"}
+{"at": "2026-12-21T10:03:24-03:00", "action": "WORK_FINISH", "agent": "Antigravity", "id": "WRK-0023", "summary": "WRK-0023 CONCLUIDO"}
+{"at": "2026-12-21T10:03:31-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "167 arquivos gerados"}
+{"at": "2026-12-21T10:03:37-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "163 arquivos gerados"}
+{"at": "2026-12-21T10:03:44-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-21-1003.zip (901 arquivos)"}
+{"at": "2026-12-21T10:16:50-03:00", "action": "ERROR_ADD", "agent": "Antigravity", "id": "ERR-0079", "summary": "Servidor Next.js antigo na porta 3147 apos rebuild de .next gera Application error no cliente"}
+{"at": "2026-12-21T10:17:36-03:00", "action": "ERROR_SOLVE", "agent": "Antigravity", "id": "ERR-0079", "summary": "ERR-0079 -> CORRIGIDO"}
+{"at": "2026-12-21T10:17:45-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "168 arquivos gerados"}
+{"at": "2026-12-21T10:42:13-03:00", "action": "ERROR_ADD", "agent": "Antigravity", "id": "ERR-0080", "summary": "Morango e folha invadem titulo 'Uma experiencia a cada mordida' e ProgressRail encosta em colunas a direita"}
+{"at": "2026-12-21T10:42:34-03:00", "action": "ERROR_SOLVE", "agent": "Antigravity", "id": "ERR-0080", "summary": "ERR-0080 -> CORRIGIDO"}
+{"at": "2026-12-21T10:42:35-03:00", "action": "HUMAN_APPROVAL", "agent": "Antigravity", "id": "APR-0039", "summary": "APR-0039 VISUAL APROVADO_COM_RESSALVAS M-F3.8"}
+{"at": "2026-12-21T10:42:35-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Antigravity", "id": "M-F3.8", "summary": "M-F3.8 <- APR-0039"}
+{"at": "2026-12-21T10:42:35-03:00", "action": "HUMAN_APPROVAL", "agent": "Antigravity", "id": "APR-0040", "summary": "APR-0040 VISUAL APROVADO_COM_RESSALVAS M-F3.9"}
+{"at": "2026-12-21T10:42:35-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Antigravity", "id": "M-F3.9", "summary": "M-F3.9 <- APR-0040"}
+{"at": "2026-12-21T10:43:36-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F3.8", "summary": "M-F3.8: AGUARDANDO_REVISAO_HUMANA -> APROVADA"}
+{"at": "2026-12-21T10:43:37-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F3.9", "summary": "M-F3.9: AGUARDANDO_REVISAO_HUMANA -> APROVADA"}
+{"at": "2026-12-21T10:44:45-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0085", "summary": "CKP-0085 M-F3.9: encerramento oficial Site 01"}
+{"at": "2026-12-21T10:44:48-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "169 arquivos gerados"}
+{"at": "2026-12-21T10:44:54-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "165 arquivos gerados"}
+{"at": "2026-12-21T10:45:00-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-21-1044.zip (914 arquivos)"}
+{"at": "2026-12-21T10:55:45-03:00", "action": "MISSION_REGISTER", "agent": "Antigravity", "id": "M-F4", "summary": "M-F4 registrada (PLANEJADA)"}
+{"at": "2026-12-21T10:55:46-03:00", "action": "HUMAN_APPROVAL", "agent": "Antigravity", "id": "APR-0041", "summary": "APR-0041 INICIO APROVADO M-F4"}
+{"at": "2026-12-21T10:55:46-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Antigravity", "id": "M-F4", "summary": "M-F4 <- APR-0041"}
+{"at": "2026-12-21T10:55:46-03:00", "action": "DECISION_ADD", "agent": "Antigravity", "id": "ADR-0037", "summary": "ADR-0037 Nova diretriz artistica universal de minimalismo e leveza para todos os proximos sites [PROPOSTA]"}
+{"at": "2026-12-21T10:55:46-03:00", "action": "DECISION_ACCEPT", "agent": "Antigravity", "id": "ADR-0037", "summary": "ADR-0037 ACEITA por Samuel (APR-0041)"}
+{"at": "2026-12-21T10:55:47-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F4", "summary": "M-F4: PLANEJADA -> AUTORIZADA"}
+{"at": "2026-12-21T10:55:47-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F4", "summary": "M-F4: AUTORIZADA -> EM_EXECUCAO"}
+{"at": "2026-12-21T10:56:12-03:00", "action": "WORK_START", "agent": "Antigravity", "id": "WRK-0024", "summary": "Antigravity iniciou M-F4"}
+{"at": "2026-12-21T10:56:12-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0086", "summary": "CKP-0086 M-F4: escopo WRK-0024 declarado"}
+{"at": "2026-12-21T10:57:23-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0087", "summary": "CKP-0087 M-F4: 1/8 documentacao HEROSE 01321 e ADR-0037"}
+{"at": "2026-12-21T11:05:52-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0088", "summary": "CKP-0088 M-F4: 2/8 FreeCAD B-Rep DN25 H370 concluido"}
+{"at": "2026-12-21T11:31:25-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0089", "summary": "CKP-0089 M-F4: GLBs desktop (3.36MB) e mobile (2.88MB) aprovados com 0 FAIL no asset-validator"}
+{"at": "2026-12-21T12:31:56-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F4", "summary": "M-F4: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE"}
+{"at": "2026-12-21T12:31:56-03:00", "action": "MISSION_FINISH", "agent": "Antigravity", "id": "M-F4", "summary": "M-F4 concluída tecnicamente"}
+{"at": "2026-12-21T12:31:56-03:00", "action": "MISSION_STATE", "agent": "Antigravity", "id": "M-F4", "summary": "M-F4: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA"}
+{"at": "2026-12-21T12:32:02-03:00", "action": "CHECKPOINT", "agent": "Antigravity", "id": "CKP-0090", "summary": "CKP-0090 M-F4: conclusão técnica"}
+{"at": "2026-12-21T12:32:02-03:00", "action": "REVIEW_REQUEST", "agent": "Antigravity", "id": "M-F4", "summary": "M-F4 revisão de encerramento"}
+{"at": "2026-12-21T12:32:03-03:00", "action": "WORK_FINISH", "agent": "Claude Code", "id": "WRK-0024", "summary": "WRK-0024 CONCLUIDO"}
+{"at": "2026-12-21T12:32:06-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "170 arquivos gerados"}
+{"at": "2026-12-21T12:32:12-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "166 arquivos gerados"}
+{"at": "2026-12-21T12:32:18-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-21-1232.zip (933 arquivos)"}
+{"at": "2026-12-21T12:58:49-03:00", "action": "MISSION_REGISTER", "agent": "Claude Code", "id": "M-F4.1", "summary": "M-F4.1 registrada (PLANEJADA)"}
+{"at": "2026-12-21T12:58:50-03:00", "action": "HUMAN_APPROVAL", "agent": "Claude Code", "id": "APR-0042", "summary": "APR-0042 INICIO APROVADO M-F4.1"}
+{"at": "2026-12-21T12:58:50-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Claude Code", "id": "M-F4.1", "summary": "M-F4.1 <- APR-0042"}
+{"at": "2026-12-21T12:58:50-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-F4.1", "summary": "M-F4.1: PLANEJADA -> AUTORIZADA"}
+{"at": "2026-12-21T12:58:50-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-F4.1", "summary": "M-F4.1: AUTORIZADA -> EM_EXECUCAO"}
+{"at": "2026-12-21T12:59:13-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "171 arquivos gerados"}
+{"at": "2026-12-21T12:59:15-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-21-1259.zip (939 arquivos)"}
+{"at": "2026-12-21T12:59:17-03:00", "action": "WORK_START", "agent": "Claude Code", "id": "WRK-0025", "summary": "Claude Code iniciou M-F4.1"}
+{"at": "2026-12-21T12:59:17-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0091", "summary": "CKP-0091 M-F4.1: escopo WRK-0025 declarado"}
+{"at": "2026-12-21T12:59:18-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0092", "summary": "CKP-0092 M-F4.1: 0/7 registro, APR-0042 e backup pre-M-F4.1 (SHA256 verificado)"}
+{"at": "2026-12-21T14:30:30-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0081", "summary": "Mola de retenção misturada na válvula globo convencional"}
+{"at": "2026-12-21T14:30:33-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0082", "summary": "Corpo esfera+cilindros e volante redondo divergentes da foto HEROSE 01321"}
+{"at": "2026-12-21T14:30:35-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0083", "summary": "Placa S. Tarif com aparência de adesivo flutuante"}
+{"at": "2026-12-21T14:30:39-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0084", "summary": "Congelamento com aparência de tinta branca e octaedros soltos"}
+{"at": "2026-12-21T14:30:42-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0085", "summary": "Névoa em discos borrados e fluxo interno em esferas azuis"}
+{"at": "2026-12-21T14:30:44-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0086", "summary": "Vista explodida cortada no topo e explosão manual instantânea"}
+{"at": "2026-12-21T14:30:47-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0087", "summary": "Sombra do volante destacada no piso"}
+{"at": "2026-12-21T14:30:49-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0088", "summary": "Scripts Blender da F4 acima de 200 linhas"}
+{"at": "2026-12-21T14:30:52-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0089", "summary": "R3F reimpõe o DPR do Canvas a cada renderização do React"}
+{"at": "2026-12-21T14:31:40-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0093", "summary": "CKP-0093 M-F4.1: 6/7 implementação, métricas, comparativos, vídeos, validador e requisitos concluídos"}
+{"at": "2026-12-21T15:08:14-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0090", "summary": "Site 01 /lab/vitaminas: produto sob a gaveta em 844x390 (paisagem), anterior à M-F4.1"}
+{"at": "2026-12-21T15:08:20-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-F4.1", "summary": "M-F4.1: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE"}
+{"at": "2026-12-21T15:08:20-03:00", "action": "MISSION_FINISH", "agent": "Claude Code", "id": "M-F4.1", "summary": "M-F4.1 concluída tecnicamente"}
+{"at": "2026-12-21T15:08:20-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-F4.1", "summary": "M-F4.1: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA"}
+{"at": "2026-12-21T15:08:23-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0094", "summary": "CKP-0094 M-F4.1: conclusão técnica"}
+{"at": "2026-12-21T15:08:23-03:00", "action": "REVIEW_REQUEST", "agent": "Claude Code", "id": "M-F4.1", "summary": "M-F4.1 revisão de encerramento"}
+{"at": "2026-12-21T15:08:28-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "181 arquivos gerados"}
+{"at": "2026-12-21T15:08:33-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "177 arquivos gerados"}
+{"at": "2026-12-21T15:08:44-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-21-1508.zip (968 arquivos)"}
+{"at": "2026-12-21T15:39:00-03:00", "action": "MISSION_REGISTER", "agent": "Claude Code", "id": "M-F4.2", "summary": "M-F4.2 registrada (PLANEJADA)"}
+{"at": "2026-12-21T15:39:11-03:00", "action": "HUMAN_APPROVAL", "agent": "Claude Code", "id": "APR-0043", "summary": "APR-0043 INICIO APROVADO M-F4.2"}
+{"at": "2026-12-21T15:39:11-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Claude Code", "id": "M-F4.2", "summary": "M-F4.2 <- APR-0043"}
+{"at": "2026-12-21T15:39:13-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-F4.2", "summary": "M-F4.2: PLANEJADA -> AUTORIZADA"}
+{"at": "2026-12-21T15:39:13-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-F4.2", "summary": "M-F4.2: AUTORIZADA -> EM_EXECUCAO"}
+{"at": "2026-12-21T15:39:20-03:00", "action": "WORK_FINISH", "agent": "Claude Code", "id": "WRK-0025", "summary": "WRK-0025 CONCLUIDO"}
+{"at": "2026-12-21T15:39:20-03:00", "action": "WORK_START", "agent": "Claude Code", "id": "WRK-0026", "summary": "Claude Code iniciou M-F4.2"}
+{"at": "2026-12-21T15:39:21-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0095", "summary": "CKP-0095 M-F4.2: escopo WRK-0026 declarado"}
+{"at": "2026-12-21T15:39:38-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0096", "summary": "CKP-0096 M-F4.2: 0/8 registro APR-0043, WRK-0026, backup pre-M-F4.2 (91 arquivos, SHA256 ok), referência salva"}
+{"at": "2026-12-21T15:46:19-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0097", "summary": "CKP-0097 M-F4.2: 1-2/8 gravação removida (build_cryo_glbs_v3.py, GLBs sem Placa_*: 3,39/2,48 MB) e HEROSE corrigido para 01321.2533.002 (PDF salvo em referencias/m-f4-2-geada)"}
+{"at": "2026-12-21T16:05:25-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0098", "summary": "CKP-0098 M-F4.2: 3-6/8 geada nova (casca opaca suavizada + microgranulação), preset Macro Geada Realista, luz Estúdio Grafite, degelo manual, névoa e fluxo refinados; build OK"}
+{"at": "2026-12-21T16:50:57-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0091", "summary": "Referência HEROSE errada (.001 H270) no CAD v2 da F4.1"}
+{"at": "2026-12-21T16:50:58-03:00", "action": "ERROR_SOLVE", "agent": "Claude Code", "id": "ERR-0091", "summary": "ERR-0091 -> CORRIGIDO"}
+{"at": "2026-12-21T16:51:03-03:00", "action": "AI_VALIDATION", "agent": "Claude Code", "id": "VAL-0017", "summary": "VAL-0017 APROVADO_TECNICO M-F4.2"}
+{"at": "2026-12-21T16:51:07-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0099", "summary": "CKP-0099 M-F4.2: Relatório escrito; encerrando memória e backup"}
+{"at": "2026-12-21T16:51:08-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-F4.2", "summary": "M-F4.2: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE"}
+{"at": "2026-12-21T16:51:08-03:00", "action": "MISSION_FINISH", "agent": "Claude Code", "id": "M-F4.2", "summary": "M-F4.2 concluída tecnicamente"}
+{"at": "2026-12-21T16:51:08-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-F4.2", "summary": "M-F4.2: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA"}
+{"at": "2026-12-21T16:51:08-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0100", "summary": "CKP-0100 M-F4.2: conclusão técnica"}
+{"at": "2026-12-21T16:51:08-03:00", "action": "REVIEW_REQUEST", "agent": "Claude Code", "id": "M-F4.2", "summary": "M-F4.2 revisão de encerramento"}
+{"at": "2026-12-21T16:51:08-03:00", "action": "WORK_FINISH", "agent": "Claude Code", "id": "WRK-0026", "summary": "WRK-0026 CONCLUIDO"}
+{"at": "2026-12-21T16:51:26-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "183 arquivos gerados"}
+{"at": "2026-12-21T16:51:31-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "179 arquivos gerados"}
+{"at": "2026-12-21T16:51:39-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-21-1651.zip (991 arquivos)"}
+{"at": "2026-12-21T16:51:45-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "179 arquivos gerados"}
+{"at": "2026-12-21T16:51:46-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-21-1651.zip (991 arquivos)"}
+{"at": "2026-12-21T16:51:55-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "183 arquivos gerados"}
+{"at": "2026-12-21T16:51:57-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "179 arquivos gerados"}
+{"at": "2026-12-21T16:51:58-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-21-1651.zip (991 arquivos)"}
+{"at": "2026-12-22T07:38:41-03:00", "action": "WORK_START", "agent": "Claude Code", "id": "WRK-0027", "summary": "Claude Code iniciou M-F4.2"}
+{"at": "2026-12-22T07:38:41-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0101", "summary": "CKP-0101 M-F4.2: escopo WRK-0027 declarado"}
+{"at": "2026-12-22T07:38:42-03:00", "action": "HUMAN_APPROVAL", "agent": "Claude Code", "id": "APR-0044", "summary": "APR-0044 VISUAL APROVADO_COM_RESSALVAS M-F4.2"}
+{"at": "2026-12-22T07:38:42-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Claude Code", "id": "M-F4.2", "summary": "M-F4.2 <- APR-0044"}
+{"at": "2026-12-22T07:38:42-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0092", "summary": "Refinamentos futuros da válvula criogênica: irregularidade da geada, tonalidade, microtextura e fluxo interno"}
+{"at": "2026-12-22T07:42:46-03:00", "action": "SAVE", "agent": "Claude Code", "id": "PRM-0026", "summary": "SAVE PRM-0026"}
+{"at": "2026-12-22T07:42:46-03:00", "action": "PROJECT_UPDATE", "agent": "Claude Code", "id": null, "summary": "Próxima ação e resultados após encerramento da M-F4.2"}
+{"at": "2026-12-22T07:42:47-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-F4.2", "summary": "M-F4.2: AGUARDANDO_REVISAO_HUMANA -> APROVADA"}
+{"at": "2026-12-22T07:42:50-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0102", "summary": "CKP-0102 M-F4.2: M-F4.2 encerrada e plano do Site 02 pronto"}
+{"at": "2026-12-22T07:42:50-03:00", "action": "WORK_FINISH", "agent": "Claude Code", "id": "WRK-0027", "summary": "WRK-0027 CONCLUIDO"}
+{"at": "2026-12-22T07:42:53-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "184 arquivos gerados"}
+{"at": "2026-12-22T07:43:07-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "180 arquivos gerados"}
+{"at": "2026-12-22T07:43:14-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-22-0743.zip (1003 arquivos)"}
+{"at": "2026-12-22T07:54:56-03:00", "action": "HUMAN_APPROVAL", "agent": "Claude Code", "id": "APR-0045", "summary": "APR-0045 VISUAL APROVADO_COM_RESSALVAS M-F4"}
+{"at": "2026-12-22T07:54:57-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Claude Code", "id": "M-F4", "summary": "M-F4 <- APR-0045"}
+{"at": "2026-12-22T07:54:57-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-F4", "summary": "M-F4: AGUARDANDO_REVISAO_HUMANA -> APROVADA"}
+{"at": "2026-12-22T07:54:57-03:00", "action": "HUMAN_APPROVAL", "agent": "Claude Code", "id": "APR-0046", "summary": "APR-0046 VISUAL APROVADO_COM_RESSALVAS M-F4.1"}
+{"at": "2026-12-22T07:54:57-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Claude Code", "id": "M-F4.1", "summary": "M-F4.1 <- APR-0046"}
+{"at": "2026-12-22T07:54:58-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-F4.1", "summary": "M-F4.1: AGUARDANDO_REVISAO_HUMANA -> APROVADA"}
+{"at": "2026-12-22T07:54:58-03:00", "action": "MISSION_REGISTER", "agent": "Claude Code", "id": "M-F2", "summary": "M-F2 registrada (PLANEJADA)"}
+{"at": "2026-12-22T07:54:58-03:00", "action": "MISSION_REGISTER", "agent": "Claude Code", "id": "M-F5", "summary": "M-F5 registrada (PLANEJADA)"}
+{"at": "2026-12-22T07:54:58-03:00", "action": "HUMAN_APPROVAL", "agent": "Claude Code", "id": "APR-0047", "summary": "APR-0047 INICIO APROVADO M-F2"}
+{"at": "2026-12-22T07:54:58-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Claude Code", "id": "M-F2", "summary": "M-F2 <- APR-0047"}
+{"at": "2026-12-22T07:54:59-03:00", "action": "HUMAN_APPROVAL", "agent": "Claude Code", "id": "APR-0048", "summary": "APR-0048 INICIO APROVADO M-F5"}
+{"at": "2026-12-22T07:54:59-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Claude Code", "id": "M-F5", "summary": "M-F5 <- APR-0048"}
+{"at": "2026-12-22T07:54:59-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-F2", "summary": "M-F2: PLANEJADA -> AUTORIZADA"}
+{"at": "2026-12-22T07:54:59-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-F2", "summary": "M-F2: AUTORIZADA -> EM_EXECUCAO"}
+{"at": "2026-12-22T07:54:59-03:00", "action": "WORK_START", "agent": "Claude Code", "id": "WRK-0028", "summary": "Claude Code iniciou M-F2"}
+{"at": "2026-12-22T07:54:59-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0103", "summary": "CKP-0103 M-F2: escopo WRK-0028 declarado"}
+{"at": "2026-12-22T08:22:24-03:00", "action": "AI_VALIDATION", "agent": "Claude Code", "id": "VAL-0018", "summary": "VAL-0018 PASS M-F2"}
+{"at": "2026-12-22T08:22:25-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-F2", "summary": "M-F2: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE"}
+{"at": "2026-12-22T08:22:25-03:00", "action": "MISSION_FINISH", "agent": "Claude Code", "id": "M-F2", "summary": "M-F2 concluída tecnicamente"}
+{"at": "2026-12-22T08:22:25-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-F2", "summary": "M-F2: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA"}
+{"at": "2026-12-22T08:22:29-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0104", "summary": "CKP-0104 M-F2: conclusão técnica"}
+{"at": "2026-12-22T08:22:29-03:00", "action": "REVIEW_REQUEST", "agent": "Claude Code", "id": "M-F2", "summary": "M-F2 revisão de encerramento"}
+{"at": "2026-12-22T08:25:06-03:00", "action": "WORK_FINISH", "agent": "Claude Code", "id": "WRK-0028", "summary": "WRK-0028 CONCLUIDO"}
+{"at": "2026-12-22T08:25:06-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-F5", "summary": "M-F5: PLANEJADA -> AUTORIZADA"}
+{"at": "2026-12-22T08:25:06-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-F5", "summary": "M-F5: AUTORIZADA -> EM_EXECUCAO"}
+{"at": "2026-12-22T08:25:06-03:00", "action": "WORK_START", "agent": "Claude Code", "id": "WRK-0029", "summary": "Claude Code iniciou M-F5"}
+{"at": "2026-12-22T08:25:07-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0105", "summary": "CKP-0105 M-F5: escopo WRK-0029 declarado"}
+{"at": "2026-12-22T08:25:07-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0106", "summary": "CKP-0106 M-F5: E1 iniciada: rota /industrial"}
+{"at": "2026-12-22T09:31:50-03:00", "action": "SAVE", "agent": "Claude Code", "id": "PRM-0027", "summary": "PRM-0027 registrado"}
+{"at": "2026-12-22T09:31:50-03:00", "action": "SAVE", "agent": "Claude Code", "id": "project", "summary": "project.json: M-F5 entregue"}
+{"at": "2026-12-22T09:31:56-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0107", "summary": "CKP-0107 M-F5: M-F5 E1, E2 e E3 concluidas e entregues"}
+{"at": "2026-12-22T09:31:56-03:00", "action": "WORK_FINISH", "agent": "Claude Code", "id": "WRK-0029", "summary": "WRK-0029 CONCLUIDO"}
+{"at": "2026-12-22T09:31:56-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-F5", "summary": "M-F5: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE"}
+{"at": "2026-12-22T09:31:56-03:00", "action": "MISSION_FINISH", "agent": "Claude Code", "id": "M-F5", "summary": "M-F5 concluída tecnicamente"}
+{"at": "2026-12-22T09:31:56-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-F5", "summary": "M-F5: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA"}
+{"at": "2026-12-22T09:31:56-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0108", "summary": "CKP-0108 M-F5: conclusão técnica"}
+{"at": "2026-12-22T09:31:56-03:00", "action": "REVIEW_REQUEST", "agent": "Claude Code", "id": "M-F5", "summary": "M-F5 revisão de encerramento"}
+{"at": "2026-12-22T09:31:59-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "186 arquivos gerados"}
+{"at": "2026-12-22T09:32:03-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "182 arquivos gerados"}
+{"at": "2026-12-22T09:32:11-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-22-0932.zip (1042 arquivos)"}
+{"at": "2026-12-22T09:32:25-03:00", "action": "AI_VALIDATION", "agent": "Claude Code", "id": "VAL-0019", "summary": "VAL-0019 WARN M-F5"}
+{"at": "2026-12-22T09:32:26-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "186 arquivos gerados"}
+{"at": "2026-12-22T09:32:29-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "182 arquivos gerados"}
+{"at": "2026-12-22T09:32:31-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-22-0932.zip (1043 arquivos)"}
+{"at": "2026-12-22T09:34:20-03:00", "action": "SAVE", "agent": "Claude Code", "id": "project", "summary": "project.json: contagem de p95 corrigida"}
+{"at": "2026-12-22T09:34:21-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "186 arquivos gerados"}
+{"at": "2026-12-22T09:34:23-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "182 arquivos gerados"}
+{"at": "2026-12-22T09:34:24-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-22-0934.zip (1043 arquivos)"}
+{"at": "2026-12-22T10:06:35-03:00", "action": "MISSION_REGISTER", "agent": "Claude Code", "id": "M-F5.1", "summary": "M-F5.1 registrada (PLANEJADA)"}
+{"at": "2026-12-22T10:06:35-03:00", "action": "SAVE", "agent": "Claude Code", "id": "PRM-0028", "summary": "PRM-0028 registrado"}
+{"at": "2026-12-22T10:06:36-03:00", "action": "WORK_START", "agent": "Claude Code", "id": "WRK-0030", "summary": "Claude Code iniciou M-F5.1"}
+{"at": "2026-12-22T10:06:39-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0109", "summary": "CKP-0109 M-F5.1: escopo WRK-0030 declarado"}
+{"at": "2026-12-22T10:06:39-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0110", "summary": "CKP-0110 M-F5.1: Backup feito; camera da foto da ficha alinhada (medir_foto.py)"}
+{"at": "2026-12-22T10:52:24-03:00", "action": "AI_VALIDATION", "agent": "Claude Code", "id": "VAL-0020", "summary": "VAL-0020 WARN M-F5.1"}
+{"at": "2026-12-22T10:52:29-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0111", "summary": "CKP-0111 M-F5.1: Entrega local concluida, sem commit"}
+{"at": "2026-12-22T10:52:30-03:00", "action": "SAVE", "agent": "Claude Code", "id": "PRM-0028", "summary": "PRM-0028 entregue"}
+{"at": "2026-12-22T10:52:30-03:00", "action": "SAVE", "agent": "Claude Code", "id": "project", "summary": "project.json: M-F5.1 entregue"}
+{"at": "2026-12-22T10:52:30-03:00", "action": "WORK_FINISH", "agent": "Claude Code", "id": "WRK-0030", "summary": "WRK-0030 CONCLUIDO"}
+{"at": "2026-12-22T10:52:33-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "187 arquivos gerados"}
+{"at": "2026-12-22T10:52:38-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "183 arquivos gerados"}
+{"at": "2026-12-22T10:52:45-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-22-1052.zip (1054 arquivos)"}
+{"at": "2026-12-22T11:01:57-03:00", "action": "SAVE", "agent": "Claude Code", "id": "PRM-0029", "summary": "PRM-0029 registrado"}
+{"at": "2026-12-22T11:01:58-03:00", "action": "HUMAN_APPROVAL", "agent": "Claude Code", "id": "APR-0049", "summary": "APR-0049 INICIO APROVADO M-F5.1"}
+{"at": "2026-12-22T11:01:58-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Claude Code", "id": "M-F5.1", "summary": "M-F5.1 <- APR-0049"}
+{"at": "2026-12-22T11:01:58-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-F5.1", "summary": "M-F5.1: PLANEJADA -> AUTORIZADA"}
+{"at": "2026-12-22T11:01:58-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-F5.1", "summary": "M-F5.1: AUTORIZADA -> EM_EXECUCAO"}
+{"at": "2026-12-22T11:01:58-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-F5.1", "summary": "M-F5.1: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE"}
+{"at": "2026-12-22T11:01:58-03:00", "action": "MISSION_FINISH", "agent": "Claude Code", "id": "M-F5.1", "summary": "M-F5.1 concluída tecnicamente"}
+{"at": "2026-12-22T11:01:58-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-F5.1", "summary": "M-F5.1: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA"}
+{"at": "2026-12-22T11:01:58-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0112", "summary": "CKP-0112 M-F5.1: conclusão técnica"}
+{"at": "2026-12-22T11:01:58-03:00", "action": "REVIEW_REQUEST", "agent": "Claude Code", "id": "M-F5.1", "summary": "M-F5.1 revisão de encerramento"}
+{"at": "2026-12-22T11:01:59-03:00", "action": "HUMAN_APPROVAL", "agent": "Claude Code", "id": "APR-0050", "summary": "APR-0050 VISUAL APROVADO_COM_RESSALVAS M-F5"}
+{"at": "2026-12-22T11:01:59-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Claude Code", "id": "M-F5", "summary": "M-F5 <- APR-0050"}
+{"at": "2026-12-22T11:01:59-03:00", "action": "HUMAN_APPROVAL", "agent": "Claude Code", "id": "APR-0051", "summary": "APR-0051 VISUAL APROVADO_COM_RESSALVAS M-F5.1"}
+{"at": "2026-12-22T11:01:59-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Claude Code", "id": "M-F5.1", "summary": "M-F5.1 <- APR-0051"}
+{"at": "2026-12-22T11:01:59-03:00", "action": "HUMAN_APPROVAL", "agent": "Claude Code", "id": "APR-0052", "summary": "APR-0052 REFERENCIA APROVADO M-F5.1"}
+{"at": "2026-12-22T11:01:59-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Claude Code", "id": "M-F5.1", "summary": "M-F5.1 <- APR-0052"}
+{"at": "2026-12-22T11:02:00-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0093", "summary": "Site 02: travada isolada na vista explodida e GLB mais pesado"}
+{"at": "2026-12-22T11:02:00-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0094", "summary": "Site 02 sem validação em celular físico"}
+{"at": "2026-12-22T11:02:20-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-F5", "summary": "M-F5: AGUARDANDO_REVISAO_HUMANA -> APROVADA"}
+{"at": "2026-12-22T11:02:20-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-F5.1", "summary": "M-F5.1: AGUARDANDO_REVISAO_HUMANA -> APROVADA"}
+{"at": "2026-12-22T11:02:20-03:00", "action": "REFERENCE_APPROVE", "agent": "Claude Code", "id": "REF-0012", "summary": "REF-0012 aprovada por Samuel (APR-0052)"}
+{"at": "2026-12-22T11:02:21-03:00", "action": "SAVE", "agent": "Claude Code", "id": "PRM-0028", "summary": "PRM-0028 encerrado"}
+{"at": "2026-12-22T11:02:21-03:00", "action": "SAVE", "agent": "Claude Code", "id": "PRM-0029", "summary": "PRM-0029 encerrado"}
+{"at": "2026-12-22T11:02:21-03:00", "action": "SAVE", "agent": "Claude Code", "id": "project", "summary": "project.json: M-F5 e M-F5.1 aprovadas"}
+{"at": "2026-12-22T11:02:21-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0113", "summary": "CKP-0113 M-F5.1: Encerrada: aprovada com ressalvas, commit 5bef055"}
+{"at": "2026-12-22T11:02:22-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "189 arquivos gerados"}
+{"at": "2026-12-22T11:02:25-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "185 arquivos gerados"}
+{"at": "2026-12-22T11:02:27-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-22-1102.zip (1081 arquivos)"}
+{"at": "2026-12-22T11:45:46-03:00", "action": "SAVE", "agent": "Claude Code", "id": "PRM-0030", "summary": "PRM-0030 registrado"}
+{"at": "2026-12-22T11:45:46-03:00", "action": "SAVE", "agent": "Claude Code", "id": "PRM-0031", "summary": "PRM-0031 registrado"}
+{"at": "2026-12-22T11:45:46-03:00", "action": "MISSION_REGISTER", "agent": "Claude Code", "id": "M-CAT-02", "summary": "M-CAT-02 registrada (PLANEJADA)"}
+{"at": "2026-12-22T11:45:46-03:00", "action": "HUMAN_APPROVAL", "agent": "Claude Code", "id": "APR-0053", "summary": "APR-0053 INICIO APROVADO M-CAT-02"}
+{"at": "2026-12-22T11:45:46-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Claude Code", "id": "M-CAT-02", "summary": "M-CAT-02 <- APR-0053"}
+{"at": "2026-12-22T11:45:47-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-CAT-02", "summary": "M-CAT-02: PLANEJADA -> AUTORIZADA"}
+{"at": "2026-12-22T11:45:47-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-CAT-02", "summary": "M-CAT-02: AUTORIZADA -> EM_EXECUCAO"}
+{"at": "2026-12-22T11:45:47-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-CAT-02", "summary": "M-CAT-02: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE"}
+{"at": "2026-12-22T11:45:47-03:00", "action": "MISSION_FINISH", "agent": "Claude Code", "id": "M-CAT-02", "summary": "M-CAT-02 concluída tecnicamente"}
+{"at": "2026-12-22T11:45:47-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-CAT-02", "summary": "M-CAT-02: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA"}
+{"at": "2026-12-22T11:45:47-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0114", "summary": "CKP-0114 M-CAT-02: conclusão técnica"}
+{"at": "2026-12-22T11:45:47-03:00", "action": "REVIEW_REQUEST", "agent": "Claude Code", "id": "M-CAT-02", "summary": "M-CAT-02 revisão de encerramento"}
+{"at": "2026-12-22T11:45:47-03:00", "action": "HUMAN_APPROVAL", "agent": "Claude Code", "id": "APR-0054", "summary": "APR-0054 VISUAL APROVADO_COM_RESSALVAS M-CAT-02"}
+{"at": "2026-12-22T11:45:47-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Claude Code", "id": "M-CAT-02", "summary": "M-CAT-02 <- APR-0054"}
+{"at": "2026-12-22T11:45:48-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0095", "summary": "Catalogo 01331: malha com arestas abertas e UV degenerada no volante"}
+{"at": "2026-12-22T11:45:48-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0096", "summary": "Catalogo 01331: escala do GLB fora do padrao glTF"}
+{"at": "2026-12-22T11:45:48-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0097", "summary": "Catalogo 01331: GLBs sem compressao de geometria e texturas uniformes grandes"}
+{"at": "2026-12-22T11:45:49-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0098", "summary": "Catalogo 01331: validacao estrita nao passa"}
+{"at": "2026-12-22T11:46:03-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-CAT-02", "summary": "M-CAT-02: AGUARDANDO_REVISAO_HUMANA -> APROVADA"}
+{"at": "2026-12-22T11:46:03-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0115", "summary": "CKP-0115 M-CAT-02: Encerrada: aprovada visualmente com ressalvas, sem commit"}
+{"at": "2026-12-22T11:46:06-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "194 arquivos gerados"}
+{"at": "2026-12-22T11:46:13-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "190 arquivos gerados"}
+{"at": "2026-12-22T11:46:15-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-22-1146.zip (1108 arquivos)"}
+{"at": "2026-12-22T11:46:31-03:00", "action": "SAVE", "agent": "Claude Code", "id": "project", "summary": "project.json: M-CAT-02 aprovada"}
+{"at": "2026-12-22T11:46:32-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "194 arquivos gerados"}
+{"at": "2026-12-22T11:46:35-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "190 arquivos gerados"}
+{"at": "2026-12-22T11:46:37-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-22-1146.zip (1108 arquivos)"}
+{"at": "2026-12-22T12:04:01-03:00", "action": "SAVE", "agent": "Claude Code", "id": "PRM-0032", "summary": "PRM-0032 registrado"}
+{"at": "2026-12-22T12:04:01-03:00", "action": "MISSION_REGISTER", "agent": "Claude Code", "id": "M-CAT-09", "summary": "M-CAT-09 registrada (PLANEJADA)"}
+{"at": "2026-12-22T12:04:02-03:00", "action": "HUMAN_APPROVAL", "agent": "Claude Code", "id": "APR-0055", "summary": "APR-0055 INICIO APROVADO M-CAT-09"}
+{"at": "2026-12-22T12:04:02-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Claude Code", "id": "M-CAT-09", "summary": "M-CAT-09 <- APR-0055"}
+{"at": "2026-12-22T12:04:02-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-CAT-09", "summary": "M-CAT-09: PLANEJADA -> AUTORIZADA"}
+{"at": "2026-12-22T12:04:02-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-CAT-09", "summary": "M-CAT-09: AUTORIZADA -> EM_EXECUCAO"}
+{"at": "2026-12-22T12:04:06-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0116", "summary": "CKP-0116 M-CAT-09: CAD oficial localizado e conferido"}
+{"at": "2026-12-22T12:40:53-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0099", "summary": "Foto da pasta 09 nao corresponde a variante 4GDR-500B"}
+{"at": "2026-12-22T12:40:54-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0100", "summary": "Geometria da 4GDR-500B derivada de CAD SOMENTE_ESTUDO"}
+{"at": "2026-12-22T12:40:54-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-CAT-09", "summary": "M-CAT-09: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE"}
+{"at": "2026-12-22T12:40:54-03:00", "action": "MISSION_FINISH", "agent": "Claude Code", "id": "M-CAT-09", "summary": "M-CAT-09 concluída tecnicamente"}
+{"at": "2026-12-22T12:40:54-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-CAT-09", "summary": "M-CAT-09: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA"}
+{"at": "2026-12-22T12:40:54-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0117", "summary": "CKP-0117 M-CAT-09: conclusão técnica"}
+{"at": "2026-12-22T12:40:54-03:00", "action": "REVIEW_REQUEST", "agent": "Claude Code", "id": "M-CAT-09", "summary": "M-CAT-09 revisão de encerramento"}
+{"at": "2026-12-22T12:40:55-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0118", "summary": "CKP-0118 M-CAT-09: Entregue para avaliacao visual"}
+{"at": "2026-12-22T12:40:58-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "197 arquivos gerados"}
+{"at": "2026-12-22T12:41:01-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "193 arquivos gerados"}
+{"at": "2026-12-22T12:41:06-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-22-1241.zip (1127 arquivos)"}
+{"at": "2026-12-22T12:55:45-03:00", "action": "SAVE", "agent": "Claude Code", "id": "PRM-0033", "summary": "PRM-0033 registrado"}
+{"at": "2026-12-22T12:55:46-03:00", "action": "HUMAN_APPROVAL", "agent": "Claude Code", "id": "APR-0056", "summary": "APR-0056 VISUAL APROVADO_COM_RESSALVAS M-CAT-09"}
+{"at": "2026-12-22T12:55:46-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Claude Code", "id": "M-CAT-09", "summary": "M-CAT-09 <- APR-0056"}
+{"at": "2026-12-22T12:56:07-03:00", "action": "DECISION_ADD", "agent": "Claude Code", "id": "ADR-0038", "summary": "ADR-0038 Generant 4GDR-500B como padrao minimo de qualidade do catalogo 3D [PROPOSTA]"}
+{"at": "2026-12-22T12:56:08-03:00", "action": "DECISION_ACCEPT", "agent": "Claude Code", "id": "ADR-0038", "summary": "ADR-0038 ACEITA por Samuel (APR-0056)"}
+{"at": "2026-12-22T12:56:08-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0101", "summary": "HEROSE 01321: pontas do corpo sem o ressalto cilindrico da foto oficial"}
+{"at": "2026-12-22T12:56:22-03:00", "action": "project.update", "agent": "Claude Code", "id": null, "summary": "Proxima acao apos aprovacao da M-CAT-09"}
+{"at": "2026-12-22T12:56:23-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0119", "summary": "CKP-0119 M-CAT-09: Aprovada com ressalvas, metodo registrado"}
+{"at": "2026-12-22T12:56:24-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "198 arquivos gerados"}
+{"at": "2026-12-22T12:56:28-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "194 arquivos gerados"}
+{"at": "2026-12-22T12:56:30-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-22-1256.zip (1136 arquivos)"}
+{"at": "2026-12-22T12:56:53-03:00", "action": "project.update", "agent": "Claude Code", "id": "ERR-0101", "summary": "ERR-0101 adiada por Samuel (cmsg_01VV156pVjM3DQV5Rg9qvr8h9EMpEyjwA6SioP4tiUBnKc): 'ignore as pontas nesse momento'"}
+{"at": "2026-12-22T12:56:55-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "198 arquivos gerados"}
+{"at": "2026-12-22T13:57:34-03:00", "action": "SAVE", "agent": "Claude Code", "id": "PRM-0034", "summary": "PRM-0034 registrado"}
+{"at": "2026-12-22T13:57:35-03:00", "action": "MISSION_REGISTER", "agent": "Claude Code", "id": "M-CAT-09.1", "summary": "M-CAT-09.1 registrada (PLANEJADA)"}
+{"at": "2026-12-22T13:57:35-03:00", "action": "HUMAN_APPROVAL", "agent": "Claude Code", "id": "APR-0057", "summary": "APR-0057 INICIO APROVADO M-CAT-09.1"}
+{"at": "2026-12-22T13:57:35-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Claude Code", "id": "M-CAT-09.1", "summary": "M-CAT-09.1 <- APR-0057"}
+{"at": "2026-12-22T13:57:35-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-CAT-09.1", "summary": "M-CAT-09.1: PLANEJADA -> AUTORIZADA"}
+{"at": "2026-12-22T13:57:35-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-CAT-09.1", "summary": "M-CAT-09.1: AUTORIZADA -> EM_EXECUCAO"}
+{"at": "2026-12-22T13:57:35-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-CAT-09.1", "summary": "M-CAT-09.1: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE"}
+{"at": "2026-12-22T13:57:35-03:00", "action": "MISSION_FINISH", "agent": "Claude Code", "id": "M-CAT-09.1", "summary": "M-CAT-09.1 concluída tecnicamente"}
+{"at": "2026-12-22T13:57:35-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-CAT-09.1", "summary": "M-CAT-09.1: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA"}
+{"at": "2026-12-22T13:57:36-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0120", "summary": "CKP-0120 M-CAT-09.1: conclusão técnica"}
+{"at": "2026-12-22T13:57:36-03:00", "action": "REVIEW_REQUEST", "agent": "Claude Code", "id": "M-CAT-09.1", "summary": "M-CAT-09.1 revisão de encerramento"}
+{"at": "2026-12-22T13:57:36-03:00", "action": "project-update", "agent": "Claude Code", "id": "M-CAT-09.1", "summary": "Proxima acao: avaliacao da versao refinada do Generant"}
+{"at": "2026-12-22T13:57:36-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0121", "summary": "CKP-0121 M-CAT-09.1: Versao refinada entregue"}
+{"at": "2026-12-22T13:57:40-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "199 arquivos gerados"}
+{"at": "2026-12-22T13:57:44-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "195 arquivos gerados"}
+{"at": "2026-12-22T13:57:52-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-22-1357.zip (1150 arquivos)"}
+{"at": "2026-12-22T14:13:42-03:00", "action": "ERROR_ADD", "agent": "Claude Code", "id": "ERR-0102", "summary": "Catalogo 01331: superficies piscando no corte interno"}
+{"at": "2026-12-22T14:13:42-03:00", "action": "ERROR_SOLVE", "agent": "Claude Code", "id": "ERR-0102", "summary": "ERR-0102 -> CORRIGIDO"}
+{"at": "2026-12-22T14:13:50-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "200 arquivos gerados"}
+{"at": "2026-12-22T14:13:55-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "196 arquivos gerados"}
+{"at": "2026-12-22T14:14:02-03:00", "action": "EXPORT", "agent": "cli", "id": null, "summary": "pacote REA-SITES-CONTEXTO-2026-12-22-1413.zip (1153 arquivos)"}
+{"at": "2026-12-22T14:27:10-03:00", "action": "SAVE", "agent": "Claude Code", "id": "PRM-0035", "summary": "PRM-0035 registrado"}
+{"at": "2026-12-22T14:27:11-03:00", "action": "HUMAN_APPROVAL", "agent": "Claude Code", "id": "APR-0058", "summary": "APR-0058 VISUAL APROVADO M-CAT-09.1"}
+{"at": "2026-12-22T14:27:11-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Claude Code", "id": "M-CAT-09.1", "summary": "M-CAT-09.1 <- APR-0058"}
+{"at": "2026-12-22T14:27:11-03:00", "action": "MISSION_REGISTER", "agent": "Claude Code", "id": "M-PORT-01", "summary": "M-PORT-01 registrada (PLANEJADA)"}
+{"at": "2026-12-22T14:27:11-03:00", "action": "HUMAN_APPROVAL", "agent": "Claude Code", "id": "APR-0059", "summary": "APR-0059 INICIO APROVADO M-PORT-01"}
+{"at": "2026-12-22T14:27:11-03:00", "action": "MISSION_LINK_APPROVAL", "agent": "Claude Code", "id": "M-PORT-01", "summary": "M-PORT-01 <- APR-0059"}
+{"at": "2026-12-22T14:27:11-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-PORT-01", "summary": "M-PORT-01: PLANEJADA -> AUTORIZADA"}
+{"at": "2026-12-22T14:27:11-03:00", "action": "MISSION_STATE", "agent": "Claude Code", "id": "M-PORT-01", "summary": "M-PORT-01: AUTORIZADA -> EM_EXECUCAO"}
+{"at": "2026-12-22T14:27:12-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0122", "summary": "CKP-0122 M-PORT-01: Auditoria do Git, tamanhos e licencas concluida"}
+{"at": "2026-12-22T14:42:36-03:00", "action": "project-update", "agent": "Claude Code", "id": "M-PORT-01", "summary": "Repositorio unico, caminhos portateis e proxima acao"}
+{"at": "2026-12-22T14:43:58-03:00", "action": "DECISION_ADD", "agent": "Claude Code", "id": "ADR-0039", "summary": "ADR-0039 Repositorio unico publico, com pacote privado para o que nao pode ser publicado [PROPOSTA]"}
+{"at": "2026-12-22T14:44:16-03:00", "action": "DECISION_ACCEPT", "agent": "Claude Code", "id": "ADR-0039", "summary": "ADR-0039 ACEITA por Samuel (APR-0059)"}
+{"at": "2026-12-22T14:44:16-03:00", "action": "CHECKPOINT", "agent": "Claude Code", "id": "CKP-0123", "summary": "CKP-0123 M-PORT-01: Caminhos portateis, regras de Git/LFS, guia, avisos de licenca e ferramenta do pacote privado prontos"}
+{"at": "2026-12-22T14:44:17-03:00", "action": "BUILD", "agent": "cli", "id": null, "summary": "201 arquivos gerados"}

@@ -1,0 +1,27 @@
+{
+  "id": "PRM-0001",
+  "mission": "M-00.1",
+  "version": "1",
+  "date": "2026-12-16T15:11:58-03:00",
+  "agent": "Claude Code",
+  "author": "Samuel Tarif",
+  "objective": "Implementar a memória permanente.",
+  "textStatus": "ORIGINAL",
+  "textFile": "prompts/PRM-0001/parte-1.md",
+  "textFiles": [
+    "prompts/PRM-0001/parte-1.md",
+    "prompts/PRM-0001/parte-2.md",
+    "prompts/PRM-0001/parte-3.md",
+    "prompts/PRM-0001/parte-4.md",
+    "prompts/PRM-0001/parte-5.md"
+  ],
+  "result": "ver M-00.1",
+  "status": "EM_USO",
+  "changes": [],
+  "evidenceDocs": [
+    "docs/missao-00-1-project-memory"
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:54-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

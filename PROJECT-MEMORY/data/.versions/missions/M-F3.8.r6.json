@@ -1,0 +1,64 @@
+{
+  "id": "M-F3.8",
+  "title": "F3.8 — Auditoria independente",
+  "order": 3.48,
+  "state": "CONCLUIDA_TECNICAMENTE",
+  "objective": "Executar auditoria técnica, estética, linguística (inclusive SVG/texturas/3D, ERR-0057) e de licenças/requisitos universais antes da F3.9.",
+  "sourceLevel": "PLANEJAMENTO",
+  "agents": [],
+  "historical": false,
+  "dependencies": [
+    "M-F3.7"
+  ],
+  "evidence": [
+    "D:\\REA SITES\\docs\\missao-f3-8-f3-9-finalizacao\\00-RELATORIO-FINAL-F3.8-F3.9.md"
+  ],
+  "conflicts": [],
+  "notes": "NÃO autorizada. Exige evidências verificáveis e revisão antes da F3.9.",
+  "preflightCategories": [
+    "governanca",
+    "fizzi",
+    "qualidade"
+  ],
+  "relatedErrors": [],
+  "approvalIds": [
+    "APR-0037"
+  ],
+  "humanReview": {
+    "status": "PENDENTE"
+  },
+  "authorization": {
+    "status": "APROVADO",
+    "approvalId": "APR-0037"
+  },
+  "technical": {
+    "completedAt": "2026-12-21T10:03:14-03:00",
+    "summary": "Concluida etapa M-F3.8 (realismo 3D, otimizacao boot/shaders e validacao tecnica)."
+  },
+  "rev": 6,
+  "updatedAt": "2026-12-21T10:03:14-03:00",
+  "updatedBy": "Antigravity",
+  "stateHistory": [
+    {
+      "from": "PLANEJADA",
+      "to": "AUTORIZADA",
+      "at": "2026-12-21T09:11:10-03:00",
+      "by": "Antigravity",
+      "note": "autorização registrada"
+    },
+    {
+      "from": "AUTORIZADA",
+      "to": "EM_EXECUCAO",
+      "at": "2026-12-21T09:11:10-03:00",
+      "by": "Antigravity",
+      "note": "início da execução"
+    },
+    {
+      "from": "EM_EXECUCAO",
+      "to": "CONCLUIDA_TECNICAMENTE",
+      "at": "2026-12-21T10:03:14-03:00",
+      "by": "Antigravity",
+      "note": "Concluida etapa M-F3.8 (realismo 3D, otimizacao boot/shaders e validacao tecnica)."
+    }
+  ]
+}

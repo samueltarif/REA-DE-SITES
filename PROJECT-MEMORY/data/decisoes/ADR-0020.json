@@ -1,0 +1,26 @@
+{
+  "id": "ADR-0020",
+  "title": "Prioridade: sites demonstrativos antes da revisão completa de segurança",
+  "topic": "prioridade-e-seguranca",
+  "date": "2026-12-17",
+  "problem": "O que fazer primeiro: protótipos ou segurança completa?",
+  "context": null,
+  "alternatives": null,
+  "criteria": null,
+  "decision": "Objetivo imediato: 3 a 4 sites demonstrativos premium. Revisão completa de segurança e de dependências depois da aprovação visual dos protótipos e antes de comercializar/publicar. Vulnerabilidades ficam como pendências abertas. Prototipagem local isolada, sem servidores públicos, sem credenciais de produção, sem dados reais; só correções indispensáveis à execução local segura.",
+  "rationale": null,
+  "consequences": null,
+  "limitations": "Nada pode ser publicado antes da missão de segurança (ERR-0039).",
+  "owner": "Samuel Tarif",
+  "status": "ACEITA",
+  "evidence": "Mensagem de Samuel Tarif, 2026-12-17 08:06 BRT, texto integral em prompts/PRM-0011 §1.",
+  "supersedes": null,
+  "tags": [
+    "seguranca",
+    "governanca"
+  ],
+  "sourceLevel": "SAMUEL",
+  "rev": 1,
+  "updatedAt": "2026-12-17T08:22:36-03:00",
+  "updatedBy": "Claude Code"
+}

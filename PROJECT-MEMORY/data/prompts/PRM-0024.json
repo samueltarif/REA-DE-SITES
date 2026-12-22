@@ -1,0 +1,24 @@
+{
+  "id": "PRM-0024",
+  "mission": "M-F3.7",
+  "version": "1",
+  "date": "2026-12-18T15:38:23-03:00",
+  "agent": "Claude Code",
+  "author": "Samuel Tarif",
+  "objective": "Aprovar com ressalvas a F3.6; commit local da F3.6 (sem push); autorizar e executar a M-F3.7 (refinamento comercial, artistico e otimizacao do /vitaminas); registrar diretriz universal de conteudo comercial (ADR). Aprovacao da F3.7 nao pode ser registrada pela IA; proxima missao nao autorizada.",
+  "textStatus": "ORIGINAL",
+  "textFile": "prompts/PRM-0024/texto-original.md",
+  "result": "Executada pelo Claude Code; entregue para revisao de Samuel (sem aprovacao registrada, sem commit da F3.7, sem push).",
+  "status": "EM_USO",
+  "changes": [],
+  "evidenceDocs": [
+    "docs/missao-f3-7-refinamento/00-RELATORIO-M-F3.7.md",
+    "docs/missao-f3-7-refinamento/desempenho/comparacao.md",
+    "docs/missao-f3-7-refinamento/testes/qualidade.txt",
+    "docs/missao-f3-7-refinamento/videos-finais/navegacao-desktop.mp4",
+    "docs/missao-f3-7-refinamento/videos-finais/navegacao-mobile.mp4"
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-18T15:45:00-03:00",
+  "updatedBy": "Claude Code"
+}

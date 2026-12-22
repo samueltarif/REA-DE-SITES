@@ -1,0 +1,57 @@
+{
+  "subcategory": null,
+  "tags": [
+    "pre-existente",
+    "site-01"
+  ],
+  "discoveredAt": "2026-12-21",
+  "originMission": null,
+  "identifiedInMission": "M-F4.1",
+  "discoveredBy": "Claude Code",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": null,
+  "fixedAt": null,
+  "fixedBy": null,
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": null,
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-21T15:08:14-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial"
+    }
+  ],
+  "fixEvidence": [],
+  "sourceLevel": null,
+  "id": "ERR-0090",
+  "title": "Site 01 /lab/vitaminas: produto sob a gaveta em 844x390 (paisagem), anterior à M-F4.1",
+  "category": "regressao",
+  "classification": "DEFEITO",
+  "status": "ABERTO",
+  "severity": "P2",
+  "symptoms": "mobile.mjs falha determinística: open 401 px e demoOpen ~820 px sob o painel; F3.7 passava. Arquivos do Site 01 (LabNavHeader, VitaminasModel, vitaminasConfig, GLBs s-tarif) mudaram em 2026-12-21 08:18-11:32, antes da M-F4.1; a M-F4.1 só alterou luzes do ProductStage com padrão idêntico",
+  "evidence": [
+    "docs/missao-f4-1-refinamento-criogenico/regressao-site01/medicoes/mobile-gaveta.json",
+    "docs/missao-f4-1-refinamento-criogenico/regressao-site01/regressao.log"
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-21T15:08:14-03:00",
+  "updatedBy": "Claude Code"
+}

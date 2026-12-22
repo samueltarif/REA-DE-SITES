@@ -1,0 +1,22 @@
+{
+  "id": "CKP-0063",
+  "mission": "M-F3.5",
+  "agent": "Claude Code",
+  "at": "2026-12-18T11:27:23-03:00",
+  "kind": "AUTO_WORK_START",
+  "step": "escopo WRK-0018 declarado",
+  "done": [],
+  "pending": [],
+  "tests": [],
+  "resumePoint": "seguir o plano da missão; registrar checkpoint a cada etapa concluída",
+  "notes": "",
+  "activeWork": [
+    "WRK-0018"
+  ],
+  "memoryRevision": 362,
+  "dataHash": "a1eb12c886b92448",
+  "files": [],
+  "rev": 1,
+  "updatedAt": "2026-12-18T11:27:23-03:00",
+  "updatedBy": "Claude Code"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "PRM-0017",
+  "mission": "M-F3.1A",
+  "version": "1",
+  "date": "2026-12-17T12:13:39-03:00",
+  "agent": "Antigravity",
+  "author": "Samuel Tarif",
+  "objective": "Missão experimental M-F3.1A: PoC 3D realista no Blender Cycles (frasco, rosca, tampa cromada/acetinada, gomas orgânicas SSS, rótulo metálico UV, frutas realistas, água/respingos 3D, 3 iluminações, 4 ciclos e 16 renders obrigatórios).",
+  "textStatus": "ORIGINAL",
+  "textFile": "prompts/PRM-0017/texto-original.md",
+  "result": "Em execução",
+  "status": "EM_USO",
+  "changes": [],
+  "evidenceDocs": [],
+  "rev": 1,
+  "updatedAt": "2026-12-17T12:15:00-03:00",
+  "updatedBy": "Antigravity"
+}

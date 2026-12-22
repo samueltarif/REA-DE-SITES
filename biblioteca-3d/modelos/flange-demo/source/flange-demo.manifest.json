@@ -1,0 +1,132 @@
+{
+  "modelId": "flange-demo",
+  "displayName": "Flange Industrial Demonstrativo (Fictício)",
+  "demonstrativeOnly": true,
+  "certifiedStandard": null,
+  "disclaimer": "Modelo demonstrativo fictício para validação técnica do pipeline CAD-to-Web. Sem certificação dimensional, normativa ou de fabricação industrial.",
+  "freecadVersion": "26.3.0",
+  "units": "mm",
+  "mmToMetersFactor": 0.001,
+  "dimensions": {
+    "outerDiameterMm": 180.0,
+    "boreDiameterMm": 76.0,
+    "plateThicknessMm": 22.0,
+    "raisedFaceDiameterMm": 122.0,
+    "raisedFaceHeightMm": 3.0,
+    "collarOuterDiameterMm": 108.0,
+    "collarHeightMm": 18.0,
+    "boltCircleDiameterMm": 142.0,
+    "boltHoleCount": 8,
+    "boltHoleDiameterMm": 16.0,
+    "outerChamferMm": 2.0,
+    "boreChamferMm": 1.5,
+    "holeChamferMm": 1.0,
+    "raisedFaceChamferMm": 0.8,
+    "collarChamferMm": 1.8,
+    "sealGrooveInnerDiameterMm": 92.0,
+    "sealGrooveOuterDiameterMm": 96.0,
+    "sealGrooveDepthMm": 1.2
+  },
+  "tessellation": {
+    "linearDeflectionMm": 0.015,
+    "angularDeflectionRad": 0.04,
+    "relative": false
+  },
+  "globalBoundsMm": {
+    "xMinMm": -90.0,
+    "xMaxMm": 90.0,
+    "yMinMm": -90.0,
+    "yMaxMm": 90.0,
+    "zMinMm": 0.0,
+    "zMaxMm": 43.0,
+    "widthMm": 180.0,
+    "depthMm": 180.0,
+    "heightMm": 43.0
+  },
+  "artifacts": {
+    "fcstd": "biblioteca-3d/modelos/flange-demo/source/flange-demo.FCStd",
+    "step": "biblioteca-3d/modelos/flange-demo/source/flange-demo.step"
+  },
+  "parts": [
+    {
+      "name": "Flange_CollarHub",
+      "materialId": "Mat_Inox_Escovado",
+      "meshFile": "meshes/Flange_CollarHub.obj",
+      "volumeMm3": 82423.953,
+      "isValid": true,
+      "points": 2206,
+      "facets": 4412,
+      "boundsMm": {
+        "xMinMm": -53.9973,
+        "xMaxMm": 54.0,
+        "yMinMm": -53.9993,
+        "yMaxMm": 53.9993,
+        "zMinMm": 0.0,
+        "zMaxMm": 18.0,
+        "widthMm": 107.9973,
+        "depthMm": 107.9987,
+        "heightMm": 18.0
+      }
+    },
+    {
+      "name": "Flange_MainPlate",
+      "materialId": "Mat_Inox_Escovado",
+      "meshFile": "meshes/Flange_MainPlate.obj",
+      "volumeMm3": 421706.585,
+      "isValid": true,
+      "points": 17499,
+      "facets": 35030,
+      "boundsMm": {
+        "xMinMm": -89.9955,
+        "xMaxMm": 90.0,
+        "yMinMm": -89.9989,
+        "yMaxMm": 89.9989,
+        "zMinMm": 18.0,
+        "zMaxMm": 40.0,
+        "widthMm": 179.9955,
+        "depthMm": 179.9978,
+        "heightMm": 22.0
+      }
+    },
+    {
+      "name": "Flange_RaisedFace",
+      "materialId": "Mat_Inox_Usinado",
+      "meshFile": "meshes/Flange_RaisedFace.obj",
+      "volumeMm3": 20496.535,
+      "isValid": true,
+      "points": 3150,
+      "facets": 6300,
+      "boundsMm": {
+        "xMinMm": -60.997,
+        "xMaxMm": 61.0,
+        "yMinMm": -60.9992,
+        "yMaxMm": 60.9992,
+        "zMinMm": 40.0,
+        "zMaxMm": 43.0,
+        "widthMm": 121.997,
+        "depthMm": 121.9985,
+        "heightMm": 3.0
+      }
+    },
+    {
+      "name": "Flange_MachinedRing",
+      "materialId": "Mat_Inox_Usinado",
+      "meshFile": "meshes/Flange_MachinedRing.obj",
+      "volumeMm3": 654.849,
+      "isValid": true,
+      "points": 1890,
+      "facets": 3780,
+      "boundsMm": {
+        "xMinMm": -47.9476,
+        "xMaxMm": 47.95,
+        "yMinMm": -47.9494,
+        "yMaxMm": 47.9494,
+        "zMinMm": 41.8,
+        "zMaxMm": 43.0,
+        "widthMm": 95.8976,
+        "depthMm": 95.8988,
+        "heightMm": 1.2
+      }
+    }
+  ]
+}

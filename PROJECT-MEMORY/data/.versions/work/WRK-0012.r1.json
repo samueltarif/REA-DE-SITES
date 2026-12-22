@@ -1,0 +1,18 @@
+{
+  "id": "WRK-0012",
+  "agent": "Antigravity",
+  "mission": "M-F3.1A",
+  "startedAt": "2026-12-17T12:16:04-03:00",
+  "authorizedPaths": [
+    "experimentos-3d/f3-1a-realismo/",
+    "docs/missao-f3-1a-realismo-3d/",
+    "PROJECT-MEMORY/"
+  ],
+  "responsibilities": "",
+  "dependencies": [],
+  "status": "ATIVO",
+  "source": "registrado pela CLI",
+  "rev": 1,
+  "updatedAt": "2026-12-17T12:16:04-03:00",
+  "updatedBy": "Antigravity"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "M-02.5",
+  "title": "Pipeline CAD, Blender e integração gráfica",
+  "order": 2.5,
+  "state": "AGUARDANDO_REVISAO_HUMANA",
+  "objective": "Integrar Blender MCP, FreeCAD e pipeline reproduzível FreeCAD -> Blender -> GLB.",
+  "agents": [
+    "Antigravity"
+  ],
+  "sourceLevel": "RELATORIO",
+  "historical": true,
+  "dependencies": [],
+  "evidence": [
+    "docs/missao-02-5/00-RESUMO-EXECUTIVO.md"
+  ],
+  "technical": {
+    "completedAt": "2026-12-15",
+    "summary": "Blender MCP validado; flange-demo FreeCAD->GLB; rota /lab/cad-showcase; 14/14 E2E.",
+    "source": "declarado em relatório técnico (não é aprovação humana)"
+  },
+  "humanReview": {
+    "status": "NAO_REGISTRADA",
+    "note": "Nenhum registro de aprovação explícita de Samuel foi localizado."
+  },
+  "authorization": {
+    "status": "NAO_REGISTRADA",
+    "note": "Missão anterior à memória; texto do prompt original indisponível."
+  },
+  "conflicts": [],
+  "notes": "",
+  "preflightCategories": [
+    "cad",
+    "geometria",
+    "pbr",
+    "materiais"
+  ],
+  "relatedErrors": [
+    "ERR-0001",
+    "ERR-0009"
+  ],
+  "approvalIds": [],
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:43-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

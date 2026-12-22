@@ -1,0 +1,26 @@
+{
+  "id": "ADR-0013",
+  "title": "Orçamento adicional zero",
+  "topic": "orcamento",
+  "date": "2026-12-16",
+  "problem": "Gastos.",
+  "context": null,
+  "alternatives": null,
+  "criteria": null,
+  "decision": "R$ 0,00; sem compras, assinaturas ou APIs pagas.",
+  "rationale": "Decisão do responsável.",
+  "consequences": null,
+  "limitations": null,
+  "owner": "Samuel Tarif",
+  "status": "ACEITA",
+  "evidence": "Prompt Missão 00.1 (Samuel Tarif, 2026-12-16) §3",
+  "supersedes": null,
+  "tags": [
+    "governanca",
+    "licenciamento"
+  ],
+  "sourceLevel": "SAMUEL",
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:50-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

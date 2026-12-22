@@ -1,0 +1,31 @@
+{
+  "id": "M-00.1B",
+  "title": "Registro das aprovações de Samuel, requisitos universais (pt-BR e assinatura) e commit local inicial",
+  "order": 0.12,
+  "state": "PLANEJADA",
+  "objective": "Registrar as aprovações de M-00.1, M-00.1A, ADR-0023 e ADR-0024; incorporar os requisitos universais de idioma pt-BR e assinatura com verificações preventivas; registrar as decisões complementares; fazer somente o primeiro commit LOCAL do premium-react-engine.",
+  "sourceLevel": "SAMUEL",
+  "agents": [
+    "Claude Code"
+  ],
+  "historical": false,
+  "dependencies": [],
+  "evidence": [],
+  "conflicts": [],
+  "notes": "Prompt integral preservado em prompts/PRM-0012. Fase F0 (governança). Não autoriza F1 nem outra missão.",
+  "preflightCategories": [
+    "governanca"
+  ],
+  "relatedErrors": [],
+  "approvalIds": [],
+  "humanReview": {
+    "status": "NAO_APLICAVEL"
+  },
+  "authorization": {
+    "status": "NAO_AUTORIZADA"
+  },
+  "technical": {},
+  "rev": 1,
+  "updatedAt": "2026-12-17T08:57:58-03:00",
+  "updatedBy": "Claude Code"
+}

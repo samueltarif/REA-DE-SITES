@@ -1,0 +1,22 @@
+{
+  "id": "PRM-0023",
+  "mission": "M-F3.6",
+  "version": "1",
+  "date": "2026-12-18T13:27:44-03:00",
+  "agent": "Claude Code",
+  "author": "Samuel Tarif",
+  "objective": "Aprovar com ressalvas a F3.5; autorizar commit local da F3.5 (sem push); autorizar e executar a M-F3.6 (primeiro site completo S. Tarif — Vitaminas em Gomas) pelo Claude Code. F3.7 NAO autorizada; aprovacao da F3.6 nao pode ser registrada pela IA.",
+  "textStatus": "ORIGINAL",
+  "textFile": "prompts/PRM-0023/texto-original.md",
+  "result": "Executado pelo Claude Code: commit local F3.5 03afc1f (sem push); APR-0029/0030; site /vitaminas completo (src/engine/site + src/components/site-vitaminas); unit 30/30, qualidade 20/20, requisitos PASS, test:regressao do laboratorio 7/7 PASS; codigo da F3.6 sem commit. Aguardando revisao de Samuel.",
+  "status": "EM_USO",
+  "changes": [],
+  "evidenceDocs": [
+    "docs/missao-f3-6-site-completo/00-RELATORIO-M-F3.6.md",
+    "docs/missao-f3-6-site-completo/galeria.html",
+    "docs/missao-f3-6-site-completo/M-F3.6-evidencias.zip"
+  ],
+  "rev": 2,
+  "updatedAt": "2026-12-18T15:05:00-03:00",
+  "updatedBy": "Claude Code"
+}

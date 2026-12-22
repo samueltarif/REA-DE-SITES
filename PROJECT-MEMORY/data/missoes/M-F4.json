@@ -1,0 +1,82 @@
+{
+  "id": "M-F4",
+  "title": "F4 - Site 02 S. Tarif Industrial: valvula criogenica, gelo 3D e direcao artistica",
+  "order": 34.0,
+  "state": "APROVADA",
+  "objective": "Modelar em FreeCAD/Blender a valvula globo criogenica DN25 PN50 H370 (ref. HEROSE 01321) para a marca S. Tarif, desenvolver sistema reutilizavel de congelamento progressivo em tempo real, criar laboratorio interativo e storyboard/direcao artistica do Site 02 sem alterar o Site 01.",
+  "sourceLevel": "PLANEJAMENTO",
+  "agents": [],
+  "historical": false,
+  "dependencies": [],
+  "evidence": [
+    "Samuel Tarif (2026-12-21): autorizacao F4 - Site 02 S. Tarif Industrial.",
+    "docs/missao-f4-site-02-criogenico/00-RELATORIO-FINAL-F4.md",
+    "docs/missao-f4-site-02-criogenico/metricas-lab-criogenico.json",
+    "docs/missao-f4-site-02-criogenico/validator-desktop.json",
+    "docs/missao-f4-site-02-criogenico/validator-mobile.json",
+    "docs/missao-f4-site-02-criogenico/videos/criogenico-desktop-1440x900.webm",
+    "docs/missao-f4-site-02-criogenico/videos/criogenico-mobile-390x844.webm"
+  ],
+  "conflicts": [],
+  "notes": "",
+  "preflightCategories": [],
+  "relatedErrors": [],
+  "approvalIds": [
+    "APR-0041",
+    "APR-0045"
+  ],
+  "humanReview": {
+    "status": "REGISTRADA",
+    "byScope": {
+      "VISUAL": "APROVADO_COM_RESSALVAS"
+    }
+  },
+  "authorization": {
+    "status": "APROVADO",
+    "approvalId": "APR-0041"
+  },
+  "technical": {
+    "completedAt": "2026-12-21T12:31:56-03:00",
+    "summary": "F4 concluida tecnicamente (aguardando revisao humana): CAD FreeCAD 16 pecas DN25 PN50 H370, Blender GLBs desktop/mobile aprovados 0 FAIL, sistema cryo GLSL/VFX reutilizavel, lab /lab/criogenico em 60 FPS GPU Intel UHD, direcao Figma/ADR-0037 e nao regressao Site 01."
+  },
+  "rev": 9,
+  "updatedAt": "2026-12-22T07:54:57-03:00",
+  "updatedBy": "Claude Code",
+  "stateHistory": [
+    {
+      "from": "PLANEJADA",
+      "to": "AUTORIZADA",
+      "at": "2026-12-21T10:55:47-03:00",
+      "by": "Antigravity",
+      "note": "autorização registrada"
+    },
+    {
+      "from": "AUTORIZADA",
+      "to": "EM_EXECUCAO",
+      "at": "2026-12-21T10:55:47-03:00",
+      "by": "Antigravity",
+      "note": "início da execução"
+    },
+    {
+      "from": "EM_EXECUCAO",
+      "to": "CONCLUIDA_TECNICAMENTE",
+      "at": "2026-12-21T12:31:56-03:00",
+      "by": "Antigravity",
+      "note": "F4 concluida tecnicamente (aguardando revisao humana): CAD FreeCAD 16 pecas DN25 PN50 H370, Blender GLBs desktop/mobile aprovados 0 FAIL, sistema cryo GLSL/VFX reutilizavel, lab /lab/criogenico em 60 FPS GPU Intel UHD, direcao Figma/ADR-0037 e nao regressao Site 01."
+    },
+    {
+      "from": "CONCLUIDA_TECNICAMENTE",
+      "to": "AGUARDANDO_REVISAO_HUMANA",
+      "at": "2026-12-21T12:31:56-03:00",
+      "by": "Antigravity",
+      "note": "aguardando revisão humana obrigatória"
+    },
+    {
+      "from": "AGUARDANDO_REVISAO_HUMANA",
+      "to": "APROVADA",
+      "at": "2026-12-22T07:54:57-03:00",
+      "by": "Claude Code",
+      "note": "Aprovada com ressalvas por Samuel Tarif em 2026-12-22"
+    }
+  ]
+}

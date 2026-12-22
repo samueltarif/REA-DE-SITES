@@ -1,0 +1,32 @@
+{
+  "id": "M-F5.1",
+  "title": "Site 02: volante HEROSE e correcoes visuais da 01321.2533.002",
+  "order": 5.1,
+  "state": "PLANEJADA",
+  "objective": "Revisao local da valvula do Site 02 (volante, regiao superior e base), isolada em /industrial",
+  "sourceLevel": "PLANEJAMENTO",
+  "agents": [],
+  "historical": false,
+  "dependencies": [
+    "M-F5"
+  ],
+  "evidence": [],
+  "conflicts": [],
+  "notes": "",
+  "preflightCategories": [],
+  "relatedErrors": [],
+  "approvalIds": [
+    "APR-0049"
+  ],
+  "humanReview": {
+    "status": "NAO_APLICAVEL"
+  },
+  "authorization": {
+    "status": "APROVADO",
+    "approvalId": "APR-0049"
+  },
+  "technical": {},
+  "rev": 2,
+  "updatedAt": "2026-12-22T11:01:58-03:00",
+  "updatedBy": "Claude Code"
+}

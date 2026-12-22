@@ -1,0 +1,41 @@
+{
+  "id": "M-01",
+  "title": "Investigação técnica e referências",
+  "order": 1,
+  "state": "AGUARDANDO_REVISAO_HUMANA",
+  "objective": "Auditar o workspace, o MCP REA e fazer engenharia reversa das referências Lumette.",
+  "agents": [
+    "Antigravity"
+  ],
+  "sourceLevel": "RELATORIO",
+  "historical": true,
+  "dependencies": [],
+  "evidence": [
+    "docs/auditoria-3d/00-RESUMO-EXECUTIVO.md",
+    "docs/auditoria-3d/11-PLANO-DE-IMPLEMENTACAO.md"
+  ],
+  "technical": {
+    "completedAt": "2026-12-15",
+    "summary": "Auditoria somente leitura; 6 demos Lumette analisadas (WebGL2 + Three.js, sem GLB em runtime).",
+    "source": "declarado em relatório técnico (não é aprovação humana)"
+  },
+  "humanReview": {
+    "status": "NAO_REGISTRADA",
+    "note": "Nenhum registro de aprovação explícita de Samuel foi localizado."
+  },
+  "authorization": {
+    "status": "NAO_REGISTRADA",
+    "note": "Missão anterior à memória; texto do prompt original indisponível."
+  },
+  "conflicts": [],
+  "notes": "",
+  "preflightCategories": [
+    "referencias",
+    "arquitetura"
+  ],
+  "relatedErrors": [],
+  "approvalIds": [],
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:43-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

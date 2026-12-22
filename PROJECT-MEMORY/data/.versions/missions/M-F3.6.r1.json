@@ -1,0 +1,34 @@
+{
+  "id": "M-F3.6",
+  "title": "F3.6 — Desenvolvimento e animações",
+  "order": 3.46,
+  "state": "PLANEJADA",
+  "objective": "Desenvolver o Site 01 em R3F/Next.js com elasticidade, colisões/dispersão, animações reversíveis por scroll, câmera cinematográfica, interações avançadas, pt-BR e assinatura, aguardando revisão de Samuel antes da F3.7.",
+  "sourceLevel": "PLANEJAMENTO",
+  "agents": [],
+  "historical": false,
+  "dependencies": [
+    "M-F3.5"
+  ],
+  "evidence": [],
+  "conflicts": [],
+  "notes": "NÃO autorizada. Inclui correção preventiva de ERR-0054..ERR-0059.",
+  "preflightCategories": [
+    "fizzi",
+    "ui-comercial",
+    "camera",
+    "qualidade"
+  ],
+  "relatedErrors": [],
+  "approvalIds": [],
+  "humanReview": {
+    "status": "NAO_APLICAVEL"
+  },
+  "authorization": {
+    "status": "NAO_AUTORIZADA"
+  },
+  "technical": {},
+  "rev": 1,
+  "updatedAt": "2026-12-17T11:03:50-03:00",
+  "updatedBy": "Antigravity"
+}

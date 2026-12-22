@@ -1,0 +1,1020 @@
+{
+ "blend": "D:\\REA SITES\\biblioteca-3d\\modelos\\experimentais\\exp1-camera-01.blend",
+ "blenderVersion": "5.3.1",
+ "scene": {
+  "engine": "CYCLES",
+  "viewTransform": "AgX",
+  "look": "AgX - Medium High Contrast",
+  "exposure": 0.15000000596046448,
+  "gamma": 1.0,
+  "displayDevice": "sRGB",
+  "unitScale": 1.0,
+  "resolution": [
+   1920,
+   1080
+  ],
+  "filmTransparent": false,
+  "cyclesSamples": 72
+ },
+ "world": {
+  "name": "World_studio_small_09_2k.001",
+  "graph": {
+   "nodes": [
+    {
+     "name": "Texture Coordinate",
+     "type": "ShaderNodeTexCoord"
+    },
+    {
+     "name": "Mapping",
+     "type": "ShaderNodeMapping",
+     "inputs": {
+      "Location": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Rotation": [
+       0.0,
+       0.0,
+       0.6109
+      ],
+      "Scale": [
+       1.0,
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "name": "Environment Texture",
+     "type": "ShaderNodeTexEnvironment"
+    },
+    {
+     "name": "Background",
+     "type": "ShaderNodeBackground",
+     "inputs": {
+      "Strength": 0.95
+     }
+    },
+    {
+     "name": "World Output",
+     "type": "ShaderNodeOutputWorld"
+    }
+   ],
+   "links": [
+    "Texture Coordinate.Generated -> Mapping.Vector",
+    "Mapping.Vector -> Environment Texture.Vector",
+    "Environment Texture.Color -> Background.Color",
+    "Background.Background -> World Output.Surface"
+   ]
+  }
+ },
+ "objects": [
+  {
+   "name": "Studio_Cyclorama",
+   "parent": null,
+   "verts": 169,
+   "edges": 312,
+   "faces": 144,
+   "tris": 288,
+   "boundaryEdges": 48,
+   "nonManifoldEdges": 0,
+   "wireEdges": 0,
+   "islands": 1,
+   "smoothFacesPct": 100.0,
+   "sharpEdges": 0,
+   "hasCustomNormals": false,
+   "uvLayers": [],
+   "materials": [
+    "Mat_Cyclorama.002"
+   ],
+   "modifiers": [],
+   "dimensions_m": [
+    6.8148,
+    5.8899,
+    3.0667
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Camera_01_strap",
+   "parent": null,
+   "verts": 2336,
+   "edges": 7002,
+   "faces": 4668,
+   "tris": 4668,
+   "boundaryEdges": 0,
+   "nonManifoldEdges": 0,
+   "wireEdges": 0,
+   "islands": 3,
+   "smoothFacesPct": 100.0,
+   "sharpEdges": 1078,
+   "hasCustomNormals": true,
+   "uvLayers": [
+    "UVChannel_1"
+   ],
+   "materials": [
+    "Camera_01_strap"
+   ],
+   "modifiers": [],
+   "dimensions_m": [
+    0.2139,
+    0.2628,
+    0.0578
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Camera_01",
+   "parent": null,
+   "verts": 11763,
+   "edges": 34022,
+   "faces": 22319,
+   "tris": 22319,
+   "boundaryEdges": 1087,
+   "nonManifoldEdges": 0,
+   "wireEdges": 0,
+   "islands": 57,
+   "smoothFacesPct": 100.0,
+   "sharpEdges": 5587,
+   "hasCustomNormals": true,
+   "uvLayers": [
+    "UVChannel_1"
+   ],
+   "materials": [
+    "Camera_01_lens_body",
+    "Camera_01_lens",
+    "Camera_01_body",
+    "Camera_01_strap"
+   ],
+   "modifiers": [],
+   "dimensions_m": [
+    0.1473,
+    0.0888,
+    0.0776
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "name": "Exp1_Key",
+   "type": "AREA",
+   "energy_W": 16.0,
+   "color": [
+    1.0,
+    0.96,
+    0.9
+   ],
+   "size": 0.6258471608161926,
+   "location": [
+    0.4582,
+    -0.5229,
+    0.4912
+   ]
+  },
+  {
+   "name": "Exp1_Rim",
+   "type": "AREA",
+   "energy_W": 18.0,
+   "color": [
+    0.82,
+    0.9,
+    1.0
+   ],
+   "size": 0.4172314405441284,
+   "location": [
+    -0.4806,
+    0.4159,
+    0.3521
+   ]
+  },
+  {
+   "name": "Exp1_Fill",
+   "type": "AREA",
+   "energy_W": 5.5,
+   "color": [
+    0.94,
+    0.96,
+    1.0
+   ],
+   "size": 0.7649242877960205,
+   "location": [
+    -0.5501,
+    -0.4533,
+    0.213
+   ]
+  }
+ ],
+ "cameras": [
+  {
+   "name": "ProductCam",
+   "lens_mm": 85.0,
+   "sensor": 36.0,
+   "dof": false,
+   "location": [
+    0.4756,
+    -0.6445,
+    0.2304
+   ],
+   "active": false
+  },
+  {
+   "name": "ProductCam.001",
+   "lens_mm": 105.0,
+   "sensor": 36.0,
+   "dof": true,
+   "location": [
+    0.187,
+    -0.3664,
+    0.1226
+   ],
+   "active": false
+  },
+  {
+   "name": "ProductCam.002",
+   "lens_mm": 85.0,
+   "sensor": 36.0,
+   "dof": false,
+   "location": [
+    0.4756,
+    -0.6445,
+    0.2304
+   ],
+   "active": true
+  }
+ ],
+ "materials": {
+  "Camera_01_body": {
+   "nodes": [
+    {
+     "name": "Frame",
+     "type": "NodeFrame"
+    },
+    {
+     "name": "Frame.001",
+     "type": "NodeFrame"
+    },
+    {
+     "name": "Material Output",
+     "type": "ShaderNodeOutputMaterial"
+    },
+    {
+     "name": "Image Texture",
+     "type": "ShaderNodeTexImage",
+     "image": "Camera_01_body_diff.png",
+     "colorspace": "sRGB",
+     "size": [
+      2048,
+      2048
+     ],
+     "source": "//..\\artisticos\\camera_01\\textures\\Camera_01_body_diff_2k.png",
+     "packed": true,
+     "projection": "FLAT",
+     "interpolation": "Linear"
+    },
+    {
+     "name": "Image Texture.001",
+     "type": "ShaderNodeTexImage",
+     "image": "Camera_01_body_metallic.png",
+     "colorspace": "Non-Color",
+     "size": [
+      2048,
+      2048
+     ],
+     "source": "//..\\artisticos\\camera_01\\textures\\Camera_01_body_metallic_2k.png",
+     "packed": true,
+     "projection": "FLAT",
+     "interpolation": "Linear"
+    },
+    {
+     "name": "Image Texture.002",
+     "type": "ShaderNodeTexImage",
+     "image": "Camera_01_body_roughness.png",
+     "colorspace": "Non-Color",
+     "size": [
+      2048,
+      2048
+     ],
+     "source": "//..\\artisticos\\camera_01\\textures\\Camera_01_body_roughness_2k.png",
+     "packed": true,
+     "projection": "FLAT",
+     "interpolation": "Linear"
+    },
+    {
+     "name": "Image Texture.003",
+     "type": "ShaderNodeTexImage",
+     "image": "Camera_01_body_nor_gl.png",
+     "colorspace": "Non-Color",
+     "size": [
+      2048,
+      2048
+     ],
+     "source": "//..\\artisticos\\camera_01\\textures\\Camera_01_body_nor_gl_2k.png",
+     "packed": true,
+     "projection": "FLAT",
+     "interpolation": "Linear"
+    },
+    {
+     "name": "Normal Map",
+     "type": "ShaderNodeNormalMap",
+     "inputs": {
+      "Strength": 1.0
+     }
+    },
+    {
+     "name": "Mapping",
+     "type": "ShaderNodeMapping",
+     "inputs": {
+      "Location": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Rotation": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Scale": [
+       1.0,
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "name": "Reroute",
+     "type": "NodeReroute"
+    },
+    {
+     "name": "Texture Coordinate",
+     "type": "ShaderNodeTexCoord"
+    },
+    {
+     "name": "Principled BSDF",
+     "type": "ShaderNodeBsdfPrincipled",
+     "inputs": {
+      "IOR": 1.45,
+      "Alpha": 1.0,
+      "Thin Wall": 0.0,
+      "Diffuse Roughness": 0.0,
+      "Subsurface Weight": 0.0,
+      "Subsurface Radius": [
+       1.0,
+       0.2,
+       0.1
+      ],
+      "Subsurface Scale": 0.05,
+      "Subsurface Anisotropy": 0.0,
+      "Specular IOR Level": 0.5,
+      "Specular Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Anisotropic": 0.0,
+      "Anisotropic Rotation": 0.0,
+      "Tangent": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Transmission Weight": 0.0,
+      "Transmission Dispersion Scale": 0.0,
+      "Transmission Dispersion Abbe Number": 20.0,
+      "Coat Weight": 0.0,
+      "Coat Roughness": 0.03,
+      "Coat IOR": 1.5,
+      "Coat Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Coat Normal": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Sheen Weight": 0.0,
+      "Sheen Roughness": 0.5,
+      "Sheen Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Emission Color": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "Emission Strength": 1.0,
+      "Thin Film Thickness": 0.0,
+      "Thin Film IOR": 1.33
+     }
+    }
+   ],
+   "links": [
+    "Principled BSDF.BSDF -> Material Output.Surface",
+    "Image Texture.Color -> Principled BSDF.Base Color",
+    "Image Texture.001.Color -> Principled BSDF.Metallic",
+    "Image Texture.002.Color -> Principled BSDF.Roughness",
+    "Image Texture.003.Color -> Normal Map.Color",
+    "Normal Map.Normal -> Principled BSDF.Normal",
+    "Reroute.Output -> Image Texture.Vector",
+    "Reroute.Output -> Image Texture.001.Vector",
+    "Reroute.Output -> Image Texture.002.Vector",
+    "Reroute.Output -> Image Texture.003.Vector",
+    "Mapping.Vector -> Reroute.Input",
+    "Texture Coordinate.UV -> Mapping.Vector"
+   ]
+  },
+  "Camera_01_lens": {
+   "nodes": [
+    {
+     "name": "Material Output",
+     "type": "ShaderNodeOutputMaterial"
+    },
+    {
+     "name": "Principled BSDF",
+     "type": "ShaderNodeBsdfPrincipled",
+     "inputs": {
+      "Base Color": [
+       0.8,
+       0.8,
+       0.8,
+       1.0
+      ],
+      "Metallic": 0.0,
+      "Roughness": 0.0,
+      "IOR": 1.45,
+      "Alpha": 1.0,
+      "Thin Wall": 0.0,
+      "Normal": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Diffuse Roughness": 0.0,
+      "Subsurface Weight": 0.0,
+      "Subsurface Radius": [
+       1.0,
+       0.2,
+       0.1
+      ],
+      "Subsurface Scale": 0.05,
+      "Subsurface Anisotropy": 0.0,
+      "Specular IOR Level": 0.5,
+      "Specular Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Anisotropic": 0.0,
+      "Anisotropic Rotation": 0.0,
+      "Tangent": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Transmission Weight": 1.0,
+      "Transmission Dispersion Scale": 0.0,
+      "Transmission Dispersion Abbe Number": 20.0,
+      "Coat Weight": 0.0,
+      "Coat Roughness": 0.03,
+      "Coat IOR": 1.5,
+      "Coat Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Coat Normal": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Sheen Weight": 0.0,
+      "Sheen Roughness": 0.5,
+      "Sheen Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Emission Color": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "Emission Strength": 1.0,
+      "Thin Film Thickness": 0.0,
+      "Thin Film IOR": 1.33
+     }
+    }
+   ],
+   "links": [
+    "Principled BSDF.BSDF -> Material Output.Surface"
+   ]
+  },
+  "Camera_01_lens_body": {
+   "nodes": [
+    {
+     "name": "Material Output",
+     "type": "ShaderNodeOutputMaterial"
+    },
+    {
+     "name": "Principled BSDF",
+     "type": "ShaderNodeBsdfPrincipled",
+     "inputs": {
+      "IOR": 1.45,
+      "Alpha": 1.0,
+      "Thin Wall": 0.0,
+      "Diffuse Roughness": 0.0,
+      "Subsurface Weight": 0.0,
+      "Subsurface Radius": [
+       1.0,
+       0.2,
+       0.1
+      ],
+      "Subsurface Scale": 0.05,
+      "Subsurface Anisotropy": 0.0,
+      "Specular IOR Level": 0.5,
+      "Specular Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Anisotropic": 0.0,
+      "Anisotropic Rotation": 0.0,
+      "Tangent": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Transmission Weight": 0.0,
+      "Transmission Dispersion Scale": 0.0,
+      "Transmission Dispersion Abbe Number": 20.0,
+      "Coat Weight": 0.0,
+      "Coat Roughness": 0.03,
+      "Coat IOR": 1.5,
+      "Coat Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Coat Normal": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Sheen Weight": 0.0,
+      "Sheen Roughness": 0.5,
+      "Sheen Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Emission Color": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "Emission Strength": 1.0,
+      "Thin Film Thickness": 0.0,
+      "Thin Film IOR": 1.33
+     }
+    },
+    {
+     "name": "Image Texture",
+     "type": "ShaderNodeTexImage",
+     "image": "Camera_01_lens_body_diff.png",
+     "colorspace": "sRGB",
+     "size": [
+      2048,
+      2048
+     ],
+     "source": "//..\\artisticos\\camera_01\\textures\\Camera_01_lens_body_diff_2k.png",
+     "packed": true,
+     "projection": "FLAT",
+     "interpolation": "Linear"
+    },
+    {
+     "name": "Image Texture.001",
+     "type": "ShaderNodeTexImage",
+     "image": "Camera_01_lens_body_metallic.png",
+     "colorspace": "Non-Color",
+     "size": [
+      2048,
+      2048
+     ],
+     "source": "//..\\artisticos\\camera_01\\textures\\Camera_01_lens_body_metallic_2k.png",
+     "packed": true,
+     "projection": "FLAT",
+     "interpolation": "Linear"
+    },
+    {
+     "name": "Image Texture.002",
+     "type": "ShaderNodeTexImage",
+     "image": "Camera_01_lens_body_roughness.png",
+     "colorspace": "Non-Color",
+     "size": [
+      2048,
+      2048
+     ],
+     "source": "//..\\artisticos\\camera_01\\textures\\Camera_01_lens_body_roughness_2k.png",
+     "packed": true,
+     "projection": "FLAT",
+     "interpolation": "Linear"
+    },
+    {
+     "name": "Image Texture.003",
+     "type": "ShaderNodeTexImage",
+     "image": "Camera_01_lens_body_nor_gl.png",
+     "colorspace": "Non-Color",
+     "size": [
+      2048,
+      2048
+     ],
+     "source": "//..\\artisticos\\camera_01\\textures\\Camera_01_lens_body_nor_gl_2k.png",
+     "packed": true,
+     "projection": "FLAT",
+     "interpolation": "Linear"
+    },
+    {
+     "name": "Normal Map",
+     "type": "ShaderNodeNormalMap",
+     "inputs": {
+      "Strength": 1.0
+     }
+    },
+    {
+     "name": "Mapping",
+     "type": "ShaderNodeMapping",
+     "inputs": {
+      "Location": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Rotation": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Scale": [
+       1.0,
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "name": "Reroute",
+     "type": "NodeReroute"
+    },
+    {
+     "name": "Texture Coordinate",
+     "type": "ShaderNodeTexCoord"
+    },
+    {
+     "name": "Frame",
+     "type": "NodeFrame"
+    },
+    {
+     "name": "Frame.001",
+     "type": "NodeFrame"
+    }
+   ],
+   "links": [
+    "Principled BSDF.BSDF -> Material Output.Surface",
+    "Image Texture.Color -> Principled BSDF.Base Color",
+    "Image Texture.001.Color -> Principled BSDF.Metallic",
+    "Image Texture.002.Color -> Principled BSDF.Roughness",
+    "Image Texture.003.Color -> Normal Map.Color",
+    "Normal Map.Normal -> Principled BSDF.Normal",
+    "Reroute.Output -> Image Texture.Vector",
+    "Reroute.Output -> Image Texture.001.Vector",
+    "Reroute.Output -> Image Texture.002.Vector",
+    "Reroute.Output -> Image Texture.003.Vector",
+    "Mapping.Vector -> Reroute.Input",
+    "Texture Coordinate.UV -> Mapping.Vector"
+   ]
+  },
+  "Camera_01_strap": {
+   "nodes": [
+    {
+     "name": "Material Output",
+     "type": "ShaderNodeOutputMaterial"
+    },
+    {
+     "name": "Principled BSDF",
+     "type": "ShaderNodeBsdfPrincipled",
+     "inputs": {
+      "IOR": 1.45,
+      "Alpha": 1.0,
+      "Thin Wall": 0.0,
+      "Diffuse Roughness": 0.0,
+      "Subsurface Weight": 0.0,
+      "Subsurface Radius": [
+       1.0,
+       0.2,
+       0.1
+      ],
+      "Subsurface Scale": 0.05,
+      "Subsurface Anisotropy": 0.0,
+      "Specular IOR Level": 0.5,
+      "Specular Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Anisotropic": 0.0,
+      "Anisotropic Rotation": 0.0,
+      "Tangent": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Transmission Weight": 0.0,
+      "Transmission Dispersion Scale": 0.0,
+      "Transmission Dispersion Abbe Number": 20.0,
+      "Coat Weight": 0.0,
+      "Coat Roughness": 0.03,
+      "Coat IOR": 1.5,
+      "Coat Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Coat Normal": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Sheen Weight": 0.0,
+      "Sheen Roughness": 0.5,
+      "Sheen Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Emission Color": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "Emission Strength": 1.0,
+      "Thin Film Thickness": 0.0,
+      "Thin Film IOR": 1.33
+     }
+    },
+    {
+     "name": "Image Texture",
+     "type": "ShaderNodeTexImage",
+     "image": "Camera_01_strap_diff.png",
+     "colorspace": "sRGB",
+     "size": [
+      2048,
+      2048
+     ],
+     "source": "//..\\artisticos\\camera_01\\textures\\Camera_01_strap_diff_2k.png",
+     "packed": true,
+     "projection": "FLAT",
+     "interpolation": "Linear"
+    },
+    {
+     "name": "Image Texture.001",
+     "type": "ShaderNodeTexImage",
+     "image": "Camera_01_strap_metallic.png",
+     "colorspace": "Non-Color",
+     "size": [
+      2048,
+      2048
+     ],
+     "source": "//..\\artisticos\\camera_01\\textures\\Camera_01_strap_metallic_2k.png",
+     "packed": true,
+     "projection": "FLAT",
+     "interpolation": "Linear"
+    },
+    {
+     "name": "Image Texture.002",
+     "type": "ShaderNodeTexImage",
+     "image": "Camera_01_strap_roughness.png",
+     "colorspace": "Non-Color",
+     "size": [
+      2048,
+      2048
+     ],
+     "source": "//..\\artisticos\\camera_01\\textures\\Camera_01_strap_roughness_2k.png",
+     "packed": true,
+     "projection": "FLAT",
+     "interpolation": "Linear"
+    },
+    {
+     "name": "Image Texture.003",
+     "type": "ShaderNodeTexImage",
+     "image": "Camera_01_strap_nor_gl.png",
+     "colorspace": "Non-Color",
+     "size": [
+      2048,
+      2048
+     ],
+     "source": "//..\\artisticos\\camera_01\\textures\\Camera_01_strap_nor_gl_2k.png",
+     "packed": true,
+     "projection": "FLAT",
+     "interpolation": "Linear"
+    },
+    {
+     "name": "Normal Map",
+     "type": "ShaderNodeNormalMap",
+     "inputs": {
+      "Strength": 1.0
+     }
+    },
+    {
+     "name": "Mapping",
+     "type": "ShaderNodeMapping",
+     "inputs": {
+      "Location": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Rotation": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Scale": [
+       1.0,
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "name": "Reroute",
+     "type": "NodeReroute"
+    },
+    {
+     "name": "Texture Coordinate",
+     "type": "ShaderNodeTexCoord"
+    },
+    {
+     "name": "Frame",
+     "type": "NodeFrame"
+    },
+    {
+     "name": "Frame.001",
+     "type": "NodeFrame"
+    }
+   ],
+   "links": [
+    "Principled BSDF.BSDF -> Material Output.Surface",
+    "Image Texture.Color -> Principled BSDF.Base Color",
+    "Image Texture.001.Color -> Principled BSDF.Metallic",
+    "Image Texture.002.Color -> Principled BSDF.Roughness",
+    "Image Texture.003.Color -> Normal Map.Color",
+    "Normal Map.Normal -> Principled BSDF.Normal",
+    "Reroute.Output -> Image Texture.Vector",
+    "Reroute.Output -> Image Texture.001.Vector",
+    "Reroute.Output -> Image Texture.002.Vector",
+    "Reroute.Output -> Image Texture.003.Vector",
+    "Mapping.Vector -> Reroute.Input",
+    "Texture Coordinate.UV -> Mapping.Vector"
+   ]
+  },
+  "Mat_Cyclorama.002": {
+   "nodes": [
+    {
+     "name": "Principled BSDF",
+     "type": "ShaderNodeBsdfPrincipled",
+     "inputs": {
+      "Base Color": [
+       0.012,
+       0.014,
+       0.018,
+       1.0
+      ],
+      "Metallic": 0.0,
+      "Roughness": 0.72,
+      "IOR": 1.5,
+      "Alpha": 1.0,
+      "Thin Wall": 0.0,
+      "Normal": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Diffuse Roughness": 0.0,
+      "Subsurface Weight": 0.0,
+      "Subsurface Radius": [
+       1.0,
+       0.2,
+       0.1
+      ],
+      "Subsurface Scale": 0.005,
+      "Subsurface Anisotropy": 0.0,
+      "Specular IOR Level": 0.18,
+      "Specular Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Anisotropic": 0.0,
+      "Anisotropic Rotation": 0.0,
+      "Tangent": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Transmission Weight": 0.0,
+      "Transmission Dispersion Scale": 0.0,
+      "Transmission Dispersion Abbe Number": 20.0,
+      "Coat Weight": 0.0,
+      "Coat Roughness": 0.03,
+      "Coat IOR": 1.5,
+      "Coat Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Coat Normal": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Sheen Weight": 0.0,
+      "Sheen Roughness": 0.5,
+      "Sheen Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Emission Color": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Emission Strength": 0.0,
+      "Thin Film Thickness": 0.0,
+      "Thin Film IOR": 1.33
+     }
+    },
+    {
+     "name": "Material Output",
+     "type": "ShaderNodeOutputMaterial"
+    }
+   ],
+   "links": [
+    "Principled BSDF.BSDF -> Material Output.Surface"
+   ]
+  }
+ }
+}

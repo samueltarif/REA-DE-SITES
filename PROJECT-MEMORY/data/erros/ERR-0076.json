@@ -1,0 +1,61 @@
+{
+  "subcategory": null,
+  "tags": [
+    "sombra",
+    "f3"
+  ],
+  "discoveredAt": "2026-12-18",
+  "originMission": null,
+  "identifiedInMission": "M-F3.4",
+  "discoveredBy": "Claude Code",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": "ContactShadows sempre montada, frames=Infinity durante movimento e 0.7s apos mudancas",
+  "fixedAt": "2026-12-18T11:15:03-03:00",
+  "fixedBy": "Claude Code",
+  "testsRun": [
+    "inspecao visual de quadros-chave"
+  ],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": null,
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-18T08:32:13-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial"
+    }
+  ],
+  "fixEvidence": [
+    "docs/missao-f3-4a-correcoes/00-RELATORIO-M-F3.4A.md",
+    "docs/missao-f3-4a-correcoes/capturas/comparativo"
+  ],
+  "sourceLevel": null,
+  "id": "ERR-0076",
+  "title": "Produto parece flutuar na demonstracao: ContactShadows desligado durante a demo e assado uma unica vez",
+  "category": "iluminacao",
+  "classification": "DEFEITO",
+  "status": "CORRIGIDO",
+  "severity": "P1",
+  "symptoms": "VitaminasScene.tsx showContactShadows = ... && !demo.active; frames={1} nao acompanha giro/explosao",
+  "evidence": [
+    "D:\\REA SITES\\docs\\auditoria-f3-claude-code\\00-RELATORIO-AUDITORIA-F3.md"
+  ],
+  "rev": 2,
+  "updatedAt": "2026-12-18T11:15:03-03:00",
+  "updatedBy": "Claude Code"
+}

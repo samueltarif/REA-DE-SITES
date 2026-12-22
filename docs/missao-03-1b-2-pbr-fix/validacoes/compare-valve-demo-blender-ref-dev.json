@@ -1,0 +1,17 @@
+{
+  "geradoEm": "2026-12-16T18:03:45.946Z",
+  "a": "2026-12-16T18:03:44.075Z",
+  "b": "2026-12-16T18:03:44.927Z",
+  "assets": [
+    {
+      "arquivo": "D:\\REA SITES\\biblioteca-3d\\modelos\\valve-demo-blender-ref\\web\\valve-demo.glb",
+      "situacao": "removido",
+      "vereditoA": "Reprovado"
+    },
+    {
+      "arquivo": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\staging\\valve-demo-blender-ref\\valve-demo-blender-ref.glb",
+      "situacao": "novo",
+      "vereditoB": "Reprovado"
+    }
+  ]
+}

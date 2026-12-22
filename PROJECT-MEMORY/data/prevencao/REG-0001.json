@@ -1,0 +1,42 @@
+{
+  "id": "REG-0001",
+  "title": "Materiais PBR e texturas",
+  "categories": [
+    "pbr",
+    "materiais",
+    "texturas",
+    "gltf"
+  ],
+  "cares": [
+    "Definir colorspace ANTES de escrever pixels",
+    "Conferir média/desvio dos canais de normal e MR após salvar",
+    "Roughness dentro das faixas do manifesto",
+    "Metallic coerente por material",
+    "Tint/Mix/MapRange exigem bake",
+    "Escala de microtextura coerente com tamanho real",
+    "Convenção OpenGL de normal map no glTF",
+    "Rodar o validador antes de promover GLB"
+  ],
+  "errors": [
+    "ERR-0001",
+    "ERR-0005",
+    "ERR-0006",
+    "ERR-0007",
+    "ERR-0012",
+    "ERR-0026"
+  ],
+  "tests": [
+    "TST-0001",
+    "TST-0006",
+    "TST-0101"
+  ],
+  "files": [
+    "3d-toolchain/scripts/blender/pbr_metals.py",
+    "3d-toolchain/scripts/blender/valve_materials.py",
+    "3d-toolchain/scripts/experiments/pbr_library_loader.py"
+  ],
+  "missions": [],
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:50-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

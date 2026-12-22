@@ -1,0 +1,63 @@
+{
+  "id": "M-F3.6",
+  "title": "F3.6 — Desenvolvimento e animações",
+  "order": 3.46,
+  "state": "CONCLUIDA_TECNICAMENTE",
+  "objective": "Desenvolver o Site 01 em R3F/Next.js com elasticidade, colisões/dispersão, animações reversíveis por scroll, câmera cinematográfica, interações avançadas, pt-BR e assinatura, aguardando revisão de Samuel antes da F3.7.",
+  "sourceLevel": "PLANEJAMENTO",
+  "agents": [],
+  "historical": false,
+  "dependencies": [
+    "M-F3.5"
+  ],
+  "evidence": [
+    "docs/missao-f3-6-site-completo/00-RELATORIO-M-F3.6.md",
+    "docs/missao-f3-6-site-completo/M-F3.6-evidencias.zip"
+  ],
+  "conflicts": [],
+  "notes": "NÃO autorizada. Inclui correção preventiva de ERR-0054..ERR-0059.",
+  "preflightCategories": [
+    "fizzi",
+    "ui-comercial",
+    "camera",
+    "qualidade"
+  ],
+  "relatedErrors": [],
+  "approvalIds": [
+    "APR-0030"
+  ],
+  "humanReview": {
+    "status": "NAO_APLICAVEL"
+  },
+  "authorization": {
+    "status": "APROVADO",
+    "approvalId": "APR-0030"
+  },
+  "technical": {},
+  "rev": 5,
+  "updatedAt": "2026-12-18T14:57:14-03:00",
+  "updatedBy": "Claude Code",
+  "stateHistory": [
+    {
+      "from": "PLANEJADA",
+      "to": "AUTORIZADA",
+      "at": "2026-12-18T13:29:14-03:00",
+      "by": "Claude Code",
+      "note": "autorização registrada"
+    },
+    {
+      "from": "AUTORIZADA",
+      "to": "EM_EXECUCAO",
+      "at": "2026-12-18T13:29:14-03:00",
+      "by": "Claude Code",
+      "note": "início da execução"
+    },
+    {
+      "from": "EM_EXECUCAO",
+      "to": "CONCLUIDA_TECNICAMENTE",
+      "at": "2026-12-18T14:57:14-03:00",
+      "by": "Claude Code",
+      "note": "Site /vitaminas completo; aguardando revisao de Samuel; codigo F3.6 sem commit; F3.7 nao iniciada."
+    }
+  ]
+}

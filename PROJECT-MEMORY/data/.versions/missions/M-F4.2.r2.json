@@ -1,0 +1,32 @@
+{
+  "id": "M-F4.2",
+  "title": "F4.2 — Realismo fotorrealista da geada criogênica",
+  "order": 4.2,
+  "state": "PLANEJADA",
+  "objective": "Geada contínua, compacta e volumétrica fiel à foto de referência de Samuel; progressão/degelo; névoa; fluxo interno; correção HEROSE 01321.2533.002*; desempenho",
+  "sourceLevel": "PLANEJAMENTO",
+  "agents": [],
+  "historical": false,
+  "dependencies": [
+    "M-F4.1"
+  ],
+  "evidence": [],
+  "conflicts": [],
+  "notes": "",
+  "preflightCategories": [],
+  "relatedErrors": [],
+  "approvalIds": [
+    "APR-0043"
+  ],
+  "humanReview": {
+    "status": "NAO_APLICAVEL"
+  },
+  "authorization": {
+    "status": "APROVADO",
+    "approvalId": "APR-0043"
+  },
+  "technical": {},
+  "rev": 2,
+  "updatedAt": "2026-12-21T15:39:11-03:00",
+  "updatedBy": "Claude Code"
+}

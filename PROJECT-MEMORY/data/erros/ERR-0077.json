@@ -1,0 +1,61 @@
+{
+  "subcategory": null,
+  "tags": [],
+  "discoveredAt": "2026-12-21",
+  "originMission": null,
+  "identifiedInMission": "M-F3.7A",
+  "discoveredBy": "Antigravity",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": "Veu bilateral .site-veil com backdrop-filter mascarado, ponte .site-footer-bridge combinada ao escurecimento 3D de siteStory/siteLook, z-[2] no footer e ProgressRail minimalista (.site-rail)",
+  "fixedAt": "2026-12-21T08:58:45-03:00",
+  "fixedBy": "Antigravity",
+  "testsRun": [
+    "npm run build",
+    "npm run test:unit",
+    "verificar_execucao.mjs"
+  ],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": null,
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-21T08:58:23-03:00",
+      "by": "Antigravity",
+      "note": "registro inicial"
+    }
+  ],
+  "fixEvidence": [
+    "D:\\REA SITES\\docs\\missao-f3-7a-transicoes-auditoria\\03-DESEMPENHO-E-TRANSICOES.md",
+    "D:\\REA SITES\\docs\\missao-f3-7a-transicoes-auditoria\\capture-report.json"
+  ],
+  "sourceLevel": null,
+  "id": "ERR-0077",
+  "title": "Divisoes horizontais abruptas nos veus mobile, borda do rodape e trilho tecnico em /vitaminas",
+  "category": "ui-visual",
+  "classification": "DEFEITO",
+  "status": "CORRIGIDO",
+  "severity": "P1",
+  "symptoms": "MOBILE_VEIL sem fade inferior cortava frasco e frutas no celular; rodape #241340 dividia abruptamente o fundo #e3d6f5; ProgressRail lembrava regua tecnica e permanecia sobre o rodape",
+  "evidence": [
+    "D:\\REA SITES\\docs\\missao-f3-7a-transicoes-auditoria\\comparativos\\comp-desktop-1440-final-rodape.png",
+    "D:\\REA SITES\\docs\\missao-f3-7a-transicoes-auditoria\\comparativos\\comp-mobile-390-gomas-top-bottom.png"
+  ],
+  "rev": 2,
+  "updatedAt": "2026-12-21T08:58:45-03:00",
+  "updatedBy": "Antigravity"
+}

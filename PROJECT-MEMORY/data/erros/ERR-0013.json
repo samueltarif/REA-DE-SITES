@@ -1,0 +1,65 @@
+{
+  "subcategory": null,
+  "tags": [
+    "iluminacao",
+    "sombras"
+  ],
+  "discoveredAt": "2026-12-16",
+  "originMission": null,
+  "identifiedInMission": null,
+  "discoveredBy": null,
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": null,
+  "fixedAt": null,
+  "fixedBy": null,
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": "REG-0012",
+  "regressionTests": [
+    "TST-0108"
+  ],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [
+    "CR-08",
+    "F11"
+  ],
+  "occurrences": [
+    {
+      "at": "2026-12-16T18:30:00-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial a partir da documentação histórica"
+    }
+  ],
+  "fixEvidence": [],
+  "sourceLevel": "RELATORIO",
+  "id": "ERR-0013",
+  "title": "Ausência de sombras de contato; câmera de sombra fixa",
+  "category": "iluminacao",
+  "classification": "DEFEITO",
+  "status": "ABERTO",
+  "severity": "P1",
+  "symptoms": "Produto parece flutuar; estados explodidos saem da área de sombra.",
+  "evidence": [
+    "docs/auditoria-claude-03-1b/08-CAUSAS-RAIZ.md",
+    "docs/auditoria-claude-03-1b/06-AUDITORIA-ENGINE.md"
+  ],
+  "samuelItems": [
+    26
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:44-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

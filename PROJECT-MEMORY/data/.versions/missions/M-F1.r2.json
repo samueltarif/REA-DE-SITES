@@ -1,0 +1,37 @@
+{
+  "id": "M-F1",
+  "title": "F1 — Estabilização local do motor Fizzi (premium-react-engine)",
+  "order": 3.31,
+  "state": "PLANEJADA",
+  "objective": "Tornar a base R3F do premium-react-engine (M-03.1C) confiável para prototipar localmente: medir FPS em GPU física e celular real (ERR-0041, ERR-0042), verificar a hipótese de cor ao voltar ao topo (ERR-0040), inventariar licenças dos recursos do Fizzi (ERR-0044) e aplicar somente correções indispensáveis à execução local segura, sem atualização ampla de dependências e sem expor nada publicamente.",
+  "sourceLevel": "SAMUEL",
+  "agents": [
+    "Antigravity"
+  ],
+  "historical": false,
+  "dependencies": [
+    "M-03.1C"
+  ],
+  "evidence": [],
+  "conflicts": [],
+  "notes": "Fase F1 do roadmap oficial (ADR-0024, reafirmado em PRM-0013). Executor: Antigravity. Auditoria independente: Claude Code. Base: M-03.1C e commit local 8c5fe5d (ADR-0027). Portão de saída: aprovação visual de Samuel da base R3F. Não autoriza a F3. Todo site/página: pt-BR e assinatura 'Design e desenvolvimento por S. Tarif'.",
+  "preflightCategories": [
+    "fizzi",
+    "governanca"
+  ],
+  "relatedErrors": [],
+  "approvalIds": [
+    "APR-0011"
+  ],
+  "humanReview": {
+    "status": "NAO_APLICAVEL"
+  },
+  "authorization": {
+    "status": "APROVADO",
+    "approvalId": "APR-0011"
+  },
+  "technical": {},
+  "rev": 2,
+  "updatedAt": "2026-12-17T09:20:45-03:00",
+  "updatedBy": "Claude Code"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "ADR-0009",
+  "title": "Uso de CAD oficial somente quando autorizado",
+  "topic": "cad-oficial",
+  "date": "2026-12-16",
+  "problem": "Usar CAD de fabricante?",
+  "context": null,
+  "alternatives": null,
+  "criteria": null,
+  "decision": "Somente com licença/autorização comercial confirmada.",
+  "rationale": "Risco jurídico.",
+  "consequences": null,
+  "limitations": null,
+  "owner": "Samuel Tarif",
+  "status": "ACEITA",
+  "evidence": "Prompt Missão 00.1 (Samuel Tarif, 2026-12-16) §21",
+  "supersedes": null,
+  "tags": [
+    "licenciamento",
+    "cad"
+  ],
+  "sourceLevel": "SAMUEL",
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:50-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

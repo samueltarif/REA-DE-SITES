@@ -1,0 +1,58 @@
+{
+  "subcategory": null,
+  "tags": [
+    "catalogo",
+    "01331",
+    "otimizacao-conjunta"
+  ],
+  "discoveredAt": "2026-12-22",
+  "originMission": null,
+  "identifiedInMission": "M-CAT-02",
+  "discoveredBy": "Claude Code",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": null,
+  "fixedAt": null,
+  "fixedBy": null,
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": null,
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-22T11:45:49-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial"
+    }
+  ],
+  "fixEvidence": [],
+  "sourceLevel": null,
+  "id": "ERR-0098",
+  "title": "Catalogo 01331: validacao estrita nao passa",
+  "category": "validacao",
+  "classification": "REQUISITO_PENDENTE",
+  "status": "ABERTO",
+  "severity": "P2",
+  "symptoms": "Pendencia para a etapa futura de otimizacao conjunta do catalogo (PRM-0031); nao corrigir isoladamente nem alterar a geometria aprovada sem pedido. COMMERCIAL_WEB com --strict: 0 falhas e 17 avisos (1 P2, 16 P3) em cada GLB, codigo de saida 1. Nao relaxar criterios.",
+  "evidence": [
+    "experimentos-3d/cat-02-herose-01331/LEIA-ME.md",
+    "experimentos-3d/cat-02-herose-01331/validador/desktop/relatorio-qualidade.html"
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-22T11:45:49-03:00",
+  "updatedBy": "Claude Code"
+}

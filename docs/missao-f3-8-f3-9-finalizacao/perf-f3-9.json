@@ -1,0 +1,117 @@
+{
+  "url": "http://127.0.0.1:3152/vitaminas",
+  "loadBreakdown": {
+    "dclMs": 497,
+    "firstFramesMs": 2719,
+    "loaderGoneMs": 3740,
+    "curtainMs": 1021,
+    "glb": [
+      {
+        "name": "s-tarif/s-tarif-desktop.glb",
+        "sizeKB": 1533.8,
+        "durMs": 349.7
+      }
+    ],
+    "hdr": [
+      {
+        "name": "hdr/studio_small_09_512.hdr",
+        "sizeKB": 401.2,
+        "durMs": 7.9
+      }
+    ]
+  },
+  "viewports": [
+    {
+      "name": "1920x1080",
+      "errors": 0,
+      "lang": "pt-BR",
+      "overflow": false,
+      "sig": "Design e desenvolvimento por S. Tarif"
+    },
+    {
+      "name": "1440x900",
+      "errors": 0,
+      "lang": "pt-BR",
+      "overflow": false,
+      "sig": "Design e desenvolvimento por S. Tarif"
+    },
+    {
+      "name": "1366x768",
+      "errors": 0,
+      "lang": "pt-BR",
+      "overflow": false,
+      "sig": "Design e desenvolvimento por S. Tarif"
+    },
+    {
+      "name": "768x1024",
+      "errors": 0,
+      "lang": "pt-BR",
+      "overflow": false,
+      "sig": "Design e desenvolvimento por S. Tarif"
+    },
+    {
+      "name": "390x844",
+      "errors": 0,
+      "lang": "pt-BR",
+      "overflow": false,
+      "sig": "Design e desenvolvimento por S. Tarif"
+    },
+    {
+      "name": "360x800",
+      "errors": 0,
+      "lang": "pt-BR",
+      "overflow": false,
+      "sig": "Design e desenvolvimento por S. Tarif"
+    }
+  ],
+  "perf": {
+    "desktopDiscrete": {
+      "frames": 189,
+      "medianMs": 49.9,
+      "p99Ms": 100.1,
+      "fpsMedian": 20,
+      "over33": 115,
+      "over50": 36
+    },
+    "desktopSmooth": {
+      "frames": 184,
+      "medianMs": 33.3,
+      "p99Ms": 83.3,
+      "fpsMedian": 30,
+      "over33": 63,
+      "over50": 5
+    },
+    "mobileLoaderMs": 3737,
+    "mobileDiscrete": {
+      "frames": 224,
+      "medianMs": 33.3,
+      "p99Ms": 83.3,
+      "fpsMedian": 30,
+      "over33": 71,
+      "over50": 16
+    },
+    "mobileSmooth": {
+      "frames": 357,
+      "medianMs": 16.7,
+      "p99Ms": 33.4,
+      "fpsMedian": 59.9,
+      "over33": 6,
+      "over50": 1
+    }
+  },
+  "videos": {
+    "desktop": {
+      "file": "D:\\REA SITES\\docs\\missao-f3-8-f3-9-finalizacao\\videos\\navegacao-desktop-f3-9.webm",
+      "sizeKB": 7160.4
+    },
+    "mobile": {
+      "file": "D:\\REA SITES\\docs\\missao-f3-8-f3-9-finalizacao\\videos\\navegacao-mobile-f3-9.webm",
+      "sizeKB": 2189.1
+    }
+  },
+  "labRegression": {
+    "hasCanvas": true,
+    "errors": 0
+  },
+  "reqExec": "VERIFICAÇÃO EM EXECUÇÃO DOS REQUISITOS UNIVERSAIS — http://127.0.0.1:3152/vitaminas\nResultado geral: PASS\n[PASS] computador REQ-IDI-02: lang=\"pt-BR\"\n[PASS] computador REQ-ASS-02: dentro do rodapé\n[PASS] computador REQ-ASS-03: visível=true, na tela após rolar=true\n[PASS] computador REQ-ASS-04: fonte 14px, opacidade 1\n[PASS] computador REQ-ASS-04: contraste 15.38:1 (mínimo 4.5:1)\n[PASS] celular REQ-IDI-02: lang=\"pt-BR\"\n[PASS] celular REQ-ASS-02: dentro do rodapé\n[PASS] celular REQ-ASS-03: visível=true, na tela após rolar=true\n[PASS] celular REQ-ASS-04: fonte 14px, opacidade 1\n[PASS] celular REQ-ASS-04: contraste 15.38:1 (mínimo 4.5:1)"
+}

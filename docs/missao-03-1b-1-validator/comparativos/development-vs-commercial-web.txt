@@ -1,0 +1,16 @@
+D:\REA SITES\biblioteca-3d\modelos\experimentais\exp1-camera-01.glb: mesmo arquivo · Aprovado com ressalvas → Reprovado · resolvidos 0, novos 1
+D:\REA SITES\biblioteca-3d\modelos\experimentais\exp2-generant-4gdr500b.glb: mesmo arquivo · Reprovado → Reprovado · resolvidos 1, novos 2
+D:\REA SITES\biblioteca-3d\modelos\experimentais\exp3-valve-upgraded.glb: mesmo arquivo · Reprovado → Reprovado · resolvidos 0, novos 2
+D:\REA SITES\biblioteca-3d\modelos\fabricantes\generant-4gdr-1000b\4GDR-1000B.glb: mesmo arquivo · Aprovado com ressalvas → Reprovado · resolvidos 1, novos 2
+D:\REA SITES\biblioteca-3d\modelos\fabricantes\generant-4gdr-500b\4GDR-500B.glb: mesmo arquivo · Aprovado com ressalvas → Reprovado · resolvidos 1, novos 2
+D:\REA SITES\biblioteca-3d\modelos\fabricantes\generant-crv-4\CRV-4.glb: mesmo arquivo · Aprovado com ressalvas → Reprovado · resolvidos 1, novos 2
+D:\REA SITES\biblioteca-3d\modelos\fabricantes\generant-crv-500b\CRV-500B.glb: mesmo arquivo · Aprovado com ressalvas → Reprovado · resolvidos 1, novos 2
+D:\REA SITES\biblioteca-3d\modelos\fabricantes\generant-cv-375\CV-375.glb: mesmo arquivo · Aprovado com ressalvas → Bloqueado para utilização comercial · resolvidos 1, novos 1
+D:\REA SITES\biblioteca-3d\modelos\fabricantes\generant-pmv-2f\PMV-2F.glb: mesmo arquivo · Aprovado com ressalvas → Reprovado · resolvidos 1, novos 2
+D:\REA SITES\biblioteca-3d\modelos\flange-demo\source\mcp-validation-test.glb: mesmo arquivo · Aprovado tecnicamente → Bloqueado para utilização comercial · resolvidos 0, novos 1
+D:\REA SITES\biblioteca-3d\modelos\flange-demo\web\flange-demo.glb: mesmo arquivo · Reprovado → Reprovado · resolvidos 0, novos 0
+D:\REA SITES\biblioteca-3d\modelos\valve-demo-blender-ref\web\valve-demo.glb: mesmo arquivo · Reprovado → Reprovado · resolvidos 0, novos 0
+D:\REA SITES\biblioteca-3d\modelos\valve-demo\web\valve-demo.glb: mesmo arquivo · Reprovado → Reprovado · resolvidos 0, novos 0
+D:\REA SITES\premium-web-lab\public\models\flange-demo.glb: mesmo arquivo · Reprovado → Reprovado · resolvidos 0, novos 0
+D:\REA SITES\premium-web-lab\public\models\valve-demo-blender-ref.glb: mesmo arquivo · Reprovado → Reprovado · resolvidos 0, novos 0
+D:\REA SITES\premium-web-lab\public\models\valve-demo.glb: mesmo arquivo · Reprovado → Reprovado · resolvidos 0, novos 0

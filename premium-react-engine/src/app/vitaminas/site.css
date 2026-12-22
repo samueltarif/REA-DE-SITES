@@ -1,0 +1,108 @@
+/* Site S. Tarif — Vitaminas em Gomas (M-F3.6). Camadas guiadas pelas variáveis --bg, --glow, --s, --gx e --gy. */
+.site-vitaminas .site-bg {
+  background:
+    radial-gradient(48% 52% at var(--gx) var(--gy), var(--glow) 0%, transparent 72%),
+    radial-gradient(70% 60% at 50% 110%, color-mix(in srgb, #ffffff calc(clamp(0, 8.85 - var(--s, 0), 1) * 100%), transparent) 0%, transparent 70%),
+    var(--bg);
+}
+.site-vitaminas .site-rail {
+  opacity: calc(clamp(0, calc(var(--s, 0) * 2.5 + 0.28), 1) * clamp(0, calc((8.32 - var(--s, 0)) * 2.4), 1));
+}
+.site-vitaminas .site-footer-bridge {
+  background: linear-gradient(
+    to bottom,
+    transparent 0%,
+    rgba(36, 19, 64, 0.04) 22%,
+    rgba(36, 19, 64, 0.16) 44%,
+    rgba(36, 19, 64, 0.44) 66%,
+    rgba(36, 19, 64, 0.78) 85%,
+    #241340 100%
+  );
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.45) 35%, #000 72%, #000 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.45) 35%, #000 72%, #000 100%);
+}
+@media (max-width: 1023px) {
+  .site-vitaminas .site-veil {
+    position: relative;
+    isolation: isolate;
+  }
+  .site-vitaminas .site-veil::before,
+  .site-vitaminas .site-veil::after {
+    content: "";
+    position: absolute;
+    inset: -68px 0 -84px;
+    pointer-events: none;
+  }
+  .site-vitaminas .site-veil::before {
+    z-index: -1;
+    background: linear-gradient(
+      to bottom,
+      transparent 0%,
+      color-mix(in srgb, var(--bg) 28%, transparent) 12%,
+      color-mix(in srgb, var(--bg) 68%, transparent) 22%,
+      color-mix(in srgb, var(--bg) 82%, transparent) 34%,
+      color-mix(in srgb, var(--bg) 80%, transparent) 66%,
+      color-mix(in srgb, var(--bg) 52%, transparent) 80%,
+      color-mix(in srgb, var(--bg) 18%, transparent) 91%,
+      transparent 100%
+    );
+  }
+  .site-vitaminas .site-veil::after {
+    z-index: -2;
+    -webkit-backdrop-filter: blur(7px);
+    backdrop-filter: blur(7px);
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.5) 16%, #000 30%, #000 68%, rgba(0, 0, 0, 0.45) 85%, transparent 100%);
+    mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.5) 16%, #000 30%, #000 68%, rgba(0, 0, 0, 0.45) 85%, transparent 100%);
+  }
+  .site-vitaminas .site-veil-ritual-top,
+  .site-vitaminas .site-veil-ritual-bottom {
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px);
+  }
+  .site-vitaminas .site-veil-ritual-top {
+    background: linear-gradient(
+      to bottom,
+      color-mix(in srgb, var(--bg) 84%, transparent) 0%,
+      color-mix(in srgb, var(--bg) 64%, transparent) 44%,
+      color-mix(in srgb, var(--bg) 24%, transparent) 76%,
+      transparent 100%
+    );
+    -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 42%, rgba(0, 0, 0, 0.35) 75%, transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 0%, #000 42%, rgba(0, 0, 0, 0.35) 75%, transparent 100%);
+  }
+  .site-vitaminas .site-veil-ritual-bottom {
+    background: linear-gradient(
+      to top,
+      color-mix(in srgb, var(--bg) 84%, transparent) 0%,
+      color-mix(in srgb, var(--bg) 64%, transparent) 44%,
+      color-mix(in srgb, var(--bg) 24%, transparent) 76%,
+      transparent 100%
+    );
+    -webkit-mask-image: linear-gradient(to top, #000 0%, #000 42%, rgba(0, 0, 0, 0.35) 75%, transparent 100%);
+    mask-image: linear-gradient(to top, #000 0%, #000 42%, rgba(0, 0, 0, 0.35) 75%, transparent 100%);
+  }
+}
+.site-vitaminas .site-backdrop-hero {
+  opacity: clamp(0, calc(1 - var(--s) * 1.7), 1);
+  transform: translateY(calc(var(--s) * -14svh));
+}
+.site-vitaminas .site-backdrop-final {
+  opacity: clamp(0, calc((var(--s) - 7.35) * 1.6), 1);
+  transform: translateY(calc(clamp(0, 8 - var(--s), 1) * 12svh));
+  background: linear-gradient(180deg, #c4a9ec 0%, #b51745 120%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+@keyframes site-cue {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(200%); }
+}
+.site-vitaminas .site-scroll-cue { animation: site-cue 2.2s cubic-bezier(.6,0,.2,1) infinite; }
+.site-vitaminas ::selection { background: #a50e38; color: #fff; }
+@media (prefers-reduced-motion: reduce) {
+  .site-vitaminas .site-scroll-cue { animation: none; }
+  .site-vitaminas * { transition-duration: 0.01ms !important; }
+}

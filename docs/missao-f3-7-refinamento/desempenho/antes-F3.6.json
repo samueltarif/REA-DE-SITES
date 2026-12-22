@@ -1,0 +1,106 @@
+{
+  "rotulo": "antes (F3.6, commit 09063c3)",
+  "url": "http://127.0.0.1:3143/vitaminas",
+  "data": "2026-12-18T18:46:20.058Z",
+  "ambiente": "Chromium headless, GPU Intel integrada (ANGLE D3D11) — não representa aparelho físico",
+  "viewports": {
+    "computador-1440x900": {
+      "dom_pronto_ms": 66,
+      "cortina_saiu_ms": 6892,
+      "recursos": 28,
+      "transferido_kb": 8313,
+      "decodificado_kb": 10779,
+      "maior_recurso": [
+        "studio_small_09_2k.hdr 6165 kB",
+        "s-tarif-desktop.glb 2571 kB",
+        "b536a0f1-7376c893d88ce946.js 665 kB",
+        "fd9d1056-741b144fc4ee6f4e.js 169 kB"
+      ],
+      "heap_js_mb": 59,
+      "programas": 34,
+      "geometrias": 45,
+      "texturas": 18,
+      "draw_calls_ultimo_render": 199,
+      "triangulos_ultimo_render": 196828,
+      "triangulos_cena": 117605,
+      "malhas": 104,
+      "textura_mb_estimada": 36.1,
+      "dpr_canvas": 1,
+      "quadros_por_s_ocioso": 262,
+      "rolagem_continua": {
+        "quadros": 1472,
+        "mediana_ms": 16.7,
+        "p95_ms": 33.5,
+        "p99_ms": 66.6,
+        "max_ms": 199.9,
+        "fps_mediano": 59.9,
+        "fps_1pct_baixo": 15,
+        "acima_33ms": 212,
+        "acima_50ms": 29
+      },
+      "rolagem_brusca": {
+        "quadros": 192,
+        "mediana_ms": 16.7,
+        "p95_ms": 33.4,
+        "p99_ms": 50,
+        "max_ms": 50.1,
+        "fps_mediano": 59.9,
+        "fps_1pct_baixo": 20,
+        "acima_33ms": 24,
+        "acima_50ms": 1
+      },
+      "programas_ao_final": 34,
+      "heap_js_final_mb": 41.1,
+      "erros_console": []
+    },
+    "celular-390x844 (emulado)": {
+      "dom_pronto_ms": 129,
+      "cortina_saiu_ms": 3829,
+      "recursos": 28,
+      "transferido_kb": 8100,
+      "decodificado_kb": 10341,
+      "maior_recurso": [
+        "studio_small_09_2k.hdr 6165 kB",
+        "s-tarif-mobile.glb 2133 kB",
+        "b536a0f1-7376c893d88ce946.js 665 kB",
+        "fd9d1056-741b144fc4ee6f4e.js 169 kB"
+      ],
+      "heap_js_mb": 37.8,
+      "programas": 34,
+      "geometrias": 45,
+      "texturas": 18,
+      "draw_calls_ultimo_render": 133,
+      "triangulos_ultimo_render": 130210,
+      "triangulos_cena": 78615,
+      "malhas": 71,
+      "textura_mb_estimada": 29.7,
+      "dpr_canvas": 1,
+      "quadros_por_s_ocioso": 362,
+      "rolagem_continua": {
+        "quadros": 1951,
+        "mediana_ms": 16.7,
+        "p95_ms": 33.3,
+        "p99_ms": 33.4,
+        "max_ms": 66.7,
+        "fps_mediano": 59.9,
+        "fps_1pct_baixo": 29.9,
+        "acima_33ms": 47,
+        "acima_50ms": 2
+      },
+      "rolagem_brusca": {
+        "quadros": 244,
+        "mediana_ms": 16.7,
+        "p95_ms": 33.3,
+        "p99_ms": 33.4,
+        "max_ms": 33.4,
+        "fps_mediano": 59.9,
+        "fps_1pct_baixo": 29.9,
+        "acima_33ms": 5,
+        "acima_50ms": 0
+      },
+      "programas_ao_final": 34,
+      "heap_js_final_mb": 39.1,
+      "erros_console": []
+    }
+  }
+}

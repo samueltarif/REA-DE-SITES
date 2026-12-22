@@ -1,0 +1,38 @@
+{
+  "id": "CKP-0087",
+  "mission": "M-F4",
+  "agent": "Antigravity",
+  "at": "2026-12-21T10:57:23-03:00",
+  "kind": "MANUAL",
+  "step": "1/8 documentacao HEROSE 01321 e ADR-0037",
+  "done": [
+    "M-F4 e ADR-0037 registrados (APR-0041)",
+    "CR_01321_en.pdf e foto capturados"
+  ],
+  "pending": [
+    "Modelagem FreeCAD",
+    "Blender PBR + GLBs",
+    "Lab criogenico + shaders gelo",
+    "Storyboard Figma"
+  ],
+  "tests": [],
+  "resumePoint": "Modelar valvula criogenica DN25 PN50 H370 parametrica em FreeCAD 26.3.",
+  "notes": "",
+  "activeWork": [
+    "WRK-0024"
+  ],
+  "memoryRevision": 476,
+  "dataHash": "d63967c6e4c6760e",
+  "files": [
+    {
+      "path": "docs/missao-f4-site-02-criogenico/referencias/CR_01321_en.pdf",
+      "exists": true,
+      "kind": "file",
+      "bytes": 1031652,
+      "sha256": "dcf24993c2a3a9ad0594f716ed1c61ff38a83e01b4e767fb20de5b5319736bcd"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-21T10:57:23-03:00",
+  "updatedBy": "Antigravity"
+}

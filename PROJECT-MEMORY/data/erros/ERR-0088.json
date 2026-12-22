@@ -1,0 +1,53 @@
+{
+  "subcategory": null,
+  "tags": [],
+  "discoveredAt": "2026-12-21",
+  "originMission": null,
+  "identifiedInMission": "M-F4.1",
+  "discoveredBy": "Claude Code",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": null,
+  "fixedAt": null,
+  "fixedBy": null,
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": null,
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-21T14:30:49-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial"
+    }
+  ],
+  "fixEvidence": [],
+  "sourceLevel": null,
+  "id": "ERR-0088",
+  "title": "Scripts Blender da F4 acima de 200 linhas",
+  "category": "processo",
+  "classification": "DEFEITO",
+  "status": "ABERTO",
+  "severity": "P3",
+  "symptoms": "build_cryo_valve.py 418 e build_cryo_glbs.py 388 linhas (pré-existente, regra permanente)",
+  "evidence": [
+    "experimentos-3d/f4-criogenico/blender/build_cryo_glbs.py"
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-21T14:30:49-03:00",
+  "updatedBy": "Claude Code"
+}

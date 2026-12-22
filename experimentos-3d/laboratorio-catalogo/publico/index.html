@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Catálogo 3D</title>
+<link rel="stylesheet" href="/estilo.css">
+<link rel="modulepreload" href="/vendor/three.js">
+<script type="module" src="/js/app.js"></script>
+</head>
+<body data-luz="clara">
+<main class="app">
+  <section class="palco" id="palco" aria-label="Modelo 3D interativo">
+    <figure class="referencia" id="referencia" hidden><img alt="" id="refImg"><figcaption id="refTexto"></figcaption></figure>
+    <div class="tela" id="tela"><p class="aviso" id="aviso" role="status">Carregando o modelo</p><i class="divisor" id="divisor" hidden></i></div>
+  </section>
+  <div class="barra">
+    <div class="grupo" role="group" aria-label="Vistas" id="vistas"></div>
+    <div class="contexto" id="contexto">
+      <div class="linha" id="ctxDica"><p class="dica" id="dica"></p></div>
+      <div class="linha" id="ctxSim" hidden>
+        <button type="button" id="tocar" class="redondo" aria-label="Pausar"></button>
+        <input type="range" id="tempo" min="0" max="1000" value="0" aria-label="Momento da simulação">
+        <p class="legenda" aria-live="polite"><strong id="etapaNome"></strong> <span id="etapaTexto"></span></p>
+      </div>
+      <div class="linha" id="ctxCad" hidden>
+        <span class="rot">CAD oficial</span><input type="range" id="corteCad" min="0" max="1000" value="500" aria-label="Posição da divisão"><span class="rot">Modelo</span>
+      </div>
+    </div>
+  </div>
+  <aside class="painel">
+    <header><p class="marca" id="fabricante"></p><h1 id="nome"></h1><p class="codigo" id="codigo"></p></header>
+    <div class="bloco acoes" role="group" aria-label="Modos">
+      <button type="button" id="bSeparar" aria-pressed="false">Separar peças</button>
+      <button type="button" id="bCorte" aria-pressed="false">Corte interno</button>
+      <button type="button" id="bSimular" aria-pressed="false">Simular uso</button>
+      <button type="button" id="bPlaca" aria-pressed="true">Plaqueta</button>
+    </div>
+    <label class="bloco faixa">Separação <output id="vSepara">0%</output><input type="range" id="separa" min="0" max="100" value="0"></label>
+    <div class="bloco dupla">
+      <div><h2>Luz</h2><div class="grupo" role="group" aria-label="Luz"><button type="button" data-luz="clara" aria-pressed="true">Clara</button><button type="button" data-luz="escura" aria-pressed="false">Escura</button></div></div>
+      <div><h2>Modelo</h2><div class="grupo" role="group" aria-label="Versão do modelo"><button type="button" data-nivel="computador">Computador</button><button type="button" data-nivel="celular">Celular</button></div></div>
+    </div>
+    <div class="bloco"><h2>Comparar com a referência</h2><div class="grupo" role="group" aria-label="Comparar" id="comparar"></div></div>
+    <div class="bloco"><h2>Peças</h2>
+      <div class="ficha" id="ficha" hidden><h3 id="fNome"></h3><p id="fTexto"></p><p class="origem" id="fOrigem"></p><button type="button" id="fFechar">Ver o conjunto</button></div>
+      <ul class="pecas" id="pecas"></ul></div>
+    <details class="bloco"><summary>Medidas e fontes</summary><div id="medidas"></div></details>
+    <footer>Design e desenvolvimento por S. Tarif</footer>
+  </aside>
+</main>
+</body>
+</html>

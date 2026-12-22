@@ -1,0 +1,71 @@
+{
+  "id": "M-F5",
+  "title": "F5 - Site 02 S. Tarif Industrial completo",
+  "order": 5.01,
+  "state": "AGUARDANDO_REVISAO_HUMANA",
+  "objective": "Site /industrial em E1 coreografia, E2 arte e conteúdo, E3 robustez, conforme planos-futuros/SITE-02-S-TARIF-INDUSTRIAL.md",
+  "sourceLevel": "PLANEJAMENTO",
+  "agents": [],
+  "historical": false,
+  "dependencies": [
+    "M-F2"
+  ],
+  "evidence": [
+    "D:\\REA SITES\\docs\\missao-f5-site-02\\RELATORIO-M-F5.md"
+  ],
+  "conflicts": [],
+  "notes": "",
+  "preflightCategories": [],
+  "relatedErrors": [],
+  "approvalIds": [
+    "APR-0048",
+    "APR-0050"
+  ],
+  "humanReview": {
+    "status": "REGISTRADA",
+    "byScope": {
+      "VISUAL": "APROVADO_COM_RESSALVAS"
+    }
+  },
+  "authorization": {
+    "status": "APROVADO",
+    "approvalId": "APR-0048"
+  },
+  "technical": {
+    "completedAt": "2026-12-22T09:31:56-03:00",
+    "summary": "Site 02 entregue em /industrial, aguardando revisao estetica de Samuel"
+  },
+  "rev": 8,
+  "updatedAt": "2026-12-22T11:01:59-03:00",
+  "updatedBy": "Claude Code",
+  "stateHistory": [
+    {
+      "from": "PLANEJADA",
+      "to": "AUTORIZADA",
+      "at": "2026-12-22T08:25:06-03:00",
+      "by": "Claude Code",
+      "note": "autorização registrada"
+    },
+    {
+      "from": "AUTORIZADA",
+      "to": "EM_EXECUCAO",
+      "at": "2026-12-22T08:25:06-03:00",
+      "by": "Claude Code",
+      "note": "início da execução"
+    },
+    {
+      "from": "EM_EXECUCAO",
+      "to": "CONCLUIDA_TECNICAMENTE",
+      "at": "2026-12-22T09:31:56-03:00",
+      "by": "Claude Code",
+      "note": "Site 02 entregue em /industrial, aguardando revisao estetica de Samuel"
+    },
+    {
+      "from": "CONCLUIDA_TECNICAMENTE",
+      "to": "AGUARDANDO_REVISAO_HUMANA",
+      "at": "2026-12-22T09:31:56-03:00",
+      "by": "Claude Code",
+      "note": "aguardando revisão humana obrigatória"
+    }
+  ]
+}

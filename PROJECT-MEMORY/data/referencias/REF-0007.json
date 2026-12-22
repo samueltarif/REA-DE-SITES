@@ -1,0 +1,11 @@
+{
+  "id": "REF-0007",
+  "name": "Stamen",
+  "url": "https://stamen-377574d8.base44.app/",
+  "status": "EXPERIMENTAL",
+  "focus": "Analisada nas auditorias M-01/M-02",
+  "evidence": "docs/auditoria-3d/missao-02/01-ANALISE-CODIGO-STAMEN.md",
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:54-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

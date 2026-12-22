@@ -1,0 +1,26 @@
+{
+  "id": "ADR-0021",
+  "title": "Memória universal, checkpoints e protocolo obrigatório para qualquer IA",
+  "topic": "memoria-universal",
+  "date": "2026-12-17",
+  "problem": "Como garantir continuidade com qualquer agente, inclusive desconhecido?",
+  "context": null,
+  "alternatives": null,
+  "criteria": null,
+  "decision": "Contexto, prompt, protocolo e checkpoint universais gerados da fonte central; checkpoints durante a execução; protocolo obrigatório (consultar memória, erros, preservar decisões, registrar progresso/erros, atualizar ao concluir, pedir revisão humana).",
+  "rationale": null,
+  "consequences": null,
+  "limitations": "Implementação da M-00.1A aguarda revisão de Samuel.",
+  "owner": "Samuel Tarif",
+  "status": "ACEITA",
+  "evidence": "Mensagem de Samuel Tarif, 2026-12-17 08:06 BRT, texto integral em prompts/PRM-0011 §3–§5.",
+  "supersedes": null,
+  "tags": [
+    "governanca",
+    "agentes"
+  ],
+  "sourceLevel": "SAMUEL",
+  "rev": 1,
+  "updatedAt": "2026-12-17T08:22:36-03:00",
+  "updatedBy": "Claude Code"
+}

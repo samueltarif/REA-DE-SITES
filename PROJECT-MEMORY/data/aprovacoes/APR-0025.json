@@ -1,0 +1,18 @@
+{
+  "id": "APR-0025",
+  "mission": "M-F3.4A",
+  "scope": "INICIO",
+  "decision": "APROVADO",
+  "planVersion": null,
+  "date": "2026-12-18T08:40:26-03:00",
+  "approver": "Samuel Tarif",
+  "approvedScope": "Execucao da M-F3.4A pelo Claude Code: correcoes ERR-0066..0076, testes, regressao e auditoria pos-implementacao. Sem commit, push ou deploy. F3.4 segue aguardando aprovacao; F3.5 NAO autorizada.",
+  "evidence": "PRM-0021 (Samuel Tarif, 2026-12-18T08:40:26-03:00): Autorizo o Claude a implementar as correcoes identificadas na auditoria independente das missoes F3.1 ate F3.4, executar os testes e realizar uma nova auditoria tecnica sobre o resultado das proprias correcoes.",
+  "caveats": "",
+  "pendingRequirements": "",
+  "recordedBy": "Claude Code",
+  "trustNote": "Registro local sem autenticação: válido somente com evidência rastreável da manifestação explícita de Samuel Tarif. Silêncio não é aprovação.",
+  "rev": 1,
+  "updatedAt": "2026-12-18T08:41:52-03:00",
+  "updatedBy": "Claude Code"
+}

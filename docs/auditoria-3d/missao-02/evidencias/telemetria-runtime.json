@@ -1,0 +1,134 @@
+{
+  "metadata": {
+    "data": "2026-12-15",
+    "missao": "Missao 02",
+    "ambiente": {
+      "os": "Windows",
+      "browser": "Playwright Chromium",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "glsl": "WebGL GLSL ES 3.00",
+      "maxTextureSize": 16384,
+      "webgpuSupported": true,
+      "webgpuUsedInLumette": false,
+      "viewport": "929x861",
+      "dpr": 1
+    },
+    "ferramentasLocais": {
+      "stamenZipPresente": false,
+      "pastaReferenciasExiste": false,
+      "blenderInstalado": false,
+      "freecadInstalado": false,
+      "pythonInstalado": "C:\\Python314\\python.exe"
+    }
+  },
+  "demos": {
+    "copperAndMain": {
+      "url": "https://copper.lumette.ai/",
+      "threeRev": "186",
+      "lenisVersion": "1.3.27",
+      "docHeightPx": 22732,
+      "fovRangeDeg": [34, 42, 38],
+      "nearFar": [0.02, 60],
+      "totalTextures": 6,
+      "environments": ["main (768x1024 HalfFloat CubeUV)", "neutral (768x1024 HalfFloat CubeUV)"],
+      "lights": [
+        { "type": "DirectionalLight", "color": "#ffe2c4", "intensity": 1.1, "pos": [-1.41, 12.94, 3.31], "castShadow": true, "shadowMapSize": [2048, 2048] },
+        { "type": "PointLight", "color": "#5b8cff", "intensity": 0.06, "pos": [0.25, 10.78, 0.45], "castShadow": false }
+      ],
+      "postUniforms": { "uExposure": 1, "uBloom": 0.55, "uVignette": 0.32, "uGrain": 0.028, "uCA": 0.0035, "uLens": 0, "samples": 4, "nLevels": 5 },
+      "qualityTierHigh": { "dpr": 2, "msaa": 4, "refl": 0.5, "particles": 4200, "bloom": 5, "roots": 480 },
+      "multiStateFpsNoSpy": [
+        { "stop": "hero", "frac": 0.0, "fps": 59.9, "avgMs": 16.69, "calls": 107, "tris": 106274, "programs": 15 },
+        { "stop": "stations_pipes", "frac": 0.28, "fps": 55.5, "avgMs": 18.02, "calls": 96, "tris": 155302, "programs": 15 },
+        { "stop": "basement_burst", "frac": 0.56, "fps": 59.9, "avgMs": 16.68, "calls": 96, "tris": 155302, "programs": 15 },
+        { "stop": "sewer_camera", "frac": 0.78, "fps": 59.9, "avgMs": 16.68, "calls": 96, "tris": 155302, "programs": 15 },
+        { "stop": "pegboard_end", "frac": 0.96, "fps": 59.9, "avgMs": 16.69, "calls": 76, "tris": 53348, "programs": 15 }
+      ]
+    },
+    "calibre": {
+      "url": "https://calibre.lumette.ai/",
+      "threeRev": "186",
+      "docHeightPx": 15541,
+      "anchors": 7,
+      "fovSamplesDeg": [26, 24],
+      "observedPhysicalConstants": {
+        "ior": 1.77,
+        "anisotropy": [0.8, 0.85],
+        "iridescence": 1,
+        "clearcoat": 1,
+        "envMapIntensity": [1, 1.4],
+        "roughnessBands": { "polished": [0.025, 0.09], "brushedSatin": [0.14, 0.22], "beadBlastedTitanium": [0.30, 0.44] }
+      },
+      "multiStateFpsNoSpy": [
+        { "state": "hero", "frac": 0.0, "fps": 49.1, "avgMs": 20.38 },
+        { "state": "mid_movement", "frac": 0.35, "fps": 49.0, "avgMs": 20.39 },
+        { "state": "exploded", "frac": 0.65, "fps": 46.9, "avgMs": 21.31 },
+        { "state": "end", "frac": 0.95, "fps": 46.6, "avgMs": 21.45 },
+        { "state": "xray_blueprint", "frac": 0.0, "fps": 50.0, "avgMs": 20.02 }
+      ]
+    },
+    "nadir": {
+      "url": "https://aevion.lumette.ai/",
+      "threeRev": "171",
+      "lenisVersion": "1.3.27",
+      "docHeightPx": 14084,
+      "fovSamplesDeg": [30, 22, 24],
+      "pointCloudTotal": 1052211,
+      "bridgePoints": 403969,
+      "droneParts": 23,
+      "droneAnchors": 9,
+      "lights": {
+        "key": { "type": "DirectionalLight", "color": "#ffffff", "intensity": 1.0, "pos": [-1, 2.2, 1.6] },
+        "rim": { "type": "DirectionalLight", "color": "#a8f2dc", "intensity": 1.5, "pos": [1.4, 0.8, -2.2] },
+        "under": { "type": "DirectionalLight", "color": "#6fbfb0", "intensity": 0.35, "pos": [0, -2, 0.5] }
+      },
+      "multiStateFpsNoSpy": [
+        { "state": "hero_lidar", "frac": 0.0, "fps": 46.2, "avgMs": 21.64 },
+        { "state": "mission_flight", "frac": 0.35, "fps": 56.2, "avgMs": 17.80 },
+        { "state": "teardown_daylight", "frac": 0.65, "fps": 59.9, "avgMs": 16.69 },
+        { "state": "footer_landing", "frac": 0.96, "fps": 59.9, "avgMs": 16.68 }
+      ]
+    },
+    "sola": {
+      "url": "https://sola.lumette.ai/",
+      "threeRev": "171",
+      "lenisVersion": "1.3.26",
+      "docHeightPx": 11847,
+      "totalCanvases": 8,
+      "multiStateFpsNoSpy": [
+        { "state": "hero_bowl", "frac": 0.0, "fps": 34.4, "avgMs": 29.04 },
+        { "state": "still_lifes", "frac": 0.22, "fps": 28.1, "avgMs": 35.55 },
+        { "state": "menu_turntable", "frac": 0.45, "fps": 32.4, "avgMs": 30.90 },
+        { "state": "bowl_builder", "frac": 0.68, "fps": 21.6, "avgMs": 46.34 }
+      ]
+    },
+    "stamen": {
+      "url": "https://stamen-377574d8.base44.app/",
+      "threeRev": "186",
+      "lenisVersion": "1.3.26",
+      "docHeightPx": 15463,
+      "fovDeg": 30,
+      "speciesCount": 6,
+      "multiStateFpsNoSpy": [
+        { "state": "bud_day1", "frac": 0.0, "fps": 59.9, "avgMs": 16.68 },
+        { "state": "opening_day2", "frac": 0.30, "fps": 46.2, "avgMs": 21.65 },
+        { "state": "full_bloom_scatter", "frac": 0.55, "fps": 59.9, "avgMs": 16.68 },
+        { "state": "anemone_macro", "frac": 0.78, "fps": 59.9, "avgMs": 16.69 },
+        { "state": "bouquet_builder", "frac": 0.96, "fps": 59.9, "avgMs": 16.69 }
+      ]
+    },
+    "shoyu": {
+      "url": "https://shoyu-c9048102.base44.app/",
+      "threeRev": "186",
+      "docHeightPx": 14913,
+      "fovDeg": 30,
+      "multiStateFpsNoSpy": [
+        { "state": "hero_bowl", "frac": 0.0, "fps": 60.0, "avgMs": 16.68 },
+        { "state": "toppings_rain", "frac": 0.35, "fps": 52.4, "avgMs": 19.07 },
+        { "state": "broth_settle", "frac": 0.65, "fps": 42.1, "avgMs": 23.76 },
+        { "state": "neon_storefront", "frac": 0.95, "fps": 57.4, "avgMs": 17.41 }
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "APR-0013",
+  "mission": "M-F1",
+  "scope": "PLANEJAMENTO",
+  "decision": "APROVADO",
+  "planVersion": null,
+  "date": "2026-12-17T11:04:17-03:00",
+  "approver": "Samuel Tarif",
+  "approvedScope": "Aceite de ADR-0030 (Vitaminas em gomas e marca única S. Tarif) e ADR-0031 (Direção artística universal), com registro das subetapas F3.1–F3.9 preservando os 17 objetivos artísticos.",
+  "evidence": "Mensagem direta de Samuel Tarif em 2026-12-17 (texto integral em prompts/PRM-0015/texto-original.md, itens 2 e 5): 'Eu, Samuel Tarif, aprovo: ... - ADR-0030 — Vitaminas em gomas e marca única S. Tarif. - ADR-0031 — Direção artística universal.'",
+  "caveats": "Sem produção artística ainda nesta sessão; cada subetapa F3.1–F3.9 exige evidências visuais e revisão de Samuel antes da seguinte.",
+  "pendingRequirements": "",
+  "recordedBy": "Antigravity",
+  "trustNote": "Registro local sem autenticação: válido somente com evidência rastreável da manifestação explícita de Samuel Tarif. Silêncio não é aprovação.",
+  "rev": 1,
+  "updatedAt": "2026-12-17T11:04:17-03:00",
+  "updatedBy": "Antigravity"
+}

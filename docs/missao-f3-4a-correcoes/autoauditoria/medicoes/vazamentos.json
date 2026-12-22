@@ -1,0 +1,272 @@
+[
+ {
+  "label": "inicial",
+  "heapMB": 11.15,
+  "renderersVistos": 1,
+  "geometries": 41,
+  "textures": 21,
+  "programs": 47,
+  "canvases": 1
+ },
+ {
+  "label": "modelos-1",
+  "heapMB": 12.87,
+  "renderersVistos": 1,
+  "geometries": 95,
+  "textures": 37,
+  "programs": 29,
+  "canvases": 1
+ },
+ {
+  "label": "iluminacao-1",
+  "heapMB": 13.75,
+  "renderersVistos": 1,
+  "geometries": 95,
+  "textures": 37,
+  "programs": 29,
+  "canvases": 1
+ },
+ {
+  "label": "qualidade-1",
+  "heapMB": 13.61,
+  "renderersVistos": 1,
+  "geometries": 95,
+  "textures": 37,
+  "programs": 64,
+  "canvases": 1
+ },
+ {
+  "label": "demonstracao-1",
+  "heapMB": 14.41,
+  "renderersVistos": 1,
+  "geometries": 95,
+  "textures": 37,
+  "programs": 64,
+  "canvases": 1
+ },
+ {
+  "label": "modelos-2",
+  "heapMB": 14.78,
+  "renderersVistos": 1,
+  "geometries": 95,
+  "textures": 37,
+  "programs": 30,
+  "canvases": 1
+ },
+ {
+  "label": "iluminacao-2",
+  "heapMB": 14.19,
+  "renderersVistos": 1,
+  "geometries": 95,
+  "textures": 37,
+  "programs": 30,
+  "canvases": 1
+ },
+ {
+  "label": "qualidade-2",
+  "heapMB": 14.24,
+  "renderersVistos": 1,
+  "geometries": 95,
+  "textures": 37,
+  "programs": 64,
+  "canvases": 1
+ },
+ {
+  "label": "demonstracao-2",
+  "heapMB": 15.26,
+  "renderersVistos": 1,
+  "geometries": 95,
+  "textures": 37,
+  "programs": 64,
+  "canvases": 1
+ },
+ {
+  "label": "modelos-3",
+  "heapMB": 13.99,
+  "renderersVistos": 1,
+  "geometries": 95,
+  "textures": 37,
+  "programs": 30,
+  "canvases": 1
+ },
+ {
+  "label": "iluminacao-3",
+  "heapMB": 13.77,
+  "renderersVistos": 1,
+  "geometries": 95,
+  "textures": 37,
+  "programs": 30,
+  "canvases": 1
+ },
+ {
+  "label": "qualidade-3",
+  "heapMB": 14.83,
+  "renderersVistos": 1,
+  "geometries": 95,
+  "textures": 37,
+  "programs": 64,
+  "canvases": 1
+ },
+ {
+  "label": "demonstracao-3",
+  "heapMB": 15.45,
+  "renderersVistos": 1,
+  "geometries": 95,
+  "textures": 37,
+  "programs": 64,
+  "canvases": 1
+ },
+ {
+  "label": "modelos-4",
+  "heapMB": 15.02,
+  "renderersVistos": 1,
+  "geometries": 95,
+  "textures": 37,
+  "programs": 30,
+  "canvases": 1
+ },
+ {
+  "label": "iluminacao-4",
+  "heapMB": 14.47,
+  "renderersVistos": 1,
+  "geometries": 95,
+  "textures": 37,
+  "programs": 30,
+  "canvases": 1
+ },
+ {
+  "label": "qualidade-4",
+  "heapMB": 14.84,
+  "renderersVistos": 1,
+  "geometries": 95,
+  "textures": 37,
+  "programs": 64,
+  "canvases": 1
+ },
+ {
+  "label": "demonstracao-4",
+  "heapMB": 15.77,
+  "renderersVistos": 1,
+  "geometries": 95,
+  "textures": 37,
+  "programs": 64,
+  "canvases": 1
+ },
+ {
+  "label": "modelos-5",
+  "heapMB": 14.13,
+  "renderersVistos": 1,
+  "geometries": 95,
+  "textures": 37,
+  "programs": 30,
+  "canvases": 1
+ },
+ {
+  "label": "iluminacao-5",
+  "heapMB": 14.85,
+  "renderersVistos": 1,
+  "geometries": 95,
+  "textures": 37,
+  "programs": 30,
+  "canvases": 1
+ },
+ {
+  "label": "qualidade-5",
+  "heapMB": 14.6,
+  "renderersVistos": 1,
+  "geometries": 95,
+  "textures": 37,
+  "programs": 64,
+  "canvases": 1
+ },
+ {
+  "label": "demonstracao-5",
+  "heapMB": 15.46,
+  "renderersVistos": 1,
+  "geometries": 95,
+  "textures": 37,
+  "programs": 64,
+  "canvases": 1
+ },
+ {
+  "label": "modelos-6",
+  "heapMB": 14.37,
+  "renderersVistos": 1,
+  "geometries": 95,
+  "textures": 37,
+  "programs": 30,
+  "canvases": 1
+ },
+ {
+  "label": "iluminacao-6",
+  "heapMB": 14.66,
+  "renderersVistos": 1,
+  "geometries": 95,
+  "textures": 37,
+  "programs": 30,
+  "canvases": 1
+ },
+ {
+  "label": "qualidade-6",
+  "heapMB": 14.87,
+  "renderersVistos": 1,
+  "geometries": 95,
+  "textures": 37,
+  "programs": 64,
+  "canvases": 1
+ },
+ {
+  "label": "demonstracao-6",
+  "heapMB": 15.3,
+  "renderersVistos": 1,
+  "geometries": 95,
+  "textures": 37,
+  "programs": 64,
+  "canvases": 1
+ },
+ {
+  "label": "rota-saida-entrada-1",
+  "heapMB": 16.51,
+  "renderersVistos": 3,
+  "geometries": 41,
+  "textures": 17,
+  "programs": 46,
+  "canvases": 1
+ },
+ {
+  "label": "rota-saida-entrada-2",
+  "heapMB": 16.86,
+  "renderersVistos": 5,
+  "geometries": 41,
+  "textures": 19,
+  "programs": 47,
+  "canvases": 1
+ },
+ {
+  "label": "rota-saida-entrada-3",
+  "heapMB": 17.6,
+  "renderersVistos": 7,
+  "geometries": 41,
+  "textures": 19,
+  "programs": 27,
+  "canvases": 1
+ },
+ {
+  "label": "rota-saida-entrada-4",
+  "heapMB": 19.48,
+  "renderersVistos": 9,
+  "geometries": 41,
+  "textures": 19,
+  "programs": 47,
+  "canvases": 1
+ },
+ {
+  "label": "rota-saida-entrada-5",
+  "heapMB": 20.24,
+  "renderersVistos": 11,
+  "geometries": 41,
+  "textures": 19,
+  "programs": 27,
+  "canvases": 1
+ }
+]

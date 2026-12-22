@@ -1,0 +1,52 @@
+test_07_registro_de_erro (test_errors.ErrorDbTests.test_07_registro_de_erro) ... ok
+test_08_correcao_exige_evidencia_e_proposta_nao_corrige (test_errors.ErrorDbTests.test_08_correcao_exige_evidencia_e_proposta_nao_corrige) ... ok
+test_09_reabertura_preserva_solucao_anterior (test_errors.ErrorDbTests.test_09_reabertura_preserva_solucao_anterior) ... ok
+test_10_contagem_de_reincidencia (test_errors.ErrorDbTests.test_10_contagem_de_reincidencia) ... ok
+test_10b_sintoma_igual_causa_diferente_cria_vinculado (test_errors.ErrorDbTests.test_10b_sintoma_igual_causa_diferente_cria_vinculado) ... ok
+test_11_associacao_de_teste_preventivo (test_errors.ErrorDbTests.test_11_associacao_de_teste_preventivo) ... ok
+test_12_recuperacao_por_categoria_e_tag (test_errors.ErrorDbTests.test_12_recuperacao_por_categoria_e_tag) ... ok
+test_13_preflight_de_missao (test_generation.GenerationTests.test_13_preflight_de_missao) ... ok
+test_14_registro_de_decisao (test_generation.GenerationTests.test_14_registro_de_decisao) ... ok
+test_19_geracao_de_contexto (test_generation.GenerationTests.test_19_geracao_de_contexto) ... ok
+test_21_22_dashboard_gerado_e_atualizado (test_generation.GenerationTests.test_21_22_dashboard_gerado_e_atualizado) ... ok
+test_31_recuperacao_do_plano_05_2 (test_generation.GenerationTests.test_31_recuperacao_do_plano_05_2) ... ok
+test_33_preservacao_dos_documentos_historicos (test_generation.GenerationTests.test_33_preservacao_dos_documentos_historicos) ... ok
+test_01_criacao_de_registro_de_missao (test_missions.MissionTests.test_01_criacao_de_registro_de_missao) ... ok
+test_02_transicao_valida (test_missions.MissionTests.test_02_transicao_valida) ... ok
+test_03_transicao_invalida (test_missions.MissionTests.test_03_transicao_invalida) ... ok
+test_04_aprovacao_sem_evidencia_recusada (test_missions.MissionTests.test_04_aprovacao_sem_evidencia_recusada) ... ok
+test_05_solicitacao_de_revisao_humana (test_missions.MissionTests.test_05_solicitacao_de_revisao_humana) ... ok
+test_05b_conclusao_sem_evidencia_recusada (test_missions.MissionTests.test_05b_conclusao_sem_evidencia_recusada) ... ok
+test_32_bloqueio_de_avanco_indevido (test_missions.MissionTests.test_32_bloqueio_de_avanco_indevido) ... ok
+test_35_aprovacoes_separadas_por_escopo (test_missions.MissionTests.test_35_aprovacoes_separadas_por_escopo) ... ok
+test_validacao_ia_nao_e_aprovacao (test_missions.MissionTests.test_validacao_ia_nao_e_aprovacao) ... ok
+test_23_exportacao_do_pacote (test_package.PackageTests.test_23_exportacao_do_pacote) ... ok
+test_24_integridade_de_hashes (test_package.PackageTests.test_24_integridade_de_hashes) ... ok
+test_25_recuperacao_isolada (test_package.PackageTests.test_25_recuperacao_isolada) ... ok
+test_30_exclusao_de_arquivos_sensiveis (test_package.PackageTests.test_30_exclusao_de_arquivos_sensiveis) ... ok
+test_simulacao_de_perda_de_contexto_roda_isolada (test_package.PackageTests.test_simulacao_de_perda_de_contexto_roda_isolada) ... ok
+test_26_conflito_de_escrita_detectado (test_store.StoreTests.test_26_conflito_de_escrita_detectado) ... ok
+test_26b_trava_ocupada_e_trava_abandonada (test_store.StoreTests.test_26b_trava_ocupada_e_trava_abandonada) ... ok
+test_26c_escopo_de_trabalho_sobreposto (test_store.StoreTests.test_26c_escopo_de_trabalho_sobreposto) ... ok
+test_27_interrupcao_durante_gravacao (test_store.StoreTests.test_27_interrupcao_durante_gravacao) ... ok
+test_28_preservacao_de_versoes_anteriores (test_store.StoreTests.test_28_preservacao_de_versoes_anteriores) ... ok
+test_29_renovacao_de_janela_de_consumo (test_store.StoreTests.test_29_renovacao_de_janela_de_consumo) ... ok
+test_34_caminhos_com_espacos (test_store.StoreTests.test_34_caminhos_com_espacos) ... ok
+test_06_preservacao_de_requisitos_obrigatorios (test_validate.ValidateTests.test_06_preservacao_de_requisitos_obrigatorios) ... ok
+test_15_ids_duplicados (test_validate.ValidateTests.test_15_ids_duplicados) ... ok
+test_16_documento_ausente (test_validate.ValidateTests.test_16_documento_ausente) ... ok
+test_17_json_corrompido (test_validate.ValidateTests.test_17_json_corrompido) ... ok
+test_18_link_quebrado (test_validate.ValidateTests.test_18_link_quebrado) ... ok
+test_18b_referencia_quebrada_entre_registros (test_validate.ValidateTests.test_18b_referencia_quebrada_entre_registros) ... ok
+test_20_contexto_desatualizado (test_validate.ValidateTests.test_20_contexto_desatualizado) ... ok
+test_agentes_concorrentes_no_mesmo_escopo (test_validate.ValidateTests.test_agentes_concorrentes_no_mesmo_escopo) ... ok
+test_aprovacao_ficticia_detectada (test_validate.ValidateTests.test_aprovacao_ficticia_detectada) ... ok
+test_base_ficticia_sem_falhas (test_validate.ValidateTests.test_base_ficticia_sem_falhas) ... ok
+test_erro_corrigido_sem_evidencia_e_reincidencia (test_validate.ValidateTests.test_erro_corrigido_sem_evidencia_e_reincidencia) ... ok
+test_missao_aprovada_sem_registro (test_validate.ValidateTests.test_missao_aprovada_sem_registro) ... ok
+test_proxima_missao_inconsistente (test_validate.ValidateTests.test_proxima_missao_inconsistente) ... ok
+
+----------------------------------------------------------------------
+Ran 47 tests in 12.245s
+
+OK

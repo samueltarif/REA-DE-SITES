@@ -1,0 +1,18 @@
+{
+  "id": "APR-0052",
+  "mission": "M-F5.1",
+  "scope": "REFERENCIA",
+  "decision": "APROVADO",
+  "planVersion": null,
+  "date": "2026-12-22",
+  "approver": "Samuel Tarif",
+  "approvedScope": "",
+  "evidence": "Samuel Tarif (2026-12-22T14:01:05Z, mesma mensagem, PRM-0029, item 6): 'Registre a válvula HEROSE 01321 como referência de qualidade visual para os próximos modelos industriais.'",
+  "caveats": "",
+  "pendingRequirements": "",
+  "recordedBy": "Claude Code",
+  "trustNote": "Registro local sem autenticação: válido somente com evidência rastreável da manifestação explícita de Samuel Tarif. Silêncio não é aprovação.",
+  "rev": 1,
+  "updatedAt": "2026-12-22T11:01:59-03:00",
+  "updatedBy": "Claude Code"
+}

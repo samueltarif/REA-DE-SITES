@@ -1,0 +1,20 @@
+{
+  "id": "CKP-0122",
+  "mission": "M-PORT-01",
+  "agent": "Claude Code",
+  "at": "2026-12-22T14:27:12-03:00",
+  "kind": "MANUAL",
+  "step": "Auditoria do Git, tamanhos e licencas concluida",
+  "done": [],
+  "pending": [],
+  "tests": [],
+  "resumePoint": "Tornar caminhos portateis (scripts, workspace.config.json, catalogo), montar .gitignore/.gitattributes, commit e push em main, clone limpo, pacote privado.",
+  "notes": "",
+  "activeWork": [],
+  "memoryRevision": 673,
+  "dataHash": "faf6f1315309ed2b",
+  "files": [],
+  "rev": 1,
+  "updatedAt": "2026-12-22T14:27:12-03:00",
+  "updatedBy": "Claude Code"
+}

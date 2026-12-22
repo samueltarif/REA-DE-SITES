@@ -1,0 +1,85 @@
+{
+  "optionalModules": {
+    "sharp": [
+      "global:@gltf-transform/cli/node_modules/sharp"
+    ],
+    "gltfValidator": [
+      "global:@gltf-transform/cli/node_modules/gltf-validator"
+    ]
+  },
+  "catalog": "biblioteca-3d/catalogos/catalogo-consolidado.json",
+  "manifestsDir": "3d-toolchain/asset-validator/manifests",
+  "discovery": {
+    "extensions": [
+      ".glb"
+    ],
+    "excludeDirs": [
+      "node_modules",
+      ".output",
+      ".nuxt",
+      ".git",
+      "legado",
+      "5.3",
+      "FreeCAD 26.3",
+      "blender.shared",
+      "blender.crt",
+      "quarentena"
+    ]
+  },
+  "assetSets": {
+    "comercial": [
+      "premium-web-lab/public/models"
+    ],
+    "auditoria": [
+      "biblioteca-3d/modelos/valve-demo/web/valve-demo.glb",
+      "biblioteca-3d/modelos/valve-demo-blender-ref/web/valve-demo.glb",
+      "biblioteca-3d/modelos/flange-demo/web/flange-demo.glb",
+      "biblioteca-3d/modelos/experimentais/exp1-camera-01.glb",
+      "biblioteca-3d/modelos/experimentais/exp2-generant-4gdr500b.glb",
+      "biblioteca-3d/modelos/experimentais/exp3-valve-upgraded.glb",
+      "biblioteca-3d/modelos/fabricantes/generant-4gdr-500b/4GDR-500B.glb"
+    ],
+    "biblioteca": [
+      "biblioteca-3d/modelos"
+    ]
+  },
+  "runtimeSupport": {
+    "_fonte": "docs/auditoria-claude-03-1b/06-AUDITORIA-ENGINE.md (engine do premium-web-lab)",
+    "EXT_meshopt_compression": true,
+    "KHR_draco_mesh_compression": false,
+    "KHR_texture_basisu": false,
+    "EXT_texture_webp": true
+  },
+  "limits": {
+    "maxPixelsDecoded": 67108864
+  },
+  "protectedPaths": [
+    "biblioteca-3d",
+    "premium-web-lab/public/models",
+    "3d-toolchain/scripts",
+    "3d-toolchain/configs",
+    "docs/auditoria-claude-03-1b"
+  ],
+  "protectedExtensions": [
+    ".glb",
+    ".gltf",
+    ".bin",
+    ".blend",
+    ".step",
+    ".stp",
+    ".fcstd",
+    ".png",
+    ".jpg",
+    ".jpeg",
+    ".webp",
+    ".exr",
+    ".hdr",
+    ".ktx2",
+    ".py",
+    ".mjs",
+    ".js",
+    ".json",
+    ".csv",
+    ".md"
+  ]
+}

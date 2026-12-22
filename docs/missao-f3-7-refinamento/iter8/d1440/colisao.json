@@ -1,0 +1,542 @@
+[
+ {
+  "arquivo": "desce-00-inicio-0.png",
+  "s": 0,
+  "colisao": 0.0,
+  "texto": "S. TARIF · VITAMINAS EM GOMAS"
+ },
+ {
+  "arquivo": "desce-01-inicio-25.png",
+  "s": 0.25,
+  "colisao": 0.001,
+  "texto": "Pequenas gomas. Grandes momentos."
+ },
+ {
+  "arquivo": "desce-02-inicio-50.png",
+  "s": 0.5,
+  "colisao": 0.136,
+  "texto": "O sabor das frutas vermelhas."
+ },
+ {
+  "arquivo": "desce-03-inicio-75.png",
+  "s": 0.75,
+  "colisao": 0.001,
+  "texto": "O sabor das frutas vermelhas."
+ },
+ {
+  "arquivo": "desce-04-sabor-0.png",
+  "s": 1,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "desce-05-sabor-25.png",
+  "s": 1.249,
+  "colisao": 0.196,
+  "texto": "Seu novo ritual diário."
+ },
+ {
+  "arquivo": "desce-06-sabor-50.png",
+  "s": 1.5,
+  "colisao": 0.022,
+  "texto": "Seu novo ritual diário."
+ },
+ {
+  "arquivo": "desce-07-sabor-75.png",
+  "s": 1.75,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "desce-08-ritual-0.png",
+  "s": 2,
+  "colisao": 0.0,
+  "texto": "Nada de água, nada de preparo."
+ },
+ {
+  "arquivo": "desce-09-ritual-25.png",
+  "s": 2.25,
+  "colisao": 0.218,
+  "texto": "Um giro, e o frasco se abre."
+ },
+ {
+  "arquivo": "desce-10-ritual-50.png",
+  "s": 2.499,
+  "colisao": 0.134,
+  "texto": "E o seu momento começa aqui."
+ },
+ {
+  "arquivo": "desce-11-ritual-75.png",
+  "s": 2.75,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "desce-12-ingredientes-0.png",
+  "s": 3,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "desce-13-ingredientes-25.png",
+  "s": 3.25,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "desce-14-ingredientes-50.png",
+  "s": 3.5,
+  "colisao": 0.333,
+  "texto": "Composição fictícia, criada para esta de"
+ },
+ {
+  "arquivo": "desce-15-ingredientes-75.png",
+  "s": 3.749,
+  "colisao": 0.319,
+  "texto": "Composição fictícia, criada para esta de"
+ },
+ {
+  "arquivo": "desce-16-experiencia-0.png",
+  "s": 4,
+  "colisao": 0.0,
+  "texto": "Uma experiência a cada mordida."
+ },
+ {
+  "arquivo": "desce-17-experiencia-25.png",
+  "s": 4.25,
+  "colisao": 0.003,
+  "texto": "Uma experiência a cada mordida."
+ },
+ {
+  "arquivo": "desce-18-experiencia-50.png",
+  "s": 4.5,
+  "colisao": 0.013,
+  "texto": "Primeiro o perfume de fruta fresca. Depo"
+ },
+ {
+  "arquivo": "desce-19-experiencia-75.png",
+  "s": 4.75,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "desce-20-gomas-0.png",
+  "s": 5,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "desce-21-gomas-25.png",
+  "s": 5.25,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "desce-22-gomas-50.png",
+  "s": 5.5,
+  "colisao": 0.698,
+  "texto": "gomas por frasco"
+ },
+ {
+  "arquivo": "desce-23-gomas-75.png",
+  "s": 5.749,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "desce-24-kits-0.png",
+  "s": 6,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "desce-25-kits-25.png",
+  "s": 6.25,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "desce-26-kits-50.png",
+  "s": 6.5,
+  "colisao": 0.003,
+  "texto": "Produto demonstrativo. Valores fictícios"
+ },
+ {
+  "arquivo": "desce-27-kits-75.png",
+  "s": 6.75,
+  "colisao": 0.0,
+  "texto": "Quantas gomas vêm em cada frasco?"
+ },
+ {
+  "arquivo": "desce-28-duvidas-0.png",
+  "s": 7,
+  "colisao": 0.0,
+  "texto": "Já posso comprar?"
+ },
+ {
+  "arquivo": "desce-29-duvidas-25.png",
+  "s": 7.25,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "desce-30-duvidas-50.png",
+  "s": 7.496,
+  "colisao": 0.078,
+  "texto": "Torne seu dia mais saboroso."
+ },
+ {
+  "arquivo": "desce-31-duvidas-75.png",
+  "s": 7.75,
+  "colisao": 0.093,
+  "texto": "Torne seu dia mais saboroso."
+ },
+ {
+  "arquivo": "desce-32-final-0.png",
+  "s": 8,
+  "colisao": 0.012,
+  "texto": "Voltar ao início"
+ },
+ {
+  "arquivo": "desce-33-final-25.png",
+  "s": 8.25,
+  "colisao": 0.001,
+  "texto": "Escolher meu kit"
+ },
+ {
+  "arquivo": "desce-34-final-50.png",
+  "s": 8.343,
+  "colisao": 0.011,
+  "texto": "Escolher meu kit"
+ },
+ {
+  "arquivo": "desce-35-final-75.png",
+  "s": 8.343,
+  "colisao": 0.012,
+  "texto": "Voltar ao início"
+ },
+ {
+  "arquivo": "sobe-00-final-75.png",
+  "s": 8.343,
+  "colisao": 0.004,
+  "texto": "Voltar ao início"
+ },
+ {
+  "arquivo": "sobe-01-final-50.png",
+  "s": 8.343,
+  "colisao": 0.002,
+  "texto": "Escolher meu kit"
+ },
+ {
+  "arquivo": "sobe-02-final-25.png",
+  "s": 8.25,
+  "colisao": 0.014,
+  "texto": "Voltar ao início"
+ },
+ {
+  "arquivo": "sobe-03-final-0.png",
+  "s": 8.001,
+  "colisao": 0.011,
+  "texto": "Escolher meu kit"
+ },
+ {
+  "arquivo": "sobe-04-duvidas-75.png",
+  "s": 7.751,
+  "colisao": 0.097,
+  "texto": "Torne seu dia mais saboroso."
+ },
+ {
+  "arquivo": "sobe-05-duvidas-50.png",
+  "s": 7.5,
+  "colisao": 0.006,
+  "texto": "Torne seu dia mais saboroso."
+ },
+ {
+  "arquivo": "sobe-06-duvidas-25.png",
+  "s": 7.251,
+  "colisao": 0.0,
+  "texto": "Já posso comprar?"
+ },
+ {
+  "arquivo": "sobe-07-duvidas-0.png",
+  "s": 7,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "sobe-08-kits-75.png",
+  "s": 6.751,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "sobe-09-kits-50.png",
+  "s": 6.5,
+  "colisao": 0.003,
+  "texto": "Produto demonstrativo. Valores fictícios"
+ },
+ {
+  "arquivo": "sobe-10-kits-25.png",
+  "s": 6.251,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "sobe-11-kits-0.png",
+  "s": 6,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "sobe-12-gomas-75.png",
+  "s": 5.75,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "sobe-13-gomas-50.png",
+  "s": 5.501,
+  "colisao": 0.699,
+  "texto": "gomas por frasco"
+ },
+ {
+  "arquivo": "sobe-14-gomas-25.png",
+  "s": 5.251,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "sobe-15-gomas-0.png",
+  "s": 5,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "sobe-16-experiencia-75.png",
+  "s": 4.751,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "sobe-17-experiencia-50.png",
+  "s": 4.5,
+  "colisao": 0.005,
+  "texto": "Primeiro o perfume de fruta fresca. Depo"
+ },
+ {
+  "arquivo": "sobe-18-experiencia-25.png",
+  "s": 4.251,
+  "colisao": 0.004,
+  "texto": "Primeiro o perfume de fruta fresca. Depo"
+ },
+ {
+  "arquivo": "sobe-19-experiencia-0.png",
+  "s": 4,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "sobe-20-ingredientes-75.png",
+  "s": 3.75,
+  "colisao": 0.361,
+  "texto": "Composição fictícia, criada para esta de"
+ },
+ {
+  "arquivo": "sobe-21-ingredientes-50.png",
+  "s": 3.501,
+  "colisao": 0.344,
+  "texto": "Composição fictícia, criada para esta de"
+ },
+ {
+  "arquivo": "sobe-22-ingredientes-25.png",
+  "s": 3.251,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "sobe-23-ingredientes-0.png",
+  "s": 3,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "sobe-24-ritual-75.png",
+  "s": 2.75,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "sobe-25-ritual-50.png",
+  "s": 2.5,
+  "colisao": 0.001,
+  "texto": "Um giro, e o frasco se abre."
+ },
+ {
+  "arquivo": "sobe-26-ritual-25.png",
+  "s": 2.25,
+  "colisao": 0.22,
+  "texto": "Um giro, e o frasco se abre."
+ },
+ {
+  "arquivo": "sobe-27-ritual-0.png",
+  "s": 2.001,
+  "colisao": 0.0,
+  "texto": "E o seu momento começa aqui."
+ },
+ {
+  "arquivo": "sobe-28-sabor-75.png",
+  "s": 1.751,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "sobe-29-sabor-50.png",
+  "s": 1.501,
+  "colisao": 0.022,
+  "texto": "Seu novo ritual diário."
+ },
+ {
+  "arquivo": "sobe-30-sabor-25.png",
+  "s": 1.25,
+  "colisao": 0.209,
+  "texto": "Seu novo ritual diário."
+ },
+ {
+  "arquivo": "sobe-31-sabor-0.png",
+  "s": 1,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "sobe-32-inicio-75.png",
+  "s": 0.75,
+  "colisao": 0.0,
+  "texto": "Morango maduro na primeira nota, framboe"
+ },
+ {
+  "arquivo": "sobe-33-inicio-50.png",
+  "s": 0.5,
+  "colisao": 0.135,
+  "texto": "O sabor das frutas vermelhas."
+ },
+ {
+  "arquivo": "sobe-34-inicio-25.png",
+  "s": 0.25,
+  "colisao": 0.001,
+  "texto": "Pequenas gomas. Grandes momentos."
+ },
+ {
+  "arquivo": "sobe-35-inicio-0.png",
+  "s": 0,
+  "colisao": 0.0,
+  "texto": "S. TARIF · VITAMINAS EM GOMAS"
+ },
+ {
+  "arquivo": "mov-00-inicio-25.png",
+  "s": 0.133,
+  "colisao": 0.002,
+  "texto": "Pequenas gomas. Grandes momentos."
+ },
+ {
+  "arquivo": "mov-01-inicio-75.png",
+  "s": 0.528,
+  "colisao": 0.432,
+  "texto": "SABOR"
+ },
+ {
+  "arquivo": "mov-02-sabor-25.png",
+  "s": 1.004,
+  "colisao": 0.302,
+  "texto": "Sem água, sem preparo"
+ },
+ {
+  "arquivo": "mov-03-sabor-75.png",
+  "s": 1.525,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "mov-04-ritual-25.png",
+  "s": 2.001,
+  "colisao": 0.162,
+  "texto": "Nada de água, nada de preparo."
+ },
+ {
+  "arquivo": "mov-05-ritual-75.png",
+  "s": 2.501,
+  "colisao": 0.143,
+  "texto": "E o seu momento começa aqui."
+ },
+ {
+  "arquivo": "mov-06-ingredientes-25.png",
+  "s": 3.035,
+  "colisao": 0.237,
+  "texto": "A base que deixa cada goma macia e masti"
+ },
+ {
+  "arquivo": "mov-07-ingredientes-75.png",
+  "s": 3.512,
+  "colisao": 0.229,
+  "texto": "Primeiro o perfume de fruta fresca. Depo"
+ },
+ {
+  "arquivo": "mov-08-experiencia-25.png",
+  "s": 3.995,
+  "colisao": 0.19,
+  "texto": "Primeiro o perfume de fruta fresca. Depo"
+ },
+ {
+  "arquivo": "mov-09-experiencia-75.png",
+  "s": 4.525,
+  "colisao": 0.422,
+  "texto": "Macias por dentro. Brilhantes por fora."
+ },
+ {
+  "arquivo": "mov-10-gomas-25.png",
+  "s": 5.021,
+  "colisao": 0.288,
+  "texto": "gomas por frasco"
+ },
+ {
+  "arquivo": "mov-11-gomas-75.png",
+  "s": 5.539,
+  "colisao": 0.179,
+  "texto": "Escolha seu kit."
+ },
+ {
+  "arquivo": "mov-12-kits-25.png",
+  "s": 6.021,
+  "colisao": 0.0,
+  "texto": ""
+ },
+ {
+  "arquivo": "mov-13-kits-75.png",
+  "s": 6.533,
+  "colisao": 0.21,
+  "texto": "Perguntas frequentes."
+ },
+ {
+  "arquivo": "mov-14-duvidas-25.png",
+  "s": 6.994,
+  "colisao": 0.138,
+  "texto": "Como guardar?"
+ },
+ {
+  "arquivo": "mov-15-duvidas-75.png",
+  "s": 7.521,
+  "colisao": 0.223,
+  "texto": "Torne seu dia mais saboroso."
+ },
+ {
+  "arquivo": "mov-16-final-25.png",
+  "s": 8.014,
+  "colisao": 0.713,
+  "texto": "Escolher meu kit"
+ },
+ {
+  "arquivo": "mov-17-final-75.png",
+  "s": 8.301,
+  "colisao": 0.024,
+  "texto": "Voltar ao início"
+ }
+]

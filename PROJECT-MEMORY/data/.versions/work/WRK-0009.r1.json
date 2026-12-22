@@ -1,0 +1,17 @@
+{
+  "id": "WRK-0009",
+  "agent": "Antigravity",
+  "mission": "M-F1",
+  "startedAt": "2026-12-17T11:01:59-03:00",
+  "authorizedPaths": [
+    "PROJECT-MEMORY/",
+    "premium-react-engine/"
+  ],
+  "responsibilities": "",
+  "dependencies": [],
+  "status": "ATIVO",
+  "source": "registrado pela CLI",
+  "rev": 1,
+  "updatedAt": "2026-12-17T11:01:59-03:00",
+  "updatedBy": "Antigravity"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "REG-0004",
+  "title": "VFX coerentes com o estado mecânico",
+  "categories": [
+    "vfx"
+  ],
+  "cares": [
+    "Abertura mecânica controla o fluxo",
+    "Sem fluxo com válvula fechada ou desmontada",
+    "Direção de fluxo",
+    "Densidade",
+    "Vapor não pode parecer vazamento",
+    "Rotular ilustração x simulação validada"
+  ],
+  "errors": [
+    "ERR-0029"
+  ],
+  "tests": [
+    "TST-0105"
+  ],
+  "files": [
+    "premium-web-lab/app/three/vfx/"
+  ],
+  "missions": [],
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:50-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

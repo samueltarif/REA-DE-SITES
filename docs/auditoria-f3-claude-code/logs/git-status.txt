@@ -1,0 +1,9 @@
+ M src/components/lab/LabNavHeader.tsx
+?? public/hdr/photo_studio_01_2k.hdr
+?? public/hdr/studio_small_03_2k.hdr
+?? public/hdr/studio_small_09_2k.hdr
+?? public/models/
+?? src/app/lab/vitaminas/
+?? src/components/lab-vitaminas/
+34a0f04 F1: estabilizacao local do motor Fizzi (pt-BR, assinatura, ERR-0040, ERR-0053)
+8c5fe5d Checkpoint inicial local do premium-react-engine (base R3F do Fizzi)

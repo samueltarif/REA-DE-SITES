@@ -1,0 +1,27 @@
+{
+  "id": "ADR-0031",
+  "title": "Direcao artistica universal de todos os sites",
+  "topic": "direcao-artistica-universal",
+  "date": "2026-12-17",
+  "problem": "Registrar a direcao artistica que vale para todos os sites.",
+  "context": null,
+  "alternatives": null,
+  "criteria": null,
+  "decision": "Todos os sites: estetica premium, minimalismo, composicao clean, liberdade criativa das IAs, identidade visual original, paletas sofisticadas, tipografia profissional, iluminacao cinematografica, materiais 3D realistas, maxima riqueza de animacoes tecnicamente viavel, fluidez e acessibilidade, e produto visivel na primeira tela mobile.",
+  "rationale": null,
+  "consequences": null,
+  "limitations": "Riqueza de animacao limitada pela fluidez medida em GPU fisica e celular; acessibilidade inclui prefers-reduced-motion. Registrada como PROPOSTA pelo mesmo motivo da ADR-0030.",
+  "owner": "Samuel Tarif",
+  "status": "PROPOSTA",
+  "evidence": "PRM-0014 item 5 (texto integral em prompts/PRM-0014/texto-original.md)",
+  "supersedes": null,
+  "tags": [
+    "direcao-artistica",
+    "visual",
+    "mobile"
+  ],
+  "sourceLevel": "SAMUEL",
+  "rev": 1,
+  "updatedAt": "2026-12-17T10:46:35-03:00",
+  "updatedBy": "Claude Code"
+}

@@ -1,0 +1,166 @@
+{
+  "name": "REA SITES — Premium 3D Studio",
+  "owner": "Samuel Tarif",
+  "workspace": "D:\\REA SITES",
+  "identity": "REA SITES — Premium 3D Studio, workspace D:\\REA SITES. Responsável humano, proprietário das decisões e aprovador final: Samuel Tarif. Agentes: Claude Code, Antigravity e ChatGPT. Orçamento adicional: R$ 0,00.",
+  "vision": {
+    "paragraphs": [
+      "O projeto REA SITES pretende construir uma infraestrutura profissional e reutilizável para desenvolvimento de sites comerciais tridimensionais premium.",
+      "O objetivo comercial de Samuel Tarif é desenvolver e vender sites, sistemas e serviços tecnológicos utilizando IA, reduzindo a dependência de programação e modelagem manual avançada.",
+      "O usuário possui conhecimento limitado de programação profissional e deseja operar a infraestrutura principalmente por meio de prompts e aprovação visual.",
+      "O usuário deseja utilizar essa infraestrutura em diversos clientes e segmentos. O projeto não deverá ficar limitado à instrumentação industrial."
+    ],
+    "automationScope": [
+      "Recebimento de referências do cliente",
+      "Interpretação de catálogos",
+      "Interpretação de fotografias",
+      "Pesquisa de modelos profissionais",
+      "Aquisição autorizada de recursos gratuitos",
+      "Processamento de CAD",
+      "Modelagem complementar",
+      "Preparação de materiais",
+      "Iluminação",
+      "Produção de renders",
+      "Validação gráfica",
+      "Otimização",
+      "Montagem e desmontagem",
+      "Desenvolvimento de VFX",
+      "Desenvolvimento de interfaces",
+      "Desenvolvimento de sites",
+      "Testes",
+      "Preparação para publicação",
+      "Manutenção e evolução"
+    ],
+    "segments": [
+      "Instrumentação industrial",
+      "Válvulas",
+      "Reguladores",
+      "Manômetros",
+      "Máquinas industriais",
+      "Relojoaria",
+      "Cosméticos",
+      "Perfumes",
+      "Alimentos",
+      "Açaí",
+      "Sorvetes",
+      "Bebidas",
+      "Embalagens",
+      "Eletrônicos",
+      "Câmeras",
+      "Equipamentos tecnológicos",
+      "Produtos automotivos",
+      "Outros segmentos comercialmente relevantes"
+    ],
+    "demos": [
+      {
+        "title": "1. Câmera fotográfica ou produto artístico profissional",
+        "objectives": "Demonstrar realismo de materiais, microdetalhe e direção cinematográfica.",
+        "dependencies": "M-03.1B (pipeline de materiais e otimização), M-04, M-07.",
+        "resources": "Modelo CC0 (ex.: Camera_01, 35,62 MB, exige otimização) ou modelagem própria.",
+        "limitations": "Licença comercial e orçamento de tamanho a confirmar.",
+        "acceptance": "Validador técnico aprovado + aprovação visual e comercial de Samuel."
+      },
+      {
+        "title": "2. Experiência industrial com produtos adequados ao portfólio da Qualitec",
+        "objectives": "Montagem/desmontagem, cortes e VFX coerentes de válvula/regulador/manômetro.",
+        "dependencies": "M-03.1B completa, CAD oficial autorizado ou desenhos do cliente, M-05.",
+        "resources": "CAD do fabricante/cliente com autorização; pipeline FreeCAD -> Blender -> GLB.",
+        "limitations": "CAD oficial costuma vir sem internos separados (ERR-0028); Generant é SOMENTE_ESTUDO.",
+        "acceptance": "Paridade dimensional, VFX coerente com estado mecânico, aprovação humana."
+      },
+      {
+        "title": "3. Experiência de açaí, alimentos ou perfume",
+        "objectives": "Experiência publicitária com ingredientes 3D e fluidos viscosos (ver M-05.2).",
+        "dependencies": "M-05, M-05.1, M-05.2.",
+        "resources": "Recursos gratuitos ou produzidos internamente.",
+        "limitations": "Fluidos viscosos em tempo real exigem pré-cálculo/VAT; a investigar.",
+        "acceptance": "Checklist REQ-ACAI integral, comparação com Sola, aprovação humana."
+      }
+    ]
+  },
+  "visualDirection": [
+    "Apresentação publicitária de alto padrão",
+    "Objetos tridimensionais protagonistas",
+    "Realismo de materiais",
+    "Microdetalhamento",
+    "Composição cinematográfica",
+    "Tipografia editorial",
+    "Navegação fluida",
+    "Minimalismo",
+    "Interações sofisticadas",
+    "Narrativa visual controlada pelo scroll",
+    "Movimentação reversível",
+    "Transições contínuas",
+    "Experiências desktop e mobile"
+  ],
+  "permanentRules": [
+    "Orçamento adicional R$ 0,00; nada pago, nenhuma compra.",
+    "Lógica ≤ 200 linhas por arquivo; demais ≤ 500 (auditorias isentas).",
+    "Não modificar nem executar o ERP legado (legado/erp-qualitec); não ler .env nem credenciais.",
+    "Sem commits automáticos e sem Git destrutivo.",
+    "Aprovação estética, comercial e de publicação é exclusiva de Samuel; silêncio não é aprovação.",
+    "Missões futuras não estão autorizadas; ao alcançar uma, pedir autorização para revisar o plano.",
+    "Antes de alterar código: rodar o preflight e consultar o banco de erros.",
+    "3D real interativo é a experiência principal (não vídeo de IA nem sequência de imagens).",
+    "Não declarar resultados sem evidências."
+  ],
+  "architectureSummary": [
+    "premium-web-lab/: Nuxt 4.7 + Vue 3.5 + TypeScript + Three.js 0.186 (WebGL2) + Lenis; engine em app/three/ desacoplada do Vue.",
+    "Rotas: / , /lab/lighting, /lab/material, /lab/geometry, /lab/cad-showcase, /experience/valvula-pro.",
+    "3d-toolchain/: scripts FreeCAD e Blender (Python), pipeline run_pipeline.py, asset-validator (Node puro).",
+    "biblioteca-3d/: modelos, texturas, materiais, HDRIs e catálogo SHA-256.",
+    "Blender 5.3.1 e FreeCAD 26.3.0 instalados na raiz de D:\\REA SITES (workspace.config.json).",
+    "Git apenas em premium-web-lab (último checkpoint 78d4707); a raiz não é repositório Git.",
+    "PROJECT-MEMORY/: memória permanente (dados JSON + documentos gerados + CLI Python stdlib)."
+  ],
+  "recentResults": [
+    "M-03.1B.0 (Claude Code): auditoria com P0 de texturas pretas e plano em 9 etapas.",
+    "M-03.1B.1 (Claude Code): validador de GLB, 58 testes informados como aprovados; 5 GLBs reprovados.",
+    "M-03.1B.2 (Antigravity, em andamento): staging sem P0; GLBs públicos ainda não promovidos; sem relatório final.",
+    "M-00.1 (Claude Code): memória permanente implementada (ver docs/missao-00-1-project-memory)."
+  ],
+  "checkpoints": [
+    {
+      "repo": "premium-web-lab",
+      "hash": "a09a220",
+      "label": "baseline antes da reorganização",
+      "source": "git log"
+    },
+    {
+      "repo": "premium-web-lab",
+      "hash": "1a135d9",
+      "label": "pre-missao-03-assembly-vfx",
+      "source": "git log"
+    },
+    {
+      "repo": "premium-web-lab",
+      "hash": "7173271",
+      "label": "fase-a-correcoes-esteticas-materiais",
+      "source": "git log"
+    },
+    {
+      "repo": "premium-web-lab",
+      "hash": "78d4707",
+      "label": "missao-03-completa (HEAD em 2026-12-16)",
+      "source": "git log"
+    }
+  ],
+  "audits": [
+    "docs/auditoria-3d/ (M-01, Antigravity)",
+    "docs/auditoria-3d/missao-02/ (M-02, Antigravity)",
+    "docs/auditoria-claude-03-1b/ (M-03.1B.0, Claude Code)",
+    "docs/missao-03-1b-1-validator/ (M-03.1B.1, relatórios do validador)"
+  ],
+  "tools": [
+    "Blender 5.3.1",
+    "FreeCAD 26.3.0",
+    "Node 24",
+    "Python 3.14 (sistema)",
+    "REA MCP",
+    "Playwright",
+    "Context7",
+    "Blender MCP"
+  ],
+  "nextAction": "Samuel revisar a Missão 00.1 e a Missão 03.1B.2 (relatório final do Antigravity publicado; modelos corrigidos só em staging). Decidir sobre a promoção dos GLBs e o aumento de tamanho (ERR-0038) antes de autorizar a M-03.1B.3.",
+  "declaredNextMission": "M-03.1B.3"
+}

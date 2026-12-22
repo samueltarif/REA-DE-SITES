@@ -1,0 +1,18 @@
+{
+  "id": "APR-0036",
+  "mission": "M-F3.7A",
+  "scope": "VISUAL",
+  "decision": "APROVADO_COM_RESSALVAS",
+  "planVersion": null,
+  "date": "2026-12-21T09:11:08-03:00",
+  "approver": "Samuel Tarif",
+  "approvedScope": "",
+  "evidence": "Samuel Tarif (2026-12-21): Samuel Tarif autoriza a aprovacao com ressalvas da F3.7 e F3.7A e a execucao conjunta das etapas F3.8 e F3.9.",
+  "caveats": "",
+  "pendingRequirements": "",
+  "recordedBy": "Antigravity",
+  "trustNote": "Registro local sem autenticação: válido somente com evidência rastreável da manifestação explícita de Samuel Tarif. Silêncio não é aprovação.",
+  "rev": 1,
+  "updatedAt": "2026-12-21T09:11:08-03:00",
+  "updatedBy": "Antigravity"
+}

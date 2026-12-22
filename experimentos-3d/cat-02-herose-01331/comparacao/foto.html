@@ -1,0 +1,50 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>01331.2533.000, câmera da foto</title>
+<style>body{margin:0;background:#fff}</style>
+<script type="importmap">{"imports":{"three":"/premium-react-engine/node_modules/three/build/three.module.js","three/addons/":"/premium-react-engine/node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from "three";
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+import { RGBELoader } from "three/addons/loaders/RGBELoader.js";
+const S = 0.0045, P = "/experimentos-3d/cat-02-herose-01331/", K = (await (await fetch(P + "medicao_foto.json")).json()).camera;
+const gl = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+gl.toneMapping = THREE.ACESFilmicToneMapping; document.body.append(gl.domElement);
+const scene = new THREE.Scene(); scene.background = new THREE.Color("#ffffff");
+const hdr = await new RGBELoader().loadAsync("/premium-react-engine/public/hdr/studio_small_09_1k.hdr");
+scene.environment = new THREE.PMREMGenerator(gl).fromEquirectangular(hdr).texture;
+const luz = new THREE.DirectionalLight("#ffffff", 1.4); luz.position.set(-2, 5, 4); scene.add(luz);
+const M = {};
+for (const k of ["desktop", "mobile"]) { M[k] = (await new GLTFLoader().loadAsync(`${P}glb/herose-01331-2533-000-${k}.glb`)).scene; scene.add(M[k]); }
+const raiz = (k) => M[k].getObjectByName("HEROSE_01331_2533_000");
+// abertura 0..1: a haste e o volante sobem e giram (rosca direita: abrir = anti-horário visto de cima); o obturador só sobe.
+const pose = (k, abre, placa, explode = 0) => {
+  for (const n in M) M[n].visible = n === k;
+  const r = raiz(k), d = r.userData, up = abre * d.cursoMm * S;
+  const g = r.getObjectByName("Conjunto_Haste_Volante"); g.position.y = up; g.rotation.y = abre * d.cursoMm / d.passoRoscaMm * 2 * Math.PI;
+  r.getObjectByName("Conjunto_Obturador").position.y = up; M[k].getObjectByName("Plaqueta_Codigo").visible = placa;
+  r.traverse((o) => { if (!o.isMesh && !o.userData.nivel && o !== r) return; });
+  const E = { Junta_Castelo: 14, Castelo_Bronze: 28, Parafuso_Castelo_1: 62, Parafuso_Castelo_2: 62, Parafuso_Castelo_3: 62, Parafuso_Castelo_4: 62, Gaxeta_PTFE: 50, Bucha_Gaxeta: 62, Mola_Prato: 72, Porca_Prensa_Gaxeta: 82, Haste_Inox: 130, Volante_Aluminio: 165, Arruela_Volante: 178, Porca_Volante: 188, Conjunto_Obturador: 0 };
+  for (const n in E) { const o = r.getObjectByName(n); if (!o) throw new Error(n); if (n !== "Conjunto_Obturador") { o.userData.y0 ??= o.position.y; o.position.y = o.userData.y0 + explode * E[n] * S; } }
+  return r.position.y;
+};
+window.foto = (k, [x0, y0, w, h], esc, abre = 0, placa = false) => {
+  const y = pose(k, abre, placa), a = K.azimute * Math.PI / 180, e = K.elevacao * Math.PI / 180, alvo = new THREE.Vector3(0, y, 0), cam = new THREE.PerspectiveCamera();
+  cam.position.set(Math.sin(a) * Math.cos(e), Math.sin(e), Math.cos(a) * Math.cos(e)).multiplyScalar(K.distMm * S).add(alvo); cam.lookAt(alvo); cam.updateMatrixWorld();
+  const f = 1 / K.f; cam.projectionMatrix.makePerspective((x0 - K.cx) * f, (x0 + w - K.cx) * f, (K.cy - y0) * f, (K.cy - y0 - h) * f, 1, 60);
+  cam.projectionMatrixInverse.copy(cam.projectionMatrix).invert(); gl.setSize(Math.round(w * esc), Math.round(h * esc)); gl.render(scene, cam);
+};
+window.livre = (k, pos, alvo, fov, W, H, abre = 0, placa = false, explode = 0) => {
+  const y = pose(k, abre, placa, explode), p = ([a, b, c]) => new THREE.Vector3(a * S, c * S + y, -b * S);
+  const cam = new THREE.PerspectiveCamera(fov, W / H, 0.01, 60); cam.position.copy(p(pos)); cam.lookAt(p(alvo)); gl.setSize(W, H); gl.render(scene, cam);
+};
+window.luz = (graus) => { scene.environmentRotation.y = graus * Math.PI / 180; };
+// 01321.2533.002 aprovada, lida do site sem alteracao, na mesma escala
+window.irma = async (pos, alvo, fov, W, H) => {
+  for (const n in M) M[n].visible = false;
+  const g = (await new GLTFLoader().loadAsync("/premium-react-engine/public/models/s-tarif-industrial/s-tarif-industrial-desktop.glb")).scene; scene.add(g);
+  const p = ([a, b, c]) => new THREE.Vector3(a * S, c * S, -b * S), cam = new THREE.PerspectiveCamera(fov, W / H, 0.01, 60);
+  cam.position.copy(p(pos)); cam.lookAt(p(alvo)); gl.setSize(W, H); gl.render(scene, cam); scene.remove(g);
+  const b = new THREE.Box3().setFromObject(g); return [b.min.toArray(), b.max.toArray()].map((v) => v.map((x) => +(x / S).toFixed(1)));
+};
+window.luz(270); // direcao de luz mais proxima da vista.jpg; so afeta o comparativo
+window.pronto = true;
+</script></html>

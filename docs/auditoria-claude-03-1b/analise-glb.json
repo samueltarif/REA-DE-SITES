@@ -1,0 +1,6802 @@
+{
+  "geradoEm": "2026-12-16T16:26:40.200Z",
+  "ferramenta": "analyze_glb.mjs (auditoria 03.1B, leitura binária pura)",
+  "arquivos": [
+    {
+      "arquivo": "exp1-camera-01.glb",
+      "bytes": 35621200,
+      "MB": 33.97,
+      "modificado": "2026-12-16T14:48:02.661Z",
+      "cabecalho": {
+        "magic": "glTF",
+        "version": 2,
+        "declaredLength": 35621200
+      },
+      "chunks": [
+        {
+          "type": "JSON",
+          "length": 7336
+        },
+        {
+          "type": "BIN",
+          "length": 35613836
+        }
+      ],
+      "jsonChunkBytes": 7336,
+      "asset": {
+        "generator": "Khronos glTF Blender I/O v5.3.43",
+        "version": "2.0"
+      },
+      "extensionsUsed": [
+        "KHR_materials_transmission",
+        "KHR_materials_ior"
+      ],
+      "extensionsRequired": [],
+      "contagens": {
+        "scenes": 1,
+        "nodes": 2,
+        "meshes": 2,
+        "materials": 4,
+        "textures": 9,
+        "images": 9,
+        "samplers": 1,
+        "accessors": 25,
+        "bufferViews": 34,
+        "buffers": 1,
+        "animations": 0,
+        "skins": 0,
+        "cameras": 0
+      },
+      "totais": {
+        "triangulos": 26987,
+        "vertices": 21331,
+        "primitivas": 5
+      },
+      "composicao": {
+        "geometria": {
+          "bytes": 1185810,
+          "MB": 1.13,
+          "pct": 3.33
+        },
+        "textura": {
+          "bytes": 34428012,
+          "MB": 32.83,
+          "pct": 96.65
+        },
+        "json_e_cabecalhos": {
+          "bytes": 7378,
+          "pct": 0.02
+        }
+      },
+      "bytesPorAtributo": {
+        "geometria:POSITION": 255972,
+        "geometria:NORMAL": 255972,
+        "geometria:TEXCOORD": 170648,
+        "geometria:TANGENT": 341296,
+        "geometria:INDICES": 161922
+      },
+      "texturas": {
+        "vramRGBA8_MB": 144,
+        "vramComMips_MB": 192,
+        "duplicadasPorHash": []
+      },
+      "acessoresNaoUsados": [],
+      "bufferViewsNaoReferenciados": [],
+      "sceneBBox": {
+        "min": [
+          -0.13554,
+          0.00026,
+          -0.06056
+        ],
+        "max": [
+          0.07836,
+          0.0781,
+          0.20227
+        ],
+        "size": [
+          0.2139,
+          0.07785,
+          0.26282
+        ]
+      },
+      "meshes": [
+        {
+          "index": 0,
+          "name": "Mesh.016",
+          "primitives": 4,
+          "triangles": 22319,
+          "vertices": 17703,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Mesh.024",
+          "primitives": 1,
+          "triangles": 4668,
+          "vertices": 3628,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            3
+          ]
+        }
+      ],
+      "nodes": [
+        {
+          "index": 0,
+          "name": "Camera_01",
+          "mesh": 0,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              -0.07362,
+              0.00053,
+              -0.0187
+            ],
+            "max": [
+              0.07372,
+              0.0781,
+              0.07014
+            ],
+            "size": [
+              0.14734,
+              0.07757,
+              0.08884
+            ]
+          }
+        },
+        {
+          "index": 1,
+          "name": "Camera_01_strap",
+          "mesh": 1,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              -0.13554,
+              0.00026,
+              -0.06056
+            ],
+            "max": [
+              0.07836,
+              0.05806,
+              0.20227
+            ],
+            "size": [
+              0.2139,
+              0.05781,
+              0.26282
+            ]
+          }
+        }
+      ],
+      "materials": [
+        {
+          "doubleSided": true,
+          "name": "Camera_01_lens_body",
+          "normalTexture": {
+            "index": 0
+          },
+          "pbrMetallicRoughness": {
+            "baseColorTexture": {
+              "index": 1
+            },
+            "metallicRoughnessTexture": {
+              "index": 2
+            }
+          }
+        },
+        {
+          "doubleSided": true,
+          "extensions": {
+            "KHR_materials_transmission": {
+              "transmissionFactor": 1
+            },
+            "KHR_materials_ior": {
+              "ior": 1.4500000476837158
+            }
+          },
+          "name": "Camera_01_lens",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.800000011920929,
+              0.800000011920929,
+              0.800000011920929,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0
+          }
+        },
+        {
+          "doubleSided": true,
+          "name": "Camera_01_body",
+          "normalTexture": {
+            "index": 3
+          },
+          "pbrMetallicRoughness": {
+            "baseColorTexture": {
+              "index": 4
+            },
+            "metallicRoughnessTexture": {
+              "index": 5
+            }
+          }
+        },
+        {
+          "doubleSided": true,
+          "name": "Camera_01_strap",
+          "normalTexture": {
+            "index": 6
+          },
+          "pbrMetallicRoughness": {
+            "baseColorTexture": {
+              "index": 7
+            },
+            "metallicRoughnessTexture": {
+              "index": 8
+            }
+          }
+        }
+      ],
+      "textures": [
+        {
+          "sampler": 0,
+          "source": 0
+        },
+        {
+          "sampler": 0,
+          "source": 1
+        },
+        {
+          "sampler": 0,
+          "source": 2
+        },
+        {
+          "sampler": 0,
+          "source": 3
+        },
+        {
+          "sampler": 0,
+          "source": 4
+        },
+        {
+          "sampler": 0,
+          "source": 5
+        },
+        {
+          "sampler": 0,
+          "source": 6
+        },
+        {
+          "sampler": 0,
+          "source": 7
+        },
+        {
+          "sampler": 0,
+          "source": 8
+        }
+      ],
+      "samplers": [
+        {
+          "magFilter": 9729,
+          "minFilter": 9987
+        }
+      ],
+      "images": [
+        {
+          "index": 0,
+          "name": "Camera_01_lens_body_nor_gl_2k",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 2048,
+          "height": 2048,
+          "bitDepth": 8,
+          "colorType": "RGB",
+          "bytes": 3940666,
+          "sha256": "4eeae2ecf23e472d",
+          "vramRGBA8_MB": 16,
+          "vramComMips_MB": 21.33,
+          "usadaEm": [
+            "Camera_01_lens_body.normal"
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Camera_01_lens_body_diff_2k",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 2048,
+          "height": 2048,
+          "bitDepth": 8,
+          "colorType": "RGB",
+          "bytes": 1700670,
+          "sha256": "4fc42844ed18a39b",
+          "vramRGBA8_MB": 16,
+          "vramComMips_MB": 21.33,
+          "usadaEm": [
+            "Camera_01_lens_body.baseColor"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Camera_01_lens_body_metallic-Camera_01_lens_body_roughness",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 2048,
+          "height": 2048,
+          "bitDepth": 8,
+          "colorType": "RGB",
+          "bytes": 2773976,
+          "sha256": "f7ba082a72bbe495",
+          "vramRGBA8_MB": 16,
+          "vramComMips_MB": 21.33,
+          "usadaEm": [
+            "Camera_01_lens_body.metallicRoughness"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "Camera_01_body_nor_gl_2k",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 2048,
+          "height": 2048,
+          "bitDepth": 8,
+          "colorType": "RGB",
+          "bytes": 5680091,
+          "sha256": "c1c05fab3be01f2b",
+          "vramRGBA8_MB": 16,
+          "vramComMips_MB": 21.33,
+          "usadaEm": [
+            "Camera_01_body.normal"
+          ]
+        },
+        {
+          "index": 4,
+          "name": "Camera_01_body_diff_2k",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 2048,
+          "height": 2048,
+          "bitDepth": 8,
+          "colorType": "RGB",
+          "bytes": 3072450,
+          "sha256": "358942497934c45a",
+          "vramRGBA8_MB": 16,
+          "vramComMips_MB": 21.33,
+          "usadaEm": [
+            "Camera_01_body.baseColor"
+          ]
+        },
+        {
+          "index": 5,
+          "name": "Camera_01_body_metallic-Camera_01_body_roughness",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 2048,
+          "height": 2048,
+          "bitDepth": 8,
+          "colorType": "RGB",
+          "bytes": 4090714,
+          "sha256": "053dd50260ae2b8f",
+          "vramRGBA8_MB": 16,
+          "vramComMips_MB": 21.33,
+          "usadaEm": [
+            "Camera_01_body.metallicRoughness"
+          ]
+        },
+        {
+          "index": 6,
+          "name": "Camera_01_strap_nor_gl_2k",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 2048,
+          "height": 2048,
+          "bitDepth": 8,
+          "colorType": "RGB",
+          "bytes": 6050242,
+          "sha256": "e5807532ac363828",
+          "vramRGBA8_MB": 16,
+          "vramComMips_MB": 21.33,
+          "usadaEm": [
+            "Camera_01_strap.normal"
+          ]
+        },
+        {
+          "index": 7,
+          "name": "Camera_01_strap_diff_2k",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 2048,
+          "height": 2048,
+          "bitDepth": 8,
+          "colorType": "RGB",
+          "bytes": 3621340,
+          "sha256": "2c2ff41acc8944e8",
+          "vramRGBA8_MB": 16,
+          "vramComMips_MB": 21.33,
+          "usadaEm": [
+            "Camera_01_strap.baseColor"
+          ]
+        },
+        {
+          "index": 8,
+          "name": "Camera_01_strap_metallic-Camera_01_strap_roughness",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 2048,
+          "height": 2048,
+          "bitDepth": 8,
+          "colorType": "RGB",
+          "bytes": 3497863,
+          "sha256": "462f34fbebf5eb9a",
+          "vramRGBA8_MB": 16,
+          "vramComMips_MB": 21.33,
+          "usadaEm": [
+            "Camera_01_strap.metallicRoughness"
+          ]
+        }
+      ]
+    },
+    {
+      "arquivo": "exp2-generant-4gdr500b.glb",
+      "bytes": 25693008,
+      "MB": 24.5,
+      "modificado": "2026-12-16T15:19:09.086Z",
+      "cabecalho": {
+        "magic": "glTF",
+        "version": 2,
+        "declaredLength": 25693008
+      },
+      "chunks": [
+        {
+          "type": "JSON",
+          "length": 9356
+        },
+        {
+          "type": "BIN",
+          "length": 25683624
+        }
+      ],
+      "jsonChunkBytes": 9356,
+      "asset": {
+        "generator": "Khronos glTF Blender I/O v5.3.43",
+        "version": "2.0"
+      },
+      "extensionsUsed": [
+        "KHR_materials_anisotropy",
+        "KHR_texture_transform"
+      ],
+      "extensionsRequired": [
+        "KHR_texture_transform"
+      ],
+      "contagens": {
+        "scenes": 1,
+        "nodes": 8,
+        "meshes": 7,
+        "materials": 2,
+        "textures": 6,
+        "images": 6,
+        "samplers": 1,
+        "accessors": 35,
+        "bufferViews": 41,
+        "buffers": 1,
+        "animations": 0,
+        "skins": 0,
+        "cameras": 0
+      },
+      "totais": {
+        "triangulos": 81996,
+        "vertices": 126968,
+        "primitivas": 7
+      },
+      "composicao": {
+        "geometria": {
+          "bytes": 7065108,
+          "MB": 6.74,
+          "pct": 27.5
+        },
+        "textura": {
+          "bytes": 18618505,
+          "MB": 17.76,
+          "pct": 72.47
+        },
+        "json_e_cabecalhos": {
+          "bytes": 9395,
+          "pct": 0.04
+        }
+      },
+      "bytesPorAtributo": {
+        "geometria:POSITION": 1523616,
+        "geometria:NORMAL": 1523616,
+        "geometria:TEXCOORD": 1015744,
+        "geometria:TANGENT": 2031488,
+        "geometria:INDICES": 970644
+      },
+      "texturas": {
+        "vramRGBA8_MB": 96,
+        "vramComMips_MB": 128,
+        "duplicadasPorHash": []
+      },
+      "acessoresNaoUsados": [],
+      "bufferViewsNaoReferenciados": [],
+      "sceneBBox": {
+        "min": [
+          -0.04047,
+          -0.0405,
+          -0.09134
+        ],
+        "max": [
+          0.04057,
+          0.04047,
+          0.04841
+        ],
+        "size": [
+          0.08104,
+          0.08098,
+          0.13975
+        ]
+      },
+      "meshes": [
+        {
+          "index": 0,
+          "name": "4gdr-500b_solid_01",
+          "primitives": 1,
+          "triangles": 79778,
+          "vertices": 124464,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            0
+          ]
+        },
+        {
+          "index": 1,
+          "name": "4gdr-500b_solid_01.002",
+          "primitives": 1,
+          "triangles": 384,
+          "vertices": 442,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            1
+          ]
+        },
+        {
+          "index": 2,
+          "name": "4gdr-500b_solid_01.001",
+          "primitives": 1,
+          "triangles": 370,
+          "vertices": 418,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            1
+          ]
+        },
+        {
+          "index": 3,
+          "name": "4gdr-500b_solid_01.003",
+          "primitives": 1,
+          "triangles": 368,
+          "vertices": 412,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            1
+          ]
+        },
+        {
+          "index": 4,
+          "name": "4gdr-500b_solid_01.004",
+          "primitives": 1,
+          "triangles": 366,
+          "vertices": 414,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            1
+          ]
+        },
+        {
+          "index": 5,
+          "name": "4gdr-500b_solid_01.005",
+          "primitives": 1,
+          "triangles": 366,
+          "vertices": 406,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            1
+          ]
+        },
+        {
+          "index": 6,
+          "name": "4gdr-500b_solid_01.006",
+          "primitives": 1,
+          "triangles": 364,
+          "vertices": 412,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            1
+          ]
+        }
+      ],
+      "nodes": [
+        {
+          "index": 7,
+          "name": "Generant_4GDR_500B_Assembly",
+          "children": 7,
+          "semMalha": true
+        },
+        {
+          "index": 0,
+          "name": "GDR500B_Shell_01",
+          "mesh": 0,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              -0.04047,
+              -0.0405,
+              -0.09134
+            ],
+            "max": [
+              0.04057,
+              0.04047,
+              0.04841
+            ],
+            "size": [
+              0.08104,
+              0.08098,
+              0.13975
+            ]
+          }
+        },
+        {
+          "index": 1,
+          "name": "GDR500B_Shell_02",
+          "mesh": 1,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              -0.00284,
+              -0.03866,
+              -0.00483
+            ],
+            "max": [
+              0.00301,
+              -0.03281,
+              -0.00356
+            ],
+            "size": [
+              0.00584,
+              0.00585,
+              0.00127
+            ]
+          }
+        },
+        {
+          "index": 2,
+          "name": "GDR500B_Shell_03",
+          "mesh": 2,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              0.0281,
+              -0.0208,
+              -0.00483
+            ],
+            "max": [
+              0.03394,
+              -0.01496,
+              -0.00356
+            ],
+            "size": [
+              0.00584,
+              0.00584,
+              0.00127
+            ]
+          }
+        },
+        {
+          "index": 3,
+          "name": "GDR500B_Shell_04",
+          "mesh": 3,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              -0.03376,
+              0.01492,
+              -0.00483
+            ],
+            "max": [
+              -0.02792,
+              0.02076,
+              -0.00356
+            ],
+            "size": [
+              0.00584,
+              0.00584,
+              0.00127
+            ]
+          }
+        },
+        {
+          "index": 4,
+          "name": "GDR500B_Shell_05",
+          "mesh": 4,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              -0.03376,
+              -0.02079,
+              -0.00483
+            ],
+            "max": [
+              -0.02792,
+              -0.01496,
+              -0.00356
+            ],
+            "size": [
+              0.00585,
+              0.00584,
+              0.00127
+            ]
+          }
+        },
+        {
+          "index": 5,
+          "name": "GDR500B_Shell_06",
+          "mesh": 5,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              -0.00283,
+              0.03277,
+              -0.00483
+            ],
+            "max": [
+              0.00301,
+              0.03861,
+              -0.00356
+            ],
+            "size": [
+              0.00584,
+              0.00584,
+              0.00127
+            ]
+          }
+        },
+        {
+          "index": 6,
+          "name": "GDR500B_Shell_07",
+          "mesh": 6,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              0.0281,
+              0.01491,
+              -0.00483
+            ],
+            "max": [
+              0.03394,
+              0.02076,
+              -0.00356
+            ],
+            "size": [
+              0.00584,
+              0.00584,
+              0.00127
+            ]
+          }
+        }
+      ],
+      "materials": [
+        {
+          "doubleSided": true,
+          "extensions": {
+            "KHR_materials_anisotropy": {
+              "anisotropyStrength": 0.2800000011920929
+            }
+          },
+          "name": "Mat_CAD_BrassBody",
+          "normalTexture": {
+            "extensions": {
+              "KHR_texture_transform": {
+                "offset": [
+                  0,
+                  -5
+                ],
+                "scale": [
+                  6,
+                  6
+                ]
+              }
+            },
+            "index": 0,
+            "scale": 0.3499999940395355
+          },
+          "pbrMetallicRoughness": {
+            "baseColorTexture": {
+              "extensions": {
+                "KHR_texture_transform": {
+                  "offset": [
+                    0,
+                    -5
+                  ],
+                  "scale": [
+                    6,
+                    6
+                  ]
+                }
+              },
+              "index": 1
+            },
+            "metallicRoughnessTexture": {
+              "extensions": {
+                "KHR_texture_transform": {
+                  "offset": [
+                    0,
+                    -5
+                  ],
+                  "scale": [
+                    6,
+                    6
+                  ]
+                }
+              },
+              "index": 2
+            }
+          }
+        },
+        {
+          "doubleSided": true,
+          "extensions": {
+            "KHR_materials_anisotropy": {
+              "anisotropyStrength": 0.550000011920929
+            }
+          },
+          "name": "Mat_CAD_Inox",
+          "normalTexture": {
+            "extensions": {
+              "KHR_texture_transform": {
+                "offset": [
+                  0,
+                  -7
+                ],
+                "scale": [
+                  8,
+                  8
+                ]
+              }
+            },
+            "index": 3,
+            "scale": 0.3199999928474426
+          },
+          "pbrMetallicRoughness": {
+            "baseColorTexture": {
+              "extensions": {
+                "KHR_texture_transform": {
+                  "offset": [
+                    0,
+                    -7
+                  ],
+                  "scale": [
+                    8,
+                    8
+                  ]
+                }
+              },
+              "index": 4
+            },
+            "metallicRoughnessTexture": {
+              "extensions": {
+                "KHR_texture_transform": {
+                  "offset": [
+                    0,
+                    -7
+                  ],
+                  "scale": [
+                    8,
+                    8
+                  ]
+                }
+              },
+              "index": 5
+            }
+          }
+        }
+      ],
+      "textures": [
+        {
+          "sampler": 0,
+          "source": 0
+        },
+        {
+          "sampler": 0,
+          "source": 1
+        },
+        {
+          "sampler": 0,
+          "source": 2
+        },
+        {
+          "sampler": 0,
+          "source": 3
+        },
+        {
+          "sampler": 0,
+          "source": 4
+        },
+        {
+          "sampler": 0,
+          "source": 5
+        }
+      ],
+      "samplers": [
+        {
+          "magFilter": 9729,
+          "minFilter": 9987
+        }
+      ],
+      "images": [
+        {
+          "index": 0,
+          "name": "Metal008_2K-JPG_NormalGL",
+          "mimeType": "image/jpeg",
+          "format": "jpeg",
+          "width": 2048,
+          "height": 2048,
+          "bitDepth": 8,
+          "components": 3,
+          "bytes": 3864133,
+          "sha256": "af24b809e7863e1f",
+          "vramRGBA8_MB": 16,
+          "vramComMips_MB": 21.33,
+          "usadaEm": [
+            "Mat_CAD_BrassBody.normal"
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Metal008_2K-JPG_Color",
+          "mimeType": "image/jpeg",
+          "format": "jpeg",
+          "width": 2048,
+          "height": 2048,
+          "bitDepth": 8,
+          "components": 3,
+          "bytes": 5051213,
+          "sha256": "8ee42fef3c489daf",
+          "vramRGBA8_MB": 16,
+          "vramComMips_MB": 21.33,
+          "usadaEm": [
+            "Mat_CAD_BrassBody.baseColor"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Metal008_2K-JPG_Roughness",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 2048,
+          "height": 2048,
+          "bitDepth": 8,
+          "colorType": "RGB",
+          "bytes": 3639275,
+          "sha256": "9f99fcd30baaa019",
+          "vramRGBA8_MB": 16,
+          "vramComMips_MB": 21.33,
+          "usadaEm": [
+            "Mat_CAD_BrassBody.metallicRoughness"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "Metal049A_2K-JPG_NormalGL",
+          "mimeType": "image/jpeg",
+          "format": "jpeg",
+          "width": 2048,
+          "height": 2048,
+          "bitDepth": 8,
+          "components": 3,
+          "bytes": 1291902,
+          "sha256": "8c85a1e25aeb40bf",
+          "vramRGBA8_MB": 16,
+          "vramComMips_MB": 21.33,
+          "usadaEm": [
+            "Mat_CAD_Inox.normal"
+          ]
+        },
+        {
+          "index": 4,
+          "name": "Metal049A_2K-JPG_Color",
+          "mimeType": "image/jpeg",
+          "format": "jpeg",
+          "width": 2048,
+          "height": 2048,
+          "bitDepth": 8,
+          "components": 3,
+          "bytes": 1968543,
+          "sha256": "c1a10d52fdff3352",
+          "vramRGBA8_MB": 16,
+          "vramComMips_MB": 21.33,
+          "usadaEm": [
+            "Mat_CAD_Inox.baseColor"
+          ]
+        },
+        {
+          "index": 5,
+          "name": "Metal049A_2K-JPG_Roughness",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 2048,
+          "height": 2048,
+          "bitDepth": 8,
+          "colorType": "RGB",
+          "bytes": 2803439,
+          "sha256": "8825ce6ce1dfae58",
+          "vramRGBA8_MB": 16,
+          "vramComMips_MB": 21.33,
+          "usadaEm": [
+            "Mat_CAD_Inox.metallicRoughness"
+          ]
+        }
+      ]
+    },
+    {
+      "arquivo": "exp3-valve-upgraded.glb",
+      "bytes": 69478040,
+      "MB": 66.26,
+      "modificado": "2026-12-16T15:46:24.555Z",
+      "cabecalho": {
+        "magic": "glTF",
+        "version": 2,
+        "declaredLength": 69478040
+      },
+      "chunks": [
+        {
+          "type": "JSON",
+          "length": 15272
+        },
+        {
+          "type": "BIN",
+          "length": 69462740
+        }
+      ],
+      "jsonChunkBytes": 15272,
+      "asset": {
+        "generator": "Khronos glTF Blender I/O v5.3.43",
+        "version": "2.0"
+      },
+      "extensionsUsed": [
+        "KHR_materials_specular",
+        "KHR_materials_anisotropy",
+        "KHR_texture_transform"
+      ],
+      "extensionsRequired": [
+        "KHR_texture_transform"
+      ],
+      "contagens": {
+        "scenes": 1,
+        "nodes": 10,
+        "meshes": 9,
+        "materials": 6,
+        "textures": 18,
+        "images": 18,
+        "samplers": 1,
+        "accessors": 45,
+        "bufferViews": 63,
+        "buffers": 1,
+        "animations": 0,
+        "skins": 0,
+        "cameras": 0
+      },
+      "totais": {
+        "triangulos": 80068,
+        "vertices": 64489,
+        "primitivas": 9
+      },
+      "composicao": {
+        "geometria": {
+          "bytes": 3575880,
+          "MB": 3.41,
+          "pct": 5.15
+        },
+        "textura": {
+          "bytes": 65886827,
+          "MB": 62.83,
+          "pct": 94.83
+        },
+        "json_e_cabecalhos": {
+          "bytes": 15333,
+          "pct": 0.02
+        }
+      },
+      "bytesPorAtributo": {
+        "geometria:POSITION": 773868,
+        "geometria:NORMAL": 773868,
+        "geometria:TEXCOORD": 515912,
+        "geometria:TANGENT": 1031824,
+        "geometria:INDICES": 480408
+      },
+      "texturas": {
+        "vramRGBA8_MB": 288,
+        "vramComMips_MB": 383.9,
+        "duplicadasPorHash": []
+      },
+      "acessoresNaoUsados": [],
+      "bufferViewsNaoReferenciados": [],
+      "sceneBBox": {
+        "min": [
+          -0.105,
+          -0.052,
+          -0.052
+        ],
+        "max": [
+          0.122,
+          0.118,
+          0.052
+        ],
+        "size": [
+          0.227,
+          0.17,
+          0.104
+        ]
+      },
+      "meshes": [
+        {
+          "index": 0,
+          "name": "Valve_ActuatorWheel_Mesh",
+          "primitives": 1,
+          "triangles": 2464,
+          "vertices": 2206,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            0
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Valve_BodyCore_Mesh",
+          "primitives": 1,
+          "triangles": 8434,
+          "vertices": 8248,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            1
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Valve_BonnetGland_Mesh",
+          "primitives": 1,
+          "triangles": 5344,
+          "vertices": 5232,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            2
+          ]
+        },
+        {
+          "index": 3,
+          "name": "Valve_ControlBall_Mesh",
+          "primitives": 1,
+          "triangles": 33370,
+          "vertices": 17947,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            3
+          ]
+        },
+        {
+          "index": 4,
+          "name": "Valve_ControlStem_Mesh",
+          "primitives": 1,
+          "triangles": 3372,
+          "vertices": 3408,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            3
+          ]
+        },
+        {
+          "index": 5,
+          "name": "Valve_CutawayCap_Mesh",
+          "primitives": 1,
+          "triangles": 4492,
+          "vertices": 4552,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            1
+          ]
+        },
+        {
+          "index": 6,
+          "name": "Valve_InletFlange_Mesh",
+          "primitives": 1,
+          "triangles": 9056,
+          "vertices": 9192,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            4
+          ]
+        },
+        {
+          "index": 7,
+          "name": "Valve_OutletFlange_Mesh",
+          "primitives": 1,
+          "triangles": 9056,
+          "vertices": 9192,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            4
+          ]
+        },
+        {
+          "index": 8,
+          "name": "Valve_SeatSeal_Mesh",
+          "primitives": 1,
+          "triangles": 4480,
+          "vertices": 4512,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            5
+          ]
+        }
+      ],
+      "nodes": [
+        {
+          "index": 9,
+          "name": "Valve_Demo_Assembly",
+          "children": 9,
+          "semMalha": true
+        },
+        {
+          "index": 0,
+          "name": "Valve_ActuatorWheel",
+          "mesh": 0,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              -0.0155,
+              0.104,
+              -0.0155
+            ],
+            "max": [
+              0.122,
+              0.118,
+              0.0155
+            ],
+            "size": [
+              0.1375,
+              0.014,
+              0.031
+            ]
+          }
+        },
+        {
+          "index": 1,
+          "name": "Valve_BodyCore",
+          "mesh": 1,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              -0.082,
+              -0.048,
+              -0.044
+            ],
+            "max": [
+              0.082,
+              0.06,
+              0.024
+            ],
+            "size": [
+              0.164,
+              0.108,
+              0.068
+            ]
+          }
+        },
+        {
+          "index": 2,
+          "name": "Valve_BonnetGland",
+          "mesh": 2,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              -0.027,
+              0.056,
+              -0.02338
+            ],
+            "max": [
+              0.027,
+              0.088,
+              0.02338
+            ],
+            "size": [
+              0.054,
+              0.032,
+              0.04677
+            ]
+          }
+        },
+        {
+          "index": 3,
+          "name": "Valve_ControlBall",
+          "mesh": 3,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              -0.01912,
+              -0.024,
+              -0.024
+            ],
+            "max": [
+              0.01912,
+              0.02381,
+              0.024
+            ],
+            "size": [
+              0.03825,
+              0.04781,
+              0.048
+            ]
+          }
+        },
+        {
+          "index": 4,
+          "name": "Valve_ControlStem",
+          "mesh": 4,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              -0.011,
+              0.0195,
+              -0.011
+            ],
+            "max": [
+              0.011,
+              0.104,
+              0.011
+            ],
+            "size": [
+              0.022,
+              0.0845,
+              0.022
+            ]
+          }
+        },
+        {
+          "index": 5,
+          "name": "Valve_CutawayCap",
+          "mesh": 5,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              -0.082,
+              -0.044,
+              0
+            ],
+            "max": [
+              0.082,
+              0.044,
+              0.044
+            ],
+            "size": [
+              0.164,
+              0.088,
+              0.044
+            ]
+          }
+        },
+        {
+          "index": 6,
+          "name": "Valve_InletFlange",
+          "mesh": 6,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              -0.105,
+              -0.052,
+              -0.052
+            ],
+            "max": [
+              -0.08,
+              0.052,
+              0.052
+            ],
+            "size": [
+              0.025,
+              0.104,
+              0.104
+            ]
+          }
+        },
+        {
+          "index": 7,
+          "name": "Valve_OutletFlange",
+          "mesh": 7,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              0.08,
+              -0.052,
+              -0.052
+            ],
+            "max": [
+              0.105,
+              0.052,
+              0.052
+            ],
+            "size": [
+              0.025,
+              0.104,
+              0.104
+            ]
+          }
+        },
+        {
+          "index": 8,
+          "name": "Valve_SeatSeal",
+          "mesh": 8,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              -0.0295,
+              -0.0275,
+              -0.0275
+            ],
+            "max": [
+              0.0295,
+              0.0275,
+              0.0275
+            ],
+            "size": [
+              0.059,
+              0.055,
+              0.055
+            ]
+          }
+        }
+      ],
+      "materials": [
+        {
+          "doubleSided": true,
+          "extensions": {
+            "KHR_materials_specular": {
+              "specularFactor": 0.6800000071525574
+            }
+          },
+          "name": "CC0_RedGrip",
+          "normalTexture": {
+            "extensions": {
+              "KHR_texture_transform": {
+                "offset": [
+                  0,
+                  -9
+                ],
+                "scale": [
+                  10,
+                  10
+                ]
+              }
+            },
+            "index": 0,
+            "scale": 0.25
+          },
+          "pbrMetallicRoughness": {
+            "baseColorTexture": {
+              "extensions": {
+                "KHR_texture_transform": {
+                  "offset": [
+                    0,
+                    -9
+                  ],
+                  "scale": [
+                    10,
+                    10
+                  ]
+                }
+              },
+              "index": 1
+            },
+            "metallicFactor": 0,
+            "metallicRoughnessTexture": {
+              "extensions": {
+                "KHR_texture_transform": {
+                  "offset": [
+                    0,
+                    -9
+                  ],
+                  "scale": [
+                    10,
+                    10
+                  ]
+                }
+              },
+              "index": 2
+            }
+          }
+        },
+        {
+          "doubleSided": true,
+          "name": "CC0_CastBronze",
+          "normalTexture": {
+            "extensions": {
+              "KHR_texture_transform": {
+                "offset": [
+                  0,
+                  -7
+                ],
+                "scale": [
+                  8,
+                  8
+                ]
+              }
+            },
+            "index": 3,
+            "scale": 0.41999998688697815
+          },
+          "pbrMetallicRoughness": {
+            "baseColorTexture": {
+              "extensions": {
+                "KHR_texture_transform": {
+                  "offset": [
+                    0,
+                    -7
+                  ],
+                  "scale": [
+                    8,
+                    8
+                  ]
+                }
+              },
+              "index": 4
+            },
+            "metallicFactor": 0.9399999976158142,
+            "metallicRoughnessTexture": {
+              "extensions": {
+                "KHR_texture_transform": {
+                  "offset": [
+                    0,
+                    -7
+                  ],
+                  "scale": [
+                    8,
+                    8
+                  ]
+                }
+              },
+              "index": 5
+            }
+          }
+        },
+        {
+          "doubleSided": true,
+          "extensions": {
+            "KHR_materials_anisotropy": {
+              "anisotropyStrength": 0.3499999940395355
+            }
+          },
+          "name": "CC0_MachinedBrass",
+          "normalTexture": {
+            "extensions": {
+              "KHR_texture_transform": {
+                "offset": [
+                  0,
+                  -9
+                ],
+                "scale": [
+                  10,
+                  10
+                ]
+              }
+            },
+            "index": 6,
+            "scale": 0.30000001192092896
+          },
+          "pbrMetallicRoughness": {
+            "baseColorTexture": {
+              "extensions": {
+                "KHR_texture_transform": {
+                  "offset": [
+                    0,
+                    -9
+                  ],
+                  "scale": [
+                    10,
+                    10
+                  ]
+                }
+              },
+              "index": 7
+            },
+            "metallicRoughnessTexture": {
+              "extensions": {
+                "KHR_texture_transform": {
+                  "offset": [
+                    0,
+                    -9
+                  ],
+                  "scale": [
+                    10,
+                    10
+                  ]
+                }
+              },
+              "index": 8
+            }
+          }
+        },
+        {
+          "doubleSided": true,
+          "extensions": {
+            "KHR_materials_anisotropy": {
+              "anisotropyStrength": 0.2199999988079071
+            }
+          },
+          "name": "CC0_InoxPolished",
+          "normalTexture": {
+            "extensions": {
+              "KHR_texture_transform": {
+                "offset": [
+                  0,
+                  -7
+                ],
+                "scale": [
+                  8,
+                  8
+                ]
+              }
+            },
+            "index": 9,
+            "scale": 0.1599999964237213
+          },
+          "pbrMetallicRoughness": {
+            "baseColorTexture": {
+              "extensions": {
+                "KHR_texture_transform": {
+                  "offset": [
+                    0,
+                    -7
+                  ],
+                  "scale": [
+                    8,
+                    8
+                  ]
+                }
+              },
+              "index": 10
+            },
+            "metallicRoughnessTexture": {
+              "extensions": {
+                "KHR_texture_transform": {
+                  "offset": [
+                    0,
+                    -7
+                  ],
+                  "scale": [
+                    8,
+                    8
+                  ]
+                }
+              },
+              "index": 11
+            }
+          }
+        },
+        {
+          "doubleSided": true,
+          "extensions": {
+            "KHR_materials_anisotropy": {
+              "anisotropyStrength": 0.550000011920929
+            }
+          },
+          "name": "CC0_InoxBrushed",
+          "normalTexture": {
+            "extensions": {
+              "KHR_texture_transform": {
+                "offset": [
+                  0,
+                  -9
+                ],
+                "scale": [
+                  10,
+                  10
+                ]
+              }
+            },
+            "index": 12,
+            "scale": 0.3199999928474426
+          },
+          "pbrMetallicRoughness": {
+            "baseColorTexture": {
+              "extensions": {
+                "KHR_texture_transform": {
+                  "offset": [
+                    0,
+                    -9
+                  ],
+                  "scale": [
+                    10,
+                    10
+                  ]
+                }
+              },
+              "index": 13
+            },
+            "metallicRoughnessTexture": {
+              "extensions": {
+                "KHR_texture_transform": {
+                  "offset": [
+                    0,
+                    -9
+                  ],
+                  "scale": [
+                    10,
+                    10
+                  ]
+                }
+              },
+              "index": 14
+            }
+          }
+        },
+        {
+          "doubleSided": true,
+          "extensions": {
+            "KHR_materials_specular": {
+              "specularFactor": 0.4399999976158142
+            }
+          },
+          "name": "CC0_EPDMSeal",
+          "normalTexture": {
+            "extensions": {
+              "KHR_texture_transform": {
+                "offset": [
+                  0,
+                  -11
+                ],
+                "scale": [
+                  12,
+                  12
+                ]
+              }
+            },
+            "index": 15,
+            "scale": 0.30000001192092896
+          },
+          "pbrMetallicRoughness": {
+            "baseColorTexture": {
+              "extensions": {
+                "KHR_texture_transform": {
+                  "offset": [
+                    0,
+                    -11
+                  ],
+                  "scale": [
+                    12,
+                    12
+                  ]
+                }
+              },
+              "index": 16
+            },
+            "metallicFactor": 0,
+            "metallicRoughnessTexture": {
+              "extensions": {
+                "KHR_texture_transform": {
+                  "offset": [
+                    0,
+                    -11
+                  ],
+                  "scale": [
+                    12,
+                    12
+                  ]
+                }
+              },
+              "index": 17
+            }
+          }
+        }
+      ],
+      "textures": [
+        {
+          "sampler": 0,
+          "source": 0
+        },
+        {
+          "sampler": 0,
+          "source": 1
+        },
+        {
+          "sampler": 0,
+          "source": 2
+        },
+        {
+          "sampler": 0,
+          "source": 3
+        },
+        {
+          "sampler": 0,
+          "source": 4
+        },
+        {
+          "sampler": 0,
+          "source": 5
+        },
+        {
+          "sampler": 0,
+          "source": 6
+        },
+        {
+          "sampler": 0,
+          "source": 7
+        },
+        {
+          "sampler": 0,
+          "source": 8
+        },
+        {
+          "sampler": 0,
+          "source": 9
+        },
+        {
+          "sampler": 0,
+          "source": 10
+        },
+        {
+          "sampler": 0,
+          "source": 11
+        },
+        {
+          "sampler": 0,
+          "source": 12
+        },
+        {
+          "sampler": 0,
+          "source": 13
+        },
+        {
+          "sampler": 0,
+          "source": 14
+        },
+        {
+          "sampler": 0,
+          "source": 15
+        },
+        {
+          "sampler": 0,
+          "source": 16
+        },
+        {
+          "sampler": 0,
+          "source": 17
+        }
+      ],
+      "samplers": [
+        {
+          "magFilter": 9729,
+          "minFilter": 9987
+        }
+      ],
+      "images": [
+        {
+          "index": 0,
+          "name": "Plastic013A_2K-JPG_NormalGL",
+          "mimeType": "image/jpeg",
+          "format": "jpeg",
+          "width": 2048,
+          "height": 2048,
+          "bitDepth": 8,
+          "components": 3,
+          "bytes": 8390187,
+          "sha256": "d529500ecf8948ae",
+          "vramRGBA8_MB": 16,
+          "vramComMips_MB": 21.33,
+          "usadaEm": [
+            "CC0_RedGrip.normal"
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Plastic013A_2K-JPG_Color",
+          "mimeType": "image/jpeg",
+          "format": "jpeg",
+          "width": 2048,
+          "height": 2048,
+          "bitDepth": 8,
+          "components": 3,
+          "bytes": 2020433,
+          "sha256": "b2adb24248eeac64",
+          "vramRGBA8_MB": 16,
+          "vramComMips_MB": 21.33,
+          "usadaEm": [
+            "CC0_RedGrip.baseColor"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Plastic013A_2K-JPG_Roughness",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 2048,
+          "height": 2048,
+          "bitDepth": 8,
+          "colorType": "RGB",
+          "bytes": 4601136,
+          "sha256": "e6bb48eedad5fcfa",
+          "vramRGBA8_MB": 16,
+          "vramComMips_MB": 21.33,
+          "usadaEm": [
+            "CC0_RedGrip.metallicRoughness"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "Metal008_2K-JPG_NormalGL",
+          "mimeType": "image/jpeg",
+          "format": "jpeg",
+          "width": 2048,
+          "height": 2048,
+          "bitDepth": 8,
+          "components": 3,
+          "bytes": 3864133,
+          "sha256": "af24b809e7863e1f",
+          "vramRGBA8_MB": 16,
+          "vramComMips_MB": 21.33,
+          "usadaEm": [
+            "CC0_CastBronze.normal"
+          ]
+        },
+        {
+          "index": 4,
+          "name": "Metal008_2K-JPG_Color",
+          "mimeType": "image/jpeg",
+          "format": "jpeg",
+          "width": 2048,
+          "height": 2048,
+          "bitDepth": 8,
+          "components": 3,
+          "bytes": 5051213,
+          "sha256": "8ee42fef3c489daf",
+          "vramRGBA8_MB": 16,
+          "vramComMips_MB": 21.33,
+          "usadaEm": [
+            "CC0_CastBronze.baseColor"
+          ]
+        },
+        {
+          "index": 5,
+          "name": "Metal008_2K-JPG_Roughness",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 2048,
+          "height": 2048,
+          "bitDepth": 8,
+          "colorType": "RGB",
+          "bytes": 3639275,
+          "sha256": "9f99fcd30baaa019",
+          "vramRGBA8_MB": 16,
+          "vramComMips_MB": 21.33,
+          "usadaEm": [
+            "CC0_CastBronze.metallicRoughness"
+          ]
+        },
+        {
+          "index": 6,
+          "name": "Metal048A_2K-JPG_NormalGL",
+          "mimeType": "image/jpeg",
+          "format": "jpeg",
+          "width": 2048,
+          "height": 2048,
+          "bitDepth": 8,
+          "components": 3,
+          "bytes": 1157375,
+          "sha256": "ae1865ba7fa35527",
+          "vramRGBA8_MB": 16,
+          "vramComMips_MB": 21.33,
+          "usadaEm": [
+            "CC0_MachinedBrass.normal"
+          ]
+        },
+        {
+          "index": 7,
+          "name": "Metal048A_2K-JPG_Color",
+          "mimeType": "image/jpeg",
+          "format": "jpeg",
+          "width": 2048,
+          "height": 2048,
+          "bitDepth": 8,
+          "components": 3,
+          "bytes": 2540321,
+          "sha256": "04091139f43a4d59",
+          "vramRGBA8_MB": 16,
+          "vramComMips_MB": 21.33,
+          "usadaEm": [
+            "CC0_MachinedBrass.baseColor"
+          ]
+        },
+        {
+          "index": 8,
+          "name": "Metal048A_2K-JPG_Roughness",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 2048,
+          "height": 2048,
+          "bitDepth": 8,
+          "colorType": "RGB",
+          "bytes": 929605,
+          "sha256": "79674c5ce57936a6",
+          "vramRGBA8_MB": 16,
+          "vramComMips_MB": 21.33,
+          "usadaEm": [
+            "CC0_MachinedBrass.metallicRoughness"
+          ]
+        },
+        {
+          "index": 9,
+          "name": "Metal032_2K-JPG_NormalGL",
+          "mimeType": "image/jpeg",
+          "format": "jpeg",
+          "width": 2048,
+          "height": 2048,
+          "bitDepth": 8,
+          "components": 3,
+          "bytes": 1572994,
+          "sha256": "b84a0bfe4639b7e3",
+          "vramRGBA8_MB": 16,
+          "vramComMips_MB": 21.33,
+          "usadaEm": [
+            "CC0_InoxPolished.normal"
+          ]
+        },
+        {
+          "index": 10,
+          "name": "Metal032_2K-JPG_Color",
+          "mimeType": "image/jpeg",
+          "format": "jpeg",
+          "width": 2048,
+          "height": 2048,
+          "bitDepth": 8,
+          "components": 3,
+          "bytes": 3843751,
+          "sha256": "f444c07a08de2910",
+          "vramRGBA8_MB": 16,
+          "vramComMips_MB": 21.33,
+          "usadaEm": [
+            "CC0_InoxPolished.baseColor"
+          ]
+        },
+        {
+          "index": 11,
+          "name": "Metal032_2K-JPG_Roughness",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 2048,
+          "height": 2048,
+          "bitDepth": 8,
+          "colorType": "RGB",
+          "bytes": 3725493,
+          "sha256": "19b5621500d33f8a",
+          "vramRGBA8_MB": 16,
+          "vramComMips_MB": 21.33,
+          "usadaEm": [
+            "CC0_InoxPolished.metallicRoughness"
+          ]
+        },
+        {
+          "index": 12,
+          "name": "Metal049A_2K-JPG_NormalGL",
+          "mimeType": "image/jpeg",
+          "format": "jpeg",
+          "width": 2048,
+          "height": 2048,
+          "bitDepth": 8,
+          "components": 3,
+          "bytes": 1291902,
+          "sha256": "8c85a1e25aeb40bf",
+          "vramRGBA8_MB": 16,
+          "vramComMips_MB": 21.33,
+          "usadaEm": [
+            "CC0_InoxBrushed.normal"
+          ]
+        },
+        {
+          "index": 13,
+          "name": "Metal049A_2K-JPG_Color",
+          "mimeType": "image/jpeg",
+          "format": "jpeg",
+          "width": 2048,
+          "height": 2048,
+          "bitDepth": 8,
+          "components": 3,
+          "bytes": 1968543,
+          "sha256": "c1a10d52fdff3352",
+          "vramRGBA8_MB": 16,
+          "vramComMips_MB": 21.33,
+          "usadaEm": [
+            "CC0_InoxBrushed.baseColor"
+          ]
+        },
+        {
+          "index": 14,
+          "name": "Metal049A_2K-JPG_Roughness",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 2048,
+          "height": 2048,
+          "bitDepth": 8,
+          "colorType": "RGB",
+          "bytes": 2803439,
+          "sha256": "8825ce6ce1dfae58",
+          "vramRGBA8_MB": 16,
+          "vramComMips_MB": 21.33,
+          "usadaEm": [
+            "CC0_InoxBrushed.metallicRoughness"
+          ]
+        },
+        {
+          "index": 15,
+          "name": "Rubber001_2K-JPG_NormalGL",
+          "mimeType": "image/jpeg",
+          "format": "jpeg",
+          "width": 2048,
+          "height": 2048,
+          "bitDepth": 8,
+          "components": 3,
+          "bytes": 9238212,
+          "sha256": "61bf1b38eae72391",
+          "vramRGBA8_MB": 16,
+          "vramComMips_MB": 21.33,
+          "usadaEm": [
+            "CC0_EPDMSeal.normal"
+          ]
+        },
+        {
+          "index": 16,
+          "name": "Rubber001_2K-JPG_Color",
+          "mimeType": "image/jpeg",
+          "format": "jpeg",
+          "width": 2048,
+          "height": 2048,
+          "bitDepth": 8,
+          "components": 3,
+          "bytes": 4479634,
+          "sha256": "d712c25987d3e6f4",
+          "vramRGBA8_MB": 16,
+          "vramComMips_MB": 21.33,
+          "usadaEm": [
+            "CC0_EPDMSeal.baseColor"
+          ]
+        },
+        {
+          "index": 17,
+          "name": "Rubber001_2K-JPG_Roughness",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 2048,
+          "height": 2048,
+          "bitDepth": 8,
+          "colorType": "RGB",
+          "bytes": 4769181,
+          "sha256": "ec1f2dd32af7a949",
+          "vramRGBA8_MB": 16,
+          "vramComMips_MB": 21.33,
+          "usadaEm": [
+            "CC0_EPDMSeal.metallicRoughness"
+          ]
+        }
+      ]
+    },
+    {
+      "arquivo": "valve-demo.glb",
+      "bytes": 3812800,
+      "MB": 3.64,
+      "modificado": "2026-12-16T11:53:48.031Z",
+      "cabecalho": {
+        "magic": "glTF",
+        "version": 2,
+        "declaredLength": 3812800
+      },
+      "chunks": [
+        {
+          "type": "JSON",
+          "length": 14580
+        },
+        {
+          "type": "BIN",
+          "length": 3798192
+        }
+      ],
+      "jsonChunkBytes": 14580,
+      "asset": {
+        "generator": "Khronos glTF Blender I/O v5.3.43",
+        "version": "2.0"
+      },
+      "extensionsUsed": [
+        "KHR_materials_specular",
+        "KHR_materials_anisotropy",
+        "KHR_texture_transform"
+      ],
+      "extensionsRequired": [
+        "KHR_texture_transform"
+      ],
+      "contagens": {
+        "scenes": 1,
+        "nodes": 10,
+        "meshes": 9,
+        "materials": 6,
+        "textures": 12,
+        "images": 12,
+        "samplers": 1,
+        "accessors": 45,
+        "bufferViews": 57,
+        "buffers": 1,
+        "animations": 0,
+        "skins": 0,
+        "cameras": 0
+      },
+      "totais": {
+        "triangulos": 80068,
+        "vertices": 64489,
+        "primitivas": 9
+      },
+      "composicao": {
+        "geometria": {
+          "bytes": 3575880,
+          "MB": 3.41,
+          "pct": 93.79
+        },
+        "textura": {
+          "bytes": 222282,
+          "MB": 0.21,
+          "pct": 5.83
+        },
+        "json_e_cabecalhos": {
+          "bytes": 14638,
+          "pct": 0.38
+        }
+      },
+      "bytesPorAtributo": {
+        "geometria:POSITION": 773868,
+        "geometria:NORMAL": 773868,
+        "geometria:TEXCOORD": 515912,
+        "geometria:TANGENT": 1031824,
+        "geometria:INDICES": 480408
+      },
+      "texturas": {
+        "vramRGBA8_MB": 48,
+        "vramComMips_MB": 64,
+        "duplicadasPorHash": [
+          [
+            0,
+            2,
+            4,
+            6,
+            8,
+            10
+          ],
+          [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11
+          ]
+        ]
+      },
+      "acessoresNaoUsados": [],
+      "bufferViewsNaoReferenciados": [],
+      "sceneBBox": {
+        "min": [
+          -0.105,
+          -0.052,
+          -0.052
+        ],
+        "max": [
+          0.122,
+          0.118,
+          0.052
+        ],
+        "size": [
+          0.227,
+          0.17,
+          0.104
+        ]
+      },
+      "meshes": [
+        {
+          "index": 0,
+          "name": "Valve_ActuatorWheel_Mesh",
+          "primitives": 1,
+          "triangles": 2464,
+          "vertices": 2206,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            0
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Valve_BodyCore_Mesh",
+          "primitives": 1,
+          "triangles": 8434,
+          "vertices": 8248,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            1
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Valve_BonnetGland_Mesh",
+          "primitives": 1,
+          "triangles": 5344,
+          "vertices": 5232,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            2
+          ]
+        },
+        {
+          "index": 3,
+          "name": "Valve_ControlBall_Mesh",
+          "primitives": 1,
+          "triangles": 33370,
+          "vertices": 17947,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            3
+          ]
+        },
+        {
+          "index": 4,
+          "name": "Valve_ControlStem_Mesh",
+          "primitives": 1,
+          "triangles": 3372,
+          "vertices": 3408,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            3
+          ]
+        },
+        {
+          "index": 5,
+          "name": "Valve_CutawayCap_Mesh",
+          "primitives": 1,
+          "triangles": 4492,
+          "vertices": 4552,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            1
+          ]
+        },
+        {
+          "index": 6,
+          "name": "Valve_InletFlange_Mesh",
+          "primitives": 1,
+          "triangles": 9056,
+          "vertices": 9192,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            4
+          ]
+        },
+        {
+          "index": 7,
+          "name": "Valve_OutletFlange_Mesh",
+          "primitives": 1,
+          "triangles": 9056,
+          "vertices": 9192,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            4
+          ]
+        },
+        {
+          "index": 8,
+          "name": "Valve_SeatSeal_Mesh",
+          "primitives": 1,
+          "triangles": 4480,
+          "vertices": 4512,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            5
+          ]
+        }
+      ],
+      "nodes": [
+        {
+          "index": 9,
+          "name": "Valve_Demo_Assembly",
+          "children": 9,
+          "semMalha": true
+        },
+        {
+          "index": 0,
+          "name": "Valve_ActuatorWheel",
+          "mesh": 0,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              -0.0155,
+              0.104,
+              -0.0155
+            ],
+            "max": [
+              0.122,
+              0.118,
+              0.0155
+            ],
+            "size": [
+              0.1375,
+              0.014,
+              0.031
+            ]
+          }
+        },
+        {
+          "index": 1,
+          "name": "Valve_BodyCore",
+          "mesh": 1,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              -0.082,
+              -0.048,
+              -0.044
+            ],
+            "max": [
+              0.082,
+              0.06,
+              0.024
+            ],
+            "size": [
+              0.164,
+              0.108,
+              0.068
+            ]
+          }
+        },
+        {
+          "index": 2,
+          "name": "Valve_BonnetGland",
+          "mesh": 2,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              -0.027,
+              0.056,
+              -0.02338
+            ],
+            "max": [
+              0.027,
+              0.088,
+              0.02338
+            ],
+            "size": [
+              0.054,
+              0.032,
+              0.04677
+            ]
+          }
+        },
+        {
+          "index": 3,
+          "name": "Valve_ControlBall",
+          "mesh": 3,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              -0.01912,
+              -0.024,
+              -0.024
+            ],
+            "max": [
+              0.01912,
+              0.02381,
+              0.024
+            ],
+            "size": [
+              0.03825,
+              0.04781,
+              0.048
+            ]
+          }
+        },
+        {
+          "index": 4,
+          "name": "Valve_ControlStem",
+          "mesh": 4,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              -0.011,
+              0.0195,
+              -0.011
+            ],
+            "max": [
+              0.011,
+              0.104,
+              0.011
+            ],
+            "size": [
+              0.022,
+              0.0845,
+              0.022
+            ]
+          }
+        },
+        {
+          "index": 5,
+          "name": "Valve_CutawayCap",
+          "mesh": 5,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              -0.082,
+              -0.044,
+              0
+            ],
+            "max": [
+              0.082,
+              0.044,
+              0.044
+            ],
+            "size": [
+              0.164,
+              0.088,
+              0.044
+            ]
+          }
+        },
+        {
+          "index": 6,
+          "name": "Valve_InletFlange",
+          "mesh": 6,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              -0.105,
+              -0.052,
+              -0.052
+            ],
+            "max": [
+              -0.08,
+              0.052,
+              0.052
+            ],
+            "size": [
+              0.025,
+              0.104,
+              0.104
+            ]
+          }
+        },
+        {
+          "index": 7,
+          "name": "Valve_OutletFlange",
+          "mesh": 7,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              0.08,
+              -0.052,
+              -0.052
+            ],
+            "max": [
+              0.105,
+              0.052,
+              0.052
+            ],
+            "size": [
+              0.025,
+              0.104,
+              0.104
+            ]
+          }
+        },
+        {
+          "index": 8,
+          "name": "Valve_SeatSeal",
+          "mesh": 8,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              -0.0295,
+              -0.0275,
+              -0.0275
+            ],
+            "max": [
+              0.0295,
+              0.0275,
+              0.0275
+            ],
+            "size": [
+              0.059,
+              0.055,
+              0.055
+            ]
+          }
+        }
+      ],
+      "materials": [
+        {
+          "doubleSided": true,
+          "extensions": {
+            "KHR_materials_specular": {
+              "specularFactor": 0.47999998927116394
+            }
+          },
+          "name": "Mat_Valve_GripRubber",
+          "normalTexture": {
+            "extensions": {
+              "KHR_texture_transform": {
+                "offset": [
+                  0,
+                  -7
+                ],
+                "scale": [
+                  8,
+                  8
+                ]
+              }
+            },
+            "index": 0,
+            "scale": 0.1599999964237213
+          },
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.12999999523162842,
+              0.024000000208616257,
+              0.019999999552965164,
+              1
+            ],
+            "metallicFactor": 0,
+            "metallicRoughnessTexture": {
+              "extensions": {
+                "KHR_texture_transform": {
+                  "offset": [
+                    0,
+                    -7
+                  ],
+                  "scale": [
+                    8,
+                    8
+                  ]
+                }
+              },
+              "index": 1
+            }
+          }
+        },
+        {
+          "doubleSided": true,
+          "extensions": {
+            "KHR_materials_specular": {
+              "specularColorFactor": [
+                1.100000023841858,
+                1.100000023841858,
+                1.100000023841858
+              ]
+            },
+            "KHR_materials_anisotropy": {
+              "anisotropyStrength": 0.07999999821186066
+            }
+          },
+          "name": "Mat_Valve_CastBronze",
+          "normalTexture": {
+            "extensions": {
+              "KHR_texture_transform": {
+                "offset": [
+                  0,
+                  -9
+                ],
+                "scale": [
+                  10,
+                  10
+                ]
+              }
+            },
+            "index": 2,
+            "scale": 0.23999999463558197
+          },
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.47999998927116394,
+              0.3499999940395355,
+              0.20999999344348907,
+              1
+            ],
+            "metallicFactor": 0.9200000166893005,
+            "metallicRoughnessTexture": {
+              "extensions": {
+                "KHR_texture_transform": {
+                  "offset": [
+                    0,
+                    -9
+                  ],
+                  "scale": [
+                    10,
+                    10
+                  ]
+                }
+              },
+              "index": 3
+            }
+          }
+        },
+        {
+          "doubleSided": true,
+          "extensions": {
+            "KHR_materials_specular": {
+              "specularColorFactor": [
+                1.100000023841858,
+                1.100000023841858,
+                1.100000023841858
+              ]
+            },
+            "KHR_materials_anisotropy": {
+              "anisotropyStrength": 0.3499999940395355
+            }
+          },
+          "name": "Mat_Valve_MachinedBrass",
+          "normalTexture": {
+            "extensions": {
+              "KHR_texture_transform": {
+                "offset": [
+                  0,
+                  -9
+                ],
+                "scale": [
+                  10,
+                  10
+                ]
+              }
+            },
+            "index": 4,
+            "scale": 0.18000000715255737
+          },
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.7400000095367432,
+              0.5600000023841858,
+              0.27000001072883606,
+              1
+            ],
+            "metallicRoughnessTexture": {
+              "extensions": {
+                "KHR_texture_transform": {
+                  "offset": [
+                    0,
+                    -9
+                  ],
+                  "scale": [
+                    10,
+                    10
+                  ]
+                }
+              },
+              "index": 5
+            }
+          }
+        },
+        {
+          "doubleSided": true,
+          "extensions": {
+            "KHR_materials_specular": {
+              "specularColorFactor": [
+                1.100000023841858,
+                1.100000023841858,
+                1.100000023841858
+              ]
+            },
+            "KHR_materials_anisotropy": {
+              "anisotropyStrength": 0.2199999988079071
+            }
+          },
+          "name": "Mat_Inox_Polido",
+          "normalTexture": {
+            "extensions": {
+              "KHR_texture_transform": {
+                "offset": [
+                  0,
+                  -7
+                ],
+                "scale": [
+                  8,
+                  8
+                ]
+              }
+            },
+            "index": 6,
+            "scale": 0.10000000149011612
+          },
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.7599999904632568,
+              0.7799999713897705,
+              0.8199999928474426,
+              1
+            ],
+            "metallicRoughnessTexture": {
+              "extensions": {
+                "KHR_texture_transform": {
+                  "offset": [
+                    0,
+                    -7
+                  ],
+                  "scale": [
+                    8,
+                    8
+                  ]
+                }
+              },
+              "index": 7
+            }
+          }
+        },
+        {
+          "doubleSided": true,
+          "extensions": {
+            "KHR_materials_specular": {
+              "specularColorFactor": [
+                1.100000023841858,
+                1.100000023841858,
+                1.100000023841858
+              ]
+            },
+            "KHR_materials_anisotropy": {
+              "anisotropyStrength": 0.550000011920929
+            }
+          },
+          "name": "Mat_Inox_Escovado",
+          "normalTexture": {
+            "extensions": {
+              "KHR_texture_transform": {
+                "offset": [
+                  0,
+                  -11
+                ],
+                "scale": [
+                  12,
+                  12
+                ]
+              }
+            },
+            "index": 8,
+            "scale": 0.25999999046325684
+          },
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.6200000047683716,
+              0.6499999761581421,
+              0.6899999976158142,
+              1
+            ],
+            "metallicRoughnessTexture": {
+              "extensions": {
+                "KHR_texture_transform": {
+                  "offset": [
+                    0,
+                    -11
+                  ],
+                  "scale": [
+                    12,
+                    12
+                  ]
+                }
+              },
+              "index": 9
+            }
+          }
+        },
+        {
+          "doubleSided": true,
+          "extensions": {
+            "KHR_materials_specular": {
+              "specularFactor": 0.47999998927116394
+            }
+          },
+          "name": "Mat_Valve_Elastomer",
+          "normalTexture": {
+            "extensions": {
+              "KHR_texture_transform": {
+                "offset": [
+                  0,
+                  -7
+                ],
+                "scale": [
+                  8,
+                  8
+                ]
+              }
+            },
+            "index": 10,
+            "scale": 0.1599999964237213
+          },
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.03999999910593033,
+              0.04500000178813934,
+              0.054999999701976776,
+              1
+            ],
+            "metallicFactor": 0,
+            "metallicRoughnessTexture": {
+              "extensions": {
+                "KHR_texture_transform": {
+                  "offset": [
+                    0,
+                    -7
+                  ],
+                  "scale": [
+                    8,
+                    8
+                  ]
+                }
+              },
+              "index": 11
+            }
+          }
+        }
+      ],
+      "textures": [
+        {
+          "sampler": 0,
+          "source": 0
+        },
+        {
+          "sampler": 0,
+          "source": 1
+        },
+        {
+          "sampler": 0,
+          "source": 2
+        },
+        {
+          "sampler": 0,
+          "source": 3
+        },
+        {
+          "sampler": 0,
+          "source": 4
+        },
+        {
+          "sampler": 0,
+          "source": 5
+        },
+        {
+          "sampler": 0,
+          "source": 6
+        },
+        {
+          "sampler": 0,
+          "source": 7
+        },
+        {
+          "sampler": 0,
+          "source": 8
+        },
+        {
+          "sampler": 0,
+          "source": 9
+        },
+        {
+          "sampler": 0,
+          "source": 10
+        },
+        {
+          "sampler": 0,
+          "source": 11
+        }
+      ],
+      "samplers": [
+        {
+          "magFilter": 9729,
+          "minFilter": 9987
+        }
+      ],
+      "images": [
+        {
+          "index": 0,
+          "name": "grip_rubber_normal",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "bitDepth": 8,
+          "colorType": "RGBA",
+          "bytes": 20726,
+          "sha256": "b423c3205b957f68",
+          "vramRGBA8_MB": 4,
+          "vramComMips_MB": 5.33,
+          "usadaEm": [
+            "Mat_Valve_GripRubber.normal"
+          ]
+        },
+        {
+          "index": 1,
+          "name": "grip_rubber_roughness",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "bitDepth": 8,
+          "colorType": "RGB",
+          "bytes": 16321,
+          "sha256": "d76f7d545c013910",
+          "vramRGBA8_MB": 4,
+          "vramComMips_MB": 5.33,
+          "usadaEm": [
+            "Mat_Valve_GripRubber.metallicRoughness"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "cast_bronze_normal",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "bitDepth": 8,
+          "colorType": "RGBA",
+          "bytes": 20726,
+          "sha256": "b423c3205b957f68",
+          "vramRGBA8_MB": 4,
+          "vramComMips_MB": 5.33,
+          "usadaEm": [
+            "Mat_Valve_CastBronze.normal"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "cast_bronze_roughness",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "bitDepth": 8,
+          "colorType": "RGB",
+          "bytes": 16321,
+          "sha256": "d76f7d545c013910",
+          "vramRGBA8_MB": 4,
+          "vramComMips_MB": 5.33,
+          "usadaEm": [
+            "Mat_Valve_CastBronze.metallicRoughness"
+          ]
+        },
+        {
+          "index": 4,
+          "name": "machined_brass_normal",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "bitDepth": 8,
+          "colorType": "RGBA",
+          "bytes": 20726,
+          "sha256": "b423c3205b957f68",
+          "vramRGBA8_MB": 4,
+          "vramComMips_MB": 5.33,
+          "usadaEm": [
+            "Mat_Valve_MachinedBrass.normal"
+          ]
+        },
+        {
+          "index": 5,
+          "name": "machined_brass_roughness",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "bitDepth": 8,
+          "colorType": "RGB",
+          "bytes": 16321,
+          "sha256": "d76f7d545c013910",
+          "vramRGBA8_MB": 4,
+          "vramComMips_MB": 5.33,
+          "usadaEm": [
+            "Mat_Valve_MachinedBrass.metallicRoughness"
+          ]
+        },
+        {
+          "index": 6,
+          "name": "inox_polido_normal",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "bitDepth": 8,
+          "colorType": "RGBA",
+          "bytes": 20726,
+          "sha256": "b423c3205b957f68",
+          "vramRGBA8_MB": 4,
+          "vramComMips_MB": 5.33,
+          "usadaEm": [
+            "Mat_Inox_Polido.normal"
+          ]
+        },
+        {
+          "index": 7,
+          "name": "inox_polido_roughness",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "bitDepth": 8,
+          "colorType": "RGB",
+          "bytes": 16321,
+          "sha256": "d76f7d545c013910",
+          "vramRGBA8_MB": 4,
+          "vramComMips_MB": 5.33,
+          "usadaEm": [
+            "Mat_Inox_Polido.metallicRoughness"
+          ]
+        },
+        {
+          "index": 8,
+          "name": "inox_escovado_normal",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "bitDepth": 8,
+          "colorType": "RGBA",
+          "bytes": 20726,
+          "sha256": "b423c3205b957f68",
+          "vramRGBA8_MB": 4,
+          "vramComMips_MB": 5.33,
+          "usadaEm": [
+            "Mat_Inox_Escovado.normal"
+          ]
+        },
+        {
+          "index": 9,
+          "name": "inox_escovado_roughness",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "bitDepth": 8,
+          "colorType": "RGB",
+          "bytes": 16321,
+          "sha256": "d76f7d545c013910",
+          "vramRGBA8_MB": 4,
+          "vramComMips_MB": 5.33,
+          "usadaEm": [
+            "Mat_Inox_Escovado.metallicRoughness"
+          ]
+        },
+        {
+          "index": 10,
+          "name": "epdm_seal_normal",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "bitDepth": 8,
+          "colorType": "RGBA",
+          "bytes": 20726,
+          "sha256": "b423c3205b957f68",
+          "vramRGBA8_MB": 4,
+          "vramComMips_MB": 5.33,
+          "usadaEm": [
+            "Mat_Valve_Elastomer.normal"
+          ]
+        },
+        {
+          "index": 11,
+          "name": "epdm_seal_roughness",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "bitDepth": 8,
+          "colorType": "RGB",
+          "bytes": 16321,
+          "sha256": "d76f7d545c013910",
+          "vramRGBA8_MB": 4,
+          "vramComMips_MB": 5.33,
+          "usadaEm": [
+            "Mat_Valve_Elastomer.metallicRoughness"
+          ]
+        }
+      ]
+    },
+    {
+      "arquivo": "valve-demo.glb",
+      "bytes": 960464,
+      "MB": 0.92,
+      "modificado": "2026-12-16T11:32:40.726Z",
+      "cabecalho": {
+        "magic": "glTF",
+        "version": 2,
+        "declaredLength": 960464
+      },
+      "chunks": [
+        {
+          "type": "JSON",
+          "length": 11396
+        },
+        {
+          "type": "BIN",
+          "length": 949040
+        }
+      ],
+      "jsonChunkBytes": 11396,
+      "asset": {
+        "generator": "Khronos glTF Blender I/O v5.3.43",
+        "version": "2.0"
+      },
+      "extensionsUsed": [
+        "KHR_materials_specular",
+        "KHR_materials_anisotropy",
+        "KHR_texture_transform"
+      ],
+      "extensionsRequired": [
+        "KHR_texture_transform"
+      ],
+      "contagens": {
+        "scenes": 1,
+        "nodes": 10,
+        "meshes": 9,
+        "materials": 6,
+        "textures": 2,
+        "images": 2,
+        "samplers": 1,
+        "accessors": 45,
+        "bufferViews": 47,
+        "buffers": 1,
+        "animations": 0,
+        "skins": 0,
+        "cameras": 0
+      },
+      "totais": {
+        "triangulos": 21566,
+        "vertices": 16304,
+        "primitivas": 9
+      },
+      "composicao": {
+        "geometria": {
+          "bytes": 911988,
+          "MB": 0.87,
+          "pct": 94.95
+        },
+        "textura": {
+          "bytes": 37047,
+          "MB": 0.04,
+          "pct": 3.86
+        },
+        "json_e_cabecalhos": {
+          "bytes": 11429,
+          "pct": 1.19
+        }
+      },
+      "bytesPorAtributo": {
+        "geometria:POSITION": 195648,
+        "geometria:NORMAL": 195648,
+        "geometria:TEXCOORD": 130432,
+        "geometria:TANGENT": 260864,
+        "geometria:INDICES": 129396
+      },
+      "texturas": {
+        "vramRGBA8_MB": 8,
+        "vramComMips_MB": 10.7,
+        "duplicadasPorHash": []
+      },
+      "acessoresNaoUsados": [],
+      "bufferViewsNaoReferenciados": [],
+      "sceneBBox": {
+        "min": [
+          -0.081,
+          -0.048,
+          -0.048
+        ],
+        "max": [
+          0.081,
+          0.067,
+          0.048
+        ],
+        "size": [
+          0.162,
+          0.115,
+          0.096
+        ]
+      },
+      "meshes": [
+        {
+          "index": 0,
+          "name": "Valve_ActuatorWheel",
+          "primitives": 1,
+          "triangles": 1420,
+          "vertices": 1941,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            0
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Valve_BodyCore",
+          "primitives": 1,
+          "triangles": 3510,
+          "vertices": 2572,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            1
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Valve_BonnetGland",
+          "primitives": 1,
+          "triangles": 1128,
+          "vertices": 865,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            2
+          ]
+        },
+        {
+          "index": 3,
+          "name": "Valve_ControlBall_Mesh",
+          "primitives": 1,
+          "triangles": 3816,
+          "vertices": 2386,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            3
+          ]
+        },
+        {
+          "index": 4,
+          "name": "Valve_ControlStem",
+          "primitives": 1,
+          "triangles": 572,
+          "vertices": 403,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            3
+          ]
+        },
+        {
+          "index": 5,
+          "name": "Valve_CutawayCap",
+          "primitives": 1,
+          "triangles": 2732,
+          "vertices": 2008,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            1
+          ]
+        },
+        {
+          "index": 6,
+          "name": "Valve_InletFlange",
+          "primitives": 1,
+          "triangles": 3048,
+          "vertices": 2262,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            4
+          ]
+        },
+        {
+          "index": 7,
+          "name": "Valve_OutletFlange",
+          "primitives": 1,
+          "triangles": 3036,
+          "vertices": 2247,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            4
+          ]
+        },
+        {
+          "index": 8,
+          "name": "Valve_SeatSeal_Mesh",
+          "primitives": 1,
+          "triangles": 2304,
+          "vertices": 1620,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            5
+          ]
+        }
+      ],
+      "nodes": [
+        {
+          "index": 9,
+          "name": "Valve_Demo_Assembly",
+          "children": 9,
+          "semMalha": true
+        },
+        {
+          "index": 0,
+          "name": "Valve_ActuatorWheel",
+          "mesh": 0,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              -0.058,
+              -0.01,
+              -0.016
+            ],
+            "max": [
+              0.0575,
+              0.006,
+              0.016
+            ],
+            "size": [
+              0.1155,
+              0.016,
+              0.032
+            ]
+          }
+        },
+        {
+          "index": 1,
+          "name": "Valve_BodyCore",
+          "mesh": 1,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              -0.081,
+              -0.044,
+              -0.044
+            ],
+            "max": [
+              0.081,
+              0.067,
+              0.002
+            ],
+            "size": [
+              0.162,
+              0.111,
+              0.046
+            ]
+          }
+        },
+        {
+          "index": 2,
+          "name": "Valve_BonnetGland",
+          "mesh": 2,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              -0.0234,
+              -0.019,
+              -0.02663
+            ],
+            "max": [
+              0.0234,
+              0.009,
+              0.02663
+            ],
+            "size": [
+              0.04681,
+              0.028,
+              0.05327
+            ]
+          }
+        },
+        {
+          "index": 3,
+          "name": "Valve_ControlBall",
+          "mesh": 3,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              -0.01975,
+              -0.0245,
+              -0.0245
+            ],
+            "max": [
+              0.01975,
+              0.0245,
+              0.0245
+            ],
+            "size": [
+              0.0395,
+              0.049,
+              0.049
+            ]
+          }
+        },
+        {
+          "index": 4,
+          "name": "Valve_ControlStem",
+          "mesh": 4,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              -0.0078,
+              -0.044,
+              -0.0078
+            ],
+            "max": [
+              0.0078,
+              0.044,
+              0.0078
+            ],
+            "size": [
+              0.0156,
+              0.088,
+              0.0156
+            ]
+          }
+        },
+        {
+          "index": 5,
+          "name": "Valve_CutawayCap",
+          "mesh": 5,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              -0.081,
+              -0.044,
+              0.002
+            ],
+            "max": [
+              0.081,
+              0.044,
+              0.044
+            ],
+            "size": [
+              0.162,
+              0.088,
+              0.042
+            ]
+          }
+        },
+        {
+          "index": 6,
+          "name": "Valve_InletFlange",
+          "mesh": 6,
+          "children": 0,
+          "rotation": [
+            0,
+            0,
+            -0.7071068286895752,
+            0.7071068286895752
+          ],
+          "worldBBox": {
+            "min": [
+              -0.0145,
+              -0.048,
+              -0.048
+            ],
+            "max": [
+              0.008,
+              0.048,
+              0.048
+            ],
+            "size": [
+              0.0225,
+              0.096,
+              0.096
+            ]
+          }
+        },
+        {
+          "index": 7,
+          "name": "Valve_OutletFlange",
+          "mesh": 7,
+          "children": 0,
+          "rotation": [
+            0,
+            0,
+            -0.7071068286895752,
+            0.7071068286895752
+          ],
+          "worldBBox": {
+            "min": [
+              -0.008,
+              -0.048,
+              -0.048
+            ],
+            "max": [
+              0.0145,
+              0.048,
+              0.048
+            ],
+            "size": [
+              0.0225,
+              0.096,
+              0.096
+            ]
+          }
+        },
+        {
+          "index": 8,
+          "name": "Valve_SeatSeal",
+          "mesh": 8,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              -0.0255,
+              -0.026,
+              -0.026
+            ],
+            "max": [
+              0.0255,
+              0.026,
+              0.026
+            ],
+            "size": [
+              0.051,
+              0.052,
+              0.052
+            ]
+          }
+        }
+      ],
+      "materials": [
+        {
+          "doubleSided": true,
+          "name": "Mat_Valve_GripRubber",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.14000000059604645,
+              0.03999999910593033,
+              0.029999999329447746,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.7200000286102295
+          }
+        },
+        {
+          "doubleSided": true,
+          "name": "Mat_Valve_CastBronze",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.46000000834465027,
+              0.3400000035762787,
+              0.20000000298023224,
+              1
+            ],
+            "metallicFactor": 0.9200000166893005,
+            "roughnessFactor": 0.41999998688697815
+          }
+        },
+        {
+          "doubleSided": true,
+          "name": "Mat_Valve_MachinedBrass",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.7400000095367432,
+              0.5600000023841858,
+              0.2800000011920929,
+              1
+            ],
+            "roughnessFactor": 0.2800000011920929
+          }
+        },
+        {
+          "doubleSided": true,
+          "name": "Mat_Inox_Polido",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.7599999904632568,
+              0.7799999713897705,
+              0.8199999928474426,
+              1
+            ],
+            "roughnessFactor": 0.1599999964237213
+          }
+        },
+        {
+          "doubleSided": true,
+          "extensions": {
+            "KHR_materials_specular": {
+              "specularColorFactor": [
+                1.100000023841858,
+                1.100000023841858,
+                1.100000023841858
+              ]
+            },
+            "KHR_materials_anisotropy": {
+              "anisotropyStrength": 0.550000011920929
+            }
+          },
+          "name": "Mat_Inox_Escovado",
+          "normalTexture": {
+            "extensions": {
+              "KHR_texture_transform": {
+                "offset": [
+                  0,
+                  -11
+                ],
+                "scale": [
+                  12,
+                  12
+                ]
+              }
+            },
+            "index": 0,
+            "scale": 0.25999999046325684
+          },
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.6200000047683716,
+              0.6499999761581421,
+              0.6899999976158142,
+              1
+            ],
+            "metallicRoughnessTexture": {
+              "extensions": {
+                "KHR_texture_transform": {
+                  "offset": [
+                    0,
+                    -11
+                  ],
+                  "scale": [
+                    12,
+                    12
+                  ]
+                }
+              },
+              "index": 1
+            }
+          }
+        },
+        {
+          "doubleSided": true,
+          "name": "Mat_Valve_Elastomer",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.03999999910593033,
+              0.04500000178813934,
+              0.054999999701976776,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.8799999952316284
+          }
+        }
+      ],
+      "textures": [
+        {
+          "sampler": 0,
+          "source": 0
+        },
+        {
+          "sampler": 0,
+          "source": 1
+        }
+      ],
+      "samplers": [
+        {
+          "magFilter": 9729,
+          "minFilter": 9987
+        }
+      ],
+      "images": [
+        {
+          "index": 0,
+          "name": "inox_escovado_normal",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "bitDepth": 8,
+          "colorType": "RGBA",
+          "bytes": 20726,
+          "sha256": "b423c3205b957f68",
+          "vramRGBA8_MB": 4,
+          "vramComMips_MB": 5.33,
+          "usadaEm": [
+            "Mat_Inox_Escovado.normal"
+          ]
+        },
+        {
+          "index": 1,
+          "name": "inox_escovado_roughness",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "bitDepth": 8,
+          "colorType": "RGB",
+          "bytes": 16321,
+          "sha256": "d76f7d545c013910",
+          "vramRGBA8_MB": 4,
+          "vramComMips_MB": 5.33,
+          "usadaEm": [
+            "Mat_Inox_Escovado.metallicRoughness"
+          ]
+        }
+      ]
+    },
+    {
+      "arquivo": "flange-demo.glb",
+      "bytes": 2679252,
+      "MB": 2.56,
+      "modificado": "2026-12-15T20:27:05.069Z",
+      "cabecalho": {
+        "magic": "glTF",
+        "version": 2,
+        "declaredLength": 2679252
+      },
+      "chunks": [
+        {
+          "type": "JSON",
+          "length": 6196
+        },
+        {
+          "type": "BIN",
+          "length": 2673028
+        }
+      ],
+      "jsonChunkBytes": 6196,
+      "asset": {
+        "generator": "Khronos glTF Blender I/O v5.3.43",
+        "version": "2.0"
+      },
+      "extensionsUsed": [
+        "KHR_materials_specular",
+        "KHR_materials_anisotropy",
+        "KHR_texture_transform"
+      ],
+      "extensionsRequired": [
+        "KHR_texture_transform"
+      ],
+      "contagens": {
+        "scenes": 1,
+        "nodes": 5,
+        "meshes": 4,
+        "materials": 2,
+        "textures": 4,
+        "images": 4,
+        "samplers": 1,
+        "accessors": 20,
+        "bufferViews": 24,
+        "buffers": 1,
+        "animations": 0,
+        "skins": 0,
+        "cameras": 0
+      },
+      "totais": {
+        "triangulos": 49522,
+        "vertices": 47954,
+        "primitivas": 4
+      },
+      "composicao": {
+        "geometria": {
+          "bytes": 2598924,
+          "MB": 2.48,
+          "pct": 97
+        },
+        "textura": {
+          "bytes": 74094,
+          "MB": 0.07,
+          "pct": 2.77
+        },
+        "json_e_cabecalhos": {
+          "bytes": 6234,
+          "pct": 0.23
+        }
+      },
+      "bytesPorAtributo": {
+        "geometria:POSITION": 575448,
+        "geometria:NORMAL": 575448,
+        "geometria:TEXCOORD": 383632,
+        "geometria:TANGENT": 767264,
+        "geometria:INDICES": 297132
+      },
+      "texturas": {
+        "vramRGBA8_MB": 16,
+        "vramComMips_MB": 21.3,
+        "duplicadasPorHash": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ]
+      },
+      "acessoresNaoUsados": [],
+      "bufferViewsNaoReferenciados": [],
+      "sceneBBox": {
+        "min": [
+          -0.09,
+          0,
+          -0.09
+        ],
+        "max": [
+          0.09,
+          0.043,
+          0.09
+        ],
+        "size": [
+          0.18,
+          0.043,
+          0.18
+        ]
+      },
+      "meshes": [
+        {
+          "index": 0,
+          "name": "Flange_CollarHub_Mesh",
+          "primitives": 1,
+          "triangles": 4412,
+          "vertices": 4497,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            0
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Flange_MachinedRing_Mesh",
+          "primitives": 1,
+          "triangles": 3780,
+          "vertices": 3824,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            1
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Flange_MainPlate_Mesh",
+          "primitives": 1,
+          "triangles": 35030,
+          "vertices": 33281,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            0
+          ]
+        },
+        {
+          "index": 3,
+          "name": "Flange_RaisedFace_Mesh",
+          "primitives": 1,
+          "triangles": 6300,
+          "vertices": 6352,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            1
+          ]
+        }
+      ],
+      "nodes": [
+        {
+          "index": 4,
+          "name": "Flange_Demo_Assembly",
+          "children": 4,
+          "semMalha": true
+        },
+        {
+          "index": 0,
+          "name": "Flange_CollarHub",
+          "mesh": 0,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              -0.054,
+              0,
+              -0.054
+            ],
+            "max": [
+              0.054,
+              0.018,
+              0.054
+            ],
+            "size": [
+              0.108,
+              0.018,
+              0.108
+            ]
+          }
+        },
+        {
+          "index": 1,
+          "name": "Flange_MachinedRing",
+          "mesh": 1,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              -0.04795,
+              0.0418,
+              -0.04795
+            ],
+            "max": [
+              0.04795,
+              0.043,
+              0.04795
+            ],
+            "size": [
+              0.0959,
+              0.0012,
+              0.0959
+            ]
+          }
+        },
+        {
+          "index": 2,
+          "name": "Flange_MainPlate",
+          "mesh": 2,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              -0.09,
+              0.018,
+              -0.09
+            ],
+            "max": [
+              0.09,
+              0.04,
+              0.09
+            ],
+            "size": [
+              0.18,
+              0.022,
+              0.18
+            ]
+          }
+        },
+        {
+          "index": 3,
+          "name": "Flange_RaisedFace",
+          "mesh": 3,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              -0.061,
+              0.04,
+              -0.061
+            ],
+            "max": [
+              0.061,
+              0.043,
+              0.061
+            ],
+            "size": [
+              0.122,
+              0.003,
+              0.122
+            ]
+          }
+        }
+      ],
+      "materials": [
+        {
+          "doubleSided": true,
+          "extensions": {
+            "KHR_materials_specular": {
+              "specularColorFactor": [
+                1.100000023841858,
+                1.100000023841858,
+                1.100000023841858
+              ]
+            },
+            "KHR_materials_anisotropy": {
+              "anisotropyStrength": 0.550000011920929
+            }
+          },
+          "name": "Mat_Inox_Escovado",
+          "normalTexture": {
+            "extensions": {
+              "KHR_texture_transform": {
+                "offset": [
+                  0,
+                  -11
+                ],
+                "scale": [
+                  12,
+                  12
+                ]
+              }
+            },
+            "index": 0,
+            "scale": 0.25999999046325684
+          },
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.6200000047683716,
+              0.6499999761581421,
+              0.6899999976158142,
+              1
+            ],
+            "metallicRoughnessTexture": {
+              "extensions": {
+                "KHR_texture_transform": {
+                  "offset": [
+                    0,
+                    -11
+                  ],
+                  "scale": [
+                    12,
+                    12
+                  ]
+                }
+              },
+              "index": 1
+            }
+          }
+        },
+        {
+          "doubleSided": true,
+          "extensions": {
+            "KHR_materials_specular": {
+              "specularColorFactor": [
+                1.100000023841858,
+                1.100000023841858,
+                1.100000023841858
+              ]
+            },
+            "KHR_materials_anisotropy": {
+              "anisotropyStrength": 0.30000001192092896
+            }
+          },
+          "name": "Mat_Inox_Usinado",
+          "normalTexture": {
+            "extensions": {
+              "KHR_texture_transform": {
+                "offset": [
+                  0,
+                  -11
+                ],
+                "scale": [
+                  12,
+                  12
+                ]
+              }
+            },
+            "index": 2,
+            "scale": 0.20000000298023224
+          },
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.7200000286102295,
+              0.7400000095367432,
+              0.7799999713897705,
+              1
+            ],
+            "metallicRoughnessTexture": {
+              "extensions": {
+                "KHR_texture_transform": {
+                  "offset": [
+                    0,
+                    -11
+                  ],
+                  "scale": [
+                    12,
+                    12
+                  ]
+                }
+              },
+              "index": 3
+            }
+          }
+        }
+      ],
+      "textures": [
+        {
+          "sampler": 0,
+          "source": 0
+        },
+        {
+          "sampler": 0,
+          "source": 1
+        },
+        {
+          "sampler": 0,
+          "source": 2
+        },
+        {
+          "sampler": 0,
+          "source": 3
+        }
+      ],
+      "samplers": [
+        {
+          "magFilter": 9729,
+          "minFilter": 9987
+        }
+      ],
+      "images": [
+        {
+          "index": 0,
+          "name": "inox_escovado_normal",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "bitDepth": 8,
+          "colorType": "RGBA",
+          "bytes": 20726,
+          "sha256": "b423c3205b957f68",
+          "vramRGBA8_MB": 4,
+          "vramComMips_MB": 5.33,
+          "usadaEm": [
+            "Mat_Inox_Escovado.normal"
+          ]
+        },
+        {
+          "index": 1,
+          "name": "inox_escovado_roughness",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "bitDepth": 8,
+          "colorType": "RGB",
+          "bytes": 16321,
+          "sha256": "d76f7d545c013910",
+          "vramRGBA8_MB": 4,
+          "vramComMips_MB": 5.33,
+          "usadaEm": [
+            "Mat_Inox_Escovado.metallicRoughness"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "inox_usinado_normal",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "bitDepth": 8,
+          "colorType": "RGBA",
+          "bytes": 20726,
+          "sha256": "b423c3205b957f68",
+          "vramRGBA8_MB": 4,
+          "vramComMips_MB": 5.33,
+          "usadaEm": [
+            "Mat_Inox_Usinado.normal"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "inox_usinado_roughness",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "bitDepth": 8,
+          "colorType": "RGB",
+          "bytes": 16321,
+          "sha256": "d76f7d545c013910",
+          "vramRGBA8_MB": 4,
+          "vramComMips_MB": 5.33,
+          "usadaEm": [
+            "Mat_Inox_Usinado.metallicRoughness"
+          ]
+        }
+      ]
+    },
+    {
+      "arquivo": "4GDR-500B.glb",
+      "bytes": 1224252,
+      "MB": 1.17,
+      "modificado": "2026-12-16T14:30:43.818Z",
+      "cabecalho": {
+        "magic": "glTF",
+        "version": 2,
+        "declaredLength": 1224252
+      },
+      "chunks": [
+        {
+          "type": "JSON",
+          "length": 503424
+        },
+        {
+          "type": "BIN",
+          "length": 720800
+        }
+      ],
+      "jsonChunkBytes": 503424,
+      "asset": {
+        "generator": "Open CASCADE Technology 7.8 [dev.opencascade.org]",
+        "version": "2.0"
+      },
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "contagens": {
+        "scenes": 1,
+        "nodes": 2,
+        "meshes": 1,
+        "materials": 1,
+        "textures": 0,
+        "images": 0,
+        "samplers": 0,
+        "accessors": 3180,
+        "bufferViews": 3,
+        "buffers": 1,
+        "animations": 0,
+        "skins": 0,
+        "cameras": 0
+      },
+      "totais": {
+        "triangulos": 24025,
+        "vertices": 24004,
+        "primitivas": 1060
+      },
+      "composicao": {
+        "geometria": {
+          "bytes": 720800,
+          "MB": 0.69,
+          "pct": 58.88
+        },
+        "json_e_cabecalhos": {
+          "bytes": 503452,
+          "pct": 41.12
+        }
+      },
+      "bytesPorAtributo": {
+        "geometria:NORMAL": 288048,
+        "geometria:POSITION": 288048,
+        "geometria:INDICES": 144150
+      },
+      "texturas": {
+        "vramRGBA8_MB": 0,
+        "vramComMips_MB": 0,
+        "duplicadasPorHash": []
+      },
+      "acessoresNaoUsados": [],
+      "bufferViewsNaoReferenciados": [],
+      "sceneBBox": {
+        "min": [
+          -0.04047,
+          -0.0405,
+          -0.09134
+        ],
+        "max": [
+          0.04057,
+          0.04047,
+          0.04841
+        ],
+        "size": [
+          0.08104,
+          0.08098,
+          0.13975
+        ]
+      },
+      "meshes": [
+        {
+          "index": 0,
+          "name": "Part8^4GDR-500B_CM",
+          "primitives": 1060,
+          "triangles": 24025,
+          "vertices": 24004,
+          "attributes": [
+            "NORMAL",
+            "POSITION"
+          ],
+          "indexed": true,
+          "materials": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "nodes": [
+        {
+          "index": 0,
+          "name": "4GDR-500B",
+          "children": 1,
+          "semMalha": true
+        },
+        {
+          "index": 1,
+          "name": "Part8^4GDR-500B_CM",
+          "mesh": 0,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              -0.04047,
+              -0.0405,
+              -0.09134
+            ],
+            "max": [
+              0.04057,
+              0.04047,
+              0.04841
+            ],
+            "size": [
+              0.08104,
+              0.08098,
+              0.13975
+            ]
+          }
+        }
+      ],
+      "materials": [
+        {
+          "name": "mat_0",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.4178845286369324,
+              0.4620771110057831,
+              0.508880615234375,
+              1
+            ]
+          },
+          "doubleSided": true
+        }
+      ],
+      "textures": [],
+      "samplers": [],
+      "images": []
+    },
+    {
+      "arquivo": "valve-demo.glb",
+      "bytes": 3812800,
+      "MB": 3.64,
+      "modificado": "2026-12-16T11:53:48.031Z",
+      "cabecalho": {
+        "magic": "glTF",
+        "version": 2,
+        "declaredLength": 3812800
+      },
+      "chunks": [
+        {
+          "type": "JSON",
+          "length": 14580
+        },
+        {
+          "type": "BIN",
+          "length": 3798192
+        }
+      ],
+      "jsonChunkBytes": 14580,
+      "asset": {
+        "generator": "Khronos glTF Blender I/O v5.3.43",
+        "version": "2.0"
+      },
+      "extensionsUsed": [
+        "KHR_materials_specular",
+        "KHR_materials_anisotropy",
+        "KHR_texture_transform"
+      ],
+      "extensionsRequired": [
+        "KHR_texture_transform"
+      ],
+      "contagens": {
+        "scenes": 1,
+        "nodes": 10,
+        "meshes": 9,
+        "materials": 6,
+        "textures": 12,
+        "images": 12,
+        "samplers": 1,
+        "accessors": 45,
+        "bufferViews": 57,
+        "buffers": 1,
+        "animations": 0,
+        "skins": 0,
+        "cameras": 0
+      },
+      "totais": {
+        "triangulos": 80068,
+        "vertices": 64489,
+        "primitivas": 9
+      },
+      "composicao": {
+        "geometria": {
+          "bytes": 3575880,
+          "MB": 3.41,
+          "pct": 93.79
+        },
+        "textura": {
+          "bytes": 222282,
+          "MB": 0.21,
+          "pct": 5.83
+        },
+        "json_e_cabecalhos": {
+          "bytes": 14638,
+          "pct": 0.38
+        }
+      },
+      "bytesPorAtributo": {
+        "geometria:POSITION": 773868,
+        "geometria:NORMAL": 773868,
+        "geometria:TEXCOORD": 515912,
+        "geometria:TANGENT": 1031824,
+        "geometria:INDICES": 480408
+      },
+      "texturas": {
+        "vramRGBA8_MB": 48,
+        "vramComMips_MB": 64,
+        "duplicadasPorHash": [
+          [
+            0,
+            2,
+            4,
+            6,
+            8,
+            10
+          ],
+          [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11
+          ]
+        ]
+      },
+      "acessoresNaoUsados": [],
+      "bufferViewsNaoReferenciados": [],
+      "sceneBBox": {
+        "min": [
+          -0.105,
+          -0.052,
+          -0.052
+        ],
+        "max": [
+          0.122,
+          0.118,
+          0.052
+        ],
+        "size": [
+          0.227,
+          0.17,
+          0.104
+        ]
+      },
+      "meshes": [
+        {
+          "index": 0,
+          "name": "Valve_ActuatorWheel_Mesh",
+          "primitives": 1,
+          "triangles": 2464,
+          "vertices": 2206,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            0
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Valve_BodyCore_Mesh",
+          "primitives": 1,
+          "triangles": 8434,
+          "vertices": 8248,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            1
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Valve_BonnetGland_Mesh",
+          "primitives": 1,
+          "triangles": 5344,
+          "vertices": 5232,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            2
+          ]
+        },
+        {
+          "index": 3,
+          "name": "Valve_ControlBall_Mesh",
+          "primitives": 1,
+          "triangles": 33370,
+          "vertices": 17947,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            3
+          ]
+        },
+        {
+          "index": 4,
+          "name": "Valve_ControlStem_Mesh",
+          "primitives": 1,
+          "triangles": 3372,
+          "vertices": 3408,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            3
+          ]
+        },
+        {
+          "index": 5,
+          "name": "Valve_CutawayCap_Mesh",
+          "primitives": 1,
+          "triangles": 4492,
+          "vertices": 4552,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            1
+          ]
+        },
+        {
+          "index": 6,
+          "name": "Valve_InletFlange_Mesh",
+          "primitives": 1,
+          "triangles": 9056,
+          "vertices": 9192,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            4
+          ]
+        },
+        {
+          "index": 7,
+          "name": "Valve_OutletFlange_Mesh",
+          "primitives": 1,
+          "triangles": 9056,
+          "vertices": 9192,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            4
+          ]
+        },
+        {
+          "index": 8,
+          "name": "Valve_SeatSeal_Mesh",
+          "primitives": 1,
+          "triangles": 4480,
+          "vertices": 4512,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "indexed": true,
+          "materials": [
+            5
+          ]
+        }
+      ],
+      "nodes": [
+        {
+          "index": 9,
+          "name": "Valve_Demo_Assembly",
+          "children": 9,
+          "semMalha": true
+        },
+        {
+          "index": 0,
+          "name": "Valve_ActuatorWheel",
+          "mesh": 0,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              -0.0155,
+              0.104,
+              -0.0155
+            ],
+            "max": [
+              0.122,
+              0.118,
+              0.0155
+            ],
+            "size": [
+              0.1375,
+              0.014,
+              0.031
+            ]
+          }
+        },
+        {
+          "index": 1,
+          "name": "Valve_BodyCore",
+          "mesh": 1,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              -0.082,
+              -0.048,
+              -0.044
+            ],
+            "max": [
+              0.082,
+              0.06,
+              0.024
+            ],
+            "size": [
+              0.164,
+              0.108,
+              0.068
+            ]
+          }
+        },
+        {
+          "index": 2,
+          "name": "Valve_BonnetGland",
+          "mesh": 2,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              -0.027,
+              0.056,
+              -0.02338
+            ],
+            "max": [
+              0.027,
+              0.088,
+              0.02338
+            ],
+            "size": [
+              0.054,
+              0.032,
+              0.04677
+            ]
+          }
+        },
+        {
+          "index": 3,
+          "name": "Valve_ControlBall",
+          "mesh": 3,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              -0.01912,
+              -0.024,
+              -0.024
+            ],
+            "max": [
+              0.01912,
+              0.02381,
+              0.024
+            ],
+            "size": [
+              0.03825,
+              0.04781,
+              0.048
+            ]
+          }
+        },
+        {
+          "index": 4,
+          "name": "Valve_ControlStem",
+          "mesh": 4,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              -0.011,
+              0.0195,
+              -0.011
+            ],
+            "max": [
+              0.011,
+              0.104,
+              0.011
+            ],
+            "size": [
+              0.022,
+              0.0845,
+              0.022
+            ]
+          }
+        },
+        {
+          "index": 5,
+          "name": "Valve_CutawayCap",
+          "mesh": 5,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              -0.082,
+              -0.044,
+              0
+            ],
+            "max": [
+              0.082,
+              0.044,
+              0.044
+            ],
+            "size": [
+              0.164,
+              0.088,
+              0.044
+            ]
+          }
+        },
+        {
+          "index": 6,
+          "name": "Valve_InletFlange",
+          "mesh": 6,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              -0.105,
+              -0.052,
+              -0.052
+            ],
+            "max": [
+              -0.08,
+              0.052,
+              0.052
+            ],
+            "size": [
+              0.025,
+              0.104,
+              0.104
+            ]
+          }
+        },
+        {
+          "index": 7,
+          "name": "Valve_OutletFlange",
+          "mesh": 7,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              0.08,
+              -0.052,
+              -0.052
+            ],
+            "max": [
+              0.105,
+              0.052,
+              0.052
+            ],
+            "size": [
+              0.025,
+              0.104,
+              0.104
+            ]
+          }
+        },
+        {
+          "index": 8,
+          "name": "Valve_SeatSeal",
+          "mesh": 8,
+          "children": 0,
+          "worldBBox": {
+            "min": [
+              -0.0295,
+              -0.0275,
+              -0.0275
+            ],
+            "max": [
+              0.0295,
+              0.0275,
+              0.0275
+            ],
+            "size": [
+              0.059,
+              0.055,
+              0.055
+            ]
+          }
+        }
+      ],
+      "materials": [
+        {
+          "doubleSided": true,
+          "extensions": {
+            "KHR_materials_specular": {
+              "specularFactor": 0.47999998927116394
+            }
+          },
+          "name": "Mat_Valve_GripRubber",
+          "normalTexture": {
+            "extensions": {
+              "KHR_texture_transform": {
+                "offset": [
+                  0,
+                  -7
+                ],
+                "scale": [
+                  8,
+                  8
+                ]
+              }
+            },
+            "index": 0,
+            "scale": 0.1599999964237213
+          },
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.12999999523162842,
+              0.024000000208616257,
+              0.019999999552965164,
+              1
+            ],
+            "metallicFactor": 0,
+            "metallicRoughnessTexture": {
+              "extensions": {
+                "KHR_texture_transform": {
+                  "offset": [
+                    0,
+                    -7
+                  ],
+                  "scale": [
+                    8,
+                    8
+                  ]
+                }
+              },
+              "index": 1
+            }
+          }
+        },
+        {
+          "doubleSided": true,
+          "extensions": {
+            "KHR_materials_specular": {
+              "specularColorFactor": [
+                1.100000023841858,
+                1.100000023841858,
+                1.100000023841858
+              ]
+            },
+            "KHR_materials_anisotropy": {
+              "anisotropyStrength": 0.07999999821186066
+            }
+          },
+          "name": "Mat_Valve_CastBronze",
+          "normalTexture": {
+            "extensions": {
+              "KHR_texture_transform": {
+                "offset": [
+                  0,
+                  -9
+                ],
+                "scale": [
+                  10,
+                  10
+                ]
+              }
+            },
+            "index": 2,
+            "scale": 0.23999999463558197
+          },
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.47999998927116394,
+              0.3499999940395355,
+              0.20999999344348907,
+              1
+            ],
+            "metallicFactor": 0.9200000166893005,
+            "metallicRoughnessTexture": {
+              "extensions": {
+                "KHR_texture_transform": {
+                  "offset": [
+                    0,
+                    -9
+                  ],
+                  "scale": [
+                    10,
+                    10
+                  ]
+                }
+              },
+              "index": 3
+            }
+          }
+        },
+        {
+          "doubleSided": true,
+          "extensions": {
+            "KHR_materials_specular": {
+              "specularColorFactor": [
+                1.100000023841858,
+                1.100000023841858,
+                1.100000023841858
+              ]
+            },
+            "KHR_materials_anisotropy": {
+              "anisotropyStrength": 0.3499999940395355
+            }
+          },
+          "name": "Mat_Valve_MachinedBrass",
+          "normalTexture": {
+            "extensions": {
+              "KHR_texture_transform": {
+                "offset": [
+                  0,
+                  -9
+                ],
+                "scale": [
+                  10,
+                  10
+                ]
+              }
+            },
+            "index": 4,
+            "scale": 0.18000000715255737
+          },
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.7400000095367432,
+              0.5600000023841858,
+              0.27000001072883606,
+              1
+            ],
+            "metallicRoughnessTexture": {
+              "extensions": {
+                "KHR_texture_transform": {
+                  "offset": [
+                    0,
+                    -9
+                  ],
+                  "scale": [
+                    10,
+                    10
+                  ]
+                }
+              },
+              "index": 5
+            }
+          }
+        },
+        {
+          "doubleSided": true,
+          "extensions": {
+            "KHR_materials_specular": {
+              "specularColorFactor": [
+                1.100000023841858,
+                1.100000023841858,
+                1.100000023841858
+              ]
+            },
+            "KHR_materials_anisotropy": {
+              "anisotropyStrength": 0.2199999988079071
+            }
+          },
+          "name": "Mat_Inox_Polido",
+          "normalTexture": {
+            "extensions": {
+              "KHR_texture_transform": {
+                "offset": [
+                  0,
+                  -7
+                ],
+                "scale": [
+                  8,
+                  8
+                ]
+              }
+            },
+            "index": 6,
+            "scale": 0.10000000149011612
+          },
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.7599999904632568,
+              0.7799999713897705,
+              0.8199999928474426,
+              1
+            ],
+            "metallicRoughnessTexture": {
+              "extensions": {
+                "KHR_texture_transform": {
+                  "offset": [
+                    0,
+                    -7
+                  ],
+                  "scale": [
+                    8,
+                    8
+                  ]
+                }
+              },
+              "index": 7
+            }
+          }
+        },
+        {
+          "doubleSided": true,
+          "extensions": {
+            "KHR_materials_specular": {
+              "specularColorFactor": [
+                1.100000023841858,
+                1.100000023841858,
+                1.100000023841858
+              ]
+            },
+            "KHR_materials_anisotropy": {
+              "anisotropyStrength": 0.550000011920929
+            }
+          },
+          "name": "Mat_Inox_Escovado",
+          "normalTexture": {
+            "extensions": {
+              "KHR_texture_transform": {
+                "offset": [
+                  0,
+                  -11
+                ],
+                "scale": [
+                  12,
+                  12
+                ]
+              }
+            },
+            "index": 8,
+            "scale": 0.25999999046325684
+          },
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.6200000047683716,
+              0.6499999761581421,
+              0.6899999976158142,
+              1
+            ],
+            "metallicRoughnessTexture": {
+              "extensions": {
+                "KHR_texture_transform": {
+                  "offset": [
+                    0,
+                    -11
+                  ],
+                  "scale": [
+                    12,
+                    12
+                  ]
+                }
+              },
+              "index": 9
+            }
+          }
+        },
+        {
+          "doubleSided": true,
+          "extensions": {
+            "KHR_materials_specular": {
+              "specularFactor": 0.47999998927116394
+            }
+          },
+          "name": "Mat_Valve_Elastomer",
+          "normalTexture": {
+            "extensions": {
+              "KHR_texture_transform": {
+                "offset": [
+                  0,
+                  -7
+                ],
+                "scale": [
+                  8,
+                  8
+                ]
+              }
+            },
+            "index": 10,
+            "scale": 0.1599999964237213
+          },
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.03999999910593033,
+              0.04500000178813934,
+              0.054999999701976776,
+              1
+            ],
+            "metallicFactor": 0,
+            "metallicRoughnessTexture": {
+              "extensions": {
+                "KHR_texture_transform": {
+                  "offset": [
+                    0,
+                    -7
+                  ],
+                  "scale": [
+                    8,
+                    8
+                  ]
+                }
+              },
+              "index": 11
+            }
+          }
+        }
+      ],
+      "textures": [
+        {
+          "sampler": 0,
+          "source": 0
+        },
+        {
+          "sampler": 0,
+          "source": 1
+        },
+        {
+          "sampler": 0,
+          "source": 2
+        },
+        {
+          "sampler": 0,
+          "source": 3
+        },
+        {
+          "sampler": 0,
+          "source": 4
+        },
+        {
+          "sampler": 0,
+          "source": 5
+        },
+        {
+          "sampler": 0,
+          "source": 6
+        },
+        {
+          "sampler": 0,
+          "source": 7
+        },
+        {
+          "sampler": 0,
+          "source": 8
+        },
+        {
+          "sampler": 0,
+          "source": 9
+        },
+        {
+          "sampler": 0,
+          "source": 10
+        },
+        {
+          "sampler": 0,
+          "source": 11
+        }
+      ],
+      "samplers": [
+        {
+          "magFilter": 9729,
+          "minFilter": 9987
+        }
+      ],
+      "images": [
+        {
+          "index": 0,
+          "name": "grip_rubber_normal",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "bitDepth": 8,
+          "colorType": "RGBA",
+          "bytes": 20726,
+          "sha256": "b423c3205b957f68",
+          "vramRGBA8_MB": 4,
+          "vramComMips_MB": 5.33,
+          "usadaEm": [
+            "Mat_Valve_GripRubber.normal"
+          ]
+        },
+        {
+          "index": 1,
+          "name": "grip_rubber_roughness",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "bitDepth": 8,
+          "colorType": "RGB",
+          "bytes": 16321,
+          "sha256": "d76f7d545c013910",
+          "vramRGBA8_MB": 4,
+          "vramComMips_MB": 5.33,
+          "usadaEm": [
+            "Mat_Valve_GripRubber.metallicRoughness"
+          ]
+        },
+        {
+          "index": 2,
+          "name": "cast_bronze_normal",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "bitDepth": 8,
+          "colorType": "RGBA",
+          "bytes": 20726,
+          "sha256": "b423c3205b957f68",
+          "vramRGBA8_MB": 4,
+          "vramComMips_MB": 5.33,
+          "usadaEm": [
+            "Mat_Valve_CastBronze.normal"
+          ]
+        },
+        {
+          "index": 3,
+          "name": "cast_bronze_roughness",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "bitDepth": 8,
+          "colorType": "RGB",
+          "bytes": 16321,
+          "sha256": "d76f7d545c013910",
+          "vramRGBA8_MB": 4,
+          "vramComMips_MB": 5.33,
+          "usadaEm": [
+            "Mat_Valve_CastBronze.metallicRoughness"
+          ]
+        },
+        {
+          "index": 4,
+          "name": "machined_brass_normal",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "bitDepth": 8,
+          "colorType": "RGBA",
+          "bytes": 20726,
+          "sha256": "b423c3205b957f68",
+          "vramRGBA8_MB": 4,
+          "vramComMips_MB": 5.33,
+          "usadaEm": [
+            "Mat_Valve_MachinedBrass.normal"
+          ]
+        },
+        {
+          "index": 5,
+          "name": "machined_brass_roughness",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "bitDepth": 8,
+          "colorType": "RGB",
+          "bytes": 16321,
+          "sha256": "d76f7d545c013910",
+          "vramRGBA8_MB": 4,
+          "vramComMips_MB": 5.33,
+          "usadaEm": [
+            "Mat_Valve_MachinedBrass.metallicRoughness"
+          ]
+        },
+        {
+          "index": 6,
+          "name": "inox_polido_normal",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "bitDepth": 8,
+          "colorType": "RGBA",
+          "bytes": 20726,
+          "sha256": "b423c3205b957f68",
+          "vramRGBA8_MB": 4,
+          "vramComMips_MB": 5.33,
+          "usadaEm": [
+            "Mat_Inox_Polido.normal"
+          ]
+        },
+        {
+          "index": 7,
+          "name": "inox_polido_roughness",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "bitDepth": 8,
+          "colorType": "RGB",
+          "bytes": 16321,
+          "sha256": "d76f7d545c013910",
+          "vramRGBA8_MB": 4,
+          "vramComMips_MB": 5.33,
+          "usadaEm": [
+            "Mat_Inox_Polido.metallicRoughness"
+          ]
+        },
+        {
+          "index": 8,
+          "name": "inox_escovado_normal",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "bitDepth": 8,
+          "colorType": "RGBA",
+          "bytes": 20726,
+          "sha256": "b423c3205b957f68",
+          "vramRGBA8_MB": 4,
+          "vramComMips_MB": 5.33,
+          "usadaEm": [
+            "Mat_Inox_Escovado.normal"
+          ]
+        },
+        {
+          "index": 9,
+          "name": "inox_escovado_roughness",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "bitDepth": 8,
+          "colorType": "RGB",
+          "bytes": 16321,
+          "sha256": "d76f7d545c013910",
+          "vramRGBA8_MB": 4,
+          "vramComMips_MB": 5.33,
+          "usadaEm": [
+            "Mat_Inox_Escovado.metallicRoughness"
+          ]
+        },
+        {
+          "index": 10,
+          "name": "epdm_seal_normal",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "bitDepth": 8,
+          "colorType": "RGBA",
+          "bytes": 20726,
+          "sha256": "b423c3205b957f68",
+          "vramRGBA8_MB": 4,
+          "vramComMips_MB": 5.33,
+          "usadaEm": [
+            "Mat_Valve_Elastomer.normal"
+          ]
+        },
+        {
+          "index": 11,
+          "name": "epdm_seal_roughness",
+          "mimeType": "image/png",
+          "format": "png",
+          "width": 1024,
+          "height": 1024,
+          "bitDepth": 8,
+          "colorType": "RGB",
+          "bytes": 16321,
+          "sha256": "d76f7d545c013910",
+          "vramRGBA8_MB": 4,
+          "vramComMips_MB": 5.33,
+          "usadaEm": [
+            "Mat_Valve_Elastomer.metallicRoughness"
+          ]
+        }
+      ]
+    }
+  ]
+}

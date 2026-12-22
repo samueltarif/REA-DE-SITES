@@ -1,0 +1,48 @@
+{
+  "id": "M-05.1",
+  "title": "Efeitos criogênicos, congelamento e condensação",
+  "order": 5.1,
+  "state": "PLANEJADA",
+  "objective": "Gelo, condensação e névoa fria em tempo real.",
+  "agents": [
+    "Antigravity"
+  ],
+  "sourceLevel": "PLANEJAMENTO",
+  "dependencies": [
+    "M-05"
+  ],
+  "evidence": [],
+  "technical": {},
+  "humanReview": {
+    "status": "NAO_APLICAVEL"
+  },
+  "authorization": {
+    "status": "NAO_AUTORIZADA",
+    "note": "Planejada. Exige revisão do plano com Samuel antes de executar."
+  },
+  "conflicts": [],
+  "notes": "",
+  "preflightCategories": [
+    "vfx"
+  ],
+  "relatedErrors": [],
+  "approvalIds": [],
+  "requirementGroups": [
+    "REQ-VFX"
+  ],
+  "plan": {
+    "doc": null,
+    "version": "1",
+    "versions": [
+      {
+        "version": "1",
+        "date": "2026-12-16",
+        "source": "Prompt Missão 00.1 §12 (Samuel)",
+        "summary": "título e objetivo informados por Samuel"
+      }
+    ]
+  },
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:43-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

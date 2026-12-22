@@ -1,0 +1,61 @@
+{
+  "subcategory": null,
+  "tags": [
+    "estetica,gomas,vidro,liquidos,f3-1a"
+  ],
+  "discoveredAt": "2026-12-17",
+  "originMission": null,
+  "identifiedInMission": "M-F3.1A",
+  "discoveredBy": "Antigravity",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": "Substituida prototipagem vetorial simplificada por laboratorio 3D completo em Blender 5.3.1 Cycles/AgX (experimentos-3d/f3-1a-realismo/): vidro fisico duplo com rosca helicoidal verdadeira, 4 formas organicas x 3 materiais rubi com Volume Absorption e microbolhas, rotulo lavanda metalico pt-BR, morangos/framboesas esculpidos e agua 3D continua.",
+  "fixedAt": "2026-12-17T13:31:53-03:00",
+  "fixedBy": "Antigravity",
+  "testsRun": [
+    "Blender 5.3.1 Cycles CPU + OIDN + AgX (ciclos 01..04 inspecionados via read_file)"
+  ],
+  "resultBefore": null,
+  "resultAfter": "Renders 01..16 aprovados na validacao tecnica de IA (VAL-0005); aguardam revisao visual humana de Samuel Tarif.",
+  "recurrenceRisk": null,
+  "prevention": null,
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-17T12:18:03-03:00",
+      "by": "Antigravity",
+      "note": "registro inicial"
+    }
+  ],
+  "fixEvidence": [
+    "docs/missao-f3-1a-realismo-3d/02-CICLOS-E-DEFEITOS-CORRIGIDOS.md",
+    "docs/missao-f3-1a-realismo-3d/renders/15-composicao-publicitaria-completa.png",
+    "docs/missao-f3-1a-realismo-3d/renders/16-composicao-vertical-celular.png"
+  ],
+  "sourceLevel": null,
+  "id": "ERR-0062",
+  "title": "Simplificacao artistica em prototipagem vetorial 2D/SVG (esferas, vidro e liquido sem realismo)",
+  "category": "ESTETICA_3D",
+  "classification": "DEFEITO",
+  "status": "CORRIGIDO",
+  "severity": "P1",
+  "symptoms": "Representacao vetorial apresentou gomas como esferas simples, frasco de vidro sem profundidade/refracao, tampa metalica artificial e liquido sem volume/tensao superficial.",
+  "evidence": [
+    "PRM-0017"
+  ],
+  "rev": 2,
+  "updatedAt": "2026-12-17T13:31:53-03:00",
+  "updatedBy": "Antigravity"
+}

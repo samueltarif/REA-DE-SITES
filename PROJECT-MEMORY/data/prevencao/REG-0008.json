@@ -1,0 +1,26 @@
+{
+  "id": "REG-0008",
+  "title": "Licenciamento e catálogo",
+  "categories": [
+    "licenciamento",
+    "catalogo"
+  ],
+  "cares": [
+    "Nunca usar SOMENTE_ESTUDO em comercial",
+    "Catálogo apontando para arquivos e com contagens reais"
+  ],
+  "errors": [
+    "ERR-0027",
+    "ERR-0031"
+  ],
+  "tests": [
+    "TST-0001"
+  ],
+  "files": [
+    "biblioteca-3d/catalogos/catalogo-consolidado.json"
+  ],
+  "missions": [],
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:50-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

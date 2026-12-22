@@ -1,0 +1,53 @@
+{
+  "subcategory": null,
+  "tags": [],
+  "discoveredAt": "2026-12-21",
+  "originMission": null,
+  "identifiedInMission": "M-F4.1",
+  "discoveredBy": "Claude Code",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": null,
+  "fixedAt": null,
+  "fixedBy": null,
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": null,
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-21T14:30:30-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial"
+    }
+  ],
+  "fixEvidence": [],
+  "sourceLevel": null,
+  "id": "ERR-0081",
+  "title": "Mola de retenção misturada na válvula globo convencional",
+  "category": "geometria",
+  "classification": "DEFEITO",
+  "status": "ABERTO",
+  "severity": "P1",
+  "symptoms": "Mola_Check_Bronze (item 12, exclusiva das versões globo/retenção .501/.502) presente no modelo .001; removida no CAD v2",
+  "evidence": [
+    "docs/missao-f4-1-refinamento-criogenico/comparativos/13-corte-longitudinal.jpg"
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-21T14:30:30-03:00",
+  "updatedBy": "Claude Code"
+}

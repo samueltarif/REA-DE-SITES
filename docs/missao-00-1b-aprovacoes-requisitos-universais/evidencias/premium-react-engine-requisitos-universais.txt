@@ -1,0 +1,6 @@
+VERIFICAÇÃO ESTÁTICA DOS REQUISITOS UNIVERSAIS — D:\REA SITES\premium-react-engine
+Arquivos analisados: 66 · resultado geral: FAIL
+[FAIL] REQ-IDI-02: layout.tsx: lang="en"
+[FAIL] REQ-ASS-01: texto exato "Design e desenvolvimento por S. Tarif" não encontrado
+[PASS] REQ-IDI-01/11: nenhum texto de interface em inglês detectado pela heurística
+exit=1

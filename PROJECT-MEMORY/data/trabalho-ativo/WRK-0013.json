@@ -1,0 +1,19 @@
+{
+  "id": "WRK-0013",
+  "agent": "Antigravity",
+  "mission": "M-F3.2",
+  "startedAt": "2026-12-17T13:50:25-03:00",
+  "authorizedPaths": [
+    "experimentos-3d/f3-1a-realismo/",
+    "docs/missao-f3-2-identidade-embalagem/",
+    "PROJECT-MEMORY/"
+  ],
+  "responsibilities": "",
+  "dependencies": [],
+  "status": "CONCLUIDO",
+  "source": "registrado pela CLI",
+  "rev": 2,
+  "updatedAt": "2026-12-17T14:40:14-03:00",
+  "updatedBy": "Claude Code",
+  "finishedAt": "2026-12-17T14:40:14-03:00"
+}

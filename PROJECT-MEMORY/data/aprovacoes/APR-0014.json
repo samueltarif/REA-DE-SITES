@@ -1,0 +1,18 @@
+{
+  "id": "APR-0014",
+  "mission": "M-F3.1",
+  "scope": "INICIO",
+  "decision": "APROVADO",
+  "planVersion": null,
+  "date": "2026-12-17T11:04:18-03:00",
+  "approver": "Samuel Tarif",
+  "approvedScope": "Início da F3 limitado exclusivamente à subetapa M-F3.1 (F3.1 — Direção artística e propostas visuais), aguardando briefing artístico de Samuel antes de produzir arte.",
+  "evidence": "Mensagem direta de Samuel Tarif em 2026-12-17 (texto integral em prompts/PRM-0015/texto-original.md, itens 2 e 8): 'Eu, Samuel Tarif, aprovo: ... - Início da F3, limitado inicialmente à F3.1.'",
+  "caveats": "F3.2 a F3.9 NÃO estão autorizadas; não criar arquivos no Figma, não criar modelos no Blender e não alterar código gráfico nesta etapa preparatória.",
+  "pendingRequirements": "",
+  "recordedBy": "Antigravity",
+  "trustNote": "Registro local sem autenticação: válido somente com evidência rastreável da manifestação explícita de Samuel Tarif. Silêncio não é aprovação.",
+  "rev": 1,
+  "updatedAt": "2026-12-17T11:04:18-03:00",
+  "updatedBy": "Antigravity"
+}

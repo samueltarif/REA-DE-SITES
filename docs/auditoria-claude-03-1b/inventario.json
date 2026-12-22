@@ -1,0 +1,981 @@
+{
+ "gerado_em": "2026-12-16T13:44:13",
+ "metodo": "Leitura de metadados (os.stat); nenhum arquivo aberto para escrita fora de docs/auditoria-claude-03-1b",
+ "ferramentas": {
+  "blender": "5.3.1 (D:\\REA SITES\\blender.exe)",
+  "freecad": "26.3 (FreeCAD 26.3\\bin\\freecadcmd.exe)",
+  "node": "v24.20.0",
+  "three_instalado": "0.186.1",
+  "gltf_transform_cli": "4.4.0 global (sharp, draco3dgltf, meshoptimizer)",
+  "gltf_pipeline": "4.3.1",
+  "meshoptimizer": "1.1.1 (dev dep)",
+  "toktx_basisu": "ausente",
+  "gltfpack": "ausente"
+ },
+ "git": {
+  "repositorios": [
+   "premium-web-lab (master, limpo, último commit 78d4707)"
+  ]
+ },
+ "mcp_configurados": {
+  "global": [],
+  "projeto": [],
+  "mcp_json": "inexistente"
+ },
+ "glb": [
+  {
+   "caminho": "biblioteca-3d\\modelos\\experimentais\\exp1-camera-01.glb",
+   "bytes": 35621200,
+   "modificado": "2026-12-16T11:48:02"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\experimentais\\exp2-generant-4gdr500b.glb",
+   "bytes": 25693008,
+   "modificado": "2026-12-16T12:19:09"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\experimentais\\exp3-valve-upgraded.glb",
+   "bytes": 69478040,
+   "modificado": "2026-12-16T12:46:24"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\fabricantes\\generant-4gdr-1000b\\4GDR-1000B.glb",
+   "bytes": 1388180,
+   "modificado": "2026-12-16T11:30:47"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\fabricantes\\generant-4gdr-500b\\4GDR-500B.glb",
+   "bytes": 1224252,
+   "modificado": "2026-12-16T11:30:43"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\fabricantes\\generant-crv-4\\CRV-4.glb",
+   "bytes": 338104,
+   "modificado": "2026-12-16T11:30:52"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\fabricantes\\generant-crv-500b\\CRV-500B.glb",
+   "bytes": 342436,
+   "modificado": "2026-12-16T11:30:49"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\fabricantes\\generant-cv-375\\CV-375.glb",
+   "bytes": 249240,
+   "modificado": "2026-12-16T11:30:56"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\fabricantes\\generant-pmv-2f\\PMV-2F.glb",
+   "bytes": 564120,
+   "modificado": "2026-12-16T11:30:54"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\flange-demo\\source\\mcp-validation-test.glb",
+   "bytes": 9344,
+   "modificado": "2026-12-15T17:21:10"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\flange-demo\\web\\flange-demo.glb",
+   "bytes": 2679252,
+   "modificado": "2026-12-15T17:27:05"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\valve-demo-blender-ref\\web\\valve-demo.glb",
+   "bytes": 960464,
+   "modificado": "2026-12-16T08:32:40"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\valve-demo\\web\\valve-demo.glb",
+   "bytes": 3812800,
+   "modificado": "2026-12-16T08:53:48"
+  },
+  {
+   "caminho": "premium-web-lab\\public\\models\\flange-demo.glb",
+   "bytes": 2679252,
+   "modificado": "2026-12-15T17:27:05"
+  },
+  {
+   "caminho": "premium-web-lab\\public\\models\\valve-demo-blender-ref.glb",
+   "bytes": 960464,
+   "modificado": "2026-12-16T08:32:40"
+  },
+  {
+   "caminho": "premium-web-lab\\public\\models\\valve-demo.glb",
+   "bytes": 3812800,
+   "modificado": "2026-12-16T08:53:48"
+  }
+ ],
+ "blend": [
+  {
+   "caminho": "5.3\\datafiles\\assets\\brushes\\essentials_brushes-curve_sculpt.blend",
+   "bytes": 821857,
+   "modificado": "2026-10-08T12:28:12"
+  },
+  {
+   "caminho": "5.3\\datafiles\\assets\\brushes\\essentials_brushes-gp_draw.blend",
+   "bytes": 497193,
+   "modificado": "2026-10-08T12:28:12"
+  },
+  {
+   "caminho": "5.3\\datafiles\\assets\\brushes\\essentials_brushes-gp_sculpt.blend",
+   "bytes": 357873,
+   "modificado": "2026-10-08T12:28:12"
+  },
+  {
+   "caminho": "5.3\\datafiles\\assets\\brushes\\essentials_brushes-gp_vertex.blend",
+   "bytes": 245965,
+   "modificado": "2026-10-08T12:28:12"
+  },
+  {
+   "caminho": "5.3\\datafiles\\assets\\brushes\\essentials_brushes-gp_weight.blend",
+   "bytes": 196914,
+   "modificado": "2026-10-08T12:28:12"
+  },
+  {
+   "caminho": "5.3\\datafiles\\assets\\brushes\\essentials_brushes-mesh_sculpt.blend",
+   "bytes": 2715184,
+   "modificado": "2026-10-08T12:28:12"
+  },
+  {
+   "caminho": "5.3\\datafiles\\assets\\brushes\\essentials_brushes-mesh_texture.blend",
+   "bytes": 972168,
+   "modificado": "2026-10-08T12:28:12"
+  },
+  {
+   "caminho": "5.3\\datafiles\\assets\\brushes\\essentials_brushes-mesh_vertex.blend",
+   "bytes": 600678,
+   "modificado": "2026-10-08T12:28:12"
+  },
+  {
+   "caminho": "5.3\\datafiles\\assets\\brushes\\essentials_brushes-mesh_weight.blend",
+   "bytes": 405717,
+   "modificado": "2026-10-08T12:28:12"
+  },
+  {
+   "caminho": "5.3\\datafiles\\assets\\nodes\\compositing_nodes_essentials.blend",
+   "bytes": 1387150,
+   "modificado": "2026-10-08T12:28:12"
+  },
+  {
+   "caminho": "5.3\\datafiles\\assets\\nodes\\geometry_nodes_dynamics_assets.blend",
+   "bytes": 307332,
+   "modificado": "2026-10-08T12:28:12"
+  },
+  {
+   "caminho": "5.3\\datafiles\\assets\\nodes\\geometry_nodes_essentials.blend",
+   "bytes": 705336,
+   "modificado": "2026-10-08T12:28:12"
+  },
+  {
+   "caminho": "5.3\\datafiles\\assets\\nodes\\principal_components.blend",
+   "bytes": 84028,
+   "modificado": "2026-10-08T12:28:12"
+  },
+  {
+   "caminho": "5.3\\datafiles\\assets\\nodes\\procedural_hair_node_assets.blend",
+   "bytes": 2488249,
+   "modificado": "2026-10-08T12:28:12"
+  },
+  {
+   "caminho": "5.3\\datafiles\\assets\\nodes\\shading_nodes_essentials.blend",
+   "bytes": 84063,
+   "modificado": "2026-10-08T12:28:12"
+  },
+  {
+   "caminho": "5.3\\scripts\\startup\\bl_app_templates_system\\2D_Animation\\startup.blend",
+   "bytes": 106329,
+   "modificado": "2026-10-08T12:28:12"
+  },
+  {
+   "caminho": "5.3\\scripts\\startup\\bl_app_templates_system\\Sculpting\\startup.blend",
+   "bytes": 91933,
+   "modificado": "2026-10-08T12:28:12"
+  },
+  {
+   "caminho": "5.3\\scripts\\startup\\bl_app_templates_system\\Storyboarding\\startup.blend",
+   "bytes": 111491,
+   "modificado": "2026-10-08T12:28:12"
+  },
+  {
+   "caminho": "5.3\\scripts\\startup\\bl_app_templates_system\\VFX\\startup.blend",
+   "bytes": 93140,
+   "modificado": "2026-10-08T12:28:12"
+  },
+  {
+   "caminho": "5.3\\scripts\\startup\\bl_app_templates_system\\Video_Editing\\startup.blend",
+   "bytes": 81337,
+   "modificado": "2026-10-08T12:28:12"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\artisticos\\alarm_clock_01\\alarm_clock_01_2k.blend",
+   "bytes": 624188,
+   "modificado": "2026-12-16T11:31:13"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\artisticos\\bench_vice_01\\bench_vice_01_2k.blend",
+   "bytes": 215338,
+   "modificado": "2026-12-16T11:31:08"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\artisticos\\brass_blowtorch\\brass_blowtorch_2k.blend",
+   "bytes": 391249,
+   "modificado": "2026-12-16T11:31:05"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\artisticos\\camera_01\\Camera_01_2k.blend",
+   "bytes": 955188,
+   "modificado": "2026-12-16T11:30:57"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\experimentais\\exp1-camera-01.blend",
+   "bytes": 31510934,
+   "modificado": "2026-12-16T11:47:52"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\experimentais\\exp2-generant-4gdr500b.blend",
+   "bytes": 4355657,
+   "modificado": "2026-12-16T12:19:05"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\experimentais\\exp3-valve-upgraded.blend",
+   "bytes": 2463951,
+   "modificado": "2026-12-16T12:46:18"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\flange-demo\\source\\flange-demo.blend",
+   "bytes": 1644693,
+   "modificado": "2026-12-15T17:26:23"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\flange-demo\\source\\mcp-validation-test.blend",
+   "bytes": 93796,
+   "modificado": "2026-12-15T17:21:05"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\valve-demo-blender-ref\\source\\valve-demo.blend",
+   "bytes": 679523,
+   "modificado": "2026-12-16T08:31:30"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\valve-demo\\source\\valve-demo.blend",
+   "bytes": 2450193,
+   "modificado": "2026-12-16T08:52:46"
+  },
+  {
+   "caminho": "biblioteca-3d\\texturas\\originais\\metal007\\Metal007_2K-JPG.blend",
+   "bytes": 1109796,
+   "modificado": "2026-12-16T11:31:45"
+  },
+  {
+   "caminho": "biblioteca-3d\\texturas\\originais\\metal008\\Metal008_2K-JPG.blend",
+   "bytes": 1110004,
+   "modificado": "2026-12-16T11:31:52"
+  },
+  {
+   "caminho": "biblioteca-3d\\texturas\\originais\\metal009\\Metal009_2K-JPG.blend",
+   "bytes": 1109796,
+   "modificado": "2026-12-16T11:31:36"
+  },
+  {
+   "caminho": "biblioteca-3d\\texturas\\originais\\metal012\\Metal012_2K-JPG.blend",
+   "bytes": 1109796,
+   "modificado": "2026-12-16T11:32:13"
+  },
+  {
+   "caminho": "biblioteca-3d\\texturas\\originais\\metal027\\Metal027_2K-JPG.blend",
+   "bytes": 1109796,
+   "modificado": "2026-12-16T11:32:30"
+  },
+  {
+   "caminho": "biblioteca-3d\\texturas\\originais\\metal032\\Metal032_2K-JPG.blend",
+   "bytes": 1109172,
+   "modificado": "2026-12-16T11:31:31"
+  },
+  {
+   "caminho": "biblioteca-3d\\texturas\\originais\\metal038\\Metal038_2K-JPG.blend",
+   "bytes": 1109172,
+   "modificado": "2026-12-16T11:31:40"
+  },
+  {
+   "caminho": "biblioteca-3d\\texturas\\originais\\metal047b\\Metal047B_2K-JPG.blend",
+   "bytes": 1109380,
+   "modificado": "2026-12-16T11:31:58"
+  },
+  {
+   "caminho": "biblioteca-3d\\texturas\\originais\\metal048a\\Metal048A_2K-JPG.blend",
+   "bytes": 1109588,
+   "modificado": "2026-12-16T11:31:48"
+  },
+  {
+   "caminho": "biblioteca-3d\\texturas\\originais\\metal049a\\Metal049A_2K-JPG.blend",
+   "bytes": 1109588,
+   "modificado": "2026-12-16T11:31:27"
+  },
+  {
+   "caminho": "biblioteca-3d\\texturas\\originais\\metal055a\\Metal055A_2K-JPG.blend",
+   "bytes": 1109172,
+   "modificado": "2026-12-16T11:32:09"
+  },
+  {
+   "caminho": "biblioteca-3d\\texturas\\originais\\paintedmetal004\\PaintedMetal004_2K-JPG.blend",
+   "bytes": 1119764,
+   "modificado": "2026-12-16T11:32:22"
+  },
+  {
+   "caminho": "biblioteca-3d\\texturas\\originais\\plastic010\\Plastic010_2K-JPG.blend",
+   "bytes": 1098788,
+   "modificado": "2026-12-16T11:33:04"
+  },
+  {
+   "caminho": "biblioteca-3d\\texturas\\originais\\plastic013a\\Plastic013A_2K-JPG.blend",
+   "bytes": 1098788,
+   "modificado": "2026-12-16T11:33:00"
+  },
+  {
+   "caminho": "biblioteca-3d\\texturas\\originais\\rubber001\\Rubber001_2K-JPG.blend",
+   "bytes": 1098996,
+   "modificado": "2026-12-16T11:32:50"
+  },
+  {
+   "caminho": "biblioteca-3d\\texturas\\originais\\rubber004\\Rubber004_2K-JPG.blend",
+   "bytes": 1098996,
+   "modificado": "2026-12-16T11:32:40"
+  },
+  {
+   "caminho": "biblioteca-3d\\vfx\\gelo\\ice002\\Ice002_2K-JPG.blend",
+   "bytes": 1099412,
+   "modificado": "2026-12-16T11:33:14"
+  },
+  {
+   "caminho": "biblioteca-3d\\vfx\\gelo\\ice003\\Ice003_2K-JPG.blend",
+   "bytes": 1099412,
+   "modificado": "2026-12-16T11:33:09"
+  },
+  {
+   "caminho": "biblioteca-3d\\vfx\\vapor\\snow014\\Snow014_2K-JPG.blend",
+   "bytes": 1110676,
+   "modificado": "2026-12-16T11:33:22"
+  }
+ ],
+ "obj_step": [
+  {
+   "caminho": "biblioteca-3d\\modelos\\experimentais\\cad-4gdr-1000b\\meshes\\4gdr-1000b_solid_01.obj",
+   "bytes": 38857308,
+   "modificado": "2026-12-16T11:34:23"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\experimentais\\cad-4gdr-500b\\meshes\\4gdr-500b_solid_01.obj",
+   "bytes": 32027297,
+   "modificado": "2026-12-16T11:34:35"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\experimentais\\cad-crv-4\\meshes\\crv-4_solid_01.obj",
+   "bytes": 3607521,
+   "modificado": "2026-12-16T11:34:43"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\experimentais\\cad-crv-500b\\meshes\\crv-500b_solid_01.obj",
+   "bytes": 3016606,
+   "modificado": "2026-12-16T11:34:45"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\experimentais\\cad-cv-375\\meshes\\cv-375_solid_01.obj",
+   "bytes": 3529433,
+   "modificado": "2026-12-16T11:34:47"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\experimentais\\cad-pmv-2f\\meshes\\pmv-2f_solid_01.obj",
+   "bytes": 9999029,
+   "modificado": "2026-12-16T11:34:50"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\flange-demo\\source\\meshes\\Flange_CollarHub.obj",
+   "bytes": 353676,
+   "modificado": "2026-12-15T17:26:19"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\flange-demo\\source\\meshes\\Flange_MachinedRing.obj",
+   "bytes": 301063,
+   "modificado": "2026-12-15T17:26:21"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\flange-demo\\source\\meshes\\Flange_MainPlate.obj",
+   "bytes": 3000794,
+   "modificado": "2026-12-15T17:26:20"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\flange-demo\\source\\meshes\\Flange_RaisedFace.obj",
+   "bytes": 507547,
+   "modificado": "2026-12-15T17:26:20"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\valve-demo\\source\\meshes\\Valve_ActuatorWheel.obj",
+   "bytes": 193244,
+   "modificado": "2026-12-16T08:52:41"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\valve-demo\\source\\meshes\\Valve_BodyCore.obj",
+   "bytes": 683061,
+   "modificado": "2026-12-16T08:52:39"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\valve-demo\\source\\meshes\\Valve_BonnetGland.obj",
+   "bytes": 427193,
+   "modificado": "2026-12-16T08:52:41"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\valve-demo\\source\\meshes\\Valve_ControlBall.obj",
+   "bytes": 2857450,
+   "modificado": "2026-12-16T08:52:41"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\valve-demo\\source\\meshes\\Valve_ControlStem.obj",
+   "bytes": 265128,
+   "modificado": "2026-12-16T08:52:41"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\valve-demo\\source\\meshes\\Valve_CutawayCap.obj",
+   "bytes": 361869,
+   "modificado": "2026-12-16T08:52:39"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\valve-demo\\source\\meshes\\Valve_InletFlange.obj",
+   "bytes": 739158,
+   "modificado": "2026-12-16T08:52:40"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\valve-demo\\source\\meshes\\Valve_OutletFlange.obj",
+   "bytes": 737131,
+   "modificado": "2026-12-16T08:52:40"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\valve-demo\\source\\meshes\\Valve_SeatSeal.obj",
+   "bytes": 358969,
+   "modificado": "2026-12-16T08:52:40"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\fabricantes\\generant-4gdr-1000b\\4GDR-1000B.step",
+   "bytes": 4024658,
+   "modificado": "2026-12-16T11:30:46"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\fabricantes\\generant-4gdr-500b\\4GDR-500B.step",
+   "bytes": 3952465,
+   "modificado": "2026-12-16T11:30:42"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\fabricantes\\generant-crv-4\\CRV-4.step",
+   "bytes": 1423125,
+   "modificado": "2026-12-16T11:30:51"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\fabricantes\\generant-crv-500b\\CRV-500B.step",
+   "bytes": 1601054,
+   "modificado": "2026-12-16T11:30:48"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\fabricantes\\generant-cv-375\\CV-375.step",
+   "bytes": 392207,
+   "modificado": "2026-12-16T11:30:55"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\fabricantes\\generant-pmv-2f\\PMV-2F.step",
+   "bytes": 1743681,
+   "modificado": "2026-12-16T11:30:53"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\flange-demo\\source\\flange-demo.step",
+   "bytes": 57389,
+   "modificado": "2026-12-15T17:26:21"
+  },
+  {
+   "caminho": "biblioteca-3d\\modelos\\valve-demo\\source\\valve-demo.step",
+   "bytes": 309033,
+   "modificado": "2026-12-16T08:52:41"
+  }
+ ],
+ "engine_three": [
+  {
+   "caminho": "premium-web-lab\\app\\three\\assembly\\assemblyEngine.ts",
+   "bytes": 5297,
+   "modificado": "2026-12-16T08:47:43",
+   "linhas": 179
+  },
+  {
+   "caminho": "premium-web-lab\\app\\three\\assembly\\assemblyTypes.ts",
+   "bytes": 580,
+   "modificado": "2026-12-16T08:31:31",
+   "linhas": 26
+  },
+  {
+   "caminho": "premium-web-lab\\app\\three\\assembly\\valveAssemblyManifest.ts",
+   "bytes": 3031,
+   "modificado": "2026-12-16T08:47:43",
+   "linhas": 86
+  },
+  {
+   "caminho": "premium-web-lab\\app\\three\\core\\cameraRig.ts",
+   "bytes": 3751,
+   "modificado": "2026-12-15T15:33:11",
+   "linhas": 130
+  },
+  {
+   "caminho": "premium-web-lab\\app\\three\\core\\commercialCameraDirector.ts",
+   "bytes": 5727,
+   "modificado": "2026-12-16T09:27:26",
+   "linhas": 177
+  },
+  {
+   "caminho": "premium-web-lab\\app\\three\\core\\postPipeline.ts",
+   "bytes": 3885,
+   "modificado": "2026-12-15T16:15:19",
+   "linhas": 122
+  },
+  {
+   "caminho": "premium-web-lab\\app\\three\\core\\qualityController.ts",
+   "bytes": 3423,
+   "modificado": "2026-12-15T16:14:44",
+   "linhas": 128
+  },
+  {
+   "caminho": "premium-web-lab\\app\\three\\core\\qualityPersistence.ts",
+   "bytes": 1147,
+   "modificado": "2026-12-15T16:14:44",
+   "linhas": 37
+  },
+  {
+   "caminho": "premium-web-lab\\app\\three\\core\\rendererSetup.ts",
+   "bytes": 2632,
+   "modificado": "2026-12-15T16:17:34",
+   "linhas": 83
+  },
+  {
+   "caminho": "premium-web-lab\\app\\three\\core\\resourceRegistry.ts",
+   "bytes": 3529,
+   "modificado": "2026-12-15T14:49:12",
+   "linhas": 124
+  },
+  {
+   "caminho": "premium-web-lab\\app\\three\\core\\scrollCameraDirector.ts",
+   "bytes": 4000,
+   "modificado": "2026-12-15T17:23:10",
+   "linhas": 127
+  },
+  {
+   "caminho": "premium-web-lab\\app\\three\\core\\studioEngine.ts",
+   "bytes": 7975,
+   "modificado": "2026-12-16T08:16:57",
+   "linhas": 191
+  },
+  {
+   "caminho": "premium-web-lab\\app\\three\\core\\telemetry.ts",
+   "bytes": 2205,
+   "modificado": "2026-12-16T08:16:57",
+   "linhas": 74
+  },
+  {
+   "caminho": "premium-web-lab\\app\\three\\core\\types.ts",
+   "bytes": 2330,
+   "modificado": "2026-12-16T08:16:57",
+   "linhas": 108
+  },
+  {
+   "caminho": "premium-web-lab\\app\\three\\core\\viewportLifecycle.ts",
+   "bytes": 1649,
+   "modificado": "2026-12-15T14:49:59",
+   "linhas": 46
+  },
+  {
+   "caminho": "premium-web-lab\\app\\three\\core\\webglCheck.ts",
+   "bytes": 1279,
+   "modificado": "2026-12-15T14:49:33",
+   "linhas": 47
+  },
+  {
+   "caminho": "premium-web-lab\\app\\three\\geometry\\dialCanvasTexture.ts",
+   "bytes": 3111,
+   "modificado": "2026-12-15T15:33:11",
+   "linhas": 105
+  },
+  {
+   "caminho": "premium-web-lab\\app\\three\\geometry\\inspectionModes.ts",
+   "bytes": 5080,
+   "modificado": "2026-12-16T08:16:57",
+   "linhas": 167
+  },
+  {
+   "caminho": "premium-web-lab\\app\\three\\geometry\\instrumentTestBody.ts",
+   "bytes": 6744,
+   "modificado": "2026-12-16T08:18:09",
+   "linhas": 178
+  },
+  {
+   "caminho": "premium-web-lab\\app\\three\\geometry\\latheNormals.ts",
+   "bytes": 986,
+   "modificado": "2026-12-15T15:33:10",
+   "linhas": 36
+  },
+  {
+   "caminho": "premium-web-lab\\app\\three\\geometry\\precisionSpecimen.ts",
+   "bytes": 4326,
+   "modificado": "2026-12-15T15:33:11",
+   "linhas": 126
+  },
+  {
+   "caminho": "premium-web-lab\\app\\three\\geometry\\threadedFitting.ts",
+   "bytes": 2075,
+   "modificado": "2026-12-16T08:18:08",
+   "linhas": 68
+  },
+  {
+   "caminho": "premium-web-lab\\app\\three\\lighting\\lightingRig.ts",
+   "bytes": 5508,
+   "modificado": "2026-12-15T16:15:19",
+   "linhas": 156
+  },
+  {
+   "caminho": "premium-web-lab\\app\\three\\lighting\\pmremBuilder.ts",
+   "bytes": 3808,
+   "modificado": "2026-12-16T08:17:31",
+   "linhas": 118
+  },
+  {
+   "caminho": "premium-web-lab\\app\\three\\lighting\\studioPresets.ts",
+   "bytes": 2004,
+   "modificado": "2026-12-16T08:17:31",
+   "linhas": 71
+  },
+  {
+   "caminho": "premium-web-lab\\app\\three\\loaders\\glbImporter.ts",
+   "bytes": 2960,
+   "modificado": "2026-12-15T17:23:10",
+   "linhas": 99
+  },
+  {
+   "caminho": "premium-web-lab\\app\\three\\materials\\materialDebug.ts",
+   "bytes": 2055,
+   "modificado": "2026-12-16T08:19:37",
+   "linhas": 54
+  },
+  {
+   "caminho": "premium-web-lab\\app\\three\\materials\\materialFactory.ts",
+   "bytes": 2479,
+   "modificado": "2026-12-16T08:17:31",
+   "linhas": 64
+  },
+  {
+   "caminho": "premium-web-lab\\app\\three\\materials\\materialPresets.ts",
+   "bytes": 4814,
+   "modificado": "2026-12-16T08:30:31",
+   "linhas": 186
+  },
+  {
+   "caminho": "premium-web-lab\\app\\three\\materials\\proceduralMaps.ts",
+   "bytes": 4736,
+   "modificado": "2026-12-16T08:17:31",
+   "linhas": 155
+  },
+  {
+   "caminho": "premium-web-lab\\app\\three\\vfx\\gasFlowEffect.ts",
+   "bytes": 4628,
+   "modificado": "2026-12-16T08:31:33",
+   "linhas": 153
+  },
+  {
+   "caminho": "premium-web-lab\\app\\three\\vfx\\vaporMistEffect.ts",
+   "bytes": 2517,
+   "modificado": "2026-12-16T08:31:33",
+   "linhas": 91
+  },
+  {
+   "caminho": "premium-web-lab\\app\\three\\vfx\\vfxManager.ts",
+   "bytes": 1250,
+   "modificado": "2026-12-16T08:31:33",
+   "linhas": 50
+  },
+  {
+   "caminho": "premium-web-lab\\app\\three\\vfx\\vfxTypes.ts",
+   "bytes": 602,
+   "modificado": "2026-12-16T08:31:32",
+   "linhas": 28
+  },
+  {
+   "caminho": "premium-web-lab\\app\\three\\vfx\\waterFlowEffect.ts",
+   "bytes": 5051,
+   "modificado": "2026-12-16T08:31:32",
+   "linhas": 166
+  }
+ ],
+ "scripts_toolchain": [
+  {
+   "caminho": "3d-toolchain\\scripts\\blender\\export_valve_demo.py",
+   "bytes": 6212,
+   "modificado": "2026-12-16T08:30:31",
+   "linhas": 143
+  },
+  {
+   "caminho": "3d-toolchain\\scripts\\blender\\import_cad_meshes.py",
+   "bytes": 4455,
+   "modificado": "2026-12-16T08:46:22",
+   "linhas": 123
+  },
+  {
+   "caminho": "3d-toolchain\\scripts\\blender\\pbr_metals.py",
+   "bytes": 6815,
+   "modificado": "2026-12-15T17:24:57",
+   "linhas": 160
+  },
+  {
+   "caminho": "3d-toolchain\\scripts\\blender\\process_flange.py",
+   "bytes": 3975,
+   "modificado": "2026-12-15T17:22:21",
+   "linhas": 116
+  },
+  {
+   "caminho": "3d-toolchain\\scripts\\blender\\process_valve.py",
+   "bytes": 7064,
+   "modificado": "2026-12-16T08:52:31",
+   "linhas": 185
+  },
+  {
+   "caminho": "3d-toolchain\\scripts\\blender\\studio_render.py",
+   "bytes": 5792,
+   "modificado": "2026-12-15T17:24:57",
+   "linhas": 151
+  },
+  {
+   "caminho": "3d-toolchain\\scripts\\blender\\valve_materials.py",
+   "bytes": 5123,
+   "modificado": "2026-12-16T08:49:31",
+   "linhas": 106
+  },
+  {
+   "caminho": "3d-toolchain\\scripts\\blender\\valve_parts_builder.py",
+   "bytes": 9019,
+   "modificado": "2026-12-16T08:44:49",
+   "linhas": 197
+  },
+  {
+   "caminho": "3d-toolchain\\scripts\\experiments\\exp1_artistic_model.py",
+   "bytes": 6242,
+   "modificado": "2026-12-16T11:37:34",
+   "linhas": 123
+  },
+  {
+   "caminho": "3d-toolchain\\scripts\\experiments\\exp2_industrial_cad.py",
+   "bytes": 9374,
+   "modificado": "2026-12-16T12:11:20",
+   "linhas": 184
+  },
+  {
+   "caminho": "3d-toolchain\\scripts\\experiments\\exp3_valve_upgrade.py",
+   "bytes": 8959,
+   "modificado": "2026-12-16T12:34:53",
+   "linhas": 152
+  },
+  {
+   "caminho": "3d-toolchain\\scripts\\experiments\\pbr_library_loader.py",
+   "bytes": 4429,
+   "modificado": "2026-12-16T11:57:56",
+   "linhas": 114
+  },
+  {
+   "caminho": "3d-toolchain\\scripts\\experiments\\studio_lighting_pro.py",
+   "bytes": 6294,
+   "modificado": "2026-12-16T11:31:18",
+   "linhas": 174
+  },
+  {
+   "caminho": "3d-toolchain\\scripts\\freecad\\config_loader.py",
+   "bytes": 1049,
+   "modificado": "2026-12-15T17:20:07",
+   "linhas": 29
+  },
+  {
+   "caminho": "3d-toolchain\\scripts\\freecad\\export_flange.py",
+   "bytes": 3764,
+   "modificado": "2026-12-15T17:21:14",
+   "linhas": 112
+  },
+  {
+   "caminho": "3d-toolchain\\scripts\\freecad\\export_valve.py",
+   "bytes": 4147,
+   "modificado": "2026-12-16T08:49:31",
+   "linhas": 119
+  },
+  {
+   "caminho": "3d-toolchain\\scripts\\freecad\\flange_builder.py",
+   "bytes": 5619,
+   "modificado": "2026-12-15T17:20:07",
+   "linhas": 117
+  },
+  {
+   "caminho": "3d-toolchain\\scripts\\freecad\\valve_builder.py",
+   "bytes": 7667,
+   "modificado": "2026-12-16T08:52:31",
+   "linhas": 179
+  },
+  {
+   "caminho": "3d-toolchain\\scripts\\run_pipeline.py",
+   "bytes": 2298,
+   "modificado": "2026-12-16T08:46:44",
+   "linhas": 67
+  },
+  {
+   "caminho": "3d-toolchain\\scripts\\validation\\compare_valve_pipelines.py",
+   "bytes": 5401,
+   "modificado": "2026-12-16T08:52:31",
+   "linhas": 126
+  },
+  {
+   "caminho": "3d-toolchain\\scripts\\validation\\mcp_stdio_client.py",
+   "bytes": 4198,
+   "modificado": "2026-12-15T17:19:28",
+   "linhas": 119
+  },
+  {
+   "caminho": "3d-toolchain\\scripts\\validation\\validate_blender_mcp.py",
+   "bytes": 8290,
+   "modificado": "2026-12-15T17:20:48",
+   "linhas": 134
+  },
+  {
+   "caminho": "3d-toolchain\\scripts\\validation\\validate_glb.py",
+   "bytes": 5905,
+   "modificado": "2026-12-16T08:46:44",
+   "linhas": 138
+  }
+ ],
+ "skill": [
+  {
+   "caminho": "skills\\3d-asset-research\\scripts\\build_comparisons_and_gallery.py",
+   "bytes": 12519,
+   "modificado": "2026-12-16T12:57:09",
+   "linhas": 151
+  },
+  {
+   "caminho": "skills\\3d-asset-research\\scripts\\catalog_schema.py",
+   "bytes": 4092,
+   "modificado": "2026-12-16T11:25:37",
+   "linhas": 132
+  },
+  {
+   "caminho": "skills\\3d-asset-research\\scripts\\download_assets.py",
+   "bytes": 9379,
+   "modificado": "2026-12-16T12:57:09",
+   "linhas": 171
+  },
+  {
+   "caminho": "skills\\3d-asset-research\\scripts\\download_materials_vfx.py",
+   "bytes": 8189,
+   "modificado": "2026-12-16T11:30:18",
+   "linhas": 150
+  },
+  {
+   "caminho": "skills\\3d-asset-research\\scripts\\fetch_sources.py",
+   "bytes": 8418,
+   "modificado": "2026-12-16T11:28:11",
+   "linhas": 164
+  },
+  {
+   "caminho": "skills\\3d-asset-research\\scripts\\inspect_cad_freecad.py",
+   "bytes": 3170,
+   "modificado": "2026-12-16T11:26:29",
+   "linhas": 91
+  },
+  {
+   "caminho": "skills\\3d-asset-research\\scripts\\inspect_model_blender.py",
+   "bytes": 4438,
+   "modificado": "2026-12-16T11:26:29",
+   "linhas": 130
+  }
+ ],
+ "catalogo": [
+  {
+   "caminho": "biblioteca-3d\\catalogos\\catalogo-consolidado.csv",
+   "bytes": 25858,
+   "modificado": "2026-12-16T11:33:22"
+  },
+  {
+   "caminho": "biblioteca-3d\\catalogos\\catalogo-consolidado.json",
+   "bytes": 55888,
+   "modificado": "2026-12-16T11:33:22"
+  }
+ ],
+ "validacao": [
+  {
+   "caminho": "biblioteca-3d\\validacao\\blender-art-alarm_clock_01.json",
+   "bytes": 4248,
+   "modificado": "2026-12-16T11:34:59"
+  },
+  {
+   "caminho": "biblioteca-3d\\validacao\\blender-art-bench_vice_01.json",
+   "bytes": 2513,
+   "modificado": "2026-12-16T11:34:58"
+  },
+  {
+   "caminho": "biblioteca-3d\\validacao\\blender-art-brass_blowtorch.json",
+   "bytes": 817,
+   "modificado": "2026-12-16T11:34:56"
+  },
+  {
+   "caminho": "biblioteca-3d\\validacao\\blender-art-camera_01.json",
+   "bytes": 1195,
+   "modificado": "2026-12-16T11:34:54"
+  },
+  {
+   "caminho": "biblioteca-3d\\validacao\\blender-cad-generant-4gdr-500b-glb.json",
+   "bytes": 816,
+   "modificado": "2026-12-16T11:35:04"
+  },
+  {
+   "caminho": "biblioteca-3d\\validacao\\blender-cad-generant-crv-500b-glb.json",
+   "bytes": 792,
+   "modificado": "2026-12-16T11:35:06"
+  },
+  {
+   "caminho": "biblioteca-3d\\validacao\\blender-exp1-glb.json",
+   "bytes": 1191,
+   "modificado": "2026-12-16T12:47:12"
+  },
+  {
+   "caminho": "biblioteca-3d\\validacao\\blender-exp2-glb.json",
+   "bytes": 2817,
+   "modificado": "2026-12-16T12:47:14"
+  },
+  {
+   "caminho": "biblioteca-3d\\validacao\\blender-exp3-glb.json",
+   "bytes": 3440,
+   "modificado": "2026-12-16T12:47:16"
+  },
+  {
+   "caminho": "biblioteca-3d\\validacao\\freecad-4gdr-1000b.json",
+   "bytes": 916,
+   "modificado": "2026-12-16T11:34:26"
+  },
+  {
+   "caminho": "biblioteca-3d\\validacao\\freecad-4gdr-500b.json",
+   "bytes": 908,
+   "modificado": "2026-12-16T11:34:41"
+  },
+  {
+   "caminho": "biblioteca-3d\\validacao\\freecad-crv-4.json",
+   "bytes": 884,
+   "modificado": "2026-12-16T11:34:44"
+  },
+  {
+   "caminho": "biblioteca-3d\\validacao\\freecad-crv-500b.json",
+   "bytes": 892,
+   "modificado": "2026-12-16T11:34:46"
+  },
+  {
+   "caminho": "biblioteca-3d\\validacao\\freecad-cv-375.json",
+   "bytes": 888,
+   "modificado": "2026-12-16T11:34:47"
+  },
+  {
+   "caminho": "biblioteca-3d\\validacao\\freecad-pmv-2f.json",
+   "bytes": 890,
+   "modificado": "2026-12-16T11:34:51"
+  }
+ ]
+}

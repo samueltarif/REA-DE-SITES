@@ -1,0 +1,48 @@
+{
+  "id": "REQ-ASS",
+  "title": "Assinatura obrigatória no rodapé: \"Design e desenvolvimento por S. Tarif\"",
+  "category": "ASS",
+  "source": "Samuel Tarif, PRM-0012 §3 (2026-12-17 08:55 BRT, cmsg_01VV156pVjM3DQV5Rg9qvr8hV2oLy7ezq3DvYGbgGQW7TH)",
+  "universal": true,
+  "items": [
+    {
+      "id": "REQ-ASS-01",
+      "text": "Todo site apresenta obrigatoriamente a assinatura \"Design e desenvolvimento por S. Tarif\" (texto exato), inclusive os sites demonstrativos",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-ASS-02",
+      "text": "A assinatura está no rodapé",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-ASS-03",
+      "text": "A assinatura é visível em computadores e em celulares",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-ASS-04",
+      "text": "A assinatura é legível e acessível (texto real, contraste adequado, lida por leitores de tela)",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-ASS-05",
+      "text": "A assinatura respeita a identidade visual do projeto, de forma discreta e elegante",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-ASS-06",
+      "text": "A estrutura permite incluir futuramente um link para o portfólio de Samuel Tarif (sem link inventado)",
+      "mandatory": true,
+      "status": "PENDENTE"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T09:02:32-03:00",
+  "updatedBy": "Claude Code"
+}

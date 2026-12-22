@@ -1,0 +1,65 @@
+{
+  "subcategory": null,
+  "tags": [
+    "materiais",
+    "lab"
+  ],
+  "discoveredAt": "2026-12-16",
+  "originMission": "M-02.5",
+  "identifiedInMission": "M-03",
+  "discoveredBy": "Antigravity",
+  "files": [
+    "premium-web-lab/app/three/geometry/inspectionModes.ts"
+  ],
+  "functions": [
+    "captureOriginals"
+  ],
+  "toolVersions": null,
+  "rootCause": "Restaurava materiais salvos antes de limpar o cache.",
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": "replaceCurrent = false + materialDebug.ts",
+  "fixedAt": null,
+  "fixedBy": "Antigravity",
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": "REG-0001",
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-16T18:30:00-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial a partir da documentação histórica"
+    }
+  ],
+  "fixEvidence": [
+    "docs/missao-03-assembly-vfx/01-AUDITORIA-ESTETICA-E-GRAFICA.md"
+  ],
+  "sourceLevel": "RELATORIO",
+  "id": "ERR-0005",
+  "title": "captureOriginals() sobrescrevia o material aplicado",
+  "category": "materiais",
+  "classification": "DEFEITO",
+  "status": "CORRIGIDO",
+  "severity": "P1",
+  "symptoms": "Troca de acabamentos em /lab/cad-showcase falhava ou revertia.",
+  "evidence": [
+    "docs/missao-03-assembly-vfx/01-AUDITORIA-ESTETICA-E-GRAFICA.md"
+  ],
+  "samuelItems": [
+    7
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:44-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

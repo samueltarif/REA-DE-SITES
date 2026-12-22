@@ -1,0 +1,45 @@
+{
+  "id": "M-F3.9",
+  "title": "F3.9 — Aprovação estética final",
+  "order": 3.49,
+  "state": "AUTORIZADA",
+  "objective": "Submeter o Site 01 completo com evidências visuais e vídeo/capturas à aprovação estética e comercial final de Samuel Tarif.",
+  "sourceLevel": "PLANEJAMENTO",
+  "agents": [],
+  "historical": false,
+  "dependencies": [
+    "M-F3.8"
+  ],
+  "evidence": [],
+  "conflicts": [],
+  "notes": "NÃO autorizada. Portão final da F3.",
+  "preflightCategories": [
+    "governanca",
+    "ui-comercial",
+    "qualidade"
+  ],
+  "relatedErrors": [],
+  "approvalIds": [
+    "APR-0038"
+  ],
+  "humanReview": {
+    "status": "NAO_APLICAVEL"
+  },
+  "authorization": {
+    "status": "APROVADO",
+    "approvalId": "APR-0038"
+  },
+  "technical": {},
+  "rev": 3,
+  "updatedAt": "2026-12-21T10:03:22-03:00",
+  "updatedBy": "Antigravity",
+  "stateHistory": [
+    {
+      "from": "PLANEJADA",
+      "to": "AUTORIZADA",
+      "at": "2026-12-21T10:03:22-03:00",
+      "by": "Antigravity",
+      "note": "autorização registrada"
+    }
+  ]
+}

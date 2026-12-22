@@ -1,0 +1,31 @@
+{
+  "id": "M-F3.4",
+  "title": "F3.4 — Gomas, frutas e materiais orgânicos",
+  "order": 3.44,
+  "state": "PLANEJADA",
+  "objective": "Modelar gomas tridimensionais translúcidas, frutas realistas e materiais PBR orgânicos, com evidências visuais para revisão de Samuel antes da F3.5.",
+  "sourceLevel": "PLANEJAMENTO",
+  "agents": [],
+  "historical": false,
+  "dependencies": [
+    "M-F3.3"
+  ],
+  "evidence": [],
+  "conflicts": [],
+  "notes": "NÃO autorizada. Exige revisão visual de Samuel após a etapa anterior.",
+  "preflightCategories": [
+    "qualidade"
+  ],
+  "relatedErrors": [],
+  "approvalIds": [],
+  "humanReview": {
+    "status": "NAO_APLICAVEL"
+  },
+  "authorization": {
+    "status": "NAO_AUTORIZADA"
+  },
+  "technical": {},
+  "rev": 1,
+  "updatedAt": "2026-12-17T11:03:49-03:00",
+  "updatedBy": "Antigravity"
+}

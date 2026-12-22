@@ -1,0 +1,42 @@
+{
+  "id": "REQ-AMB",
+  "title": "Integração total do produto tridimensional ao ambiente do site (sem fundo retangular ou moldura)",
+  "category": "AMB",
+  "source": "Samuel Tarif, PRM-0016 (2026-12-17 11:44 BRT)",
+  "universal": true,
+  "items": [
+    {
+      "id": "REQ-AMB-01",
+      "text": "O produto tridimensional deve parecer fisicamente presente dentro do ambiente do site, com fundo contínuo de ponta a ponta",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-AMB-02",
+      "text": "Proibido apresentar o produto principal dentro de fotografias retangulares com fundo próprio, cartões, molduras, caixas decorativas, cantos arredondados, blocos com limites visíveis ou canvas com bordas perceptíveis",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-AMB-03",
+      "text": "Exigir iluminação coerente, sombras de contato naturais, reflexos coerentes com o ambiente, transparência do frasco e refração visualmente convincente",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-AMB-04",
+      "text": "Compor profundidade em múltiplos planos (1º, 2º e 3º planos), integração entre tipografia e produto, elementos ultrapassando limites das seções e continuidade visual durante a rolagem",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-AMB-05",
+      "text": "Critério válido inclusive para protótipos conceituais e provas visuais submetidas para aprovação de Samuel",
+      "mandatory": true,
+      "status": "PENDENTE"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T11:48:00-03:00",
+  "updatedBy": "Antigravity"
+}

@@ -1,0 +1,48 @@
+{
+  "modelId": "valve-demo",
+  "displayName": "Válvula de Controle Conceitual Série V-08",
+  "demonstrativeOnly": true,
+  "certifiedStandard": null,
+  "disclaimer": "Equipamento industrial conceitual demonstrativo desenvolvido exclusivamente para prova de conceito CAD-to-Web (FreeCAD -> Blender -> Three.js), montagem animada e VFX. Sem certificação dimensional, de pressão ou normativa.",
+  "units": "mm",
+  "targetThreeUnits": "m",
+  "mmToMetersFactor": 0.001,
+  "paramsMm": {
+    "bodyOuterRadiusMm": 44.0,
+    "bodyHeightMm": 88.0,
+    "barrelOuterRadiusMm": 29.0,
+    "barrelLengthMm": 164.0,
+    "boreRadiusMm": 17.5,
+    "chamberRadiusMm": 31.0,
+    "chamberHeightMm": 62.0,
+    "neckOuterRadiusMm": 24.0,
+    "neckTopZMm": 60.0,
+    "flangeOuterRadiusMm": 52.0,
+    "flangeThicknessMm": 16.0,
+    "flangeRaisedRadiusMm": 32.0,
+    "flangeBoltCircleRadiusMm": 38.0,
+    "flangeBoltHoleRadiusMm": 4.8,
+    "ballRadiusMm": 24.0,
+    "ballBoreRadiusMm": 14.5,
+    "stemRadiusMm": 7.8,
+    "stemBottomZMm": 21.0,
+    "stemTopZMm": 104.0,
+    "leverLengthMm": 122.0
+  },
+  "tessellation": {
+    "linearDeflectionMm": 0.025,
+    "angularDeflectionRad": 0.045,
+    "relative": false
+  },
+  "parts": [
+    { "name": "Valve_BodyCore", "label": "Corpo Principal Fundido", "material": "Mat_Valve_CastBronze", "explode": [0, 0, 0], "stage": [0.0, 0.10] },
+    { "name": "Valve_CutawayCap", "label": "Tampa Frontal de Inspeção", "material": "Mat_Valve_CastBronze", "explode": [0, 0, 0.165], "stage": [0.05, 0.40] },
+    { "name": "Valve_InletFlange", "label": "Contra-Flange Entrada (-X)", "material": "Mat_Inox_Escovado", "explode": [-0.085, 0, 0], "stage": [0.0, 0.30] },
+    { "name": "Valve_OutletFlange", "label": "Contra-Flange Saída (+X)", "material": "Mat_Inox_Escovado", "explode": [0.085, 0, 0], "stage": [0.0, 0.30] },
+    { "name": "Valve_SeatSeal", "label": "Anéis de Vedação EPDM/PTFE", "material": "Mat_Valve_Elastomer", "explode": [0, 0, 0.105], "stage": [0.42, 0.78] },
+    { "name": "Valve_ControlBall", "label": "Esfera de Controle Usinada", "material": "Mat_Inox_Polido", "explode": [0, 0, 0.048], "stage": [0.62, 1.0] },
+    { "name": "Valve_BonnetGland", "label": "Castelo & Porca Sextavada", "material": "Mat_Valve_MachinedBrass", "explode": [0, 0.068, 0], "stage": [0.35, 0.72] },
+    { "name": "Valve_ControlStem", "label": "Haste de Acionamento Inox", "material": "Mat_Inox_Polido", "explode": [0, 0.145, 0], "stage": [0.18, 0.58] },
+    { "name": "Valve_ActuatorWheel", "label": "Alavanca / Volante de Comando", "material": "Mat_Valve_GripRubber", "explode": [0, 0.195, 0], "stage": [0.0, 0.35] }
+  ]
+}

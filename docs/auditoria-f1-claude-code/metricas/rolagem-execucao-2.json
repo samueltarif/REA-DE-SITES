@@ -1,0 +1,291 @@
+{
+  "url": "http://127.0.0.1:3120/",
+  "quando": "2026-12-17T13:36:40.339Z",
+  "ferramenta": "Playwright 1.66 Chromium com janela (GPU física)",
+  "cenarios": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "mobile": false,
+      "runs": [
+        {
+          "label": "1a-navegacao-descida",
+          "frames": 298,
+          "durationMs": 5172,
+          "fpsAvg": 57.6,
+          "frameMsP50": 16.7,
+          "frameMsP95": 16.8,
+          "frameMsP99": 50.1,
+          "frameMsMax": 100.2,
+          "fpsMinInstant": 10,
+          "framesOver33ms": 3,
+          "framesOver50ms": 3,
+          "bodyBgAtEnd": "rgb(192, 240, 245)",
+          "hitches": [
+            {
+              "frameMs": 50.1,
+              "scrollY": 2280,
+              "glCompileMs": 0,
+              "glLinkMs": 0,
+              "glLinkStatusWaitMs": 0.2,
+              "texUploadMs": 0,
+              "programsLinked": 1,
+              "longTaskMs": 51
+            },
+            {
+              "frameMs": 100.2,
+              "scrollY": 2280,
+              "glCompileMs": 0,
+              "glLinkMs": 0,
+              "glLinkStatusWaitMs": 0,
+              "texUploadMs": 0,
+              "programsLinked": 1,
+              "longTaskMs": 162
+            },
+            {
+              "frameMs": 100.1,
+              "scrollY": 2320,
+              "glCompileMs": 0,
+              "glLinkMs": 0,
+              "glLinkStatusWaitMs": 0.3,
+              "texUploadMs": 0,
+              "programsLinked": 1,
+              "longTaskMs": 94
+            }
+          ]
+        },
+        {
+          "label": "1a-navegacao-subida",
+          "frames": 295,
+          "durationMs": 4922,
+          "fpsAvg": 59.9,
+          "frameMsP50": 16.7,
+          "frameMsP95": 16.8,
+          "frameMsP99": 16.9,
+          "frameMsMax": 17.1,
+          "fpsMinInstant": 58.5,
+          "framesOver33ms": 0,
+          "framesOver50ms": 0,
+          "bodyBgAtEnd": "rgb(253, 224, 71)",
+          "hitches": []
+        },
+        {
+          "label": "2a-passada-descida",
+          "frames": 296,
+          "durationMs": 4939,
+          "fpsAvg": 59.9,
+          "frameMsP50": 16.7,
+          "frameMsP95": 16.8,
+          "frameMsP99": 16.8,
+          "frameMsMax": 17,
+          "fpsMinInstant": 58.8,
+          "framesOver33ms": 0,
+          "framesOver50ms": 0,
+          "bodyBgAtEnd": "rgb(192, 240, 245)",
+          "hitches": []
+        },
+        {
+          "label": "2a-passada-subida",
+          "frames": 593,
+          "durationMs": 4939,
+          "fpsAvg": 120.1,
+          "frameMsP50": 0,
+          "frameMsP95": 16.8,
+          "frameMsP99": 16.8,
+          "frameMsMax": 17,
+          "fpsMinInstant": 58.8,
+          "framesOver33ms": 0,
+          "framesOver50ms": 0,
+          "bodyBgAtEnd": "rgb(253, 224, 71)",
+          "hitches": []
+        },
+        {
+          "label": "recarga-aquecida-descida",
+          "frames": 299,
+          "durationMs": 5173,
+          "fpsAvg": 57.8,
+          "frameMsP50": 16.7,
+          "frameMsP95": 16.8,
+          "frameMsP99": 33.3,
+          "frameMsMax": 100.2,
+          "fpsMinInstant": 10,
+          "framesOver33ms": 2,
+          "framesOver50ms": 2,
+          "bodyBgAtEnd": "rgb(192, 240, 245)",
+          "hitches": [
+            {
+              "frameMs": 100.2,
+              "scrollY": 2320,
+              "glCompileMs": 0,
+              "glLinkMs": 0,
+              "glLinkStatusWaitMs": 0,
+              "texUploadMs": 0,
+              "programsLinked": 1,
+              "longTaskMs": 109
+            },
+            {
+              "frameMs": 100.1,
+              "scrollY": 2320,
+              "glCompileMs": 0,
+              "glLinkMs": 0,
+              "glLinkStatusWaitMs": 0.3,
+              "texUploadMs": 0,
+              "programsLinked": 1,
+              "longTaskMs": 92
+            }
+          ]
+        },
+        {
+          "label": "recarga-aquecida-subida",
+          "frames": 295,
+          "durationMs": 4922,
+          "fpsAvg": 59.9,
+          "frameMsP50": 16.7,
+          "frameMsP95": 16.8,
+          "frameMsP99": 16.8,
+          "frameMsMax": 16.9,
+          "fpsMinInstant": 59.2,
+          "framesOver33ms": 0,
+          "framesOver50ms": 0,
+          "bodyBgAtEnd": "rgb(253, 224, 71)",
+          "hitches": []
+        }
+      ],
+      "loadMs": 487,
+      "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "glAtLoad": {
+        "programsLinked": 10,
+        "compileMs": 2.5
+      }
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mobile": true,
+      "runs": [
+        {
+          "label": "1a-navegacao-descida",
+          "frames": 288,
+          "durationMs": 5022,
+          "fpsAvg": 57.3,
+          "frameMsP50": 16.7,
+          "frameMsP95": 16.8,
+          "frameMsP99": 16.9,
+          "frameMsMax": 216.8,
+          "fpsMinInstant": 4.6,
+          "framesOver33ms": 2,
+          "framesOver50ms": 1,
+          "bodyBgAtEnd": "rgb(192, 240, 245)",
+          "hitches": [
+            {
+              "frameMs": 216.8,
+              "scrollY": 2280,
+              "glCompileMs": 0,
+              "glLinkMs": 0,
+              "glLinkStatusWaitMs": 0.7,
+              "texUploadMs": 0,
+              "programsLinked": 2,
+              "longTaskMs": 212
+            }
+          ]
+        },
+        {
+          "label": "1a-navegacao-subida",
+          "frames": 577,
+          "durationMs": 4805,
+          "fpsAvg": 120.1,
+          "frameMsP50": 0,
+          "frameMsP95": 16.8,
+          "frameMsP99": 16.8,
+          "frameMsMax": 16.9,
+          "fpsMinInstant": 59.2,
+          "framesOver33ms": 0,
+          "framesOver50ms": 0,
+          "bodyBgAtEnd": "rgb(253, 224, 71)",
+          "hitches": []
+        },
+        {
+          "label": "2a-passada-descida",
+          "frames": 866,
+          "durationMs": 4805,
+          "fpsAvg": 180.2,
+          "frameMsP50": 0,
+          "frameMsP95": 16.8,
+          "frameMsP99": 16.8,
+          "frameMsMax": 16.9,
+          "fpsMinInstant": 59.2,
+          "framesOver33ms": 0,
+          "framesOver50ms": 0,
+          "bodyBgAtEnd": "rgb(192, 240, 245)",
+          "hitches": []
+        },
+        {
+          "label": "2a-passada-subida",
+          "frames": 287,
+          "durationMs": 4789,
+          "fpsAvg": 59.9,
+          "frameMsP50": 16.7,
+          "frameMsP95": 16.8,
+          "frameMsP99": 16.9,
+          "frameMsMax": 17,
+          "fpsMinInstant": 58.8,
+          "framesOver33ms": 0,
+          "framesOver50ms": 0,
+          "bodyBgAtEnd": "rgb(253, 224, 71)",
+          "hitches": []
+        },
+        {
+          "label": "recarga-aquecida-descida",
+          "frames": 288,
+          "durationMs": 4856,
+          "fpsAvg": 59.3,
+          "frameMsP50": 16.7,
+          "frameMsP95": 16.8,
+          "frameMsP99": 18.4,
+          "frameMsMax": 62.8,
+          "fpsMinInstant": 15.9,
+          "framesOver33ms": 1,
+          "framesOver50ms": 1,
+          "bodyBgAtEnd": "rgb(192, 240, 245)",
+          "hitches": [
+            {
+              "frameMs": 62.8,
+              "scrollY": 7040,
+              "glCompileMs": 0,
+              "glLinkMs": 0,
+              "glLinkStatusWaitMs": 0,
+              "texUploadMs": 0,
+              "programsLinked": 0,
+              "longTaskMs": 0
+            }
+          ]
+        },
+        {
+          "label": "recarga-aquecida-subida",
+          "frames": 575,
+          "durationMs": 4789,
+          "fpsAvg": 120.1,
+          "frameMsP50": 0,
+          "frameMsP95": 16.8,
+          "frameMsP99": 16.8,
+          "frameMsMax": 17.2,
+          "fpsMinInstant": 58.1,
+          "framesOver33ms": 0,
+          "framesOver50ms": 0,
+          "bodyBgAtEnd": "rgb(253, 224, 71)",
+          "hitches": []
+        }
+      ],
+      "loadMs": 1483,
+      "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "glAtLoad": {
+        "programsLinked": 9,
+        "compileMs": 3.5
+      }
+    }
+  ]
+}

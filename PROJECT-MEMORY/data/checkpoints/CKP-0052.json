@@ -1,0 +1,42 @@
+{
+  "id": "CKP-0052",
+  "mission": "M-F3.4",
+  "agent": "Antigravity",
+  "at": "2026-12-17T17:02:12-03:00",
+  "kind": "MANUAL",
+  "step": "M-F3.4 concluida tecnicamente; aguardando revisao visual de Samuel Tarif",
+  "done": [],
+  "pending": [],
+  "tests": [],
+  "resumePoint": "Se Samuel aprovar M-F3.4 e autorizar F3.5 (liquidos, particulas e efeitos especiais), registrar APR e iniciar F3.5; se pedir ajustes em /lab/vitaminas, aplicar antes de prosseguir",
+  "notes": "",
+  "activeWork": [],
+  "memoryRevision": 305,
+  "dataHash": "b1c444ec649698c1",
+  "files": [
+    {
+      "path": "docs/missao-f3-4-organicos/00-RESUMO-EXECUTIVO.md",
+      "exists": true,
+      "kind": "file",
+      "bytes": 3333,
+      "sha256": "447bb72756fbc86857a825762807ffa4ba0efdd53360639bf179fc27a2131e67"
+    },
+    {
+      "path": "docs/missao-f3-4-organicos/galeria.html",
+      "exists": true,
+      "kind": "file",
+      "bytes": 7249468,
+      "sha256": "f8924234c2ca79b77c2e242b4eb51aa7811bc273d1abed58f814959d0fa032a6"
+    },
+    {
+      "path": "premium-react-engine/src/app/lab/vitaminas/page.tsx",
+      "exists": true,
+      "kind": "file",
+      "bytes": 7640,
+      "sha256": "7e5176516b534fa68bba7f76721dd019da8f4cead8b8bfd9e540ed50ae97102c"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T17:02:12-03:00",
+  "updatedBy": "Antigravity"
+}

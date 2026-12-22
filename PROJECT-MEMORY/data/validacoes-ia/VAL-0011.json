@@ -1,0 +1,17 @@
+{
+  "id": "VAL-0011",
+  "mission": "M-F3.5",
+  "agent": "Claude Code",
+  "date": "2026-12-18T12:16:22-03:00",
+  "result": "PASS",
+  "evidence": [
+    "docs/missao-f3-5-vfx/00-RELATORIO-M-F3.5.md",
+    "docs/missao-f3-5-vfx/logs/regressao-final.log",
+    "docs/missao-f3-5-vfx/M-F3.5-evidencias.zip"
+  ],
+  "summary": "Build, typecheck, 23 unit, test:regressao 7/7 PASS (inclui vfx.mjs desktop e mobile emulado); 0 compilacoes na animacao; sem vazamento. Autoverificacao do executor, nao e aprovacao.",
+  "isHumanApproval": false,
+  "rev": 1,
+  "updatedAt": "2026-12-18T12:16:22-03:00",
+  "updatedBy": "Claude Code"
+}

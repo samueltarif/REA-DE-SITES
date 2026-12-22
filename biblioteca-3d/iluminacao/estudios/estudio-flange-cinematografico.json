@@ -1,0 +1,23 @@
+{
+  "id": "estudio-flange-cinematografico",
+  "engine": "BLENDER_EEVEE",
+  "viewTransform": "AgX",
+  "exposure": 0.15000000596046448,
+  "lights": [
+    {
+      "name": "Key_Softbox",
+      "energy": 14.0,
+      "sizeM": 0.35
+    },
+    {
+      "name": "Rim_Cool",
+      "energy": 11.0,
+      "sizeM": 0.22
+    },
+    {
+      "name": "Fill_Left",
+      "energy": 4.5,
+      "sizeM": 0.45
+    }
+  ]
+}

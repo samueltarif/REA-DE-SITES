@@ -1,0 +1,1724 @@
+{
+ "blend": "D:\\REA SITES\\biblioteca-3d\\modelos\\experimentais\\exp3-valve-upgraded.blend",
+ "blenderVersion": "5.3.1",
+ "scene": {
+  "engine": "CYCLES",
+  "viewTransform": "AgX",
+  "look": "AgX - Medium High Contrast",
+  "exposure": -0.10000000149011612,
+  "gamma": 1.0,
+  "displayDevice": "sRGB",
+  "unitScale": 1.0,
+  "resolution": [
+   1920,
+   1080
+  ],
+  "filmTransparent": false,
+  "cyclesSamples": 36
+ },
+ "world": {
+  "name": "World_studio_small_09_2k.001",
+  "graph": {
+   "nodes": [
+    {
+     "name": "Texture Coordinate",
+     "type": "ShaderNodeTexCoord"
+    },
+    {
+     "name": "Mapping",
+     "type": "ShaderNodeMapping",
+     "inputs": {
+      "Location": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Rotation": [
+       0.0,
+       0.0,
+       0.6981
+      ],
+      "Scale": [
+       1.0,
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "name": "Environment Texture",
+     "type": "ShaderNodeTexEnvironment"
+    },
+    {
+     "name": "Background",
+     "type": "ShaderNodeBackground",
+     "inputs": {
+      "Strength": 0.88
+     }
+    },
+    {
+     "name": "World Output",
+     "type": "ShaderNodeOutputWorld"
+    }
+   ],
+   "links": [
+    "Texture Coordinate.Generated -> Mapping.Vector",
+    "Mapping.Vector -> Environment Texture.Vector",
+    "Environment Texture.Color -> Background.Color",
+    "Background.Background -> World Output.Surface"
+   ]
+  }
+ },
+ "objects": [
+  {
+   "name": "Valve_BodyCore",
+   "parent": "Valve_Demo_Assembly",
+   "verts": 7913,
+   "edges": 16327,
+   "faces": 8434,
+   "tris": 8434,
+   "boundaryEdges": 7352,
+   "nonManifoldEdges": 0,
+   "wireEdges": 0,
+   "islands": 25,
+   "smoothFacesPct": 100.0,
+   "sharpEdges": 0,
+   "hasCustomNormals": false,
+   "uvLayers": [
+    "UVMap"
+   ],
+   "materials": [
+    "CC0_CastBronze"
+   ],
+   "modifiers": [],
+   "dimensions_m": [
+    0.164,
+    0.068,
+    0.108
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Valve_CutawayCap",
+   "parent": "Valve_Demo_Assembly",
+   "verts": 4524,
+   "edges": 9000,
+   "faces": 4492,
+   "tris": 4492,
+   "boundaryEdges": 4524,
+   "nonManifoldEdges": 0,
+   "wireEdges": 0,
+   "islands": 16,
+   "smoothFacesPct": 100.0,
+   "sharpEdges": 0,
+   "hasCustomNormals": false,
+   "uvLayers": [
+    "UVMap"
+   ],
+   "materials": [
+    "CC0_CastBronze"
+   ],
+   "modifiers": [],
+   "dimensions_m": [
+    0.164,
+    0.044,
+    0.088
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Valve_InletFlange",
+   "parent": "Valve_Demo_Assembly",
+   "verts": 9104,
+   "edges": 18136,
+   "faces": 9056,
+   "tris": 9056,
+   "boundaryEdges": 9104,
+   "nonManifoldEdges": 0,
+   "wireEdges": 0,
+   "islands": 44,
+   "smoothFacesPct": 100.0,
+   "sharpEdges": 0,
+   "hasCustomNormals": false,
+   "uvLayers": [
+    "UVMap"
+   ],
+   "materials": [
+    "CC0_InoxBrushed"
+   ],
+   "modifiers": [],
+   "dimensions_m": [
+    0.025,
+    0.104,
+    0.104
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Valve_OutletFlange",
+   "parent": "Valve_Demo_Assembly",
+   "verts": 9104,
+   "edges": 18136,
+   "faces": 9056,
+   "tris": 9056,
+   "boundaryEdges": 9104,
+   "nonManifoldEdges": 0,
+   "wireEdges": 0,
+   "islands": 44,
+   "smoothFacesPct": 100.0,
+   "sharpEdges": 0,
+   "hasCustomNormals": false,
+   "uvLayers": [
+    "UVMap"
+   ],
+   "materials": [
+    "CC0_InoxBrushed"
+   ],
+   "modifiers": [],
+   "dimensions_m": [
+    0.025,
+    0.104,
+    0.104
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Valve_SeatSeal",
+   "parent": "Valve_Demo_Assembly",
+   "verts": 4480,
+   "edges": 8960,
+   "faces": 4480,
+   "tris": 4480,
+   "boundaryEdges": 4480,
+   "nonManifoldEdges": 0,
+   "wireEdges": 0,
+   "islands": 8,
+   "smoothFacesPct": 100.0,
+   "sharpEdges": 0,
+   "hasCustomNormals": false,
+   "uvLayers": [
+    "UVMap"
+   ],
+   "materials": [
+    "CC0_EPDMSeal"
+   ],
+   "modifiers": [],
+   "dimensions_m": [
+    0.059,
+    0.055,
+    0.055
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Valve_ControlBall",
+   "parent": "Valve_Demo_Assembly",
+   "verts": 17319,
+   "edges": 50685,
+   "faces": 33370,
+   "tris": 33370,
+   "boundaryEdges": 1260,
+   "nonManifoldEdges": 0,
+   "wireEdges": 0,
+   "islands": 7,
+   "smoothFacesPct": 100.0,
+   "sharpEdges": 0,
+   "hasCustomNormals": false,
+   "uvLayers": [
+    "UVMap"
+   ],
+   "materials": [
+    "CC0_InoxPolished"
+   ],
+   "modifiers": [],
+   "dimensions_m": [
+    0.0382,
+    0.048,
+    0.0478
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Valve_BonnetGland",
+   "parent": "Valve_Demo_Assembly",
+   "verts": 4936,
+   "edges": 10274,
+   "faces": 5344,
+   "tris": 5344,
+   "boundaryEdges": 4516,
+   "nonManifoldEdges": 0,
+   "wireEdges": 0,
+   "islands": 15,
+   "smoothFacesPct": 100.0,
+   "sharpEdges": 0,
+   "hasCustomNormals": false,
+   "uvLayers": [
+    "UVMap"
+   ],
+   "materials": [
+    "CC0_MachinedBrass"
+   ],
+   "modifiers": [],
+   "dimensions_m": [
+    0.054,
+    0.0468,
+    0.032
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Valve_ControlStem",
+   "parent": "Valve_Demo_Assembly",
+   "verts": 3384,
+   "edges": 6750,
+   "faces": 3372,
+   "tris": 3372,
+   "boundaryEdges": 3384,
+   "nonManifoldEdges": 0,
+   "wireEdges": 0,
+   "islands": 12,
+   "smoothFacesPct": 100.0,
+   "sharpEdges": 0,
+   "hasCustomNormals": false,
+   "uvLayers": [
+    "UVMap"
+   ],
+   "materials": [
+    "CC0_InoxPolished"
+   ],
+   "modifiers": [],
+   "dimensions_m": [
+    0.022,
+    0.022,
+    0.0845
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Valve_ActuatorWheel",
+   "parent": "Valve_Demo_Assembly",
+   "verts": 2194,
+   "edges": 4654,
+   "faces": 2464,
+   "tris": 2464,
+   "boundaryEdges": 1916,
+   "nonManifoldEdges": 0,
+   "wireEdges": 0,
+   "islands": 6,
+   "smoothFacesPct": 100.0,
+   "sharpEdges": 0,
+   "hasCustomNormals": false,
+   "uvLayers": [
+    "UVMap"
+   ],
+   "materials": [
+    "CC0_RedGrip"
+   ],
+   "modifiers": [],
+   "dimensions_m": [
+    0.1375,
+    0.031,
+    0.014
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Studio_Cyclorama",
+   "parent": null,
+   "verts": 169,
+   "edges": 312,
+   "faces": 144,
+   "tris": 288,
+   "boundaryEdges": 48,
+   "nonManifoldEdges": 0,
+   "wireEdges": 0,
+   "islands": 1,
+   "smoothFacesPct": 100.0,
+   "sharpEdges": 0,
+   "hasCustomNormals": false,
+   "uvLayers": [],
+   "materials": [
+    "Mat_Cyclorama.001"
+   ],
+   "modifiers": [],
+   "dimensions_m": [
+    5.9205,
+    5.117,
+    2.6642
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "name": "Exp3_Key",
+   "type": "AREA",
+   "energy_W": 5.5,
+   "color": [
+    1.0,
+    0.96,
+    0.9
+   ],
+   "size": 0.5437222123146057,
+   "location": [
+    0.4314,
+    -0.3927,
+    0.4559
+   ]
+  },
+  {
+   "name": "Exp3_Rim",
+   "type": "AREA",
+   "energy_W": 7.5,
+   "color": [
+    0.84,
+    0.92,
+    1.0
+   ],
+   "size": 0.3624814748764038,
+   "location": [
+    -0.3842,
+    0.3927,
+    0.3351
+   ]
+  },
+  {
+   "name": "Exp3_Fill",
+   "type": "AREA",
+   "energy_W": 2.5,
+   "color": [
+    0.94,
+    0.96,
+    1.0
+   ],
+   "size": 0.6343425512313843,
+   "location": [
+    -0.4144,
+    -0.3323,
+    0.1538
+   ]
+  }
+ ],
+ "cameras": [
+  {
+   "name": "ProductCam",
+   "lens_mm": 80.0,
+   "sensor": 36.0,
+   "dof": false,
+   "location": [
+    0.516,
+    -0.5437,
+    0.2505
+   ],
+   "active": false
+  },
+  {
+   "name": "ProductCam.001",
+   "lens_mm": 105.0,
+   "sensor": 36.0,
+   "dof": true,
+   "location": [
+    0.1958,
+    -0.2175,
+    0.1357
+   ],
+   "active": false
+  },
+  {
+   "name": "ProductCam.002",
+   "lens_mm": 85.0,
+   "sensor": 36.0,
+   "dof": false,
+   "location": [
+    0.3257,
+    -0.4591,
+    0.1689
+   ],
+   "active": false
+  },
+  {
+   "name": "ProductCam.003",
+   "lens_mm": 70.0,
+   "sensor": 36.0,
+   "dof": false,
+   "location": [
+    0.88,
+    -1.08,
+    0.56
+   ],
+   "active": true
+  }
+ ],
+ "materials": {
+  "CC0_CastBronze": {
+   "nodes": [
+    {
+     "name": "Material Output",
+     "type": "ShaderNodeOutputMaterial"
+    },
+    {
+     "name": "Principled BSDF",
+     "type": "ShaderNodeBsdfPrincipled",
+     "inputs": {
+      "Metallic": 0.94,
+      "IOR": 1.5,
+      "Alpha": 1.0,
+      "Thin Wall": 0.0,
+      "Diffuse Roughness": 0.0,
+      "Subsurface Weight": 0.0,
+      "Subsurface Radius": [
+       1.0,
+       0.2,
+       0.1
+      ],
+      "Subsurface Scale": 0.005,
+      "Subsurface Anisotropy": 0.0,
+      "Specular IOR Level": 0.5,
+      "Specular Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Anisotropic": 0.0,
+      "Anisotropic Rotation": 0.0,
+      "Tangent": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Transmission Weight": 0.0,
+      "Transmission Dispersion Scale": 0.0,
+      "Transmission Dispersion Abbe Number": 20.0,
+      "Coat Weight": 0.0,
+      "Coat Roughness": 0.03,
+      "Coat IOR": 1.5,
+      "Coat Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Coat Normal": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Sheen Weight": 0.0,
+      "Sheen Roughness": 0.5,
+      "Sheen Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Emission Color": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Emission Strength": 0.0,
+      "Thin Film Thickness": 0.0,
+      "Thin Film IOR": 1.33
+     }
+    },
+    {
+     "name": "Texture Coordinate",
+     "type": "ShaderNodeTexCoord"
+    },
+    {
+     "name": "Mapping",
+     "type": "ShaderNodeMapping",
+     "inputs": {
+      "Location": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Rotation": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Scale": [
+       8.0,
+       8.0,
+       8.0
+      ]
+     }
+    },
+    {
+     "name": "Image Texture",
+     "type": "ShaderNodeTexImage",
+     "image": "Metal008_2K-JPG_Color.jpg",
+     "colorspace": "sRGB",
+     "size": [
+      2048,
+      2048
+     ],
+     "source": "D:\\REA SITES\\biblioteca-3d\\texturas\\originais\\metal008\\Metal008_2K-JPG_Color.jpg",
+     "packed": false,
+     "projection": "BOX",
+     "interpolation": "Linear"
+    },
+    {
+     "name": "Mix",
+     "type": "ShaderNodeMix",
+     "data_type": "RGBA",
+     "blend_type": "MIX",
+     "inputs": {
+      "Factor_Float": 0.55,
+      "B_Color": [
+       0.48,
+       0.34,
+       0.2,
+       1.0
+      ]
+     }
+    },
+    {
+     "name": "Image Texture.001",
+     "type": "ShaderNodeTexImage",
+     "image": "Metal008_2K-JPG_Roughness.jpg",
+     "colorspace": "Non-Color",
+     "size": [
+      2048,
+      2048
+     ],
+     "source": "D:\\REA SITES\\biblioteca-3d\\texturas\\originais\\metal008\\Metal008_2K-JPG_Roughness.jpg",
+     "packed": false,
+     "projection": "BOX",
+     "interpolation": "Linear"
+    },
+    {
+     "name": "Map Range",
+     "type": "ShaderNodeMapRange",
+     "inputs": {
+      "From Min": 0.0,
+      "From Max": 1.0,
+      "To Min": 0.3,
+      "To Max": 0.46
+     }
+    },
+    {
+     "name": "Image Texture.002",
+     "type": "ShaderNodeTexImage",
+     "image": "Metal008_2K-JPG_NormalGL.jpg",
+     "colorspace": "Non-Color",
+     "size": [
+      2048,
+      2048
+     ],
+     "source": "D:\\REA SITES\\biblioteca-3d\\texturas\\originais\\metal008\\Metal008_2K-JPG_NormalGL.jpg",
+     "packed": false,
+     "projection": "BOX",
+     "interpolation": "Linear"
+    },
+    {
+     "name": "Normal Map",
+     "type": "ShaderNodeNormalMap",
+     "inputs": {
+      "Strength": 0.42
+     }
+    }
+   ],
+   "links": [
+    "Principled BSDF.BSDF -> Material Output.Surface",
+    "Texture Coordinate.Object -> Mapping.Vector",
+    "Mapping.Vector -> Image Texture.Vector",
+    "Image Texture.Color -> Mix.A_Color",
+    "Mix.Result_Color -> Principled BSDF.Base Color",
+    "Mapping.Vector -> Image Texture.001.Vector",
+    "Image Texture.001.Color -> Map Range.Value",
+    "Map Range.Result -> Principled BSDF.Roughness",
+    "Mapping.Vector -> Image Texture.002.Vector",
+    "Image Texture.002.Color -> Normal Map.Color",
+    "Normal Map.Normal -> Principled BSDF.Normal"
+   ]
+  },
+  "CC0_EPDMSeal": {
+   "nodes": [
+    {
+     "name": "Material Output",
+     "type": "ShaderNodeOutputMaterial"
+    },
+    {
+     "name": "Principled BSDF",
+     "type": "ShaderNodeBsdfPrincipled",
+     "inputs": {
+      "Metallic": 0.0,
+      "IOR": 1.5,
+      "Alpha": 1.0,
+      "Thin Wall": 0.0,
+      "Diffuse Roughness": 0.0,
+      "Subsurface Weight": 0.0,
+      "Subsurface Radius": [
+       1.0,
+       0.2,
+       0.1
+      ],
+      "Subsurface Scale": 0.005,
+      "Subsurface Anisotropy": 0.0,
+      "Specular IOR Level": 0.22,
+      "Specular Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Anisotropic": 0.0,
+      "Anisotropic Rotation": 0.0,
+      "Tangent": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Transmission Weight": 0.0,
+      "Transmission Dispersion Scale": 0.0,
+      "Transmission Dispersion Abbe Number": 20.0,
+      "Coat Weight": 0.0,
+      "Coat Roughness": 0.03,
+      "Coat IOR": 1.5,
+      "Coat Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Coat Normal": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Sheen Weight": 0.0,
+      "Sheen Roughness": 0.5,
+      "Sheen Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Emission Color": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Emission Strength": 0.0,
+      "Thin Film Thickness": 0.0,
+      "Thin Film IOR": 1.33
+     }
+    },
+    {
+     "name": "Texture Coordinate",
+     "type": "ShaderNodeTexCoord"
+    },
+    {
+     "name": "Mapping",
+     "type": "ShaderNodeMapping",
+     "inputs": {
+      "Location": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Rotation": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Scale": [
+       12.0,
+       12.0,
+       12.0
+      ]
+     }
+    },
+    {
+     "name": "Image Texture",
+     "type": "ShaderNodeTexImage",
+     "image": "Rubber001_2K-JPG_Color.jpg",
+     "colorspace": "sRGB",
+     "size": [
+      2048,
+      2048
+     ],
+     "source": "D:\\REA SITES\\biblioteca-3d\\texturas\\originais\\rubber001\\Rubber001_2K-JPG_Color.jpg",
+     "packed": false,
+     "projection": "BOX",
+     "interpolation": "Linear"
+    },
+    {
+     "name": "Mix",
+     "type": "ShaderNodeMix",
+     "data_type": "RGBA",
+     "blend_type": "MIX",
+     "inputs": {
+      "Factor_Float": 0.7,
+      "B_Color": [
+       0.035,
+       0.04,
+       0.045,
+       1.0
+      ]
+     }
+    },
+    {
+     "name": "Image Texture.001",
+     "type": "ShaderNodeTexImage",
+     "image": "Rubber001_2K-JPG_Roughness.jpg",
+     "colorspace": "Non-Color",
+     "size": [
+      2048,
+      2048
+     ],
+     "source": "D:\\REA SITES\\biblioteca-3d\\texturas\\originais\\rubber001\\Rubber001_2K-JPG_Roughness.jpg",
+     "packed": false,
+     "projection": "BOX",
+     "interpolation": "Linear"
+    },
+    {
+     "name": "Map Range",
+     "type": "ShaderNodeMapRange",
+     "inputs": {
+      "From Min": 0.0,
+      "From Max": 1.0,
+      "To Min": 0.8,
+      "To Max": 0.94
+     }
+    },
+    {
+     "name": "Image Texture.002",
+     "type": "ShaderNodeTexImage",
+     "image": "Rubber001_2K-JPG_NormalGL.jpg",
+     "colorspace": "Non-Color",
+     "size": [
+      2048,
+      2048
+     ],
+     "source": "D:\\REA SITES\\biblioteca-3d\\texturas\\originais\\rubber001\\Rubber001_2K-JPG_NormalGL.jpg",
+     "packed": false,
+     "projection": "BOX",
+     "interpolation": "Linear"
+    },
+    {
+     "name": "Normal Map",
+     "type": "ShaderNodeNormalMap",
+     "inputs": {
+      "Strength": 0.3
+     }
+    }
+   ],
+   "links": [
+    "Principled BSDF.BSDF -> Material Output.Surface",
+    "Texture Coordinate.Object -> Mapping.Vector",
+    "Mapping.Vector -> Image Texture.Vector",
+    "Image Texture.Color -> Mix.A_Color",
+    "Mix.Result_Color -> Principled BSDF.Base Color",
+    "Mapping.Vector -> Image Texture.001.Vector",
+    "Image Texture.001.Color -> Map Range.Value",
+    "Map Range.Result -> Principled BSDF.Roughness",
+    "Mapping.Vector -> Image Texture.002.Vector",
+    "Image Texture.002.Color -> Normal Map.Color",
+    "Normal Map.Normal -> Principled BSDF.Normal"
+   ]
+  },
+  "CC0_InoxBrushed": {
+   "nodes": [
+    {
+     "name": "Material Output",
+     "type": "ShaderNodeOutputMaterial"
+    },
+    {
+     "name": "Principled BSDF",
+     "type": "ShaderNodeBsdfPrincipled",
+     "inputs": {
+      "Metallic": 1.0,
+      "IOR": 1.5,
+      "Alpha": 1.0,
+      "Thin Wall": 0.0,
+      "Diffuse Roughness": 0.0,
+      "Subsurface Weight": 0.0,
+      "Subsurface Radius": [
+       1.0,
+       0.2,
+       0.1
+      ],
+      "Subsurface Scale": 0.005,
+      "Subsurface Anisotropy": 0.0,
+      "Specular IOR Level": 0.5,
+      "Specular Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Anisotropic": 0.55,
+      "Anisotropic Rotation": 0.0,
+      "Tangent": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Transmission Weight": 0.0,
+      "Transmission Dispersion Scale": 0.0,
+      "Transmission Dispersion Abbe Number": 20.0,
+      "Coat Weight": 0.0,
+      "Coat Roughness": 0.03,
+      "Coat IOR": 1.5,
+      "Coat Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Coat Normal": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Sheen Weight": 0.0,
+      "Sheen Roughness": 0.5,
+      "Sheen Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Emission Color": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Emission Strength": 0.0,
+      "Thin Film Thickness": 0.0,
+      "Thin Film IOR": 1.33
+     }
+    },
+    {
+     "name": "Texture Coordinate",
+     "type": "ShaderNodeTexCoord"
+    },
+    {
+     "name": "Mapping",
+     "type": "ShaderNodeMapping",
+     "inputs": {
+      "Location": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Rotation": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Scale": [
+       10.0,
+       10.0,
+       10.0
+      ]
+     }
+    },
+    {
+     "name": "Image Texture",
+     "type": "ShaderNodeTexImage",
+     "image": "Metal049A_2K-JPG_Color.jpg",
+     "colorspace": "sRGB",
+     "size": [
+      2048,
+      2048
+     ],
+     "source": "D:\\REA SITES\\biblioteca-3d\\texturas\\originais\\metal049a\\Metal049A_2K-JPG_Color.jpg",
+     "packed": false,
+     "projection": "BOX",
+     "interpolation": "Linear"
+    },
+    {
+     "name": "Image Texture.001",
+     "type": "ShaderNodeTexImage",
+     "image": "Metal049A_2K-JPG_Roughness.jpg",
+     "colorspace": "Non-Color",
+     "size": [
+      2048,
+      2048
+     ],
+     "source": "D:\\REA SITES\\biblioteca-3d\\texturas\\originais\\metal049a\\Metal049A_2K-JPG_Roughness.jpg",
+     "packed": false,
+     "projection": "BOX",
+     "interpolation": "Linear"
+    },
+    {
+     "name": "Map Range",
+     "type": "ShaderNodeMapRange",
+     "inputs": {
+      "From Min": 0.0,
+      "From Max": 1.0,
+      "To Min": 0.22,
+      "To Max": 0.38
+     }
+    },
+    {
+     "name": "Image Texture.002",
+     "type": "ShaderNodeTexImage",
+     "image": "Metal049A_2K-JPG_NormalGL.jpg",
+     "colorspace": "Non-Color",
+     "size": [
+      2048,
+      2048
+     ],
+     "source": "D:\\REA SITES\\biblioteca-3d\\texturas\\originais\\metal049a\\Metal049A_2K-JPG_NormalGL.jpg",
+     "packed": false,
+     "projection": "BOX",
+     "interpolation": "Linear"
+    },
+    {
+     "name": "Normal Map",
+     "type": "ShaderNodeNormalMap",
+     "inputs": {
+      "Strength": 0.32
+     }
+    }
+   ],
+   "links": [
+    "Principled BSDF.BSDF -> Material Output.Surface",
+    "Texture Coordinate.Object -> Mapping.Vector",
+    "Mapping.Vector -> Image Texture.Vector",
+    "Image Texture.Color -> Principled BSDF.Base Color",
+    "Mapping.Vector -> Image Texture.001.Vector",
+    "Image Texture.001.Color -> Map Range.Value",
+    "Map Range.Result -> Principled BSDF.Roughness",
+    "Mapping.Vector -> Image Texture.002.Vector",
+    "Image Texture.002.Color -> Normal Map.Color",
+    "Normal Map.Normal -> Principled BSDF.Normal"
+   ]
+  },
+  "CC0_InoxPolished": {
+   "nodes": [
+    {
+     "name": "Material Output",
+     "type": "ShaderNodeOutputMaterial"
+    },
+    {
+     "name": "Principled BSDF",
+     "type": "ShaderNodeBsdfPrincipled",
+     "inputs": {
+      "Metallic": 1.0,
+      "IOR": 1.5,
+      "Alpha": 1.0,
+      "Thin Wall": 0.0,
+      "Diffuse Roughness": 0.0,
+      "Subsurface Weight": 0.0,
+      "Subsurface Radius": [
+       1.0,
+       0.2,
+       0.1
+      ],
+      "Subsurface Scale": 0.005,
+      "Subsurface Anisotropy": 0.0,
+      "Specular IOR Level": 0.5,
+      "Specular Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Anisotropic": 0.22,
+      "Anisotropic Rotation": 0.0,
+      "Tangent": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Transmission Weight": 0.0,
+      "Transmission Dispersion Scale": 0.0,
+      "Transmission Dispersion Abbe Number": 20.0,
+      "Coat Weight": 0.0,
+      "Coat Roughness": 0.03,
+      "Coat IOR": 1.5,
+      "Coat Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Coat Normal": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Sheen Weight": 0.0,
+      "Sheen Roughness": 0.5,
+      "Sheen Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Emission Color": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Emission Strength": 0.0,
+      "Thin Film Thickness": 0.0,
+      "Thin Film IOR": 1.33
+     }
+    },
+    {
+     "name": "Texture Coordinate",
+     "type": "ShaderNodeTexCoord"
+    },
+    {
+     "name": "Mapping",
+     "type": "ShaderNodeMapping",
+     "inputs": {
+      "Location": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Rotation": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Scale": [
+       8.0,
+       8.0,
+       8.0
+      ]
+     }
+    },
+    {
+     "name": "Image Texture",
+     "type": "ShaderNodeTexImage",
+     "image": "Metal032_2K-JPG_Color.jpg",
+     "colorspace": "sRGB",
+     "size": [
+      2048,
+      2048
+     ],
+     "source": "D:\\REA SITES\\biblioteca-3d\\texturas\\originais\\metal032\\Metal032_2K-JPG_Color.jpg",
+     "packed": false,
+     "projection": "BOX",
+     "interpolation": "Linear"
+    },
+    {
+     "name": "Image Texture.001",
+     "type": "ShaderNodeTexImage",
+     "image": "Metal032_2K-JPG_Roughness.jpg",
+     "colorspace": "Non-Color",
+     "size": [
+      2048,
+      2048
+     ],
+     "source": "D:\\REA SITES\\biblioteca-3d\\texturas\\originais\\metal032\\Metal032_2K-JPG_Roughness.jpg",
+     "packed": false,
+     "projection": "BOX",
+     "interpolation": "Linear"
+    },
+    {
+     "name": "Map Range",
+     "type": "ShaderNodeMapRange",
+     "inputs": {
+      "From Min": 0.0,
+      "From Max": 1.0,
+      "To Min": 0.12,
+      "To Max": 0.22
+     }
+    },
+    {
+     "name": "Image Texture.002",
+     "type": "ShaderNodeTexImage",
+     "image": "Metal032_2K-JPG_NormalGL.jpg",
+     "colorspace": "Non-Color",
+     "size": [
+      2048,
+      2048
+     ],
+     "source": "D:\\REA SITES\\biblioteca-3d\\texturas\\originais\\metal032\\Metal032_2K-JPG_NormalGL.jpg",
+     "packed": false,
+     "projection": "BOX",
+     "interpolation": "Linear"
+    },
+    {
+     "name": "Normal Map",
+     "type": "ShaderNodeNormalMap",
+     "inputs": {
+      "Strength": 0.16
+     }
+    }
+   ],
+   "links": [
+    "Principled BSDF.BSDF -> Material Output.Surface",
+    "Texture Coordinate.Object -> Mapping.Vector",
+    "Mapping.Vector -> Image Texture.Vector",
+    "Image Texture.Color -> Principled BSDF.Base Color",
+    "Mapping.Vector -> Image Texture.001.Vector",
+    "Image Texture.001.Color -> Map Range.Value",
+    "Map Range.Result -> Principled BSDF.Roughness",
+    "Mapping.Vector -> Image Texture.002.Vector",
+    "Image Texture.002.Color -> Normal Map.Color",
+    "Normal Map.Normal -> Principled BSDF.Normal"
+   ]
+  },
+  "CC0_MachinedBrass": {
+   "nodes": [
+    {
+     "name": "Material Output",
+     "type": "ShaderNodeOutputMaterial"
+    },
+    {
+     "name": "Principled BSDF",
+     "type": "ShaderNodeBsdfPrincipled",
+     "inputs": {
+      "Metallic": 1.0,
+      "IOR": 1.5,
+      "Alpha": 1.0,
+      "Thin Wall": 0.0,
+      "Diffuse Roughness": 0.0,
+      "Subsurface Weight": 0.0,
+      "Subsurface Radius": [
+       1.0,
+       0.2,
+       0.1
+      ],
+      "Subsurface Scale": 0.005,
+      "Subsurface Anisotropy": 0.0,
+      "Specular IOR Level": 0.5,
+      "Specular Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Anisotropic": 0.35,
+      "Anisotropic Rotation": 0.0,
+      "Tangent": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Transmission Weight": 0.0,
+      "Transmission Dispersion Scale": 0.0,
+      "Transmission Dispersion Abbe Number": 20.0,
+      "Coat Weight": 0.0,
+      "Coat Roughness": 0.03,
+      "Coat IOR": 1.5,
+      "Coat Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Coat Normal": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Sheen Weight": 0.0,
+      "Sheen Roughness": 0.5,
+      "Sheen Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Emission Color": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Emission Strength": 0.0,
+      "Thin Film Thickness": 0.0,
+      "Thin Film IOR": 1.33
+     }
+    },
+    {
+     "name": "Texture Coordinate",
+     "type": "ShaderNodeTexCoord"
+    },
+    {
+     "name": "Mapping",
+     "type": "ShaderNodeMapping",
+     "inputs": {
+      "Location": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Rotation": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Scale": [
+       10.0,
+       10.0,
+       10.0
+      ]
+     }
+    },
+    {
+     "name": "Image Texture",
+     "type": "ShaderNodeTexImage",
+     "image": "Metal048A_2K-JPG_Color.jpg",
+     "colorspace": "sRGB",
+     "size": [
+      2048,
+      2048
+     ],
+     "source": "D:\\REA SITES\\biblioteca-3d\\texturas\\originais\\metal048a\\Metal048A_2K-JPG_Color.jpg",
+     "packed": false,
+     "projection": "BOX",
+     "interpolation": "Linear"
+    },
+    {
+     "name": "Mix",
+     "type": "ShaderNodeMix",
+     "data_type": "RGBA",
+     "blend_type": "MIX",
+     "inputs": {
+      "Factor_Float": 0.45,
+      "B_Color": [
+       0.76,
+       0.56,
+       0.26,
+       1.0
+      ]
+     }
+    },
+    {
+     "name": "Image Texture.001",
+     "type": "ShaderNodeTexImage",
+     "image": "Metal048A_2K-JPG_Roughness.jpg",
+     "colorspace": "Non-Color",
+     "size": [
+      2048,
+      2048
+     ],
+     "source": "D:\\REA SITES\\biblioteca-3d\\texturas\\originais\\metal048a\\Metal048A_2K-JPG_Roughness.jpg",
+     "packed": false,
+     "projection": "BOX",
+     "interpolation": "Linear"
+    },
+    {
+     "name": "Map Range",
+     "type": "ShaderNodeMapRange",
+     "inputs": {
+      "From Min": 0.0,
+      "From Max": 1.0,
+      "To Min": 0.18,
+      "To Max": 0.32
+     }
+    },
+    {
+     "name": "Image Texture.002",
+     "type": "ShaderNodeTexImage",
+     "image": "Metal048A_2K-JPG_NormalGL.jpg",
+     "colorspace": "Non-Color",
+     "size": [
+      2048,
+      2048
+     ],
+     "source": "D:\\REA SITES\\biblioteca-3d\\texturas\\originais\\metal048a\\Metal048A_2K-JPG_NormalGL.jpg",
+     "packed": false,
+     "projection": "BOX",
+     "interpolation": "Linear"
+    },
+    {
+     "name": "Normal Map",
+     "type": "ShaderNodeNormalMap",
+     "inputs": {
+      "Strength": 0.3
+     }
+    }
+   ],
+   "links": [
+    "Principled BSDF.BSDF -> Material Output.Surface",
+    "Texture Coordinate.Object -> Mapping.Vector",
+    "Mapping.Vector -> Image Texture.Vector",
+    "Image Texture.Color -> Mix.A_Color",
+    "Mix.Result_Color -> Principled BSDF.Base Color",
+    "Mapping.Vector -> Image Texture.001.Vector",
+    "Image Texture.001.Color -> Map Range.Value",
+    "Map Range.Result -> Principled BSDF.Roughness",
+    "Mapping.Vector -> Image Texture.002.Vector",
+    "Image Texture.002.Color -> Normal Map.Color",
+    "Normal Map.Normal -> Principled BSDF.Normal"
+   ]
+  },
+  "CC0_RedGrip": {
+   "nodes": [
+    {
+     "name": "Material Output",
+     "type": "ShaderNodeOutputMaterial"
+    },
+    {
+     "name": "Principled BSDF",
+     "type": "ShaderNodeBsdfPrincipled",
+     "inputs": {
+      "Metallic": 0.0,
+      "IOR": 1.5,
+      "Alpha": 1.0,
+      "Thin Wall": 0.0,
+      "Diffuse Roughness": 0.0,
+      "Subsurface Weight": 0.0,
+      "Subsurface Radius": [
+       1.0,
+       0.2,
+       0.1
+      ],
+      "Subsurface Scale": 0.005,
+      "Subsurface Anisotropy": 0.0,
+      "Specular IOR Level": 0.34,
+      "Specular Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Anisotropic": 0.0,
+      "Anisotropic Rotation": 0.0,
+      "Tangent": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Transmission Weight": 0.0,
+      "Transmission Dispersion Scale": 0.0,
+      "Transmission Dispersion Abbe Number": 20.0,
+      "Coat Weight": 0.0,
+      "Coat Roughness": 0.03,
+      "Coat IOR": 1.5,
+      "Coat Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Coat Normal": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Sheen Weight": 0.0,
+      "Sheen Roughness": 0.5,
+      "Sheen Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Emission Color": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Emission Strength": 0.0,
+      "Thin Film Thickness": 0.0,
+      "Thin Film IOR": 1.33
+     }
+    },
+    {
+     "name": "Texture Coordinate",
+     "type": "ShaderNodeTexCoord"
+    },
+    {
+     "name": "Mapping",
+     "type": "ShaderNodeMapping",
+     "inputs": {
+      "Location": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Rotation": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Scale": [
+       10.0,
+       10.0,
+       10.0
+      ]
+     }
+    },
+    {
+     "name": "Image Texture",
+     "type": "ShaderNodeTexImage",
+     "image": "Plastic013A_2K-JPG_Color.jpg",
+     "colorspace": "sRGB",
+     "size": [
+      2048,
+      2048
+     ],
+     "source": "D:\\REA SITES\\biblioteca-3d\\texturas\\originais\\plastic013a\\Plastic013A_2K-JPG_Color.jpg",
+     "packed": false,
+     "projection": "BOX",
+     "interpolation": "Linear"
+    },
+    {
+     "name": "Mix",
+     "type": "ShaderNodeMix",
+     "data_type": "RGBA",
+     "blend_type": "MIX",
+     "inputs": {
+      "Factor_Float": 0.96,
+      "B_Color": [
+       0.24,
+       0.012,
+       0.012,
+       1.0
+      ]
+     }
+    },
+    {
+     "name": "Image Texture.001",
+     "type": "ShaderNodeTexImage",
+     "image": "Plastic013A_2K-JPG_Roughness.jpg",
+     "colorspace": "Non-Color",
+     "size": [
+      2048,
+      2048
+     ],
+     "source": "D:\\REA SITES\\biblioteca-3d\\texturas\\originais\\plastic013a\\Plastic013A_2K-JPG_Roughness.jpg",
+     "packed": false,
+     "projection": "BOX",
+     "interpolation": "Linear"
+    },
+    {
+     "name": "Map Range",
+     "type": "ShaderNodeMapRange",
+     "inputs": {
+      "From Min": 0.0,
+      "From Max": 1.0,
+      "To Min": 0.38,
+      "To Max": 0.56
+     }
+    },
+    {
+     "name": "Image Texture.002",
+     "type": "ShaderNodeTexImage",
+     "image": "Plastic013A_2K-JPG_NormalGL.jpg",
+     "colorspace": "Non-Color",
+     "size": [
+      2048,
+      2048
+     ],
+     "source": "D:\\REA SITES\\biblioteca-3d\\texturas\\originais\\plastic013a\\Plastic013A_2K-JPG_NormalGL.jpg",
+     "packed": false,
+     "projection": "BOX",
+     "interpolation": "Linear"
+    },
+    {
+     "name": "Normal Map",
+     "type": "ShaderNodeNormalMap",
+     "inputs": {
+      "Strength": 0.25
+     }
+    }
+   ],
+   "links": [
+    "Principled BSDF.BSDF -> Material Output.Surface",
+    "Texture Coordinate.Object -> Mapping.Vector",
+    "Mapping.Vector -> Image Texture.Vector",
+    "Image Texture.Color -> Mix.A_Color",
+    "Mix.Result_Color -> Principled BSDF.Base Color",
+    "Mapping.Vector -> Image Texture.001.Vector",
+    "Image Texture.001.Color -> Map Range.Value",
+    "Map Range.Result -> Principled BSDF.Roughness",
+    "Mapping.Vector -> Image Texture.002.Vector",
+    "Image Texture.002.Color -> Normal Map.Color",
+    "Normal Map.Normal -> Principled BSDF.Normal"
+   ]
+  },
+  "Mat_Cyclorama.001": {
+   "nodes": [
+    {
+     "name": "Principled BSDF",
+     "type": "ShaderNodeBsdfPrincipled",
+     "inputs": {
+      "Base Color": [
+       0.012,
+       0.014,
+       0.018,
+       1.0
+      ],
+      "Metallic": 0.0,
+      "Roughness": 0.72,
+      "IOR": 1.5,
+      "Alpha": 1.0,
+      "Thin Wall": 0.0,
+      "Normal": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Diffuse Roughness": 0.0,
+      "Subsurface Weight": 0.0,
+      "Subsurface Radius": [
+       1.0,
+       0.2,
+       0.1
+      ],
+      "Subsurface Scale": 0.005,
+      "Subsurface Anisotropy": 0.0,
+      "Specular IOR Level": 0.18,
+      "Specular Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Anisotropic": 0.0,
+      "Anisotropic Rotation": 0.0,
+      "Tangent": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Transmission Weight": 0.0,
+      "Transmission Dispersion Scale": 0.0,
+      "Transmission Dispersion Abbe Number": 20.0,
+      "Coat Weight": 0.0,
+      "Coat Roughness": 0.03,
+      "Coat IOR": 1.5,
+      "Coat Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Coat Normal": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Sheen Weight": 0.0,
+      "Sheen Roughness": 0.5,
+      "Sheen Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Emission Color": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Emission Strength": 0.0,
+      "Thin Film Thickness": 0.0,
+      "Thin Film IOR": 1.33
+     }
+    },
+    {
+     "name": "Material Output",
+     "type": "ShaderNodeOutputMaterial"
+    }
+   ],
+   "links": [
+    "Principled BSDF.BSDF -> Material Output.Surface"
+   ]
+  }
+ }
+}

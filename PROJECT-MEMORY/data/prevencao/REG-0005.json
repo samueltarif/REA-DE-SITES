@@ -1,0 +1,33 @@
+{
+  "id": "REG-0005",
+  "title": "Geometria CAD",
+  "categories": [
+    "geometria",
+    "cad"
+  ],
+  "cares": [
+    "Weld antes de decimar",
+    "Normais ponderadas e sharp só em arestas reais",
+    "Tangentes válidas",
+    "Sem triângulos degenerados",
+    "Conferir paridade dimensional"
+  ],
+  "errors": [
+    "ERR-0008",
+    "ERR-0009",
+    "ERR-0010",
+    "ERR-0028"
+  ],
+  "tests": [
+    "TST-0001",
+    "TST-0102"
+  ],
+  "files": [
+    "3d-toolchain/scripts/experiments/exp2_industrial_cad.py",
+    "3d-toolchain/scripts/run_pipeline.py"
+  ],
+  "missions": [],
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:50-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

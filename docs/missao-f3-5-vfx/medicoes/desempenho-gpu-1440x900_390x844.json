@@ -1,0 +1,424 @@
+{
+ "mode": "gpu",
+ "note": "390/360 = emulação de viewport móvel sobre a GPU do notebook; não representa aparelho físico.",
+ "runs": {
+  "1440x900": {
+   "net": {
+    "total": 8519217,
+    "byType": {
+     "html": 10928,
+     "css": 6577,
+     "js": 568456,
+     "woff2": 44844,
+     "svg": 1724,
+     "gltf": 1206,
+     "glb": 1278756,
+     "hdr": 6313247,
+     "bin": 91629,
+     "wasm": 63855,
+     "png": 137995
+    },
+    "files": [
+     [
+      "/_next/static/chunks/b536a0f1-7376c893d88ce946.js",
+      169468
+     ],
+     [
+      "/models/s-tarif/s-tarif-desktop.glb",
+      1278756
+     ],
+     [
+      "/hdr/studio_small_09_2k.hdr",
+      6313247
+     ],
+     [
+      "/models/s-tarif/textures/goma_micro_normal.png",
+      102210
+     ]
+    ],
+    "totalMB": 8.12
+   },
+   "frioCarregamentoMs": 1433,
+   "frioModeloVisivelMs": 1718,
+   "frio-primeiros-4s": {
+    "frames": 175,
+    "seconds": 4.03,
+    "fpsAvg": 43.4,
+    "fpsMin1s": null,
+    "p50": 17.9,
+    "p95": 36.4,
+    "p99": 54.1,
+    "max": 267.1,
+    "over50": 2,
+    "over100": 1,
+    "worstWindowFps": 32
+   },
+   "ocioso": {
+    "frames": 414,
+    "seconds": 7.99,
+    "fpsAvg": 51.8,
+    "fpsMin1s": null,
+    "p50": 17.9,
+    "p95": 35.7,
+    "p99": 36.4,
+    "max": 37.1,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 49
+   },
+   "demonstracao1": {
+    "frames": 369,
+    "seconds": 7.68,
+    "fpsAvg": 48.1,
+    "fpsMin1s": null,
+    "p50": 18,
+    "p95": 36,
+    "p99": 36.6,
+    "max": 36.8,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 45
+   },
+   "demonstracao2": {
+    "frames": 374,
+    "seconds": 7.74,
+    "fpsAvg": 48.3,
+    "fpsMin1s": null,
+    "p50": 18,
+    "p95": 36.2,
+    "p99": 36.8,
+    "max": 37.6,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 45
+   },
+   "trocaVioleta": {
+    "frames": 131,
+    "seconds": 2.61,
+    "fpsAvg": 50.2,
+    "fpsMin1s": null,
+    "p50": 17.9,
+    "p95": 35.9,
+    "p99": 37.3,
+    "max": 54.6,
+    "over50": 1,
+    "over100": 0,
+    "worstWindowFps": 48
+   },
+   "trocaPorcelana": {
+    "frames": 180,
+    "seconds": 3.59,
+    "fpsAvg": 50.1,
+    "fpsMin1s": null,
+    "p50": 17.9,
+    "p95": 35.7,
+    "p99": 37,
+    "max": 53.4,
+    "over50": 1,
+    "over100": 0,
+    "worstWindowFps": 46
+   },
+   "voltaLavanda": {
+    "frames": 128,
+    "seconds": 2.58,
+    "fpsAvg": 49.7,
+    "fpsMin1s": null,
+    "p50": 18.1,
+    "p95": 36,
+    "p99": 36.4,
+    "max": 36.4,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 46
+   },
+   "trocaVioleta2": {
+    "frames": 126,
+    "seconds": 2.6,
+    "fpsAvg": 48.5,
+    "fpsMin1s": null,
+    "p50": 18,
+    "p95": 36,
+    "p99": 36.8,
+    "max": 37.5,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 46
+   },
+   "trocaPorcelana2": {
+    "frames": 127,
+    "seconds": 2.6,
+    "fpsAvg": 48.9,
+    "fpsMin1s": null,
+    "p50": 18,
+    "p95": 36.2,
+    "p99": 36.5,
+    "max": 37.1,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 46
+   },
+   "voltaLavanda2": {
+    "frames": 122,
+    "seconds": 2.57,
+    "fpsAvg": 47.5,
+    "fpsMin1s": null,
+    "p50": 18,
+    "p95": 35.9,
+    "p99": 36.5,
+    "max": 36.5,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 43
+   },
+   "renderer": {
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "calls": 196,
+    "triangles": 189188,
+    "geometries": 44,
+    "textures": 20,
+    "programs": 33,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": true,
+    "heapMB": 63.4
+   },
+   "trocaMaster": {
+    "frames": 268,
+    "seconds": 6.22,
+    "fpsAvg": 43.1,
+    "fpsMin1s": null,
+    "p50": 18,
+    "p95": 36,
+    "p99": 53.7,
+    "max": 284.8,
+    "over50": 4,
+    "over100": 1,
+    "worstWindowFps": 29
+   },
+   "rendererMaster": {
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "calls": 196,
+    "triangles": 269180,
+    "geometries": 70,
+    "textures": 28,
+    "programs": 33,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": true,
+    "heapMB": 71.9
+   },
+   "errors": []
+  },
+  "390x844": {
+   "net": {
+    "total": 8300702,
+    "byType": {
+     "html": 10931,
+     "css": 6577,
+     "js": 568456,
+     "woff2": 44844,
+     "svg": 1724,
+     "glb": 1060238,
+     "hdr": 6313247,
+     "gltf": 1206,
+     "bin": 91629,
+     "png": 137995,
+     "wasm": 63855
+    },
+    "files": [
+     [
+      "/_next/static/chunks/b536a0f1-7376c893d88ce946.js",
+      169468
+     ],
+     [
+      "/models/s-tarif/s-tarif-mobile.glb",
+      1060238
+     ],
+     [
+      "/hdr/studio_small_09_2k.hdr",
+      6313247
+     ],
+     [
+      "/models/s-tarif/textures/goma_micro_normal.png",
+      102210
+     ]
+    ],
+    "totalMB": 7.92
+   },
+   "frioCarregamentoMs": 1303,
+   "frioModeloVisivelMs": 1538,
+   "frio-primeiros-4s": {
+    "frames": 227,
+    "seconds": 4.01,
+    "fpsAvg": 56.6,
+    "fpsMin1s": null,
+    "p50": 17.6,
+    "p95": 18.4,
+    "p99": 18.6,
+    "max": 18.7,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 56
+   },
+   "ocioso": {
+    "frames": 453,
+    "seconds": 8,
+    "fpsAvg": 56.6,
+    "fpsMin1s": null,
+    "p50": 17.6,
+    "p95": 18.3,
+    "p99": 18.7,
+    "max": 18.8,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 56
+   },
+   "demonstracao1": {
+    "frames": 432,
+    "seconds": 7.63,
+    "fpsAvg": 56.6,
+    "fpsMin1s": null,
+    "p50": 17.6,
+    "p95": 18.3,
+    "p99": 18.5,
+    "max": 20.5,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 56
+   },
+   "demonstracao2": {
+    "frames": 433,
+    "seconds": 7.65,
+    "fpsAvg": 56.6,
+    "fpsMin1s": null,
+    "p50": 17.6,
+    "p95": 18.3,
+    "p99": 18.6,
+    "max": 18.9,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 56
+   },
+   "trocaVioleta": {
+    "frames": 145,
+    "seconds": 2.56,
+    "fpsAvg": 56.6,
+    "fpsMin1s": null,
+    "p50": 17.7,
+    "p95": 18.3,
+    "p99": 18.6,
+    "max": 18.9,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 56
+   },
+   "trocaPorcelana": {
+    "frames": 191,
+    "seconds": 3.53,
+    "fpsAvg": 54.1,
+    "fpsMin1s": null,
+    "p50": 17.5,
+    "p95": 18.4,
+    "p99": 18.7,
+    "max": 179.3,
+    "over50": 1,
+    "over100": 1,
+    "worstWindowFps": 47
+   },
+   "voltaLavanda": {
+    "frames": 143,
+    "seconds": 2.53,
+    "fpsAvg": 56.6,
+    "fpsMin1s": null,
+    "p50": 17.6,
+    "p95": 18.2,
+    "p99": 18.7,
+    "max": 20.2,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 56
+   },
+   "trocaVioleta2": {
+    "frames": 144,
+    "seconds": 2.54,
+    "fpsAvg": 56.8,
+    "fpsMin1s": null,
+    "p50": 17.6,
+    "p95": 18.2,
+    "p99": 18.5,
+    "max": 18.6,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 56
+   },
+   "trocaPorcelana2": {
+    "frames": 144,
+    "seconds": 2.54,
+    "fpsAvg": 56.7,
+    "fpsMin1s": null,
+    "p50": 17.6,
+    "p95": 18.2,
+    "p99": 18.8,
+    "max": 18.8,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 56
+   },
+   "voltaLavanda2": {
+    "frames": 144,
+    "seconds": 2.54,
+    "fpsAvg": 56.6,
+    "fpsMin1s": null,
+    "p50": 17.6,
+    "p95": 18.3,
+    "p99": 18.7,
+    "max": 18.7,
+    "over50": 0,
+    "over100": 0,
+    "worstWindowFps": 56
+   },
+   "renderer": {
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "calls": 130,
+    "triangles": 125770,
+    "geometries": 44,
+    "textures": 20,
+    "programs": 32,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": true,
+    "heapMB": 67.5
+   },
+   "trocaMaster": {
+    "frames": 338,
+    "seconds": 6.03,
+    "fpsAvg": 56.1,
+    "fpsMin1s": null,
+    "p50": 17.6,
+    "p95": 18.2,
+    "p99": 18.7,
+    "max": 86.6,
+    "over50": 1,
+    "over100": 0,
+    "worstWindowFps": 52
+   },
+   "rendererMaster": {
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "calls": 196,
+    "triangles": 264060,
+    "geometries": 70,
+    "textures": 28,
+    "programs": 32,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": true,
+    "heapMB": 91.3
+   },
+   "errors": []
+  }
+ }
+}

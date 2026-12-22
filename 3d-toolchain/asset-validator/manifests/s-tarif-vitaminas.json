@@ -1,0 +1,26 @@
+{
+  "$schema": "../schemas/manifest.schema.json",
+  "descricao": "Produto autoral S. Tarif - Vitaminas em Gomas (desktop e mobile).",
+  "source": "experimentos-3d/f3-8-realismo/scripts/build_f3_8_glbs.py e build_f3_8_textures.py",
+  "match": {
+    "paths": [
+      "premium-react-engine/public/models/s-tarif/s-tarif-desktop.glb",
+      "premium-react-engine/public/models/s-tarif/s-tarif-mobile.glb"
+    ]
+  },
+  "budget": {
+    "targetBytes": [900000, 4200000],
+    "source": "Metas F3.8 + F3.9 desktop/mobile WebP instanciado."
+  },
+  "license": {
+    "catalogIds": [
+      "acg-metal007",
+      "acg-metal032"
+    ],
+    "declared": {
+      "classificacao": "INTERNO",
+      "origem": "Geometria e texturas geradas internamente por scripts Python/Blender (experimentos-3d/f3-8-realismo/) combinadas com mapas CC0 Metal007 e Metal032 (ambientCG) e HDRI studio_small_09 (Poly Haven CC0).",
+      "observacao": "Produto demonstrativo autoral S. Tarif sem ativos de terceiros nao licenciados."
+    }
+  }
+}

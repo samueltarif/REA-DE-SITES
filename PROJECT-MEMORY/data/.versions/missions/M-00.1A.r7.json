@@ -1,0 +1,71 @@
+{
+  "id": "M-00.1A",
+  "title": "Sincronização da memória permanente e reconciliação do roadmap",
+  "order": 0.11,
+  "state": "CONCLUIDA_TECNICAMENTE",
+  "objective": "Memória refletir o estado atual (03.1B.1, 03.1B.2, 03.1C), diretrizes de 2026-12-17, memória universal para qualquer IA, checkpoints de execução e roadmap proposto (sem alterar o oficial).",
+  "sourceLevel": "SAMUEL",
+  "agents": [
+    "Claude Code"
+  ],
+  "historical": false,
+  "dependencies": [],
+  "evidence": [
+    "docs/missao-00-1a-sincronizacao-memoria/00-RELATORIO-FINAL.md",
+    "docs/missao-00-1a-sincronizacao-memoria/01-RECONCILIACAO-HISTORICA.md",
+    "docs/missao-00-1a-sincronizacao-memoria/02-ROADMAP-ANTIGO-X-PROPOSTO.md",
+    "docs/missao-00-1a-sincronizacao-memoria/03-CONTINUIDADE-E-SOBRESCRITA.md",
+    "docs/missao-00-1a-sincronizacao-memoria/04-TESTE-DE-NOVA-SESSAO-POR-AGENTE.md",
+    "docs/missao-00-1a-sincronizacao-memoria/evidencias/simulacao-interrupcao.md",
+    "docs/missao-00-1a-sincronizacao-memoria/evidencias/simulacao-perda-de-contexto.md"
+  ],
+  "conflicts": [],
+  "notes": "Prompt integral preservado em prompts/PRM-0011 (PRM-0011).",
+  "preflightCategories": [
+    "governanca"
+  ],
+  "relatedErrors": [
+    "ERR-0047",
+    "ERR-0038"
+  ],
+  "approvalIds": [
+    "APR-0003"
+  ],
+  "humanReview": {
+    "status": "PENDENTE"
+  },
+  "authorization": {
+    "status": "APROVADO",
+    "approvalId": "APR-0003"
+  },
+  "technical": {
+    "completedAt": "2026-12-17T08:28:43-03:00",
+    "summary": "Memória sincronizada com o estado real (M-03.1C registrada, 03.1B.2 atualizada, riscos ERR-0039..0047), diretrizes de Samuel registradas (ADR-0019..0022), portfólio e roadmap como PROPOSTA (ADR-0023/0024), memória universal e checkpoints implementados; 55/55 testes, validate 0 FAIL, interrupção 9/9, perda de contexto 28/28."
+  },
+  "rev": 7,
+  "updatedAt": "2026-12-17T08:28:43-03:00",
+  "updatedBy": "Claude Code",
+  "stateHistory": [
+    {
+      "from": "PLANEJADA",
+      "to": "AUTORIZADA",
+      "at": "2026-12-17T08:16:23-03:00",
+      "by": "Claude Code",
+      "note": "autorização registrada"
+    },
+    {
+      "from": "AUTORIZADA",
+      "to": "EM_EXECUCAO",
+      "at": "2026-12-17T08:16:23-03:00",
+      "by": "Claude Code",
+      "note": "início da execução"
+    },
+    {
+      "from": "EM_EXECUCAO",
+      "to": "CONCLUIDA_TECNICAMENTE",
+      "at": "2026-12-17T08:28:43-03:00",
+      "by": "Claude Code",
+      "note": "Memória sincronizada com o estado real (M-03.1C registrada, 03.1B.2 atualizada, riscos ERR-0039..0047), diretrizes de Samuel registradas (ADR-0019..0022), portfólio e roadmap como PROPOSTA (ADR-0023/0024), memória universal e checkpoints implementados; 55/55 testes, validate 0 FAIL, interrupção 9/9, perda de contexto 28/28."
+    }
+  ]
+}

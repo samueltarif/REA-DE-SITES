@@ -1,0 +1,20 @@
+{
+  "id": "CKP-0123",
+  "mission": "M-PORT-01",
+  "agent": "Claude Code",
+  "at": "2026-12-22T14:44:16-03:00",
+  "kind": "MANUAL",
+  "step": "Caminhos portateis, regras de Git/LFS, guia, avisos de licenca e ferramenta do pacote privado prontos",
+  "done": [],
+  "pending": [],
+  "tests": [],
+  "resumePoint": "Rodar testes em clone local, corrigir, commit e push em main, conferir clone do GitHub, gerar e verificar o pacote privado, encerrar a missao.",
+  "notes": "",
+  "activeWork": [],
+  "memoryRevision": 677,
+  "dataHash": "19bc7ecad6edbaa9",
+  "files": [],
+  "rev": 1,
+  "updatedAt": "2026-12-22T14:44:16-03:00",
+  "updatedBy": "Claude Code"
+}

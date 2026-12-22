@@ -1,0 +1,40 @@
+{
+  "$schema": "../schemas/manifest.schema.json",
+  "descricao": "Experimento 1: Camera_01 (Poly Haven, CC0). Materiais artísticos sem perfil físico.",
+  "match": {
+    "fileNames": [
+      "exp1-camera-01.glb"
+    ]
+  },
+  "materials": {
+    "Camera_01_lens_body": {
+      "profile": "artistico_generico",
+      "source": "Asset artístico de biblioteca; sem intenção física declarada."
+    },
+    "Camera_01_lens": {
+      "profile": "artistico_generico",
+      "source": "Asset artístico de biblioteca; sem intenção física declarada."
+    },
+    "Camera_01_body": {
+      "profile": "artistico_generico",
+      "source": "Asset artístico de biblioteca; sem intenção física declarada."
+    },
+    "Camera_01_strap": {
+      "profile": "artistico_generico",
+      "source": "Asset artístico de biblioteca; sem intenção física declarada."
+    }
+  },
+  "budget": {
+    "targetBytes": [
+      5000000,
+      8000000
+    ],
+    "source": "Meta de investigação \"Camera_01 5–8 MB\"."
+  },
+  "license": {
+    "catalogIds": [
+      "art-ph-camera_01-gltf"
+    ]
+  },
+  "notas": "Auditoria 03.1B.0: o modelo exibe marcas registradas; licença CC0 não cobre direitos de marca."
+}

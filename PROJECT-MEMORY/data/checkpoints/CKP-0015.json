@@ -1,0 +1,81 @@
+{
+  "id": "CKP-0015",
+  "mission": "M-00.1C",
+  "agent": "Claude Code",
+  "at": "2026-12-17T09:22:53-03:00",
+  "kind": "MANUAL",
+  "step": "ADR-0028/0029 ACEITAS; project.json com roadmap oficial, F1 autorizada e Figma; renderização por fase na CLI; build rev 126; validate 0 FAIL; testes 61/61",
+  "done": [
+    "ADR-0028",
+    "ADR-0029",
+    "project.json",
+    "05-FERRAMENTAS",
+    "CLI fases"
+  ],
+  "pending": [],
+  "tests": [
+    "memória 61/61",
+    "validate 0 FAIL"
+  ],
+  "resumePoint": "escrever prompt de transferência da F1 e relatório em docs/missao-00-1c-roadmap-oficial-f1, capturar dashboard com Playwright, mission finish, build, validate, backup",
+  "notes": "",
+  "activeWork": [
+    "WRK-0006"
+  ],
+  "memoryRevision": 126,
+  "dataHash": "a1cd1e28c70b3316",
+  "files": [
+    {
+      "path": "PROJECT-MEMORY/data/project.json",
+      "exists": true,
+      "kind": "file",
+      "bytes": 34892,
+      "sha256": "016a726d6729be0833b83c19444f35855e81a0baaaf63e6652e4606a812429d8"
+    },
+    {
+      "path": "PROJECT-MEMORY/scripts/memcli/missions.py",
+      "exists": true,
+      "kind": "file",
+      "bytes": 6555,
+      "sha256": "6f555984f28ea165f1f5f8ad9a6fa5f408ad0d74828348fca98470371f674f35"
+    },
+    {
+      "path": "PROJECT-MEMORY/scripts/memcli/context.py",
+      "exists": true,
+      "kind": "file",
+      "bytes": 10673,
+      "sha256": "80453c74458e8337b3eceecfe18b95ca5744d3aaa370509172ceaf098c0602ac"
+    },
+    {
+      "path": "PROJECT-MEMORY/scripts/memcli/universal.py",
+      "exists": true,
+      "kind": "file",
+      "bytes": 9413,
+      "sha256": "333e5b48bce4c5ca511caec71547e0d760b61528f4058aa35bd19dd6d00886ed"
+    },
+    {
+      "path": "PROJECT-MEMORY/scripts/memcli/reports.py",
+      "exists": true,
+      "kind": "file",
+      "bytes": 5475,
+      "sha256": "c1ab4ad59bed77636e5d22f14fe9a2047b8e3558da069e6356a97306d50e331d"
+    },
+    {
+      "path": "PROJECT-MEMORY/scripts/memcli/render_plan.py",
+      "exists": true,
+      "kind": "file",
+      "bytes": 3520,
+      "sha256": "c5bdb9fe05df15dd31eae8dde54f32225a010e4f86ac24eb4cec921e8db03c9a"
+    },
+    {
+      "path": "PROJECT-MEMORY/05-FERRAMENTAS-E-MCPS.md",
+      "exists": true,
+      "kind": "file",
+      "bytes": 3232,
+      "sha256": "81f0721af05a8efd401fb519fe54439e38aeaeaab61aa3a8368b63abc0f83047"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T09:22:53-03:00",
+  "updatedBy": "Claude Code"
+}

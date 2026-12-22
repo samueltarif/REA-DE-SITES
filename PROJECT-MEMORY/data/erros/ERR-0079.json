@@ -1,0 +1,62 @@
+{
+  "subcategory": null,
+  "tags": [
+    "nextjs",
+    "rebuild",
+    "cache",
+    "porta-3147"
+  ],
+  "discoveredAt": "2026-12-21",
+  "originMission": null,
+  "identifiedInMission": "M-F3.9",
+  "discoveredBy": "Antigravity",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": "Encerrado processo node.exe PID 28064 desatualizado na porta 3147 e iniciado novo servidor next start -H 127.0.0.1 -p 3147 fora do sandbox com o build atual da F3.8/F3.9.",
+  "fixedAt": "2026-12-21T10:17:36-03:00",
+  "fixedBy": "Antigravity",
+  "testsRun": [
+    "verificar_execucao.mjs --url http://127.0.0.1:3147/vitaminas"
+  ],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": null,
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-21T10:16:50-03:00",
+      "by": "Antigravity",
+      "note": "registro inicial"
+    }
+  ],
+  "fixEvidence": [
+    "http://127.0.0.1:3147/vitaminas"
+  ],
+  "sourceLevel": null,
+  "id": "ERR-0079",
+  "title": "Servidor Next.js antigo na porta 3147 apos rebuild de .next gera Application error no cliente",
+  "category": "operacao",
+  "classification": "DEFEITO",
+  "status": "CORRIGIDO",
+  "severity": "P2",
+  "symptoms": "Print em http://127.0.0.1:3147/vitaminas exibe 'Application error: a client-side exception has occurred'; processo node.exe PID 28064 iniciado as 09:00:27 servia manifesto HTML antigo para chunks .next sobrescritos pela F3.8/F3.9",
+  "evidence": [
+    "D:\\REA SITES\\docs\\missao-f3-8-f3-9-finalizacao\\00-RELATORIO-FINAL-F3.8-F3.9.md"
+  ],
+  "rev": 2,
+  "updatedAt": "2026-12-21T10:17:36-03:00",
+  "updatedBy": "Antigravity"
+}

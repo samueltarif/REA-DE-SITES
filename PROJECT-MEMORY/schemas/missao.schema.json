@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Registro de missao",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "order",
+    "state",
+    "objective",
+    "sourceLevel"
+  ],
+  "properties": {
+    "id": {},
+    "title": {},
+    "order": {},
+    "state": {
+      "enum": [
+        "PLANEJADA",
+        "AGUARDANDO_REVISAO_DO_PLANO",
+        "AUTORIZADA",
+        "EM_EXECUCAO",
+        "AGUARDANDO_VALIDACAO",
+        "AGUARDANDO_REVISAO_HUMANA",
+        "EM_REVISAO",
+        "APROVADA",
+        "REPROVADA",
+        "SUSPENSA",
+        "CONCLUIDA_TECNICAMENTE"
+      ]
+    },
+    "objective": {},
+    "sourceLevel": {
+      "enum": [
+        "CODIGO",
+        "TESTE",
+        "RELATORIO",
+        "SAMUEL",
+        "HIPOTESE",
+        "PLANEJAMENTO",
+        "CONFLITO",
+        "DESCONHECIDO",
+        "INFERIDO"
+      ]
+    }
+  },
+  "additionalProperties": true
+}

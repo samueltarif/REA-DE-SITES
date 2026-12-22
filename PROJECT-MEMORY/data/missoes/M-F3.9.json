@@ -1,0 +1,85 @@
+{
+  "id": "M-F3.9",
+  "title": "F3.9 — Aprovação estética final",
+  "order": 3.49,
+  "state": "APROVADA",
+  "objective": "Submeter o Site 01 completo com evidências visuais e vídeo/capturas à aprovação estética e comercial final de Samuel Tarif.",
+  "sourceLevel": "PLANEJAMENTO",
+  "agents": [],
+  "historical": false,
+  "dependencies": [
+    "M-F3.8"
+  ],
+  "evidence": [
+    "D:\\REA SITES\\docs\\missao-f3-8-f3-9-finalizacao\\00-RELATORIO-FINAL-F3.8-F3.9.md",
+    "D:\\REA SITES\\docs\\missao-f3-8-f3-9-finalizacao\\videos\\navegacao-desktop-f3-9.webm",
+    "D:\\REA SITES\\docs\\missao-f3-8-f3-9-finalizacao\\videos\\navegacao-mobile-f3-9.webm",
+    "D:\\REA SITES\\docs\\missao-f3-8-f3-9-finalizacao\\comparativos\\comp-10-correcao-sobreposicao.png"
+  ],
+  "conflicts": [],
+  "notes": "NÃO autorizada. Portão final da F3.",
+  "preflightCategories": [
+    "governanca",
+    "ui-comercial",
+    "qualidade"
+  ],
+  "relatedErrors": [],
+  "approvalIds": [
+    "APR-0038",
+    "APR-0040"
+  ],
+  "humanReview": {
+    "status": "REGISTRADA",
+    "byScope": {
+      "VISUAL": "APROVADO_COM_RESSALVAS"
+    }
+  },
+  "authorization": {
+    "status": "APROVADO",
+    "approvalId": "APR-0038"
+  },
+  "technical": {
+    "completedAt": "2026-12-21T10:03:24-03:00",
+    "summary": "M-F3.8+F3.9 concluidas tecnicamente. Aguardando aprovacao estetica final do Site 01 por Samuel Tarif."
+  },
+  "rev": 9,
+  "updatedAt": "2026-12-21T10:43:37-03:00",
+  "updatedBy": "Antigravity",
+  "stateHistory": [
+    {
+      "from": "PLANEJADA",
+      "to": "AUTORIZADA",
+      "at": "2026-12-21T10:03:22-03:00",
+      "by": "Antigravity",
+      "note": "autorização registrada"
+    },
+    {
+      "from": "AUTORIZADA",
+      "to": "EM_EXECUCAO",
+      "at": "2026-12-21T10:03:22-03:00",
+      "by": "Antigravity",
+      "note": "início da execução"
+    },
+    {
+      "from": "EM_EXECUCAO",
+      "to": "CONCLUIDA_TECNICAMENTE",
+      "at": "2026-12-21T10:03:24-03:00",
+      "by": "Antigravity",
+      "note": "M-F3.8+F3.9 concluidas tecnicamente. Aguardando aprovacao estetica final do Site 01 por Samuel Tarif."
+    },
+    {
+      "from": "CONCLUIDA_TECNICAMENTE",
+      "to": "AGUARDANDO_REVISAO_HUMANA",
+      "at": "2026-12-21T10:03:24-03:00",
+      "by": "Antigravity",
+      "note": "aguardando revisão humana obrigatória"
+    },
+    {
+      "from": "AGUARDANDO_REVISAO_HUMANA",
+      "to": "APROVADA",
+      "at": "2026-12-21T10:43:37-03:00",
+      "by": "Antigravity",
+      "note": "Site 01 concluido com ressalvas por Samuel Tarif em 2026-12-21 (APR-0040) apos correcao da sobreposicao do morango (ERR-0080) e validacao em desktop/mobile."
+    }
+  ]
+}

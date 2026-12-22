@@ -1,0 +1,27 @@
+{
+  "id": "Mat_Inox_Usinado",
+  "label": "Aço Inox Usinado",
+  "baseColorLinear": [
+    0.66,
+    0.69,
+    0.73
+  ],
+  "metallic": 1.0,
+  "roughnessRange": [
+    0.14,
+    0.3
+  ],
+  "anisotropicBlender": 0.35,
+  "normalStrength": 0.32,
+  "gltfDirectProperties": [
+    "baseColorFactor",
+    "metallicFactor",
+    "roughnessTexture",
+    "normalTexture"
+  ],
+  "webReproduction": [
+    "anisotropy",
+    "envMapIntensity",
+    "PMREM"
+  ]
+}

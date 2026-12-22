@@ -1,0 +1,73 @@
+{
+  "subcategory": null,
+  "tags": [
+    "geometria",
+    "cad",
+    "weld",
+    "decimate",
+    "edgesplit"
+  ],
+  "discoveredAt": "2026-12-16",
+  "originMission": null,
+  "identifiedInMission": "M-03.1B.0",
+  "discoveredBy": null,
+  "files": [
+    "3d-toolchain/scripts/experiments/exp2_industrial_cad.py"
+  ],
+  "functions": [
+    "_prepare_cad_mesh"
+  ],
+  "toolVersions": null,
+  "rootCause": "Decimate antes do remove_doubles; EdgeSplit 40° em malha decimada.",
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": "Weld antes de decimar; normais ponderadas; re-tesselar no FreeCAD.",
+  "appliedFix": null,
+  "fixedAt": null,
+  "fixedBy": null,
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": "REG-0005",
+  "regressionTests": [
+    "TST-0102"
+  ],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [
+    "CR-03"
+  ],
+  "occurrences": [
+    {
+      "at": "2026-12-16T18:30:00-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial a partir da documentação histórica"
+    }
+  ],
+  "fixEvidence": [],
+  "sourceLevel": "CODIGO",
+  "id": "ERR-0009",
+  "title": "Superfícies CAD facetadas: decimação antes do weld e EdgeSplit inadequado",
+  "category": "geometria",
+  "classification": "DEFEITO",
+  "status": "ABERTO",
+  "severity": "P1",
+  "symptoms": "Bandas e facetas em superfícies cilíndricas.",
+  "evidence": [
+    "docs/auditoria-claude-03-1b/08-CAUSAS-RAIZ.md",
+    "docs/auditoria-claude-03-1b/dados/qualidade-geometrica.json"
+  ],
+  "samuelItems": [
+    17,
+    21,
+    22
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:44-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

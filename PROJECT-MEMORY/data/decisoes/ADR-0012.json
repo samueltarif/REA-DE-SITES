@@ -1,0 +1,26 @@
+{
+  "id": "ADR-0012",
+  "title": "Desenvolvimento modular com limites de linhas",
+  "topic": "modularidade",
+  "date": "2026-12-16",
+  "problem": "Manutenção por IAs.",
+  "context": null,
+  "alternatives": null,
+  "criteria": null,
+  "decision": "Lógica ≤ 200 linhas, demais ≤ 500, responsabilidade única.",
+  "rationale": "Facilita revisão e contexto.",
+  "consequences": null,
+  "limitations": null,
+  "owner": "Samuel Tarif",
+  "status": "ACEITA",
+  "evidence": "AGENTS.md",
+  "supersedes": null,
+  "tags": [
+    "engine",
+    "governanca"
+  ],
+  "sourceLevel": "SAMUEL",
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:50-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

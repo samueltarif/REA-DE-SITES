@@ -1,0 +1,26 @@
+{
+  "id": "ADR-0016",
+  "title": "Rejeição de sites genéricos e de laboratório apresentado como site comercial",
+  "topic": "direcao-visual",
+  "date": "2026-12-16",
+  "problem": "Entregas anteriores não atingiram a qualidade pretendida.",
+  "context": null,
+  "alternatives": null,
+  "criteria": null,
+  "decision": "Rejeitar experiências genéricas; buscar padrão Calibre/Sola de forma original.",
+  "rationale": "Decisão de Samuel.",
+  "consequences": null,
+  "limitations": null,
+  "owner": "Samuel Tarif",
+  "status": "ACEITA",
+  "evidence": "Prompt Missão 00.1 (Samuel Tarif, 2026-12-16) §10",
+  "supersedes": null,
+  "tags": [
+    "ui-comercial",
+    "camera"
+  ],
+  "sourceLevel": "SAMUEL",
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:50-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

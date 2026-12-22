@@ -1,0 +1,36 @@
+{
+  "id": "ADR-0030",
+  "title": "F3 passa a ser vitaminas em gomas e todos os produtos demonstrativos usam so a marca S. Tarif",
+  "topic": "f3-vitaminas-marca-unica",
+  "date": "2026-12-17",
+  "problem": "Samuel substituiu o projeto de bebidas da F3 e definiu a marca dos produtos demonstrativos.",
+  "context": null,
+  "alternatives": null,
+  "criteria": null,
+  "decision": "F3 (identificador preservado) = Site 01, vitaminas em gomas, produto ficticio demonstrativo. Fizzi segue como referencia tecnologica. Marca unica 'S. Tarif' sem complementos (sem Beauty, Engineering, Essence ou outra extensao); categoria em linha separada (ex.: S. Tarif / Vitaminas em Gomas). Lamari e so referencia de categoria: proibido usar marca, propriedade visual, fotografias, embalagens ou depoimentos. Proibido inventar resultados clinicos, eficacia, composicao nutricional certificada, registros sanitarios ou depoimentos.",
+  "rationale": null,
+  "consequences": null,
+  "limitations": "Início da F3 limitado inicialmente à F3.1 (APR-0014); F3.2–F3.9 permanecem NÃO autorizadas. Demais restrições de marca única S. Tarif e proibição de alegações clínicas mantidas integralmente.",
+  "owner": "Samuel Tarif",
+  "status": "ACEITA",
+  "evidence": "Mensagem direta de Samuel Tarif em 2026-12-17 (prompts/PRM-0015/texto-original.md, itens 2 e 6, APR-0013): 'Eu, Samuel Tarif, aprovo: ... - ADR-0030 — Vitaminas em gomas e marca única S. Tarif.'",
+  "supersedes": null,
+  "tags": [
+    "f3",
+    "marca",
+    "vitaminas",
+    "portfolio"
+  ],
+  "sourceLevel": "SAMUEL",
+  "rev": 2,
+  "updatedAt": "2026-12-17T11:04:17-03:00",
+  "updatedBy": "Antigravity",
+  "approvalId": "APR-0013",
+  "acceptedAt": "2026-12-17T11:04:17-03:00",
+  "previous": {
+    "status": "PROPOSTA",
+    "decision": "F3 (identificador preservado) = Site 01, vitaminas em gomas, produto ficticio demonstrativo. Fizzi segue como referencia tecnologica. Marca unica 'S. Tarif' sem complementos (sem Beauty, Engineering, Essence ou outra extensao); categoria em linha separada (ex.: S. Tarif / Vitaminas em Gomas). Lamari e so referencia de categoria: proibido usar marca, propriedade visual, fotografias, embalagens ou depoimentos. Proibido inventar resultados clinicos, eficacia, composicao nutricional certificada, registros sanitarios ou depoimentos.",
+    "title": "F3 passa a ser vitaminas em gomas e todos os produtos demonstrativos usam so a marca S. Tarif",
+    "owner": "Samuel Tarif"
+  }
+}

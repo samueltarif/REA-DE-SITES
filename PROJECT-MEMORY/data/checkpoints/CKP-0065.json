@@ -1,0 +1,58 @@
+{
+  "id": "CKP-0065",
+  "mission": "M-F3.5",
+  "agent": "Claude Code",
+  "at": "2026-12-18T11:48:21-03:00",
+  "kind": "MANUAL",
+  "step": "3/6 VFX implementados; unit 23 PASS; vfx.mjs PASS 1440 e 390",
+  "done": [],
+  "pending": [],
+  "tests": [],
+  "resumePoint": "Rodar npm run test:regressao com REG_URL=http://127.0.0.1:3141/lab/vitaminas REG_OUT=docs/missao-f3-5-vfx (servidor next start porta 3141); depois desempenho, video, comparativo",
+  "notes": "",
+  "activeWork": [
+    "WRK-0018"
+  ],
+  "memoryRevision": 364,
+  "dataHash": "bebc65c9e18b90f3",
+  "files": [
+    {
+      "path": "premium-react-engine/src/engine/vfx",
+      "exists": true,
+      "kind": "dir",
+      "files": 6,
+      "sha256": "8bff7a18dd8edd46756cda13ce667e55e2f3883a2ea1c824054c845c5e6caf5d"
+    },
+    {
+      "path": "premium-react-engine/src/components/lab-vitaminas/VitaminasVfx.tsx",
+      "exists": true,
+      "kind": "file",
+      "bytes": 7705,
+      "sha256": "acd7924d98f85f65d0235623203f1dab7d2358984df1e746b47bab1cd8e337b1"
+    },
+    {
+      "path": "premium-react-engine/src/components/lab-vitaminas/vitaminasVfxSpec.ts",
+      "exists": true,
+      "kind": "file",
+      "bytes": 3189,
+      "sha256": "1a294b88e0ecc46d3b9df0a2674eb7ecf890853431aac63abe291ed9813610fb"
+    },
+    {
+      "path": "premium-react-engine/tests/unit/vfx.test.mjs",
+      "exists": true,
+      "kind": "file",
+      "bytes": 5366,
+      "sha256": "3b920df5129423f7bab651da93e62217582f150c6d79cb20b92a4febfd303fc3"
+    },
+    {
+      "path": "premium-react-engine/tests/regressao-f3/vfx.mjs",
+      "exists": true,
+      "kind": "file",
+      "bytes": 6263,
+      "sha256": "10f68df80985fdf32f40caa4b52151e935e311298383e5de6f3f1ecf2ccf9466"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-18T11:48:25-03:00",
+  "updatedBy": "Claude Code"
+}

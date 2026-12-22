@@ -1,0 +1,22 @@
+{
+  "id": "CKP-0076",
+  "mission": "M-F3.7",
+  "agent": "Claude Code",
+  "at": "2026-12-18T17:44:14-03:00",
+  "kind": "MANUAL",
+  "step": "3/7 enquadramentos: auditor de pixels (colisao.py) + passagens 0.55/1.27/1.52/3.56/5.5/6.5/7.62; MOBILE_PASSAGE_Y",
+  "done": [],
+  "pending": [],
+  "tests": [],
+  "resumePoint": "rodar auditoria final 6 viewports em docs/missao-f3-7-refinamento/final, depois perf, testes, videos",
+  "notes": "",
+  "activeWork": [
+    "WRK-0020"
+  ],
+  "memoryRevision": 403,
+  "dataHash": "1019d2becf232044",
+  "files": [],
+  "rev": 1,
+  "updatedAt": "2026-12-18T17:44:18-03:00",
+  "updatedBy": "Claude Code"
+}

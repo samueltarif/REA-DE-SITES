@@ -1,0 +1,19 @@
+{
+  "id": "WRK-0019",
+  "agent": "Claude Code",
+  "mission": "M-F3.6",
+  "startedAt": "2026-12-18T13:29:14-03:00",
+  "authorizedPaths": [
+    "premium-react-engine/",
+    "docs/missao-f3-6-site-completo/",
+    "PROJECT-MEMORY/"
+  ],
+  "responsibilities": "Site completo S. Tarif Vitaminas em Gomas",
+  "dependencies": [],
+  "status": "CONCLUIDO",
+  "source": "registrado pela CLI",
+  "rev": 2,
+  "updatedAt": "2026-12-18T14:57:19-03:00",
+  "updatedBy": "Claude Code",
+  "finishedAt": "2026-12-18T14:57:19-03:00"
+}

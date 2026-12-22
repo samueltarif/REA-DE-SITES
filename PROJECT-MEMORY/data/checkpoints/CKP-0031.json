@@ -1,0 +1,33 @@
+{
+  "id": "CKP-0031",
+  "mission": "M-F3.1",
+  "agent": "Antigravity",
+  "at": "2026-12-17T11:50:20-03:00",
+  "kind": "MANUAL",
+  "step": "Rodada 02 iniciada: ERR-0061, REQ-AMB (baseline) e REG-0006 registrados; Figma verificado no limite Starter.",
+  "done": [
+    "APR-0015",
+    "PRM-0016",
+    "ERR-0061",
+    "REQ-AMB",
+    "REG-0006",
+    "Figma whoami/get_metadata check"
+  ],
+  "pending": [
+    "Proposta D desktop/mobile",
+    "Comparativo A-D e Antes-Depois",
+    "Galeria HTML e docs finais"
+  ],
+  "tests": [],
+  "resumePoint": "Construir renderizador conceitual em camadas da Proposta D (zero fundo retangular), capturar 17+ vistas desktop/mobile e montar galeria HTML.",
+  "notes": "",
+  "activeWork": [
+    "WRK-0011"
+  ],
+  "memoryRevision": 210,
+  "dataHash": "233a5a282c987825",
+  "files": [],
+  "rev": 1,
+  "updatedAt": "2026-12-17T11:50:20-03:00",
+  "updatedBy": "Antigravity"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "CKP-0001",
+  "mission": "M-00.1A",
+  "agent": "Claude Code",
+  "at": "2026-12-17T08:16:23-03:00",
+  "kind": "AUTO_WORK_START",
+  "step": "backup feito, CLI estendida e testada; início do registro de dados",
+  "done": [
+    "backup REA-SITES-CONTEXTO-2026-12-17-0809.zip (integridade OK, restauração isolada OK)",
+    "módulos checkpoints/universal/render_plan/interruption/registry/commands_ext",
+    "testes 54/54"
+  ],
+  "pending": [
+    "reconciliação 03.1B.1/03.1B.2/03.1C",
+    "riscos 03.1C",
+    "decisões Samuel",
+    "roadmap proposto",
+    "AGENTS/CLAUDE/skill",
+    "validação final",
+    "relatório"
+  ],
+  "tests": [
+    "python -m unittest discover -s tests: 54 OK"
+  ],
+  "resumePoint": "registrar a reconciliação histórica (scratchpad s2_reconcile.py), depois riscos, decisões e project.json; em seguida build/validate",
+  "notes": "",
+  "activeWork": [
+    "WRK-0003"
+  ],
+  "memoryRevision": 15,
+  "dataHash": "1b96b65bcdd4918a",
+  "files": [
+    {
+      "path": "PROJECT-MEMORY/scripts/memcli",
+      "exists": true,
+      "kind": "dir",
+      "files": 32,
+      "sha256": "253c420e07838d216bf56e62b66c7bfc5159d5d0a008e766ffa57fec6ccaf611"
+    },
+    {
+      "path": "PROJECT-MEMORY/tests",
+      "exists": true,
+      "kind": "dir",
+      "files": 8,
+      "sha256": "5db470d122ea13aba6d9244403713f916d8ed03adb9ab30c007e68c93f623446"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T08:16:23-03:00",
+  "updatedBy": "Claude Code"
+}

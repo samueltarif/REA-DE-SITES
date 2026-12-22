@@ -1,0 +1,53 @@
+{
+  "id": "M-F3.7A",
+  "title": "F3.7A — Transições visuais e auditoria independente",
+  "order": 3.475,
+  "state": "EM_EXECUCAO",
+  "objective": "Refinar transicoes visuais entre secoes, rodape e indicador lateral de /vitaminas e auditar independentemente a M-F3.7 e a reutilizacao do motor para o 2o site.",
+  "sourceLevel": "PLANEJAMENTO",
+  "agents": [],
+  "historical": false,
+  "dependencies": [
+    "M-F3.7"
+  ],
+  "evidence": [
+    "PRM-0025"
+  ],
+  "conflicts": [],
+  "notes": "",
+  "preflightCategories": [
+    "fizzi",
+    "qualidade"
+  ],
+  "relatedErrors": [],
+  "approvalIds": [
+    "APR-0034"
+  ],
+  "humanReview": {
+    "status": "NAO_APLICAVEL"
+  },
+  "authorization": {
+    "status": "APROVADO",
+    "approvalId": "APR-0034"
+  },
+  "technical": {},
+  "rev": 4,
+  "updatedAt": "2026-12-21T08:10:29-03:00",
+  "updatedBy": "Antigravity",
+  "stateHistory": [
+    {
+      "from": "PLANEJADA",
+      "to": "AUTORIZADA",
+      "at": "2026-12-21T08:10:29-03:00",
+      "by": "Antigravity",
+      "note": "autorização registrada"
+    },
+    {
+      "from": "AUTORIZADA",
+      "to": "EM_EXECUCAO",
+      "at": "2026-12-21T08:10:29-03:00",
+      "by": "Antigravity",
+      "note": "início da execução"
+    }
+  ]
+}

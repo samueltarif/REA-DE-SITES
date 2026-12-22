@@ -1,0 +1,817 @@
+{
+ "url": "http://127.0.0.1:3143/vitaminas",
+ "size": "1440x900",
+ "errors": [],
+ "rel": [
+  {
+   "sentido": "desce",
+   "id": "inicio",
+   "f": 0,
+   "s": 0,
+   "rect": [
+    575,
+    190,
+    1422,
+    869
+   ],
+   "pior": {
+    "frac": 0.2,
+    "vis": 0.2,
+    "txt": "Pequenas gomas. Grandes momentos."
+   },
+   "arquivo": "desce-00-inicio-0.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "inicio",
+   "f": 0.5,
+   "s": 0.499,
+   "rect": [
+    263,
+    182,
+    1166,
+    902
+   ],
+   "pior": {
+    "frac": 0.61,
+    "vis": 0.61,
+    "txt": "O sabor das frutas vermelhas."
+   },
+   "arquivo": "desce-01-inicio-50.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "sabor",
+   "f": 0,
+   "s": 0.999,
+   "rect": [
+    -73,
+    165,
+    824,
+    927
+   ],
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "desce-02-sabor-0.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "sabor",
+   "f": 0.5,
+   "s": 1.5,
+   "rect": [
+    -50,
+    274,
+    1058,
+    1294
+   ],
+   "pior": {
+    "frac": 1,
+    "vis": 1,
+    "txt": "Seu novo ritual diário."
+   },
+   "arquivo": "desce-03-sabor-50.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "ritual",
+   "f": 0,
+   "s": 1.999,
+   "rect": [
+    462,
+    308,
+    1251,
+    929
+   ],
+   "pior": {
+    "frac": 0.05,
+    "vis": 0.05,
+    "txt": "Um giro, e o frasco se abre."
+   },
+   "arquivo": "desce-04-ritual-0.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "ritual",
+   "f": 0.5,
+   "s": 2.499,
+   "rect": [
+    440,
+    190,
+    1494,
+    1172
+   ],
+   "pior": {
+    "frac": 0.16,
+    "vis": 0.16,
+    "txt": "Seu novo ritual diário."
+   },
+   "arquivo": "desce-05-ritual-50.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "ingredientes",
+   "f": 0,
+   "s": 2.999,
+   "rect": [
+    600,
+    192,
+    1675,
+    1122
+   ],
+   "pior": {
+    "frac": 0.02,
+    "vis": 0.02,
+    "txt": "O que tem em cada goma?"
+   },
+   "arquivo": "desce-06-ingredientes-0.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "ingredientes",
+   "f": 0.5,
+   "s": 3.5,
+   "rect": [
+    -98,
+    165,
+    1731,
+    1568
+   ],
+   "pior": {
+    "frac": 1,
+    "vis": 1,
+    "txt": "04\n\nMix de vitaminas\n\nComposição ilustra"
+   },
+   "arquivo": "desce-07-ingredientes-50.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "experiencia",
+   "f": 0,
+   "s": 3.999,
+   "rect": [
+    -171,
+    -298,
+    932,
+    788
+   ],
+   "pior": {
+    "frac": 0.22,
+    "vis": 0.22,
+    "txt": "Primeiro o perfume de fruta fresca. Depo"
+   },
+   "arquivo": "desce-08-experiencia-0.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "experiencia",
+   "f": 0.5,
+   "s": 4.499,
+   "rect": [
+    -116,
+    -1124,
+    1321,
+    953
+   ],
+   "pior": {
+    "frac": 1,
+    "vis": 1,
+    "txt": "Primeiro o perfume de fruta fresca. Depo"
+   },
+   "arquivo": "desce-09-experiencia-50.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "gomas",
+   "f": 0,
+   "s": 4.999,
+   "rect": [
+    398,
+    388,
+    2354,
+    1982
+   ],
+   "pior": {
+    "frac": 1,
+    "vis": 1,
+    "txt": "0"
+   },
+   "arquivo": "desce-10-gomas-0.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "gomas",
+   "f": 0.5,
+   "s": 5.5,
+   "rect": [
+    474,
+    352,
+    2305,
+    1920
+   ],
+   "pior": {
+    "frac": 1,
+    "vis": 1,
+    "txt": "Escolha seu kit."
+   },
+   "arquivo": "desce-11-gomas-50.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "kits",
+   "f": 0,
+   "s": 5.999,
+   "rect": [
+    38,
+    202,
+    840,
+    898
+   ],
+   "pior": {
+    "frac": 0.02,
+    "vis": 0.02,
+    "txt": "Produto demonstrativo. Valores fictícios"
+   },
+   "arquivo": "desce-12-kits-0.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "kits",
+   "f": 0.5,
+   "s": 6.499,
+   "rect": [
+    334,
+    222,
+    1163,
+    851
+   ],
+   "pior": {
+    "frac": 0.67,
+    "vis": 0.67,
+    "txt": "Adicionar à sacola"
+   },
+   "arquivo": "desce-13-kits-50.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "duvidas",
+   "f": 0,
+   "s": 6.999,
+   "rect": [
+    633,
+    217,
+    1406,
+    889
+   ],
+   "pior": {
+    "frac": 0.11,
+    "vis": 0.11,
+    "txt": "Perguntas frequentes."
+   },
+   "arquivo": "desce-14-duvidas-0.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "duvidas",
+   "f": 0.5,
+   "s": 7.486,
+   "rect": [
+    541,
+    234,
+    1280,
+    831
+   ],
+   "pior": {
+    "frac": 0.77,
+    "vis": 0.77,
+    "txt": "Torne seu dia mais saboroso."
+   },
+   "arquivo": "desce-15-duvidas-50.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "final",
+   "f": 0,
+   "s": 7.999,
+   "rect": [
+    334,
+    255,
+    1093,
+    857
+   ],
+   "pior": {
+    "frac": 0.64,
+    "vis": 0.64,
+    "txt": "Escolher meu kit"
+   },
+   "arquivo": "desce-16-final-0.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "final",
+   "f": 0.5,
+   "s": 8.343,
+   "rect": [
+    331,
+    -53,
+    1097,
+    548
+   ],
+   "pior": {
+    "frac": 1,
+    "vis": 1,
+    "txt": "Escolher meu kit"
+   },
+   "arquivo": "desce-17-final-50.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "final",
+   "f": 0.5,
+   "s": 8.343,
+   "rect": [
+    314,
+    -53,
+    1109,
+    544
+   ],
+   "pior": {
+    "frac": 1,
+    "vis": 1,
+    "txt": "Escolher meu kit"
+   },
+   "arquivo": "sobe-00-final-50.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "final",
+   "f": 0,
+   "s": 8,
+   "rect": [
+    308,
+    255,
+    1113,
+    858
+   ],
+   "pior": {
+    "frac": 0.67,
+    "vis": 0.67,
+    "txt": "Escolher meu kit"
+   },
+   "arquivo": "sobe-01-final-0.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "duvidas",
+   "f": 0.5,
+   "s": 7.501,
+   "rect": [
+    512,
+    235,
+    1280,
+    840
+   ],
+   "pior": {
+    "frac": 0.82,
+    "vis": 0.82,
+    "txt": "Torne seu dia mais saboroso."
+   },
+   "arquivo": "sobe-02-duvidas-50.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "duvidas",
+   "f": 0,
+   "s": 7.001,
+   "rect": [
+    631,
+    218,
+    1420,
+    884
+   ],
+   "pior": {
+    "frac": 0.11,
+    "vis": 0.11,
+    "txt": "Perguntas frequentes."
+   },
+   "arquivo": "sobe-03-duvidas-0.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "kits",
+   "f": 0.5,
+   "s": 6.501,
+   "rect": [
+    351,
+    222,
+    1151,
+    843
+   ],
+   "pior": {
+    "frac": 0.64,
+    "vis": 0.64,
+    "txt": "Produto demonstrativo. Valores fictícios"
+   },
+   "arquivo": "sobe-04-kits-50.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "kits",
+   "f": 0,
+   "s": 6,
+   "rect": [
+    37,
+    202,
+    843,
+    895
+   ],
+   "pior": {
+    "frac": 0.03,
+    "vis": 0.03,
+    "txt": "Escolha seu kit."
+   },
+   "arquivo": "sobe-05-kits-0.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "gomas",
+   "f": 0.5,
+   "s": 5.501,
+   "rect": [
+    476,
+    352,
+    2315,
+    1935
+   ],
+   "pior": {
+    "frac": 1,
+    "vis": 1,
+    "txt": "Escolha seu kit."
+   },
+   "arquivo": "sobe-06-gomas-50.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "gomas",
+   "f": 0,
+   "s": 5.001,
+   "rect": [
+    378,
+    388,
+    2386,
+    2021
+   ],
+   "pior": {
+    "frac": 1,
+    "vis": 1,
+    "txt": "0"
+   },
+   "arquivo": "sobe-07-gomas-0.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "experiencia",
+   "f": 0.5,
+   "s": 4.501,
+   "rect": [
+    -111,
+    -1126,
+    1324,
+    953
+   ],
+   "pior": {
+    "frac": 1,
+    "vis": 1,
+    "txt": "Primeiro o perfume de fruta fresca. Depo"
+   },
+   "arquivo": "sobe-08-experiencia-50.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "experiencia",
+   "f": 0,
+   "s": 4,
+   "rect": [
+    -179,
+    -296,
+    932,
+    787
+   ],
+   "pior": {
+    "frac": 0.22,
+    "vis": 0.22,
+    "txt": "Primeiro o perfume de fruta fresca. Depo"
+   },
+   "arquivo": "sobe-09-experiencia-0.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "ingredientes",
+   "f": 0.5,
+   "s": 3.501,
+   "rect": [
+    -129,
+    164,
+    1732,
+    1572
+   ],
+   "pior": {
+    "frac": 1,
+    "vis": 1,
+    "txt": "04\n\nMix de vitaminas\n\nComposição ilustra"
+   },
+   "arquivo": "sobe-10-ingredientes-50.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "ingredientes",
+   "f": 0,
+   "s": 3.001,
+   "rect": [
+    593,
+    192,
+    1675,
+    1124
+   ],
+   "pior": {
+    "frac": 0.03,
+    "vis": 0.03,
+    "txt": "O que tem em cada goma?"
+   },
+   "arquivo": "sobe-11-ingredientes-0.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "ritual",
+   "f": 0.5,
+   "s": 2.501,
+   "rect": [
+    444,
+    191,
+    1494,
+    1170
+   ],
+   "pior": {
+    "frac": 0.15,
+    "vis": 0.15,
+    "txt": "Seu novo ritual diário."
+   },
+   "arquivo": "sobe-12-ritual-50.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "ritual",
+   "f": 0,
+   "s": 2.001,
+   "rect": [
+    462,
+    307,
+    1252,
+    929
+   ],
+   "pior": {
+    "frac": 0.05,
+    "vis": 0.05,
+    "txt": "Um giro, e o frasco se abre."
+   },
+   "arquivo": "sobe-13-ritual-0.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "sabor",
+   "f": 0.5,
+   "s": 1.501,
+   "rect": [
+    -62,
+    271,
+    1046,
+    1309
+   ],
+   "pior": {
+    "frac": 1,
+    "vis": 1,
+    "txt": "Seu novo ritual diário."
+   },
+   "arquivo": "sobe-14-sabor-50.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "sabor",
+   "f": 0,
+   "s": 1.001,
+   "rect": [
+    -72,
+    165,
+    825,
+    923
+   ],
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "arquivo": "sobe-15-sabor-0.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "inicio",
+   "f": 0.5,
+   "s": 0.501,
+   "rect": [
+    238,
+    178,
+    1179,
+    915
+   ],
+   "pior": {
+    "frac": 0.64,
+    "vis": 0.64,
+    "txt": "O sabor das frutas vermelhas."
+   },
+   "arquivo": "sobe-16-inicio-50.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "inicio",
+   "f": 0,
+   "s": 0.001,
+   "rect": [
+    581,
+    189,
+    1424,
+    875
+   ],
+   "pior": {
+    "frac": 0.19,
+    "vis": 0.19,
+    "txt": "Pequenas gomas. Grandes momentos."
+   },
+   "arquivo": "sobe-17-inicio-0.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "inicio",
+   "f": 0.5,
+   "s": 0.28,
+   "rect": [
+    435,
+    180,
+    1317,
+    867
+   ],
+   "pior": {
+    "frac": 0.89,
+    "vis": 0.89,
+    "txt": "O sabor das frutas vermelhas."
+   },
+   "arquivo": "mov-00-inicio-50.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "sabor",
+   "f": 0.5,
+   "s": 1.089,
+   "rect": [
+    -62,
+    181,
+    837,
+    951
+   ],
+   "pior": {
+    "frac": 1,
+    "vis": 1,
+    "txt": "Seu novo ritual diário."
+   },
+   "arquivo": "mov-01-sabor-50.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "ritual",
+   "f": 0.5,
+   "s": 2.073,
+   "rect": [
+    456,
+    364,
+    1290,
+    1057
+   ],
+   "pior": {
+    "frac": 0.07,
+    "vis": 0.07,
+    "txt": "Um giro, e o frasco se abre."
+   },
+   "arquivo": "mov-02-ritual-50.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "ingredientes",
+   "f": 0.5,
+   "s": 3.038,
+   "rect": [
+    577,
+    192,
+    1679,
+    1137
+   ],
+   "pior": {
+    "frac": 1,
+    "vis": 1,
+    "txt": "Uma experiência a cada mordida."
+   },
+   "arquivo": "mov-03-ingredientes-50.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "experiencia",
+   "f": 0.5,
+   "s": 4.075,
+   "rect": [
+    -172,
+    -306,
+    934,
+    787
+   ],
+   "pior": {
+    "frac": 0.22,
+    "vis": 0.22,
+    "txt": "Primeiro o perfume de fruta fresca. Depo"
+   },
+   "arquivo": "mov-04-experiencia-50.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "gomas",
+   "f": 0.5,
+   "s": 5.102,
+   "rect": [
+    397,
+    388,
+    2379,
+    1982
+   ],
+   "pior": {
+    "frac": 1,
+    "vis": 1,
+    "txt": "Escolha seu kit."
+   },
+   "arquivo": "mov-05-gomas-50.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "kits",
+   "f": 0.5,
+   "s": 6.07,
+   "rect": [
+    37,
+    202,
+    844,
+    895
+   ],
+   "pior": {
+    "frac": 1,
+    "vis": 1,
+    "txt": "Perguntas frequentes."
+   },
+   "arquivo": "mov-06-kits-50.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "duvidas",
+   "f": 0.5,
+   "s": 7.06,
+   "rect": [
+    635,
+    217,
+    1406,
+    888
+   ],
+   "pior": {
+    "frac": 0.63,
+    "vis": 0.63,
+    "txt": "Torne seu dia mais saboroso."
+   },
+   "arquivo": "mov-07-duvidas-50.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "final",
+   "f": 0.5,
+   "s": 7.97,
+   "rect": [
+    311,
+    255,
+    1113,
+    858
+   ],
+   "pior": {
+    "frac": 1,
+    "vis": 1,
+    "txt": "Escolher meu kit"
+   },
+   "arquivo": "mov-08-final-50.png"
+  }
+ ]
+}

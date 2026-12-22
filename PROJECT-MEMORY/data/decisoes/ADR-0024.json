@@ -1,0 +1,33 @@
+{
+  "id": "ADR-0024",
+  "title": "Roadmap v1 (fases F0–F9) aprovado com ordem de execução",
+  "topic": "roadmap-v2",
+  "date": "2026-12-17",
+  "problem": "Como reorganizar o roadmap para as novas prioridades sem perder missões?",
+  "context": null,
+  "alternatives": null,
+  "criteria": null,
+  "decision": "Ordem de execução: F0 Governança e memória → F1 Estabilização local do motor Fizzi → F3 Primeiro site autoral de bebida → F4 Blender avançado, materiais e animações → F2 Validação dos modelos industriais → F5 Segundo site industrial → F6 Terceiro site de perfumes → F7 Quarto site de açaí → F8 Segurança e dependências → F9 Templates e automação. Identificadores históricos preservados.",
+  "rationale": null,
+  "consequences": null,
+  "limitations": "A aprovação do planejamento não autoriza iniciar fases; cada fase exige approval record INICIO de Samuel.",
+  "owner": "Samuel Tarif",
+  "status": "ACEITA",
+  "evidence": "Mensagem de Samuel Tarif no projeto REA SITES (cmsg_01VV156pVjM3DQV5Rg9qvr8hV2oLy7ezq3DvYGbgGQW7TH, 2026-12-17 08:55 BRT), texto integral em prompts/PRM-0012/texto-original.md, item 2 (APR-0008).",
+  "supersedes": null,
+  "tags": [
+    "governanca"
+  ],
+  "sourceLevel": "SAMUEL",
+  "rev": 2,
+  "updatedAt": "2026-12-17T09:01:52-03:00",
+  "updatedBy": "Claude Code",
+  "approvalId": "APR-0008",
+  "acceptedAt": "2026-12-17T09:01:52-03:00",
+  "previous": {
+    "status": "PROPOSTA",
+    "decision": "Ver 16-DIRECAO-ESTRATEGICA-E-ROADMAP-PROPOSTO.md: fases F0–F9, missões até M-10 preservadas, nenhuma renumerada; Site 01 deixa de depender da M-03.1B.8.",
+    "title": "Roadmap proposto v1 (fases F0–F9) e matriz com o planejamento oficial",
+    "owner": "Claude Code"
+  }
+}

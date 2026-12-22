@@ -1,0 +1,32 @@
+{
+  "id": "M-F4",
+  "title": "F4 - Site 02 S. Tarif Industrial: valvula criogenica, gelo 3D e direcao artistica",
+  "order": 34.0,
+  "state": "PLANEJADA",
+  "objective": "Modelar em FreeCAD/Blender a valvula globo criogenica DN25 PN50 H370 (ref. HEROSE 01321) para a marca S. Tarif, desenvolver sistema reutilizavel de congelamento progressivo em tempo real, criar laboratorio interativo e storyboard/direcao artistica do Site 02 sem alterar o Site 01.",
+  "sourceLevel": "PLANEJAMENTO",
+  "agents": [],
+  "historical": false,
+  "dependencies": [],
+  "evidence": [
+    "Samuel Tarif (2026-12-21): autorizacao F4 - Site 02 S. Tarif Industrial."
+  ],
+  "conflicts": [],
+  "notes": "",
+  "preflightCategories": [],
+  "relatedErrors": [],
+  "approvalIds": [
+    "APR-0041"
+  ],
+  "humanReview": {
+    "status": "NAO_APLICAVEL"
+  },
+  "authorization": {
+    "status": "APROVADO",
+    "approvalId": "APR-0041"
+  },
+  "technical": {},
+  "rev": 2,
+  "updatedAt": "2026-12-21T10:55:46-03:00",
+  "updatedBy": "Antigravity"
+}

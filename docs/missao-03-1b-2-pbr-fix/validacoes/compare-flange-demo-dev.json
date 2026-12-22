@@ -1,0 +1,17 @@
+{
+  "geradoEm": "2026-12-16T18:03:43.445Z",
+  "a": "2026-12-16T18:03:40.901Z",
+  "b": "2026-12-16T18:03:42.228Z",
+  "assets": [
+    {
+      "arquivo": "D:\\REA SITES\\biblioteca-3d\\modelos\\flange-demo\\web\\flange-demo.glb",
+      "situacao": "removido",
+      "vereditoA": "Reprovado"
+    },
+    {
+      "arquivo": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\staging\\flange-demo\\flange-demo.glb",
+      "situacao": "novo",
+      "vereditoB": "Aprovado com ressalvas"
+    }
+  ]
+}

@@ -1,0 +1,560 @@
+{
+ "tag": "1440x900",
+ "profileSample": [
+  [
+   0,
+   0.216,
+   0.329
+  ],
+  [
+   0.14,
+   0.414,
+   0.414
+  ],
+  [
+   0.3,
+   0.332,
+   0.372
+  ],
+  [
+   0.58,
+   0.262,
+   0.299
+  ],
+  [
+   0.76,
+   0.319,
+   0.32
+  ],
+  [
+   0.88,
+   0.347,
+   0.347
+  ],
+  [
+   1.02,
+   0.297,
+   0.347
+  ],
+  [
+   1.18,
+   0.258,
+   0.258
+  ]
+ ],
+ "rest": {
+  "ndc": {
+   "top": 1.811,
+   "bottom": -0.458,
+   "left": -0.58,
+   "right": 0.632,
+   "lidTop": 1.422
+  },
+  "cutTop": true,
+  "cutBottom": false,
+  "cutSide": false,
+  "lidY": 1.044,
+  "gumTopY": 0.97,
+  "gumMaxR": 0.269,
+  "gummiesInsideLid": 0,
+  "gummiesCrossingGlassWall": 0,
+  "waterYRange": 0.012,
+  "tilt": 0,
+  "camDist": 3.57
+ },
+ "stages": [
+  {
+   "target": 8,
+   "at": 0,
+   "shot": "capturas/demo-1440x900-008.png",
+   "ndc": {
+    "top": 1.811,
+    "bottom": -0.458,
+    "left": -0.58,
+    "right": 0.632,
+    "lidTop": 1.456
+   },
+   "cutTop": true,
+   "cutBottom": false,
+   "cutSide": false,
+   "lidY": 1.055,
+   "gumTopY": 0.97,
+   "gumMaxR": 0.269,
+   "gummiesInsideLid": 0,
+   "gummiesCrossingGlassWall": 0,
+   "waterYRange": 0.012,
+   "tilt": 0,
+   "camDist": 3.57
+  },
+  {
+   "target": 16,
+   "at": 16,
+   "shot": "capturas/demo-1440x900-016.png",
+   "ndc": {
+    "top": 2.196,
+    "bottom": -0.467,
+    "left": -0.58,
+    "right": 0.685,
+    "lidTop": 2.196
+   },
+   "cutTop": true,
+   "cutBottom": false,
+   "cutSide": false,
+   "lidY": 1.504,
+   "gumTopY": 0.97,
+   "gumMaxR": 0.269,
+   "gummiesInsideLid": 0,
+   "gummiesCrossingGlassWall": 0,
+   "waterYRange": 0.703,
+   "tilt": -0.0371,
+   "camDist": 3.57
+  },
+  {
+   "target": 24,
+   "at": 24,
+   "shot": "capturas/demo-1440x900-024.png",
+   "ndc": {
+    "top": 2.294,
+    "bottom": -0.528,
+    "left": -0.578,
+    "right": 0.812,
+    "lidTop": 2.294
+   },
+   "cutTop": true,
+   "cutBottom": false,
+   "cutSide": false,
+   "lidY": 1.504,
+   "gumTopY": 1.103,
+   "gumMaxR": 0.269,
+   "gummiesInsideLid": 0,
+   "gummiesCrossingGlassWall": 0,
+   "waterYRange": 2.373,
+   "tilt": -0.1274,
+   "camDist": 3.57
+  },
+  {
+   "target": 32,
+   "at": 33,
+   "shot": "capturas/demo-1440x900-032.png",
+   "ndc": {
+    "top": 2.305,
+    "bottom": -0.539,
+    "left": -0.577,
+    "right": 0.83,
+    "lidTop": 2.305
+   },
+   "cutTop": true,
+   "cutBottom": false,
+   "cutSide": false,
+   "lidY": 1.504,
+   "gumTopY": 1.509,
+   "gumMaxR": 0.269,
+   "gummiesInsideLid": 14,
+   "gummiesCrossingGlassWall": 0,
+   "waterYRange": 2.606,
+   "tilt": -0.14,
+   "camDist": 3.57
+  },
+  {
+   "target": 40,
+   "at": 40,
+   "shot": "capturas/demo-1440x900-040.png",
+   "ndc": {
+    "top": 2.305,
+    "bottom": -0.472,
+    "left": -0.596,
+    "right": 0.83,
+    "lidTop": 2.305
+   },
+   "cutTop": true,
+   "cutBottom": false,
+   "cutSide": false,
+   "lidY": 1.504,
+   "gumTopY": 1.638,
+   "gumMaxR": 0.269,
+   "gummiesInsideLid": 14,
+   "gummiesCrossingGlassWall": 0,
+   "waterYRange": 2.606,
+   "tilt": -0.14,
+   "camDist": 3.57
+  },
+  {
+   "target": 50,
+   "at": 50,
+   "shot": "capturas/demo-1440x900-050.png",
+   "ndc": {
+    "top": 2.684,
+    "bottom": -0.45,
+    "left": -0.66,
+    "right": 0.83,
+    "lidTop": 2.305
+   },
+   "cutTop": true,
+   "cutBottom": false,
+   "cutSide": false,
+   "lidY": 1.504,
+   "gumTopY": 2.128,
+   "gumMaxR": 0.744,
+   "gummiesInsideLid": 5,
+   "gummiesCrossingGlassWall": 0,
+   "waterYRange": 2.606,
+   "tilt": -0.14,
+   "camDist": 3.57
+  },
+  {
+   "target": 62,
+   "at": 64,
+   "shot": "capturas/demo-1440x900-062.png",
+   "ndc": {
+    "top": 2.852,
+    "bottom": -0.45,
+    "left": -0.691,
+    "right": 0.85,
+    "lidTop": 2.305
+   },
+   "cutTop": true,
+   "cutBottom": false,
+   "cutSide": false,
+   "lidY": 1.504,
+   "gumTopY": 2.225,
+   "gumMaxR": 0.87,
+   "gummiesInsideLid": 0,
+   "gummiesCrossingGlassWall": 0,
+   "waterYRange": 2.606,
+   "tilt": -0.14,
+   "camDist": 3.57
+  },
+  {
+   "target": 70,
+   "at": 70,
+   "shot": "capturas/demo-1440x900-070.png",
+   "ndc": {
+    "top": 2.354,
+    "bottom": -0.45,
+    "left": -0.692,
+    "right": 0.83,
+    "lidTop": 2.305
+   },
+   "cutTop": true,
+   "cutBottom": false,
+   "cutSide": false,
+   "lidY": 1.504,
+   "gumTopY": 1.946,
+   "gumMaxR": 0.514,
+   "gummiesInsideLid": 13,
+   "gummiesCrossingGlassWall": 0,
+   "waterYRange": 2.606,
+   "tilt": -0.14,
+   "camDist": 3.57
+  },
+  {
+   "target": 80,
+   "at": 82,
+   "shot": "capturas/demo-1440x900-080.png",
+   "ndc": {
+    "top": 2.305,
+    "bottom": -0.45,
+    "left": -0.619,
+    "right": 0.83,
+    "lidTop": 2.305
+   },
+   "cutTop": true,
+   "cutBottom": false,
+   "cutSide": false,
+   "lidY": 1.504,
+   "gumTopY": 1.354,
+   "gumMaxR": 0.269,
+   "gummiesInsideLid": 0,
+   "gummiesCrossingGlassWall": 0,
+   "waterYRange": 2.606,
+   "tilt": -0.14,
+   "camDist": 3.57
+  },
+  {
+   "target": 86,
+   "at": 87,
+   "shot": "capturas/demo-1440x900-086.png",
+   "ndc": {
+    "top": 2.15,
+    "bottom": -0.511,
+    "left": -0.58,
+    "right": 0.784,
+    "lidTop": 2.15
+   },
+   "cutTop": true,
+   "cutBottom": false,
+   "cutSide": false,
+   "lidY": 1.429,
+   "gumTopY": 1.001,
+   "gumMaxR": 0.269,
+   "gummiesInsideLid": 0,
+   "gummiesCrossingGlassWall": 0,
+   "waterYRange": 1.999,
+   "tilt": -0.107,
+   "camDist": 3.57
+  },
+  {
+   "target": 92,
+   "at": 93,
+   "shot": "capturas/demo-1440x900-092.png",
+   "ndc": {
+    "top": 1.833,
+    "bottom": -0.455,
+    "left": -0.581,
+    "right": 0.653,
+    "lidTop": 1.644
+   },
+   "cutTop": true,
+   "cutBottom": false,
+   "cutSide": false,
+   "lidY": 1.174,
+   "gumTopY": 0.971,
+   "gumMaxR": 0.269,
+   "gummiesInsideLid": 0,
+   "gummiesCrossingGlassWall": 0,
+   "waterYRange": 0.286,
+   "tilt": -0.0147,
+   "camDist": 3.57
+  },
+  {
+   "target": 100,
+   "at": 100,
+   "shot": "capturas/demo-1440x900-100.png",
+   "ndc": {
+    "top": 1.811,
+    "bottom": -0.458,
+    "left": -0.58,
+    "right": 0.632,
+    "lidTop": 1.422
+   },
+   "cutTop": true,
+   "cutBottom": false,
+   "cutSide": false,
+   "lidY": 1.044,
+   "gumTopY": 0.97,
+   "gumMaxR": 0.269,
+   "gummiesInsideLid": 0,
+   "gummiesCrossingGlassWall": 0,
+   "waterYRange": 0.012,
+   "tilt": 0,
+   "camDist": 3.57
+  }
+ ],
+ "timeline": [
+  {
+   "label": "ciclo-amostrado",
+   "samples": 322,
+   "maxGummiesInsideLid": 14,
+   "maxGummiesCrossingWall": 0,
+   "framesCutTop": 322,
+   "framesCutSide": 0,
+   "maxNdcTop": 2.849,
+   "maxLidNdc": 2.305,
+   "maxWaterYRange": 2.606,
+   "maxGumTopY": 2.223,
+   "firstLidHit": 30,
+   "firstWallHit": null
+  }
+ ],
+ "cycles": [
+  {
+   "cycle": 1,
+   "perturb": false,
+   "labelEndFwd": 99,
+   "labelEndRev": 1,
+   "nodes": 106,
+   "countMismatch": false,
+   "maxPos": 0,
+   "maxRot": 0,
+   "worst": ""
+  },
+  {
+   "cycle": 2,
+   "perturb": false,
+   "labelEndFwd": 100,
+   "labelEndRev": 1,
+   "nodes": 106,
+   "countMismatch": false,
+   "maxPos": 0,
+   "maxRot": 0,
+   "worst": ""
+  },
+  {
+   "cycle": 3,
+   "perturb": true,
+   "labelEndFwd": 99,
+   "labelEndRev": 1,
+   "nodes": 106,
+   "countMismatch": false,
+   "maxPos": 0,
+   "maxRot": 0,
+   "worst": ""
+  },
+  {
+   "cycle": 4,
+   "perturb": true,
+   "labelEndFwd": 99,
+   "labelEndRev": 0,
+   "nodes": 106,
+   "countMismatch": false,
+   "maxPos": 0,
+   "maxRot": 0,
+   "worst": ""
+  },
+  {
+   "cycle": 5,
+   "perturb": true,
+   "labelEndFwd": 99,
+   "labelEndRev": 1,
+   "nodes": 106,
+   "countMismatch": false,
+   "maxPos": 0,
+   "maxRot": 0,
+   "worst": ""
+  },
+  {
+   "cycle": 6,
+   "perturb": false,
+   "labelEndFwd": 99,
+   "labelEndRev": 1,
+   "nodes": 106,
+   "countMismatch": false,
+   "maxPos": 0,
+   "maxRot": 0,
+   "worst": ""
+  },
+  {
+   "cycle": 7,
+   "perturb": true,
+   "labelEndFwd": 99,
+   "labelEndRev": 1,
+   "nodes": 106,
+   "countMismatch": false,
+   "maxPos": 0,
+   "maxRot": 0,
+   "worst": ""
+  },
+  {
+   "cycle": 8,
+   "perturb": false,
+   "labelEndFwd": 100,
+   "labelEndRev": 0,
+   "nodes": 106,
+   "countMismatch": false,
+   "maxPos": 0,
+   "maxRot": 0,
+   "worst": ""
+  },
+  {
+   "cycle": 9,
+   "perturb": false,
+   "labelEndFwd": 100,
+   "labelEndRev": 1,
+   "nodes": 106,
+   "countMismatch": false,
+   "maxPos": 0,
+   "maxRot": 0,
+   "worst": ""
+  },
+  {
+   "cycle": 10,
+   "perturb": false,
+   "labelEndFwd": 99,
+   "labelEndRev": 0,
+   "nodes": 106,
+   "countMismatch": false,
+   "maxPos": 0,
+   "maxRot": 0,
+   "worst": ""
+  }
+ ],
+ "probes": {
+  "replayAfterEnd": {
+   "pctAfter1500ms": 100
+  },
+  "manualAfterPausedDemo": {
+   "nodes": 106,
+   "countMismatch": false,
+   "maxPos": 0.41102,
+   "maxRot": 3.22199,
+   "worst": "Framboesa_Hero_D2",
+   "frame": {
+    "ndc": {
+     "top": 2.003,
+     "bottom": -0.45,
+     "left": -0.671,
+     "right": 0.83,
+     "lidTop": 1.533
+    },
+    "cutTop": true,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidY": 1.044,
+    "gumTopY": 0.967,
+    "gumMaxR": 0.269,
+    "gummiesInsideLid": 2,
+    "gummiesCrossingGlassWall": 0,
+    "waterYRange": 2.606,
+    "tilt": -0.14,
+    "camDist": 3.57
+   }
+  },
+  "afterRedefinir": {
+   "nodes": 106,
+   "countMismatch": false,
+   "maxPos": 0.41102,
+   "maxRot": 3.22199,
+   "worst": "Framboesa_Hero_D2"
+  },
+  "switchModelMidDemo": {
+   "pct": 75,
+   "frame": {
+    "ndc": {
+     "top": 2.205,
+     "bottom": -0.524,
+     "left": -0.676,
+     "right": 0.822,
+     "lidTop": 2.205
+    },
+    "cutTop": true,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidY": 1.504,
+    "gumTopY": 1.611,
+    "gumMaxR": 0.269,
+    "gummiesInsideLid": 14,
+    "gummiesCrossingGlassWall": 0,
+    "waterYRange": 2.606,
+    "tilt": -0.14,
+    "camDist": 3.57
+   }
+  }
+ },
+ "frameStatsDemo": {
+  "frames": 1320,
+  "seconds": 7.48,
+  "fpsAvg": 176.4,
+  "fpsMin1s": null,
+  "p50": 6.4,
+  "p95": 13.6,
+  "p99": 16.8,
+  "max": 32.7,
+  "over50": 0,
+  "over100": 0,
+  "worstWindowFps": 148
+ },
+ "renderer": {
+  "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "calls": 164,
+  "triangles": 223266,
+  "geometries": 69,
+  "textures": 33,
+  "programs": 26,
+  "antialias": true,
+  "exposure": 1.06,
+  "pixelRatio": 1,
+  "shadows": true,
+  "heapMB": 68.3
+ },
+ "errors": []
+}

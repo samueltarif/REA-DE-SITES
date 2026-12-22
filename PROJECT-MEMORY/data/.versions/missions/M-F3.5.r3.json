@@ -1,0 +1,43 @@
+{
+  "id": "M-F3.5",
+  "title": "F3.5 — Líquidos, partículas e efeitos especiais",
+  "order": 3.45,
+  "state": "AUTORIZADA",
+  "objective": "Desenvolver gotas de água, líquidos viscosos, respingos, partículas, microbolhas e representações moleculares ilustrativas, com evidências visuais para revisão de Samuel antes da F3.6.",
+  "sourceLevel": "PLANEJAMENTO",
+  "agents": [],
+  "historical": false,
+  "dependencies": [
+    "M-F3.4"
+  ],
+  "evidence": [],
+  "conflicts": [],
+  "notes": "NÃO autorizada. Exige revisão visual de Samuel após a etapa anterior.",
+  "preflightCategories": [
+    "qualidade"
+  ],
+  "relatedErrors": [],
+  "approvalIds": [
+    "APR-0028"
+  ],
+  "humanReview": {
+    "status": "NAO_APLICAVEL"
+  },
+  "authorization": {
+    "status": "APROVADO",
+    "approvalId": "APR-0028"
+  },
+  "technical": {},
+  "rev": 3,
+  "updatedAt": "2026-12-18T11:27:14-03:00",
+  "updatedBy": "Claude Code",
+  "stateHistory": [
+    {
+      "from": "PLANEJADA",
+      "to": "AUTORIZADA",
+      "at": "2026-12-18T11:27:13-03:00",
+      "by": "Claude Code",
+      "note": "autorização registrada"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "subcategory": null,
+  "tags": [
+    "desempenho",
+    "shaders",
+    "rolagem",
+    "fizzi"
+  ],
+  "discoveredAt": "2026-12-17",
+  "originMission": null,
+  "identifiedInMission": "M-F1",
+  "discoveredBy": "Claude Code",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": null,
+  "fixedAt": null,
+  "fixedBy": null,
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": null,
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-17T10:45:21-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial"
+    }
+  ],
+  "fixEvidence": [],
+  "sourceLevel": null,
+  "id": "ERR-0054",
+  "title": "Travamento de 100 a 217 ms na primeira entrada da rolagem (compilacao sincrona de shaders)",
+  "category": "desempenho",
+  "classification": "DEFEITO",
+  "status": "ABERTO",
+  "severity": "P2",
+  "symptoms": "Pos-F1 a rolagem continua com 1 a 3 quadros acima de 50 ms na primeira descida, sempre em scrollY 2280-2360 (1440x900 e 390x844, GPU Intel UHD). Pior quadro: 217 ms (1a navegacao) e 100 ms (recarga aquecida). Segunda passada na mesma pagina: 0 quadros acima de 50 ms. Profiler CDP: 229 ms de tempo proprio em getProgramInfoLog chamado por WebGLProgram.getUniforms dentro de renderBufferDirect (primeiro desenho de material novo), tarefa longa de 202 ms. A medicao pos-F1 do Antigravity so tinha fpsIdle (achado A). Relacionado a ERR-0041.",
+  "evidence": [
+    "docs/auditoria-f1-claude-code/00-RELATORIO-AUDITORIA-F1.md",
+    "docs/auditoria-f1-claude-code/metricas/rolagem-execucao-1.json",
+    "docs/auditoria-f1-claude-code/metricas/rolagem-execucao-2.json",
+    "docs/auditoria-f1-claude-code/metricas/perfil-travamento.json"
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T10:45:21-03:00",
+  "updatedBy": "Claude Code"
+}

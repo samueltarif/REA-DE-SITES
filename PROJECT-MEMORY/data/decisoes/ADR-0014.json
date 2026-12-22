@@ -1,0 +1,25 @@
+{
+  "id": "ADR-0014",
+  "title": "Separação de responsabilidades entre agentes",
+  "topic": "agentes",
+  "date": "2026-12-16",
+  "problem": "Divergência entre IAs.",
+  "context": null,
+  "alternatives": null,
+  "criteria": null,
+  "decision": "Samuel decide/aprova; ChatGPT planeja; Claude Code engenharia/auditoria/validadores/memória; Antigravity produção 3D/visual.",
+  "rationale": "Reduz conflitos e garante revisão cruzada.",
+  "consequences": null,
+  "limitations": null,
+  "owner": "Samuel Tarif",
+  "status": "ACEITA",
+  "evidence": "Prompt Missão 00.1 (Samuel Tarif, 2026-12-16) §22",
+  "supersedes": null,
+  "tags": [
+    "governanca"
+  ],
+  "sourceLevel": "SAMUEL",
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:50-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

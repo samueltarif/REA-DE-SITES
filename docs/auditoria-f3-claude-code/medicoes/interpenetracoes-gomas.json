@@ -1,0 +1,26 @@
+{
+ "desktop": {
+  "gomas": 76,
+  "paresInterpenetrados(raioInterno)": 139,
+  "maxPenetracao": 0.0779,
+  "gomasAtravessandoParede": 3,
+  "maxParede": 0.0221,
+  "abaixoDoFundo": 0
+ },
+ "master": {
+  "gomas": 76,
+  "paresInterpenetrados(raioInterno)": 139,
+  "maxPenetracao": 0.0768,
+  "gomasAtravessandoParede": 4,
+  "maxParede": 0.0211,
+  "abaixoDoFundo": 0
+ },
+ "mobile": {
+  "gomas": 43,
+  "paresInterpenetrados(raioInterno)": 56,
+  "maxPenetracao": 0.1018,
+  "gomasAtravessandoParede": 5,
+  "maxParede": 0.0353,
+  "abaixoDoFundo": 0
+ }
+}

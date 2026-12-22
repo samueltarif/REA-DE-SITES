@@ -1,0 +1,18 @@
+{
+  "version": "1",
+  "author": "Samuel Tarif",
+  "textStatus": "ORIGINAL",
+  "id": "PRM-0029",
+  "mission": "M-F5.1",
+  "date": "2026-12-22T14:01:05Z",
+  "agent": "Claude Code",
+  "textFile": "prompts/PRM-0029/texto-original.md",
+  "objective": "Aprovacao visual com ressalvas da M-F5 e da M-F5.1, regularizacao da memoria, commit local e referencia de qualidade.",
+  "result": "Em execucao.",
+  "status": "EM_USO",
+  "changes": [],
+  "evidenceDocs": [],
+  "rev": 1,
+  "updatedAt": "2026-12-22T11:01:57-03:00",
+  "updatedBy": "Claude Code"
+}

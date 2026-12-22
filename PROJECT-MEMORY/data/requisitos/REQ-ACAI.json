@@ -1,0 +1,179 @@
+{
+  "id": "REQ-ACAI",
+  "title": "Missão 05.2 — checklist obrigatório da experiência de açaí",
+  "category": "ACAI",
+  "source": "Prompt Missão 00.1 (Samuel Tarif, 2026-12-16) §13",
+  "items": [
+    {
+      "id": "REQ-ACAI-01",
+      "text": "Frutas tridimensionais realistas",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-ACAI-02",
+      "text": "Morangos",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-ACAI-03",
+      "text": "Bananas fatiadas",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-ACAI-04",
+      "text": "Outros ingredientes orgânicos",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-ACAI-05",
+      "text": "Granola individualizada",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-ACAI-06",
+      "text": "Chocolate e complementos",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-ACAI-07",
+      "text": "Açaí com aparência cremosa",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-ACAI-08",
+      "text": "Leite condensado escorrendo",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-ACAI-09",
+      "text": "Calda de chocolate",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-ACAI-10",
+      "text": "Mel e outros fluidos viscosos",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-ACAI-11",
+      "text": "Respingos",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-ACAI-12",
+      "text": "Gotas",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-ACAI-13",
+      "text": "Condensação",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-ACAI-14",
+      "text": "Copo personalizado",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-ACAI-15",
+      "text": "Identidade visual do cliente",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-ACAI-16",
+      "text": "Queda de ingredientes",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-ACAI-17",
+      "text": "Montagem progressiva",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-ACAI-18",
+      "text": "Desmontagem",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-ACAI-19",
+      "text": "Separação dos ingredientes",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-ACAI-20",
+      "text": "Personalização interativa",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-ACAI-21",
+      "text": "Animação de preenchimento",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-ACAI-22",
+      "text": "Movimentação cinematográfica",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-ACAI-23",
+      "text": "Controle pelo scroll",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-ACAI-24",
+      "text": "Movimentação reversível",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-ACAI-25",
+      "text": "Otimização para dispositivos móveis",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-ACAI-26",
+      "text": "Recursos gratuitos ou produzidos internamente",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-ACAI-27",
+      "text": "Comparação visual com o padrão estético desejado",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-ACAI-28",
+      "text": "Aprovação humana",
+      "mandatory": true,
+      "status": "PENDENTE"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:48-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

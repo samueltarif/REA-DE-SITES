@@ -1,0 +1,173 @@
+{
+  "generatedAt": "2026-12-16T20:30:36.426Z",
+  "unitTests": {
+    "total": 7,
+    "passed": 7,
+    "failed": 0,
+    "skipped": 0
+  },
+  "lineLimitCheck": {
+    "filesChecked": 59,
+    "maxLinesLimit": 200,
+    "violations": 0
+  },
+  "e2eRuntime": {
+    "timestamp": "2026-12-16T20:29:59.380Z",
+    "baseUrl": "http://127.0.0.1:3100",
+    "viewports": [
+      {
+        "viewport": "desktop-1920",
+        "width": 1920,
+        "height": 1080,
+        "hasH1": true,
+        "h1Text": "Live Gutsy",
+        "hasCanvas": true,
+        "canvasSize": {
+          "w": 1920,
+          "h": 1080
+        },
+        "bodyBg": "rgb(253, 224, 71)",
+        "fontFamily": "__alpino_5a83fb, __alpino_Fallback_5a83fb, sans-serif",
+        "overflowX": false,
+        "consoleErrors": [],
+        "failedUrls": []
+      },
+      {
+        "viewport": "desktop-1440",
+        "width": 1440,
+        "height": 900,
+        "hasH1": true,
+        "h1Text": "Live Gutsy",
+        "hasCanvas": true,
+        "canvasSize": {
+          "w": 1440,
+          "h": 900
+        },
+        "bodyBg": "rgb(253, 224, 71)",
+        "fontFamily": "__alpino_5a83fb, __alpino_Fallback_5a83fb, sans-serif",
+        "overflowX": false,
+        "consoleErrors": [],
+        "failedUrls": []
+      },
+      {
+        "viewport": "desktop-1366",
+        "width": 1366,
+        "height": 768,
+        "hasH1": true,
+        "h1Text": "Live Gutsy",
+        "hasCanvas": true,
+        "canvasSize": {
+          "w": 1366,
+          "h": 768
+        },
+        "bodyBg": "rgb(253, 224, 71)",
+        "fontFamily": "__alpino_5a83fb, __alpino_Fallback_5a83fb, sans-serif",
+        "overflowX": false,
+        "consoleErrors": [],
+        "failedUrls": []
+      },
+      {
+        "viewport": "tablet-768",
+        "width": 768,
+        "height": 1024,
+        "hasH1": true,
+        "h1Text": "Live Gutsy",
+        "hasCanvas": true,
+        "canvasSize": {
+          "w": 768,
+          "h": 1024
+        },
+        "bodyBg": "rgb(253, 224, 71)",
+        "fontFamily": "__alpino_5a83fb, __alpino_Fallback_5a83fb, sans-serif",
+        "overflowX": false,
+        "consoleErrors": [],
+        "failedUrls": []
+      },
+      {
+        "viewport": "mobile-390",
+        "width": 390,
+        "height": 844,
+        "hasH1": true,
+        "h1Text": "Live Gutsy",
+        "hasCanvas": true,
+        "canvasSize": {
+          "w": 390,
+          "h": 844
+        },
+        "bodyBg": "rgb(253, 224, 71)",
+        "fontFamily": "__alpino_5a83fb, __alpino_Fallback_5a83fb, sans-serif",
+        "overflowX": false,
+        "consoleErrors": [],
+        "failedUrls": []
+      },
+      {
+        "viewport": "mobile-360",
+        "width": 360,
+        "height": 800,
+        "hasH1": true,
+        "h1Text": "Live Gutsy",
+        "hasCanvas": true,
+        "canvasSize": {
+          "w": 360,
+          "h": 800
+        },
+        "bodyBg": "rgb(253, 224, 71)",
+        "fontFamily": "__alpino_5a83fb, __alpino_Fallback_5a83fb, sans-serif",
+        "overflowX": false,
+        "consoleErrors": [],
+        "failedUrls": []
+      }
+    ],
+    "scrollRun": {
+      "scrollSnapshots": [
+        {
+          "frac": 0,
+          "bodyBg": "rgb(253, 224, 71)"
+        },
+        {
+          "frac": 0.25,
+          "bodyBg": "rgb(217, 249, 157)"
+        },
+        {
+          "frac": 0.5,
+          "bodyBg": "rgb(217, 249, 157)"
+        },
+        {
+          "frac": 0.75,
+          "bodyBg": "rgb(217, 249, 157)"
+        },
+        {
+          "frac": 1,
+          "bodyBg": "rgb(217, 249, 157)"
+        },
+        {
+          "frac": 0.45,
+          "bodyBg": "rgb(217, 249, 157)"
+        },
+        {
+          "frac": 0,
+          "bodyBg": "rgb(217, 249, 157)"
+        }
+      ],
+      "flavorAfterNext": "Watermelon Crush"
+    },
+    "productLab": {
+      "activeFlavor": "Lemon Lime",
+      "telemetry": "FPS: 2Frame: 557.8 msDraws: 7Tris: 47,242Geoms: 15DPR: 1[SwiftShader] ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "consoleErrors": []
+    },
+    "renderingLab": {
+      "persistedMode": "ultra",
+      "telemetry": "FPS: 1Frame: 833.2 msDraws: 23Tris: 113,424Geoms: 21DPR: 1[SwiftShader] ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "fallbackVisible": true,
+      "consoleErrors": []
+    }
+  },
+  "checklist30Items": {
+    "PASS": 29,
+    "FAIL": 0,
+    "BLOCKED": 1,
+    "NOT_VERIFIED": 0,
+    "blockedDetail": "Item 4/Figma download: fig.page/fizzi exige login Figma para download do .fig (acesso publico da comunidade capturado em evidencias/figma-fizzi-community.png)"
+  }
+}

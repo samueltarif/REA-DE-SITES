@@ -1,0 +1,29 @@
+{
+  "id": "ADR-0026",
+  "title": "Decisões complementares de 2026-12-17 (Prismic, staging, Nuxt, validador, segurança, isolamento)",
+  "topic": "decisoes-complementares-2026-12-17",
+  "date": "2026-12-17",
+  "problem": "Pendências de decisão listadas na M-00.1A.",
+  "context": null,
+  "alternatives": null,
+  "criteria": null,
+  "decision": "Prismic mantido como recurso opcional; GLBs industriais corrigidos mantidos em staging e modelos públicos não promovidos; Nuxt (premium-web-lab) preservado como laboratório técnico; validador de assets preservado; todas as vulnerabilidades registradas preservadas (ERR-0039) e revisão completa de segurança mantida para a F8; protótipos mantidos em ambiente local isolado.",
+  "rationale": null,
+  "consequences": null,
+  "limitations": null,
+  "owner": "Samuel Tarif",
+  "status": "ACEITA",
+  "evidence": "Samuel Tarif, PRM-0012 §5: \"Manter Prismic como recurso opcional.\" / \"Manter os GLBs industriais corrigidos em staging.\" / \"Não promover modelos públicos.\" / \"Preservar Nuxt como laboratório técnico.\" / \"Preservar o validador de assets.\" / \"Preservar todas as vulnerabilidades registradas.\" / \"Manter a revisão completa de segurança para F8.\" / \"Manter os protótipos em ambiente local isolado.\"",
+  "supersedes": null,
+  "tags": [
+    "governanca",
+    "gltf",
+    "seguranca",
+    "fizzi",
+    "laboratorio"
+  ],
+  "sourceLevel": "SAMUEL",
+  "rev": 1,
+  "updatedAt": "2026-12-17T09:02:32-03:00",
+  "updatedBy": "Claude Code"
+}

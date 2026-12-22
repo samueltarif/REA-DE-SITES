@@ -1,0 +1,22 @@
+{
+  "id": "CKP-0098",
+  "mission": "M-F4.2",
+  "agent": "Claude Code",
+  "at": "2026-12-21T16:05:20-03:00",
+  "kind": "MANUAL",
+  "step": "3-6/8 geada nova (casca opaca suavizada + microgranulação), preset Macro Geada Realista, luz Estúdio Grafite, degelo manual, névoa e fluxo refinados; build OK",
+  "done": [],
+  "pending": [],
+  "tests": [],
+  "resumePoint": "medir desempenho (resolução fixa e adaptativa), capturas finais, comparativo, vídeos, celular",
+  "notes": "",
+  "activeWork": [
+    "WRK-0026"
+  ],
+  "memoryRevision": 517,
+  "dataHash": "69676ad75ba77727",
+  "files": [],
+  "rev": 1,
+  "updatedAt": "2026-12-21T16:05:25-03:00",
+  "updatedBy": "Claude Code"
+}

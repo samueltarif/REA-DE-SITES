@@ -1,0 +1,32 @@
+{
+  "sourceStep": "biblioteca-3d/modelos/fabricantes/generant-4gdr-1000b/4GDR-1000B.step",
+  "freecadVersion": "26.3.0",
+  "solidCount": 1,
+  "shellCount": 9,
+  "faceCount": 1168,
+  "isValid": true,
+  "hasSeparateSolids": false,
+  "internalPartsNote": "Envelope único / subconjunto fundido (1 sólido no STEP; sem peças internas separadas)",
+  "globalBoundsMm": {
+    "width": 129.844,
+    "depth": 223.042,
+    "height": 129.844
+  },
+  "totalVolumeMm3": 638881.549,
+  "solids": [
+    {
+      "index": 1,
+      "volumeMm3": 638881.549,
+      "faces": 1168,
+      "edges": 2687,
+      "isValid": true,
+      "boundsMm": {
+        "width": 129.844,
+        "depth": 223.042,
+        "height": 129.844
+      },
+      "meshObj": "biblioteca-3d/modelos/experimentais/cad-4gdr-1000b/meshes/4gdr-1000b_solid_01.obj",
+      "facets": 419654
+    }
+  ]
+}

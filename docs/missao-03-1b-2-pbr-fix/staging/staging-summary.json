@@ -1,0 +1,41 @@
+[
+  {
+    "model": "flange-demo",
+    "bounds": {
+      "widthM": 0.179996,
+      "depthM": 0.179998,
+      "heightM": 0.043,
+      "widthMm": 179.996,
+      "depthMm": 179.998,
+      "heightMm": 43.0
+    },
+    "glb": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\staging\\flange-demo\\flange-demo.glb",
+    "bytes": 7987240
+  },
+  {
+    "model": "valve-demo-blender-ref",
+    "bounds": {
+      "widthM": 0.205,
+      "depthM": 0.096,
+      "heightM": 0.16,
+      "widthMm": 205.0,
+      "depthMm": 96.0,
+      "heightMm": 160.0
+    },
+    "glb": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\staging\\valve-demo-blender-ref\\valve-demo-blender-ref.glb",
+    "bytes": 3314052
+  },
+  {
+    "model": "valve-demo",
+    "bounds": {
+      "widthM": 0.227,
+      "depthM": 0.104,
+      "heightM": 0.17,
+      "widthMm": 227.0,
+      "depthMm": 104.0,
+      "heightMm": 170.0
+    },
+    "glb": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\staging\\valve-demo\\valve-demo.glb",
+    "bytes": 21863652
+  }
+]

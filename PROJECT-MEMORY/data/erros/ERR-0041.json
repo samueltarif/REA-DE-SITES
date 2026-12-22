@@ -1,0 +1,63 @@
+{
+  "subcategory": null,
+  "tags": [
+    "validacao",
+    "performance",
+    "fizzi"
+  ],
+  "discoveredAt": "2026-12-17",
+  "originMission": "M-03.1C",
+  "identifiedInMission": "M-00.1A",
+  "discoveredBy": "Claude Code",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": "Medicao real de FPS na pagina / realizada em GPU fisica Intel(R) UHD Graphics (ANGLE Direct3D11): 60.3 FPS medio (59.5 min, 16.59 ms/quadro, 7 draws, 238.336 tris) vs 5.3 FPS em SwiftShader software.",
+  "fixedAt": "2026-12-17T10:22:14-03:00",
+  "fixedBy": "Antigravity",
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": "REG-0010",
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [
+    "ERR-0024"
+  ],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-17T08:20:16-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial"
+    }
+  ],
+  "fixEvidence": [
+    "docs/missao-f1-estabilizacao-fizzi/04-DESEMPENHO-GPU-E-MOBILE.md",
+    "docs/missao-f1-estabilizacao-fizzi/metricas/f1-validacao-pos-correcoes.json"
+  ],
+  "sourceLevel": "RELATORIO",
+  "id": "ERR-0041",
+  "title": "FPS da página comercial / sem medição em GPU física",
+  "category": "validacao",
+  "classification": "RISCO",
+  "status": "CORRIGIDO",
+  "severity": "P2",
+  "symptoms": "Os 60 FPS declarados referem-se só a /lab/product e /lab/rendering; a página / (Hero, SkyDive, Carousel) só tem medição headless SwiftShader. Desempenho comercial não comprovado.",
+  "evidence": [
+    "docs/missao-03-1c-fizzi-engine/10-PERFORMANCE-E-QUALIDADE.md",
+    "docs/missao-03-1c-fizzi-engine/metricas-performance.json"
+  ],
+  "rev": 2,
+  "updatedAt": "2026-12-17T10:22:14-03:00",
+  "updatedBy": "Antigravity"
+}

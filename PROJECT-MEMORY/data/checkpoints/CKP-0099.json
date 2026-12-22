@@ -1,0 +1,22 @@
+{
+  "id": "CKP-0099",
+  "mission": "M-F4.2",
+  "agent": "Claude Code",
+  "at": "2026-12-21T16:51:05-03:00",
+  "kind": "MANUAL",
+  "step": "Relatório escrito; encerrando memória e backup",
+  "done": [],
+  "pending": [],
+  "tests": [],
+  "resumePoint": "Rodar mission finish, build, validate, backup; backup pós-missão; pedir revisão a Samuel",
+  "notes": "",
+  "activeWork": [
+    "WRK-0026"
+  ],
+  "memoryRevision": 521,
+  "dataHash": "aa43507dcfbceff3",
+  "files": [],
+  "rev": 1,
+  "updatedAt": "2026-12-21T16:51:07-03:00",
+  "updatedBy": "Claude Code"
+}

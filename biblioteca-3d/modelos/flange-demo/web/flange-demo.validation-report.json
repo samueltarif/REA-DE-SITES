@@ -1,0 +1,59 @@
+{
+  "modelId": "flange-demo",
+  "glbBytes": 2679252,
+  "freecadBoundsMm": {
+    "widthMm": 180.0,
+    "heightMm": 43.0,
+    "depthMm": 180.0
+  },
+  "blenderBoundsMm": {
+    "widthM": 0.179996,
+    "depthM": 0.179998,
+    "heightM": 0.043,
+    "widthMm": 179.996,
+    "depthMm": 179.998,
+    "heightMm": 43.0
+  },
+  "glbStats": {
+    "meshCount": 4,
+    "primitiveCount": 4,
+    "vertexCount": 47954,
+    "triangleCount": 49522,
+    "materialNames": [
+      "Mat_Inox_Escovado",
+      "Mat_Inox_Usinado"
+    ],
+    "nodeNames": [
+      "Flange_CollarHub",
+      "Flange_MachinedRing",
+      "Flange_MainPlate",
+      "Flange_RaisedFace",
+      "Flange_Demo_Assembly"
+    ],
+    "imageCount": 4,
+    "boundsM": {
+      "widthM": 0.179996,
+      "heightM": 0.043,
+      "depthM": 0.179998
+    },
+    "boundsMm": {
+      "widthMm": 179.996,
+      "heightMm": 43.0,
+      "depthMm": 179.998
+    }
+  },
+  "diffsMm": {
+    "widthDiffMm": 0.004,
+    "heightDiffMm": 0.0,
+    "depthDiffMm": 0.002
+  },
+  "toleranceMm": 0.5,
+  "checks": {
+    "dimensionalParityOk": true,
+    "materialsOk": true,
+    "nodesOk": true,
+    "hasEmbeddedTextures": true,
+    "publicGlbSyncedOk": true
+  },
+  "passed": true
+}

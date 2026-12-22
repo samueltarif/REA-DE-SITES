@@ -1,0 +1,63 @@
+{
+  "id": "M-F3.7A",
+  "title": "F3.7A — Transições visuais e auditoria independente",
+  "order": 3.475,
+  "state": "CONCLUIDA_TECNICAMENTE",
+  "objective": "Refinar transicoes visuais entre secoes, rodape e indicador lateral de /vitaminas e auditar independentemente a M-F3.7 e a reutilizacao do motor para o 2o site.",
+  "sourceLevel": "PLANEJAMENTO",
+  "agents": [],
+  "historical": false,
+  "dependencies": [
+    "M-F3.7"
+  ],
+  "evidence": [
+    "PRM-0025",
+    "D:\\REA SITES\\docs\\missao-f3-7a-transicoes-auditoria\\00-RESUMO-EXECUTIVO.md",
+    "D:\\REA SITES\\docs\\missao-f3-7a-transicoes-auditoria\\videos\\navegacao-desktop-f3-7a.webm",
+    "D:\\REA SITES\\docs\\missao-f3-7a-transicoes-auditoria\\videos\\navegacao-mobile-f3-7a.webm"
+  ],
+  "conflicts": [],
+  "notes": "",
+  "preflightCategories": [
+    "fizzi",
+    "qualidade"
+  ],
+  "relatedErrors": [],
+  "approvalIds": [
+    "APR-0034"
+  ],
+  "humanReview": {
+    "status": "NAO_APLICAVEL"
+  },
+  "authorization": {
+    "status": "APROVADO",
+    "approvalId": "APR-0034"
+  },
+  "technical": {},
+  "rev": 5,
+  "updatedAt": "2026-12-21T08:58:47-03:00",
+  "updatedBy": "Antigravity",
+  "stateHistory": [
+    {
+      "from": "PLANEJADA",
+      "to": "AUTORIZADA",
+      "at": "2026-12-21T08:10:29-03:00",
+      "by": "Antigravity",
+      "note": "autorização registrada"
+    },
+    {
+      "from": "AUTORIZADA",
+      "to": "EM_EXECUCAO",
+      "at": "2026-12-21T08:10:29-03:00",
+      "by": "Antigravity",
+      "note": "início da execução"
+    },
+    {
+      "from": "EM_EXECUCAO",
+      "to": "CONCLUIDA_TECNICAMENTE",
+      "at": "2026-12-21T08:58:47-03:00",
+      "by": "Antigravity",
+      "note": "Concluidas transicoes visuais sem cortes abruptos, ponte progressiva para o rodape, trilho discreto, auditoria independente da F3.7, diagnostico do boot de ~8s e auditoria de reutilizacao para o Site 02. Aguardando revisao humana de Samuel Tarif."
+    }
+  ]
+}

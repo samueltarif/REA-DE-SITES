@@ -1,0 +1,39 @@
+{
+  "_descricao": "Limiares geométricos. Solda posicional ignora UV/normal, por isso costuras UV e hard edges não contam como borda.",
+  "weldRelativeEpsilon": 1e-06,
+  "degenerateAreaRelative": 1e-12,
+  "normalUnitTolerance": 0.01,
+  "tangentUnitTolerance": 0.01,
+  "zeroLength": 1e-06,
+  "nullNormalFailPct": 0.1,
+  "nullTangentFailPct": 0.1,
+  "degenerateWarnPct": 0.0001,
+  "degenerateFailPct": 5,
+  "fragmentation": {
+    "_nota": "FAIL exige muitas ilhas: (ilhas pequenas >= smallIslandMinCount e % >= smallIslandPctFail) ou (razão de borda >= boundaryEdgeRatioFail e ilhas >= fragmentIslandsMin). Borda alta com poucas ilhas = malha aberta (WARN).",
+    "minTriangles": 500,
+    "boundaryEdgeRatioWarn": 0.05,
+    "boundaryEdgeRatioFail": 0.2,
+    "smallIslandMaxTriangles": 2,
+    "smallIslandPctFail": 20,
+    "smallIslandMinCount": 50,
+    "fragmentIslandsMin": 20
+  },
+  "uvDegeneratePctWarn": 5,
+  "scale": {
+    "minExtentMeters": 0.001,
+    "maxExtentMeters": 100
+  },
+  "shading": {
+    "_nota": "Normais divididas na mesma posição soldada. Ângulo >= hardEdge é aresta mecânica intencional; divisão entre splitMinDeg e shallowMaxDeg indica superfície lisa facetada.",
+    "splitMinDeg": 1,
+    "shallowMaxDeg": 20,
+    "shallowSplitPctWarn": 5,
+    "shallowSplitPctFail": 20,
+    "minVertices": 200
+  },
+  "degenerateFailMinTriangles": 500,
+  "aggregateAbove": 5,
+  "exactDuplicatePctWarn": 10,
+  "_duplicacao": "Duplicação só conta vértices idênticos em posição+normal+UV; costuras UV e arestas duras (normais diferentes) são legítimas."
+}

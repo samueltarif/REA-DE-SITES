@@ -1,0 +1,16 @@
+{
+  "id": "VAL-0017",
+  "mission": "M-F4.2",
+  "agent": "Claude Code",
+  "date": "2026-12-21T16:51:03-03:00",
+  "result": "PASS",
+  "evidence": [
+    "docs/missao-f4-2-geada-realista/RELATORIO-M-F4.2.md",
+    "docs/missao-f4-2-geada-realista/metricas-f42-final.json"
+  ],
+  "summary": "typecheck OK, unit 42/42, check:lines PASS, build OK, validador GLB 0 P0/P1, requisitos pt-BR/assinatura PASS; aprovação estética pendente (Samuel)",
+  "isHumanApproval": false,
+  "rev": 1,
+  "updatedAt": "2026-12-21T16:51:03-03:00",
+  "updatedBy": "Claude Code"
+}

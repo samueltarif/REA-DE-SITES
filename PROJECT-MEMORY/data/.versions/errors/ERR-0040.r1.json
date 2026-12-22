@@ -1,0 +1,58 @@
+{
+  "subcategory": null,
+  "tags": [
+    "ui-comercial",
+    "scroll",
+    "fizzi"
+  ],
+  "discoveredAt": "2026-12-17",
+  "originMission": "M-03.1C",
+  "identifiedInMission": "M-00.1A",
+  "discoveredBy": "Claude Code",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": "Em GPU física: rolar / até 100% e voltar a 0%; comparar a cor de fundo com a captura inicial; repetir com rolagem rápida.",
+  "proposedFix": null,
+  "appliedFix": null,
+  "fixedAt": null,
+  "fixedBy": null,
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": "REG-0011",
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-17T08:20:16-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial"
+    }
+  ],
+  "fixEvidence": [],
+  "sourceLevel": "HIPOTESE",
+  "id": "ERR-0040",
+  "title": "Possível inconsistência de cor de fundo ao voltar ao início da página comercial",
+  "category": "ui-comercial",
+  "classification": "HIPOTESE",
+  "status": "NAO_VERIFICADO",
+  "severity": "P2",
+  "symptoms": "Hipótese: após rolar a página / até o fim e voltar ao topo, a cor de fundo pode não retornar ao estado inicial (#FDE047). Não reproduzida pelo Claude Code.",
+  "evidence": [
+    "docs/missao-03-1c-fizzi-engine/evidencias/fizzi-home-scroll.webm",
+    "Diretriz de Samuel Tarif, 2026-12-17 (PRM-0011 §4)"
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T08:20:16-03:00",
+  "updatedBy": "Claude Code"
+}

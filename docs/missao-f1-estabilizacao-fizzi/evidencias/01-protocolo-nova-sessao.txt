@@ -1,0 +1,23 @@
+EVIDÊNCIA — PROTOCOLO DE NOVA SESSÃO DO ANTIGRAVITY (M-F1)
+Data/hora: 2026-12-17T09:33-03:00
+Agente: Antigravity
+Sessão: 2f7fe42b-120e-4805-8a30-01943edb097a
+
+1. Documentos lidos antes de qualquer ação:
+- D:\REA SITES\AGENTS.md
+- D:\REA SITES\PROJECT-MEMORY\00-LEIA-PRIMEIRO.md
+- D:\REA SITES\PROJECT-MEMORY\CONTEXTO-PARA-ANTIGRAVITY.md (revisão 133, hash-dados f89c02842095967c)
+- D:\REA SITES\PROJECT-MEMORY\PROTOCOLO-CONTINUIDADE-IA.md (revisão 133, hash-dados f89c02842095967c)
+- D:\REA SITES\PROJECT-MEMORY\CHECKPOINT-ATUAL.md (CKP-0017)
+- D:\REA SITES\skills\project-continuity\SKILL.md
+
+2. Comandos executados e resultados verificados:
+- memoria status -> Revisão 133, hash-dados f89c02842095967c (coincide com CONTEXTO-PARA-ANTIGRAVITY.md), M-F1 AUTORIZADA (APR-0011).
+- memoria validate -> WARN: 16 · PASS: 16 · 0 FAIL.
+- memoria agents -> WRK-0001..WRK-0006 todos CONCLUIDO; nenhum trabalho concorrente ativo.
+- memoria checkpoint resume --mission M-F1 -> nenhum checkpoint prévio para M-F1; trabalho ativo: nenhum.
+- memoria mission show M-F1 -> Estado: AUTORIZADA; Autorização para iniciar: APROVADO (PRM-0013).
+- memoria preflight --mission M-F1 -> 14 erros históricos listados, 10 riscos abertos, 3 testes recomendados (TST-0110, TST-0111, TST-0113).
+- memoria errors --open -> 38/52 abertos (P0: ERR-0001).
+- memoria mission start M-F1 --agent Antigravity -> EM_EXECUCAO.
+- memoria work start --mission M-F1 --agent Antigravity --paths premium-react-engine/ docs/missao-f1-estabilizacao-fizzi/ -> WRK-0007 ativo.

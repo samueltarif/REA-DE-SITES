@@ -1,0 +1,20 @@
+{
+  "id": "PRM-0016",
+  "mission": "M-F3.1",
+  "version": "2",
+  "date": "2026-12-17T11:44:12-03:00",
+  "agent": "Antigravity",
+  "author": "Samuel Tarif",
+  "objective": "Rodada 02 da M-F3.1: registro do feedback visual (reprovação de fundo retangular nas propostas A, B e C), requisito permanente de integração total ao ambiente e criação da Proposta D, galeria HTML, storyboard e planejamento técnico R3F.",
+  "textStatus": "ORIGINAL",
+  "textFile": "prompts/PRM-0016/texto-original.md",
+  "result": "Refinamento M-F3.1 em execução",
+  "status": "EM_USO",
+  "changes": [],
+  "evidenceDocs": [
+    "docs/missao-f3-1-direcao-artistica/referencias/feedback-samuel-reprovacao-fundo-retangular.jpg"
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T11:45:00-03:00",
+  "updatedBy": "Antigravity"
+}

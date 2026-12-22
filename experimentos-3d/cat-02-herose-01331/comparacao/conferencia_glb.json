@@ -1,0 +1,52 @@
+{
+ "desktop": {
+  "FF": 115.0,
+  "RA": 33.68,
+  "B_giro": 100.0,
+  "altura_fechada": 127.9,
+  "S2": 30.0,
+  "pecas_fixas_testadas": 11,
+  "colisoes_no_giro": [],
+  "H_aberta": 140.0,
+  "B_apos_giro": 100.0,
+  "voltas": 4.03,
+  "pivos_no_eixo": true,
+  "escala_unitaria": true,
+  "arestas_nao_fechadas": {
+   "Corpo_Inox_CF8": 40
+  },
+  "normais_para_fora": true,
+  "normais_unitarias": true,
+  "malhas": 20,
+  "triangulos": 112426,
+  "bytes": 3497204,
+  "volanteKg_2.7": 0.115,
+  "COLOR_0": true,
+  "plaqueta_independente": true
+ },
+ "mobile": {
+  "FF": 115.0,
+  "RA": 33.68,
+  "B_giro": 100.0,
+  "altura_fechada": 127.9,
+  "S2": 30.0,
+  "pecas_fixas_testadas": 11,
+  "colisoes_no_giro": [],
+  "H_aberta": 140.0,
+  "B_apos_giro": 100.0,
+  "voltas": 4.03,
+  "pivos_no_eixo": true,
+  "escala_unitaria": true,
+  "arestas_nao_fechadas": {
+   "Corpo_Inox_CF8": 25
+  },
+  "normais_para_fora": true,
+  "normais_unitarias": true,
+  "malhas": 20,
+  "triangulos": 84871,
+  "bytes": 2747792,
+  "volanteKg_2.7": 0.115,
+  "COLOR_0": true,
+  "plaqueta_independente": true
+ }
+}

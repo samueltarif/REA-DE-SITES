@@ -1,0 +1,61 @@
+{
+  "subcategory": null,
+  "tags": [
+    "webgl",
+    "morango",
+    "gomas",
+    "violeta",
+    "shadows"
+  ],
+  "discoveredAt": "2026-12-17",
+  "originMission": null,
+  "identifiedInMission": "M-F3.4",
+  "discoveredBy": "Antigravity",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": null,
+  "fixedAt": null,
+  "fixedBy": null,
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": null,
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-17T17:01:25-03:00",
+      "by": "Antigravity",
+      "note": "registro inicial"
+    }
+  ],
+  "fixEvidence": [],
+  "sourceLevel": null,
+  "id": "ERR-0065",
+  "title": "Morango cortado sem UV e gomas/tampa lavadas em WebGL (testes humanos M-F3.3 -> M-F3.4)",
+  "category": "MATERIAIS_PBR",
+  "classification": "DEFEITO",
+  "status": "ABERTO",
+  "severity": "P1",
+  "symptoms": "Morango_Hero_Cortado sem mapa UV renderizava interior branco; gomas com sheen rosa ficavam rosadas; tampa com clearcoat e Environment sem Suspense suspendia/estourava no Violeta; ContactShadows estatico manchava piso ao isolar agua.",
+  "evidence": [
+    "D:\\REA SITES\\docs\\missao-f3-4-organicos\\comparativos\\antes-01-violeta-tampa-painel.png",
+    "D:\\REA SITES\\docs\\missao-f3-4-organicos\\comparativos\\antes-02-agua-mancha-piso.png",
+    "D:\\REA SITES\\docs\\missao-f3-4-organicos\\comparativos\\antes-03-frutas-e-gomas.png"
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T17:01:25-03:00",
+  "updatedBy": "Antigravity"
+}

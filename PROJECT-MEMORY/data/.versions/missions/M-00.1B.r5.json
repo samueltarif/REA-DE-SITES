@@ -1,0 +1,63 @@
+{
+  "id": "M-00.1B",
+  "title": "Registro das aprovações de Samuel, requisitos universais (pt-BR e assinatura) e commit local inicial",
+  "order": 0.12,
+  "state": "CONCLUIDA_TECNICAMENTE",
+  "objective": "Registrar as aprovações de M-00.1, M-00.1A, ADR-0023 e ADR-0024; incorporar os requisitos universais de idioma pt-BR e assinatura com verificações preventivas; registrar as decisões complementares; fazer somente o primeiro commit LOCAL do premium-react-engine.",
+  "sourceLevel": "SAMUEL",
+  "agents": [
+    "Claude Code"
+  ],
+  "historical": false,
+  "dependencies": [],
+  "evidence": [
+    "docs/missao-00-1b-aprovacoes-requisitos-universais/00-RELATORIO-FINAL.md",
+    "docs/missao-00-1b-aprovacoes-requisitos-universais/evidencias/commit-premium-react-engine.txt",
+    "docs/missao-00-1b-aprovacoes-requisitos-universais/evidencias/testes-memoria.txt",
+    "docs/missao-00-1b-aprovacoes-requisitos-universais/evidencias/testes-verificadores.txt",
+    "docs/missao-00-1b-aprovacoes-requisitos-universais/evidencias/premium-react-engine-requisitos-universais.txt"
+  ],
+  "conflicts": [],
+  "notes": "Prompt integral preservado em prompts/PRM-0012. Fase F0 (governança). Não autoriza F1 nem outra missão.",
+  "preflightCategories": [
+    "governanca"
+  ],
+  "relatedErrors": [],
+  "approvalIds": [
+    "APR-0004"
+  ],
+  "humanReview": {
+    "status": "NAO_APLICAVEL"
+  },
+  "authorization": {
+    "status": "APROVADO",
+    "approvalId": "APR-0004"
+  },
+  "technical": {},
+  "rev": 5,
+  "updatedAt": "2026-12-17T09:12:14-03:00",
+  "updatedBy": "Claude Code",
+  "stateHistory": [
+    {
+      "from": "PLANEJADA",
+      "to": "AUTORIZADA",
+      "at": "2026-12-17T08:58:13-03:00",
+      "by": "Claude Code",
+      "note": "Autorização de escopo INICIO (PRM-0012)"
+    },
+    {
+      "from": "AUTORIZADA",
+      "to": "EM_EXECUCAO",
+      "at": "2026-12-17T08:58:13-03:00",
+      "by": "Claude Code",
+      "note": "início da execução"
+    },
+    {
+      "from": "EM_EXECUCAO",
+      "to": "CONCLUIDA_TECNICAMENTE",
+      "at": "2026-12-17T09:12:14-03:00",
+      "by": "Claude Code",
+      "note": "Aprovações de Samuel registradas (APR-0004..0009: M-00.1 e M-00.1A APROVADAS; ADR-0023/0024 ACEITAS; referências por site); requisitos universais pt-BR (REQ-IDI, 16) e assinatura (REQ-ASS, 6) na fonte, contextos, regras, critérios e instruções; verificação preventiva no validate + verificador de site (estático e em execução); decisões complementares ADR-0026; commit LOCAL 8c5fe5d do premium-react-engine (ERR-0046 corrigido). Memória 60/60, verificadores 8/8, validate 0 FAIL."
+    }
+  ]
+}

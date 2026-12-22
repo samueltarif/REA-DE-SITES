@@ -1,0 +1,81 @@
+{
+  "id": "M-F3.2",
+  "title": "F3.2 — Identidade visual, logotipo e embalagem",
+  "order": 3.42,
+  "state": "AGUARDANDO_REVISAO_HUMANA",
+  "objective": "Criar identidade visual original, logotipo S. Tarif, embalagem e rótulos/texturas em pt-BR para o Site 01, aguardando revisão visual de Samuel antes da F3.3.",
+  "sourceLevel": "PLANEJAMENTO",
+  "agents": [],
+  "historical": false,
+  "dependencies": [
+    "M-F3.1"
+  ],
+  "evidence": [
+    "PRM-0018",
+    "docs/missao-f3-2-identidade-embalagem/00-RESUMO-EXECUTIVO.md",
+    "docs/missao-f3-2-identidade-embalagem/01-GUIA-IDENTIDADE-E-PIVOS.md",
+    "docs/missao-f3-2-identidade-embalagem/galeria.html",
+    "docs/missao-f3-2-identidade-embalagem/S-Tarif-F3-2-Entregas-Portatil.zip",
+    "docs/missao-f3-2-identidade-embalagem/renders/01-comparativo-antes-depois.png",
+    "docs/missao-f3-2-identidade-embalagem/renders/02-frasco-frontal-identidade-A.png",
+    "docs/missao-f3-2-identidade-embalagem/renders/03-frasco-frontal-identidade-B.png",
+    "docs/missao-f3-2-identidade-embalagem/renders/07-composicao-publicitaria-completa.png",
+    "docs/missao-f3-2-identidade-embalagem/renders/08-composicao-vertical-celular.png",
+    "experimentos-3d/f3-1a-realismo/blend/f3_2_identidade_A_mestre.blend",
+    "experimentos-3d/f3-1a-realismo/blend/f3_2_identidade_B_mestre.blend"
+  ],
+  "conflicts": [],
+  "notes": "NÃO autorizada. Exige aprovação da F3.1 e autorização própria.",
+  "preflightCategories": [
+    "ui-comercial",
+    "qualidade"
+  ],
+  "relatedErrors": [],
+  "approvalIds": [
+    "APR-0018"
+  ],
+  "humanReview": {
+    "status": "PENDENTE"
+  },
+  "authorization": {
+    "status": "APROVADO",
+    "approvalId": "APR-0018"
+  },
+  "technical": {
+    "completedAt": "2026-12-17T14:40:12-03:00",
+    "summary": "Concluida tecnicamente a M-F3.2: ajustes prioritarios em gomas/vidro/tampa/luz (agua preservada), duas identidades visuais S. Tarif em SVG (A recomendada e B) com verso conceitual em pt-BR, pivos 3D independentes para animacao, 8 renders inspecionados, galeria HTML com imagens embutidas, pacote ZIP portatil e backlog de 9 refinamentos adiados registrado. Aguarda revisao visual de Samuel; F3.3 nao iniciada."
+  },
+  "rev": 7,
+  "updatedAt": "2026-12-17T14:40:12-03:00",
+  "updatedBy": "Antigravity",
+  "stateHistory": [
+    {
+      "from": "PLANEJADA",
+      "to": "AUTORIZADA",
+      "at": "2026-12-17T13:49:53-03:00",
+      "by": "Antigravity",
+      "note": "Autorizada por Samuel Tarif (PRM-0018)."
+    },
+    {
+      "from": "AUTORIZADA",
+      "to": "EM_EXECUCAO",
+      "at": "2026-12-17T13:50:24-03:00",
+      "by": "Antigravity",
+      "note": "início da execução"
+    },
+    {
+      "from": "EM_EXECUCAO",
+      "to": "CONCLUIDA_TECNICAMENTE",
+      "at": "2026-12-17T14:40:11-03:00",
+      "by": "Antigravity",
+      "note": "Concluida tecnicamente a M-F3.2: ajustes prioritarios em gomas/vidro/tampa/luz (agua preservada), duas identidades visuais S. Tarif em SVG (A recomendada e B) com verso conceitual em pt-BR, pivos 3D independentes para animacao, 8 renders inspecionados, galeria HTML com imagens embutidas, pacote ZIP portatil e backlog de 9 refinamentos adiados registrado. Aguarda revisao visual de Samuel; F3.3 nao iniciada."
+    },
+    {
+      "from": "CONCLUIDA_TECNICAMENTE",
+      "to": "AGUARDANDO_REVISAO_HUMANA",
+      "at": "2026-12-17T14:40:12-03:00",
+      "by": "Antigravity",
+      "note": "aguardando revisão humana obrigatória"
+    }
+  ]
+}

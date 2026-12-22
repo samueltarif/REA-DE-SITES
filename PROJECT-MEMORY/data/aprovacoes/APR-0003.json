@@ -1,0 +1,18 @@
+{
+  "id": "APR-0003",
+  "mission": "M-00.1A",
+  "scope": "INICIO",
+  "decision": "APROVADO",
+  "planVersion": "1",
+  "date": "2026-12-17T08:06:07-03:00",
+  "approver": "Samuel Tarif",
+  "approvedScope": "Executar a Missão 00.1A: memória, contextos, protocolo, checkpoints, roadmap PROPOSTO e instruções compartilhadas (AGENTS.md, CLAUDE.md, skill).",
+  "evidence": "Mensagem de Samuel Tarif no projeto REA SITES (cmsg_01VV156pVjM3DQV5Rg9qvr8hAs8nLTDRr8PX8RXT5Fq96R, 2026-12-17 08:06 BRT): \"ATUALIZAÇÃO DE DIRETRIZES — MISSÃO 00.1A ... Incorpore as seguintes diretrizes à memória permanente e ao planejamento em elaboração.\" e \"MISSÃO 00.1A — SINCRONIZAÇÃO DA MEMÓRIA PERMANENTE E RECONCILIAÇÃO DO ROADMAP\" (texto integral em prompts/PRM-0011).",
+  "caveats": "Não aprova a M-00.1; não autoriza missões posteriores; sem commits, deploy, promoção de GLB ou alteração de projetos gráficos, Asset Validator e ERP.",
+  "pendingRequirements": "",
+  "recordedBy": "Claude Code",
+  "trustNote": "Registro local sem autenticação: válido somente com evidência rastreável da manifestação explícita de Samuel Tarif. Silêncio não é aprovação.",
+  "rev": 1,
+  "updatedAt": "2026-12-17T08:16:23-03:00",
+  "updatedBy": "Claude Code"
+}

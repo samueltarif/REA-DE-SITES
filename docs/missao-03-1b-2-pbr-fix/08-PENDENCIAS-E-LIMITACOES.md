@@ -1,0 +1,11 @@
+# 08 — Pendências, Limitações e Escopo Reservado às Próximas Missões
+
+Documentação transparente de todos os problemas não pertencentes ao bug P0 de geração de texturas ou pendentes de etapas futuras:
+
+1. **Orçamento comercial de arquivo em `valve-demo.glb` (`21,86 MB > 10 MB`)**: ao corrigir as 14 texturas de zeros pretos (`20 KB` cada) para mapas PNG `1024x1024` reais, o tamanho de `valve-demo.glb` subiu de `3,81 MB` para `21,86 MB` — gerando `P2:BUDGET_maxFileBytes`, `BUDGET_TARGET` e `TEXTURE_COMPRESSION_OPPORTUNITY` no perfil `COMMERCIAL_WEB`. Compressão WebP/KTX2 + ORM e compactação geométrica Meshopt/Draco estão reservadas para a próxima missão (`03.1B.3`).
+2. **Falhas geométricas pré-existentes em `valve-demo-blender-ref.glb`**: embora o erro `P0` de normal map e `MATERIAL_ROUGHNESS` tenham sido zerados, a malha do atuador (`Valve_ActuatorWheel#0`) criada por `valve_parts_builder.py` mantém `113` tangentes nulas (`TANGENTS_INVALID`), `1.146` triângulos degenerados (`DEGENERATE_TRIANGLES`) e `KHRONOS_ACCESSOR_VECTOR3_NON_UNIT`. Além disso, o script legado `export_valve_demo.py` (l.79) zerava as posições dos nós na exportação original. Esse modelo permanece **reprovado**.
+3. **Sem compressão geométrica (`P3:GEOMETRY_UNCOMPRESSED`)**: presente em `flange-demo` e `valve-demo` enquanto Meshopt/Draco permanecem fora do escopo desta missão.
+4. **Telemetria WebGL sob SwiftShader**: as capturas Playwright headless foram processadas em **`ANGLE Vulkan SwiftShader`** (`6.4–10.0 FPS` com `DPR=1`, carga de `9,7–16,8 s`), não representando desempenho de GPU física.
+5. **Preservação deliberada de produção**: `D:\REA SITES\premium-web-lab\public\models\*.glb` e os GLBs originais em `biblioteca-3d/modelos/*/web/` mantiveram suas versões originais intactas; os modelos corrigidos permanecem exclusivamente em `staging/` até aprovação humana.
+6. **Modelos experimentais `exp1`, `exp2` e `exp3`**: preservados 100% intactos; ajustes de baking `ShaderNodeMix`/`MapRange` e suavização CAD do Generant pertencem às próximas missões.
+7. **Falsos positivos/bugs do validador**: nenhuma divergência ou falso positivo foi encontrado nas regras do `asset-validator` durante esta missão; todas as leituras de pixels, tangentes e manifestos coincidiram com a inspeção direta das texturas e GLBs.

@@ -1,0 +1,25 @@
+{
+  "id": "CKP-0054",
+  "mission": "M-F3.4",
+  "agent": "Claude Code",
+  "at": "2026-12-18T07:48:18-03:00",
+  "kind": "MANUAL",
+  "step": "Auditoria F3.1-F3.4: leitura da memoria e relatorios F3.3/F3.4 concluida",
+  "done": [
+    "status/validate(0 FAIL, 26 WARN)/agents/preflight",
+    "WRK-0016 aberto"
+  ],
+  "pending": [],
+  "tests": [],
+  "resumePoint": "Inspecionar codigo de premium-react-engine/src/components/lab-vitaminas e git; depois GLBs e navegador",
+  "notes": "",
+  "activeWork": [
+    "WRK-0016"
+  ],
+  "memoryRevision": 308,
+  "dataHash": "b21b7a6b750559ae",
+  "files": [],
+  "rev": 1,
+  "updatedAt": "2026-12-18T07:48:18-03:00",
+  "updatedBy": "Claude Code"
+}

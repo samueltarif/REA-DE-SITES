@@ -1,0 +1,86 @@
+{
+  "gpu": {
+    "vendor": "Google Inc. (Intel)",
+    "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  },
+  "desktop": {
+    "timeToFirstFpsMs": 3839,
+    "fpsIdle": {
+      "frames": 109,
+      "fpsMedian": 60,
+      "medianMs": 16.7,
+      "gt33ms": 0,
+      "gt50ms": 0
+    },
+    "fpsFrozenActive": {
+      "frames": 71,
+      "fpsMedian": 30,
+      "medianMs": 33.3,
+      "gt33ms": 17,
+      "gt50ms": 0
+    },
+    "phaseAfterDemo": "Temperatura ambiente (+20 °C)",
+    "fpsText": "60 FPS"
+  },
+  "mobile": {
+    "timeToFirstFpsMs": 2077,
+    "fpsIdle": {
+      "frames": 109,
+      "fpsMedian": 60,
+      "medianMs": 16.7,
+      "gt33ms": 0,
+      "gt50ms": 0
+    },
+    "fpsDemo": {
+      "frames": 101,
+      "fpsMedian": 60,
+      "medianMs": 16.7,
+      "gt33ms": 1,
+      "gt50ms": 1
+    }
+  },
+  "assets": {
+    "desktopResources": [
+      {
+        "name": "criogenico/page-e590e2fb082ea6ae.js",
+        "transferSize": 13456,
+        "durationMs": 56
+      },
+      {
+        "name": "hdr/studio_small_09_512.hdr",
+        "transferSize": 410868,
+        "durationMs": 6
+      },
+      {
+        "name": "s-tarif-criogenico/s-tarif-criogenico-desktop.glb",
+        "transferSize": 1582377,
+        "durationMs": 225
+      },
+      {
+        "name": "cryo/ice002_albedo.jpg",
+        "transferSize": 45477,
+        "durationMs": 8
+      },
+      {
+        "name": "cryo/ice002_normal.jpg",
+        "transferSize": 13110,
+        "durationMs": 8
+      },
+      {
+        "name": "cryo/snow014_normal.jpg",
+        "transferSize": 28000,
+        "durationMs": 9
+      }
+    ]
+  },
+  "figmaLocal": {
+    "captured": true
+  },
+  "site01": {
+    "ok": true,
+    "hasBrand": 10,
+    "hasSig": 1,
+    "errs": []
+  },
+  "errors": []
+}

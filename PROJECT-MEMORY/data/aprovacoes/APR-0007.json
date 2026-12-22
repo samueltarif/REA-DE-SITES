@@ -1,0 +1,18 @@
+{
+  "id": "APR-0007",
+  "mission": "M-00.1A",
+  "scope": "PLANEJAMENTO",
+  "decision": "APROVADO",
+  "planVersion": null,
+  "date": "2026-12-17T08:55:09-03:00",
+  "approver": "Samuel Tarif",
+  "approvedScope": "ADR-0023: portfólio de quatro sites demonstrativos, segmentos, ordem e referências estéticas por site.",
+  "evidence": "Mensagem de Samuel Tarif no projeto REA SITES (cmsg_01VV156pVjM3DQV5Rg9qvr8hV2oLy7ezq3DvYGbgGQW7TH, 2026-12-17 08:55 BRT), texto integral em prompts/PRM-0012/texto-original.md, item 1: \"Aprovo o planejamento de quatro sites demonstrativos.\" Site 01 Bebida (Fizzi); Site 02 Industrial (Lumette Calibre); Site 03 Perfumes e cosméticos (Copper & Main e Nadir); Site 04 Açaí (Lumette Sola); \"Todos deverão possuir identidade visual original.\" \"Preservar integralmente os 28 requisitos da M-05.2.\"",
+  "caveats": "Identidade visual original em todos; REQ-ACAI (28 itens) preservado integralmente; não autoriza iniciar nenhum site.",
+  "pendingRequirements": "",
+  "recordedBy": "Claude Code",
+  "trustNote": "Registro local sem autenticação: válido somente com evidência rastreável da manifestação explícita de Samuel Tarif. Silêncio não é aprovação.",
+  "rev": 1,
+  "updatedAt": "2026-12-17T09:01:52-03:00",
+  "updatedBy": "Claude Code"
+}

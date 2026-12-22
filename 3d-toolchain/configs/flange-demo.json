@@ -1,0 +1,57 @@
+{
+  "modelId": "flange-demo",
+  "displayName": "Flange Industrial Demonstrativo (Fictício)",
+  "demonstrativeOnly": true,
+  "certifiedStandard": null,
+  "disclaimer": "Modelo demonstrativo fictício para validação técnica do pipeline CAD-to-Web. Sem certificação dimensional, normativa ou de fabricação industrial.",
+  "units": "mm",
+  "targetThreeUnits": "m",
+  "mmToMetersFactor": 0.001,
+  "dimensions": {
+    "outerDiameterMm": 180.0,
+    "boreDiameterMm": 76.0,
+    "plateThicknessMm": 22.0,
+    "raisedFaceDiameterMm": 122.0,
+    "raisedFaceHeightMm": 3.0,
+    "collarOuterDiameterMm": 108.0,
+    "collarHeightMm": 18.0,
+    "boltCircleDiameterMm": 142.0,
+    "boltHoleCount": 8,
+    "boltHoleDiameterMm": 16.0,
+    "outerChamferMm": 2.0,
+    "boreChamferMm": 1.5,
+    "holeChamferMm": 1.0,
+    "raisedFaceChamferMm": 0.8,
+    "collarChamferMm": 1.8,
+    "sealGrooveInnerDiameterMm": 92.0,
+    "sealGrooveOuterDiameterMm": 96.0,
+    "sealGrooveDepthMm": 1.2
+  },
+  "tessellation": {
+    "linearDeflectionMm": 0.015,
+    "angularDeflectionRad": 0.04,
+    "relative": false
+  },
+  "parts": [
+    {
+      "name": "Flange_CollarHub",
+      "role": "Colar estrutural traseiro usinado",
+      "materialId": "Mat_Inox_Escovado"
+    },
+    {
+      "name": "Flange_MainPlate",
+      "role": "Corpo principal com 8 furos e chanfros",
+      "materialId": "Mat_Inox_Escovado"
+    },
+    {
+      "name": "Flange_RaisedFace",
+      "role": "Face de vedação elevada usinada",
+      "materialId": "Mat_Inox_Usinado"
+    },
+    {
+      "name": "Flange_MachinedRing",
+      "role": "Anel concêntrico de acabamento macro",
+      "materialId": "Mat_Inox_Usinado"
+    }
+  ]
+}

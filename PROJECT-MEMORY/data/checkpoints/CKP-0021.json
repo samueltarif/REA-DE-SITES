@@ -1,0 +1,68 @@
+{
+  "id": "CKP-0021",
+  "mission": "M-F1",
+  "agent": "Antigravity",
+  "at": "2026-12-17T10:22:34-03:00",
+  "kind": "MANUAL",
+  "step": "conclusao-tecnica-f1",
+  "done": [
+    "ERR-0047/0044/0040/0053/0052/0045/0041 corrigidos com evidencias",
+    "GPU fisica medida (60.3 FPS) e mobile real marcado BLOCKED (ERR-0042)",
+    "Verificadores estatico e em execucao PASS",
+    "Relatorio executivo e evidencias em docs/missao-f1-estabilizacao-fizzi/"
+  ],
+  "pending": [
+    "Aprovacao visual de Samuel Tarif (portao F1)",
+    "Auditoria independente do Claude Code",
+    "Medicao em celular fisico por Samuel (opcional/ERR-0042)"
+  ],
+  "tests": [
+    "check:lines PASS (59)",
+    "typecheck PASS",
+    "test:unit 7/7 PASS",
+    "build 11/11 PASS",
+    "test:e2e PASS (6 viewports)",
+    "verificar_estatico PASS",
+    "verificar_execucao PASS"
+  ],
+  "resumePoint": "Aguardar revisao humana e aprovacao visual de Samuel Tarif da base R3F (portao da F1) e auditoria independente do Claude Code; NAO iniciar F3.",
+  "notes": "",
+  "activeWork": [
+    "WRK-0007"
+  ],
+  "memoryRevision": 149,
+  "dataHash": "16b8700344f0055b",
+  "files": [
+    {
+      "path": "docs/missao-f1-estabilizacao-fizzi/00-RESUMO-EXECUTIVO.md",
+      "exists": true,
+      "kind": "file",
+      "bytes": 8349,
+      "sha256": "d1b8cc7865875449d67d91c58b69ac0b2863e7b7a59f91dc5d17e388f0087234"
+    },
+    {
+      "path": "docs/missao-f1-estabilizacao-fizzi/02-INVENTARIO-LICENCAS-FIZZI.md",
+      "exists": true,
+      "kind": "file",
+      "bytes": 5080,
+      "sha256": "4c8c09d5871da19ffc2c646cbb5631ba3ec0d91a56e84ebd6a87b140588902da"
+    },
+    {
+      "path": "docs/missao-f1-estabilizacao-fizzi/03-EVIDENCIAS-TESTES-INDIVIDUAIS.md",
+      "exists": true,
+      "kind": "file",
+      "bytes": 6470,
+      "sha256": "29bc7bc73dbed2d5a9296bcf0cf5c89b86c63d9d89a85d41ef375e94e7b8be4f"
+    },
+    {
+      "path": "docs/missao-f1-estabilizacao-fizzi/04-DESEMPENHO-GPU-E-MOBILE.md",
+      "exists": true,
+      "kind": "file",
+      "bytes": 5858,
+      "sha256": "d8a7295344db607263b79263fb442466c378c7838b295ba50215993f0da3adfd"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T10:22:35-03:00",
+  "updatedBy": "Antigravity"
+}

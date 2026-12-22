@@ -1,0 +1,67 @@
+﻿# premium-react-engine — 2026-12-17T08:18:17 — check:lines e test:unit executados sem alterar arquivos (hash de 112 arquivos antes/depois idêntico)
+Checked 59 logic files (limit 200 lines).
+PASS: All logic files within 200-line limit.
+TAP version 13
+# Subtest: configureTextureForRole keeps baseColor in sRGB and PBR maps linear
+ok 1 - configureTextureForRole keeps baseColor in sRGB and PBR maps linear
+  ---
+  duration_ms: 1.2294
+  type: 'test'
+  ...
+# Subtest: validateMaterialTextureColorSpaces detects sRGB normalMap corruption
+ok 2 - validateMaterialTextureColorSpaces detects sRGB normalMap corruption
+  ---
+  duration_ms: 0.8098
+  type: 'test'
+  ...
+# Subtest: qualityController preserves fixed manual modes against adaptive FPS
+ok 3 - qualityController preserves fixed manual modes against adaptive FPS
+  ---
+  duration_ms: 0.1795
+  type: 'test'
+  ...
+# Subtest: qualityController adaptive hysteresis steps down and up properly
+ok 4 - qualityController adaptive hysteresis steps down and up properly
+  ---
+  duration_ms: 0.1437
+  type: 'test'
+  ...
+# Subtest: QUALITY_PROFILES produce real differentiation across tiers
+ok 5 - QUALITY_PROFILES produce real differentiation across tiers
+  ---
+  duration_ms: 0.2159
+  type: 'test'
+  ...
+# Subtest: local content adapter resolves full Fizzi home document offline
+ok 6 - local content adapter resolves full Fizzi home document offline
+  ---
+  duration_ms: 1.001
+  type: 'test'
+  ...
+# Subtest: registry contains all 5 Fizzi flavors and 5 PBR comparison materials
+ok 7 - registry contains all 5 Fizzi flavors and 5 PBR comparison materials
+  ---
+  duration_ms: 0.1738
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1303.4619
+
+# git log (premium-react-engine)
+fatal: your current branch 'master' does not have any commits yet
+
+# porta 3100
+
+LocalAddress LocalPort
+------------ ---------
+127.0.0.1         3100
+
+
+

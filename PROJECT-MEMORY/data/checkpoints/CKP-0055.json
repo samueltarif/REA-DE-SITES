@@ -1,0 +1,28 @@
+{
+  "id": "CKP-0055",
+  "mission": "M-F3.4",
+  "agent": "Claude Code",
+  "at": "2026-12-18T07:53:09-03:00",
+  "kind": "MANUAL",
+  "step": "Auditoria: codigo lido, validator reexecutado (0 FAIL; strict exit 1 por WARN), check:lines/tsc/unit/build PASS",
+  "done": [],
+  "pending": [],
+  "tests": [
+    "asset-validator x6",
+    "check:lines",
+    "typecheck",
+    "test:unit 7/7",
+    "next build"
+  ],
+  "resumePoint": "Subir next start na porta 3140 e rodar scripts Playwright em docs/auditoria-f3-claude-code/scripts",
+  "notes": "",
+  "activeWork": [
+    "WRK-0016"
+  ],
+  "memoryRevision": 309,
+  "dataHash": "617c9b304ed43154",
+  "files": [],
+  "rev": 1,
+  "updatedAt": "2026-12-18T07:53:12-03:00",
+  "updatedBy": "Claude Code"
+}

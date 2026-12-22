@@ -1,0 +1,40 @@
+{
+  "id": "REG-0013",
+  "title": "Requisitos universais dos sites (pt-BR e assinatura)",
+  "categories": [
+    "ui-comercial",
+    "site",
+    "idioma",
+    "assinatura",
+    "seo",
+    "acessibilidade"
+  ],
+  "cares": [
+    "Todo texto visível, SEO, metadados, alt, aria e mensagens em pt-BR; <html lang=\"pt-BR\">",
+    "Datas, moedas e números no formato brasileiro (Intl pt-BR, BRL)",
+    "Rodapé com \"Design e desenvolvimento por S. Tarif\" (texto exato), visível em desktop e celular, legível e acessível",
+    "Assinatura discreta, na identidade visual do site, com espaço para link futuro ao portfólio",
+    "Rodar os verificadores (estático e em execução) antes de pedir aprovação de Samuel",
+    "Nunca remover REQ-IDI/REQ-ASS sem aprovação ALTERACAO_REQUISITO"
+  ],
+  "errors": [],
+  "tests": [
+    "TST-0109",
+    "TST-0110",
+    "TST-0111",
+    "TST-0112"
+  ],
+  "files": [
+    "ferramentas/verificar-requisitos-site/",
+    "PROJECT-MEMORY/scripts/memcli/site_reqs.py"
+  ],
+  "missions": [
+    "M-PILOTO",
+    "M-07",
+    "M-09",
+    "M-05.2"
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T09:02:32-03:00",
+  "updatedBy": "Claude Code"
+}

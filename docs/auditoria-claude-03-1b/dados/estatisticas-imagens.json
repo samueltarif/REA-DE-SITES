@@ -1,0 +1,2136 @@
+{
+  "geradoEm": "2026-12-16T16:27:11.996Z",
+  "arquivos": [
+    {
+      "arquivo": "exp1-camera-01.glb",
+      "imagens": [
+        {
+          "index": 0,
+          "name": "Camera_01_lens_body_nor_gl_2k",
+          "usos": [
+            {
+              "material": "Camera_01_lens_body",
+              "slot": "normal"
+            }
+          ],
+          "width": 2048,
+          "height": 2048,
+          "channels": 3,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": false,
+          "entropy": 5.921,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 127.3,
+              "stdev": 23.23,
+              "min": 11,
+              "max": 243
+            },
+            {
+              "mean": 132.83,
+              "stdev": 37.54,
+              "min": 2,
+              "max": 255
+            },
+            {
+              "mean": 245.49,
+              "stdev": 18.28,
+              "min": 126,
+              "max": 255
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Camera_01_lens_body_diff_2k",
+          "usos": [
+            {
+              "material": "Camera_01_lens_body",
+              "slot": "baseColor"
+            }
+          ],
+          "width": 2048,
+          "height": 2048,
+          "channels": 3,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": false,
+          "entropy": 4.395,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 54.32,
+              "stdev": 79.31,
+              "min": 10,
+              "max": 255
+            },
+            {
+              "mean": 43.49,
+              "stdev": 68.76,
+              "min": 0,
+              "max": 255
+            },
+            {
+              "mean": 41.88,
+              "stdev": 67.87,
+              "min": 0,
+              "max": 255
+            }
+          ],
+          "baseColorMedioLinear": [
+            0.0373,
+            0.0247,
+            0.023
+          ],
+          "baseColorMedioHex": "#362b2a"
+        },
+        {
+          "index": 2,
+          "name": "Camera_01_lens_body_metallic-Camera_01_lens_body_roughness",
+          "usos": [
+            {
+              "material": "Camera_01_lens_body",
+              "slot": "metallicRoughness",
+              "factor": [
+                1,
+                1
+              ]
+            }
+          ],
+          "width": 2048,
+          "height": 2048,
+          "channels": 3,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": false,
+          "entropy": 5.498,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 255,
+              "stdev": 0,
+              "min": 255,
+              "max": 255
+            },
+            {
+              "mean": 112.5,
+              "stdev": 38.29,
+              "min": 20,
+              "max": 255
+            },
+            {
+              "mean": 25.2,
+              "stdev": 72.65,
+              "min": 0,
+              "max": 255
+            }
+          ],
+          "roughnessMedio_G": 0.441,
+          "metallicMedio_B": 0.099
+        },
+        {
+          "index": 3,
+          "name": "Camera_01_body_nor_gl_2k",
+          "usos": [
+            {
+              "material": "Camera_01_body",
+              "slot": "normal"
+            }
+          ],
+          "width": 2048,
+          "height": 2048,
+          "channels": 3,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": false,
+          "entropy": 5.871,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 127.08,
+              "stdev": 35.41,
+              "min": 0,
+              "max": 255
+            },
+            {
+              "mean": 127.72,
+              "stdev": 36.02,
+              "min": 0,
+              "max": 255
+            },
+            {
+              "mean": 242.82,
+              "stdev": 15.87,
+              "min": 64,
+              "max": 255
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "name": "Camera_01_body_diff_2k",
+          "usos": [
+            {
+              "material": "Camera_01_body",
+              "slot": "baseColor"
+            }
+          ],
+          "width": 2048,
+          "height": 2048,
+          "channels": 3,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": false,
+          "entropy": 5.554,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 51.66,
+              "stdev": 76.4,
+              "min": 0,
+              "max": 255
+            },
+            {
+              "mean": 46.36,
+              "stdev": 69.08,
+              "min": 0,
+              "max": 255
+            },
+            {
+              "mean": 39.43,
+              "stdev": 62.13,
+              "min": 0,
+              "max": 255
+            }
+          ],
+          "baseColorMedioLinear": [
+            0.0339,
+            0.0277,
+            0.0207
+          ],
+          "baseColorMedioHex": "#342e27"
+        },
+        {
+          "index": 5,
+          "name": "Camera_01_body_metallic-Camera_01_body_roughness",
+          "usos": [
+            {
+              "material": "Camera_01_body",
+              "slot": "metallicRoughness",
+              "factor": [
+                1,
+                1
+              ]
+            }
+          ],
+          "width": 2048,
+          "height": 2048,
+          "channels": 3,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": false,
+          "entropy": 5.393,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 255,
+              "stdev": 0,
+              "min": 255,
+              "max": 255
+            },
+            {
+              "mean": 81.41,
+              "stdev": 42.98,
+              "min": 9,
+              "max": 252
+            },
+            {
+              "mean": 37.57,
+              "stdev": 80,
+              "min": 0,
+              "max": 255
+            }
+          ],
+          "roughnessMedio_G": 0.319,
+          "metallicMedio_B": 0.147
+        },
+        {
+          "index": 6,
+          "name": "Camera_01_strap_nor_gl_2k",
+          "usos": [
+            {
+              "material": "Camera_01_strap",
+              "slot": "normal"
+            }
+          ],
+          "width": 2048,
+          "height": 2048,
+          "channels": 3,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": false,
+          "entropy": 5.818,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 127.65,
+              "stdev": 17.59,
+              "min": 0,
+              "max": 255
+            },
+            {
+              "mean": 129.21,
+              "stdev": 39.03,
+              "min": 0,
+              "max": 255
+            },
+            {
+              "mean": 244.36,
+              "stdev": 20.93,
+              "min": 64,
+              "max": 255
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "name": "Camera_01_strap_diff_2k",
+          "usos": [
+            {
+              "material": "Camera_01_strap",
+              "slot": "baseColor"
+            }
+          ],
+          "width": 2048,
+          "height": 2048,
+          "channels": 3,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": false,
+          "entropy": 5.136,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 52.99,
+              "stdev": 25.49,
+              "min": 25,
+              "max": 218
+            },
+            {
+              "mean": 37.83,
+              "stdev": 24.3,
+              "min": 0,
+              "max": 216
+            },
+            {
+              "mean": 32.93,
+              "stdev": 22.93,
+              "min": 0,
+              "max": 216
+            }
+          ],
+          "baseColorMedioLinear": [
+            0.0356,
+            0.0192,
+            0.0152
+          ],
+          "baseColorMedioHex": "#352621"
+        },
+        {
+          "index": 8,
+          "name": "Camera_01_strap_metallic-Camera_01_strap_roughness",
+          "usos": [
+            {
+              "material": "Camera_01_strap",
+              "slot": "metallicRoughness",
+              "factor": [
+                1,
+                1
+              ]
+            }
+          ],
+          "width": 2048,
+          "height": 2048,
+          "channels": 3,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": false,
+          "entropy": 5.562,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 255,
+              "stdev": 0,
+              "min": 255,
+              "max": 255
+            },
+            {
+              "mean": 144.89,
+              "stdev": 26.48,
+              "min": 35,
+              "max": 244
+            },
+            {
+              "mean": 4.59,
+              "stdev": 31.86,
+              "min": 0,
+              "max": 255
+            }
+          ],
+          "roughnessMedio_G": 0.568,
+          "metallicMedio_B": 0.018
+        }
+      ]
+    },
+    {
+      "arquivo": "exp2-generant-4gdr500b.glb",
+      "imagens": [
+        {
+          "index": 0,
+          "name": "Metal008_2K-JPG_NormalGL",
+          "usos": [
+            {
+              "material": "Mat_CAD_BrassBody",
+              "slot": "normal",
+              "factor": 0.3499999940395355
+            }
+          ],
+          "width": 2048,
+          "height": 2048,
+          "channels": 3,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": false,
+          "entropy": 2.422,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 126.76,
+              "stdev": 3.48,
+              "min": 16,
+              "max": 229
+            },
+            {
+              "mean": 128.33,
+              "stdev": 3.4,
+              "min": 26,
+              "max": 240
+            },
+            {
+              "mean": 254.47,
+              "stdev": 2.95,
+              "min": 146,
+              "max": 255
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Metal008_2K-JPG_Color",
+          "usos": [
+            {
+              "material": "Mat_CAD_BrassBody",
+              "slot": "baseColor"
+            }
+          ],
+          "width": 2048,
+          "height": 2048,
+          "channels": 3,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": false,
+          "entropy": 5.573,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 170.67,
+              "stdev": 11.88,
+              "min": 17,
+              "max": 208
+            },
+            {
+              "mean": 130.72,
+              "stdev": 12.65,
+              "min": 14,
+              "max": 180
+            },
+            {
+              "mean": 101.65,
+              "stdev": 13.37,
+              "min": 9,
+              "max": 159
+            }
+          ],
+          "baseColorMedioLinear": [
+            0.4055,
+            0.2259,
+            0.1319
+          ],
+          "baseColorMedioHex": "#ab8366"
+        },
+        {
+          "index": 2,
+          "name": "Metal008_2K-JPG_Roughness",
+          "usos": [
+            {
+              "material": "Mat_CAD_BrassBody",
+              "slot": "metallicRoughness",
+              "factor": [
+                1,
+                1
+              ]
+            }
+          ],
+          "width": 2048,
+          "height": 2048,
+          "channels": 3,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": false,
+          "entropy": 3.582,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 255,
+              "stdev": 0,
+              "min": 255,
+              "max": 255
+            },
+            {
+              "mean": 60.17,
+              "stdev": 13.49,
+              "min": 21,
+              "max": 255
+            },
+            {
+              "mean": 255,
+              "stdev": 0,
+              "min": 255,
+              "max": 255
+            }
+          ],
+          "roughnessMedio_G": 0.236,
+          "metallicMedio_B": 1
+        },
+        {
+          "index": 3,
+          "name": "Metal049A_2K-JPG_NormalGL",
+          "usos": [
+            {
+              "material": "Mat_CAD_Inox",
+              "slot": "normal",
+              "factor": 0.3199999928474426
+            }
+          ],
+          "width": 2048,
+          "height": 2048,
+          "channels": 3,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": false,
+          "entropy": 0.264,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 127.69,
+              "stdev": 0.62,
+              "min": 125,
+              "max": 131
+            },
+            {
+              "mean": 127.3,
+              "stdev": 0.54,
+              "min": 126,
+              "max": 129
+            },
+            {
+              "mean": 254.73,
+              "stdev": 0.52,
+              "min": 252,
+              "max": 255
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "name": "Metal049A_2K-JPG_Color",
+          "usos": [
+            {
+              "material": "Mat_CAD_Inox",
+              "slot": "baseColor"
+            }
+          ],
+          "width": 2048,
+          "height": 2048,
+          "channels": 3,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": false,
+          "entropy": 2.86,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 251.8,
+              "stdev": 1.73,
+              "min": 245,
+              "max": 255
+            },
+            {
+              "mean": 250.86,
+              "stdev": 1.78,
+              "min": 244,
+              "max": 255
+            },
+            {
+              "mean": 246.1,
+              "stdev": 2.13,
+              "min": 237,
+              "max": 255
+            }
+          ],
+          "baseColorMedioLinear": [
+            0.9717,
+            0.9635,
+            0.9224
+          ],
+          "baseColorMedioHex": "#fcfbf6"
+        },
+        {
+          "index": 5,
+          "name": "Metal049A_2K-JPG_Roughness",
+          "usos": [
+            {
+              "material": "Mat_CAD_Inox",
+              "slot": "metallicRoughness",
+              "factor": [
+                1,
+                1
+              ]
+            }
+          ],
+          "width": 2048,
+          "height": 2048,
+          "channels": 3,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": false,
+          "entropy": 0.01,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 255,
+              "stdev": 0,
+              "min": 255,
+              "max": 255
+            },
+            {
+              "mean": 8.64,
+              "stdev": 1.76,
+              "min": 2,
+              "max": 20
+            },
+            {
+              "mean": 255,
+              "stdev": 0,
+              "min": 255,
+              "max": 255
+            }
+          ],
+          "roughnessMedio_G": 0.034,
+          "metallicMedio_B": 1
+        }
+      ]
+    },
+    {
+      "arquivo": "exp3-valve-upgraded.glb",
+      "imagens": [
+        {
+          "index": 0,
+          "name": "Plastic013A_2K-JPG_NormalGL",
+          "usos": [
+            {
+              "material": "CC0_RedGrip",
+              "slot": "normal",
+              "factor": 0.25
+            }
+          ],
+          "width": 2048,
+          "height": 2048,
+          "channels": 3,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": false,
+          "entropy": 5.234,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 127.51,
+              "stdev": 26.95,
+              "min": 71,
+              "max": 184
+            },
+            {
+              "mean": 127.51,
+              "stdev": 12.57,
+              "min": 77,
+              "max": 177
+            },
+            {
+              "mean": 249.02,
+              "stdev": 3.25,
+              "min": 230,
+              "max": 255
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Plastic013A_2K-JPG_Color",
+          "usos": [
+            {
+              "material": "CC0_RedGrip",
+              "slot": "baseColor"
+            }
+          ],
+          "width": 2048,
+          "height": 2048,
+          "channels": 3,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": false,
+          "entropy": 3.862,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 237.64,
+              "stdev": 3.82,
+              "min": 227,
+              "max": 250
+            },
+            {
+              "mean": 233.64,
+              "stdev": 3.82,
+              "min": 223,
+              "max": 246
+            },
+            {
+              "mean": 232.63,
+              "stdev": 3.82,
+              "min": 221,
+              "max": 245
+            }
+          ],
+          "baseColorMedioLinear": [
+            0.8521,
+            0.8199,
+            0.8119
+          ],
+          "baseColorMedioHex": "#eeeae9"
+        },
+        {
+          "index": 2,
+          "name": "Plastic013A_2K-JPG_Roughness",
+          "usos": [
+            {
+              "material": "CC0_RedGrip",
+              "slot": "metallicRoughness",
+              "factor": [
+                0,
+                1
+              ]
+            }
+          ],
+          "width": 2048,
+          "height": 2048,
+          "channels": 3,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": false,
+          "entropy": 4.014,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 255,
+              "stdev": 0,
+              "min": 255,
+              "max": 255
+            },
+            {
+              "mean": 102.13,
+              "stdev": 12.55,
+              "min": 69,
+              "max": 182
+            },
+            {
+              "mean": 255,
+              "stdev": 0,
+              "min": 255,
+              "max": 255
+            }
+          ],
+          "roughnessMedio_G": 0.401,
+          "metallicMedio_B": 1
+        },
+        {
+          "index": 3,
+          "name": "Metal008_2K-JPG_NormalGL",
+          "usos": [
+            {
+              "material": "CC0_CastBronze",
+              "slot": "normal",
+              "factor": 0.41999998688697815
+            }
+          ],
+          "width": 2048,
+          "height": 2048,
+          "channels": 3,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": false,
+          "entropy": 2.422,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 126.76,
+              "stdev": 3.48,
+              "min": 16,
+              "max": 229
+            },
+            {
+              "mean": 128.33,
+              "stdev": 3.4,
+              "min": 26,
+              "max": 240
+            },
+            {
+              "mean": 254.47,
+              "stdev": 2.95,
+              "min": 146,
+              "max": 255
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "name": "Metal008_2K-JPG_Color",
+          "usos": [
+            {
+              "material": "CC0_CastBronze",
+              "slot": "baseColor"
+            }
+          ],
+          "width": 2048,
+          "height": 2048,
+          "channels": 3,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": false,
+          "entropy": 5.573,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 170.67,
+              "stdev": 11.88,
+              "min": 17,
+              "max": 208
+            },
+            {
+              "mean": 130.72,
+              "stdev": 12.65,
+              "min": 14,
+              "max": 180
+            },
+            {
+              "mean": 101.65,
+              "stdev": 13.37,
+              "min": 9,
+              "max": 159
+            }
+          ],
+          "baseColorMedioLinear": [
+            0.4055,
+            0.2259,
+            0.1319
+          ],
+          "baseColorMedioHex": "#ab8366"
+        },
+        {
+          "index": 5,
+          "name": "Metal008_2K-JPG_Roughness",
+          "usos": [
+            {
+              "material": "CC0_CastBronze",
+              "slot": "metallicRoughness",
+              "factor": [
+                0.9399999976158142,
+                1
+              ]
+            }
+          ],
+          "width": 2048,
+          "height": 2048,
+          "channels": 3,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": false,
+          "entropy": 3.582,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 255,
+              "stdev": 0,
+              "min": 255,
+              "max": 255
+            },
+            {
+              "mean": 60.17,
+              "stdev": 13.49,
+              "min": 21,
+              "max": 255
+            },
+            {
+              "mean": 255,
+              "stdev": 0,
+              "min": 255,
+              "max": 255
+            }
+          ],
+          "roughnessMedio_G": 0.236,
+          "metallicMedio_B": 1
+        },
+        {
+          "index": 6,
+          "name": "Metal048A_2K-JPG_NormalGL",
+          "usos": [
+            {
+              "material": "CC0_MachinedBrass",
+              "slot": "normal",
+              "factor": 0.30000001192092896
+            }
+          ],
+          "width": 2048,
+          "height": 2048,
+          "channels": 3,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": false,
+          "entropy": 0.188,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 127.7,
+              "stdev": 0.57,
+              "min": 125,
+              "max": 129
+            },
+            {
+              "mean": 127.3,
+              "stdev": 0.51,
+              "min": 126,
+              "max": 129
+            },
+            {
+              "mean": 254.69,
+              "stdev": 0.53,
+              "min": 252,
+              "max": 255
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "name": "Metal048A_2K-JPG_Color",
+          "usos": [
+            {
+              "material": "CC0_MachinedBrass",
+              "slot": "baseColor"
+            }
+          ],
+          "width": 2048,
+          "height": 2048,
+          "channels": 3,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": false,
+          "entropy": 2.766,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 254.2,
+              "stdev": 0.93,
+              "min": 247,
+              "max": 255
+            },
+            {
+              "mean": 227.22,
+              "stdev": 2.38,
+              "min": 221,
+              "max": 244
+            },
+            {
+              "mean": 156.52,
+              "stdev": 1.99,
+              "min": 149,
+              "max": 172
+            }
+          ],
+          "baseColorMedioLinear": [
+            0.9929,
+            0.7698,
+            0.3349
+          ],
+          "baseColorMedioHex": "#fee39d"
+        },
+        {
+          "index": 8,
+          "name": "Metal048A_2K-JPG_Roughness",
+          "usos": [
+            {
+              "material": "CC0_MachinedBrass",
+              "slot": "metallicRoughness",
+              "factor": [
+                1,
+                1
+              ]
+            }
+          ],
+          "width": 2048,
+          "height": 2048,
+          "channels": 3,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": false,
+          "entropy": 0.105,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 255,
+              "stdev": 0,
+              "min": 255,
+              "max": 255
+            },
+            {
+              "mean": 22.92,
+              "stdev": 1.07,
+              "min": 19,
+              "max": 29
+            },
+            {
+              "mean": 255,
+              "stdev": 0,
+              "min": 255,
+              "max": 255
+            }
+          ],
+          "roughnessMedio_G": 0.09,
+          "metallicMedio_B": 1
+        },
+        {
+          "index": 9,
+          "name": "Metal032_2K-JPG_NormalGL",
+          "usos": [
+            {
+              "material": "CC0_InoxPolished",
+              "slot": "normal",
+              "factor": 0.1599999964237213
+            }
+          ],
+          "width": 2048,
+          "height": 2048,
+          "channels": 3,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": false,
+          "entropy": 0.508,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 127.72,
+              "stdev": 0.67,
+              "min": 123,
+              "max": 133
+            },
+            {
+              "mean": 127.28,
+              "stdev": 0.61,
+              "min": 123,
+              "max": 132
+            },
+            {
+              "mean": 254.66,
+              "stdev": 0.6,
+              "min": 250,
+              "max": 255
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "name": "Metal032_2K-JPG_Color",
+          "usos": [
+            {
+              "material": "CC0_InoxPolished",
+              "slot": "baseColor"
+            }
+          ],
+          "width": 2048,
+          "height": 2048,
+          "channels": 3,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": false,
+          "entropy": 4.18,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 124.93,
+              "stdev": 3.67,
+              "min": 106,
+              "max": 144
+            },
+            {
+              "mean": 136.49,
+              "stdev": 4.81,
+              "min": 114,
+              "max": 160
+            },
+            {
+              "mean": 147.42,
+              "stdev": 5.72,
+              "min": 120,
+              "max": 178
+            }
+          ],
+          "baseColorMedioLinear": [
+            0.2048,
+            0.2481,
+            0.2936
+          ],
+          "baseColorMedioHex": "#7d8893"
+        },
+        {
+          "index": 11,
+          "name": "Metal032_2K-JPG_Roughness",
+          "usos": [
+            {
+              "material": "CC0_InoxPolished",
+              "slot": "metallicRoughness",
+              "factor": [
+                1,
+                1
+              ]
+            }
+          ],
+          "width": 2048,
+          "height": 2048,
+          "channels": 3,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": false,
+          "entropy": 2.964,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 255,
+              "stdev": 0,
+              "min": 255,
+              "max": 255
+            },
+            {
+              "mean": 104.07,
+              "stdev": 5.03,
+              "min": 80,
+              "max": 126
+            },
+            {
+              "mean": 255,
+              "stdev": 0,
+              "min": 255,
+              "max": 255
+            }
+          ],
+          "roughnessMedio_G": 0.408,
+          "metallicMedio_B": 1
+        },
+        {
+          "index": 12,
+          "name": "Metal049A_2K-JPG_NormalGL",
+          "usos": [
+            {
+              "material": "CC0_InoxBrushed",
+              "slot": "normal",
+              "factor": 0.3199999928474426
+            }
+          ],
+          "width": 2048,
+          "height": 2048,
+          "channels": 3,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": false,
+          "entropy": 0.264,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 127.69,
+              "stdev": 0.62,
+              "min": 125,
+              "max": 131
+            },
+            {
+              "mean": 127.3,
+              "stdev": 0.54,
+              "min": 126,
+              "max": 129
+            },
+            {
+              "mean": 254.73,
+              "stdev": 0.52,
+              "min": 252,
+              "max": 255
+            }
+          ]
+        },
+        {
+          "index": 13,
+          "name": "Metal049A_2K-JPG_Color",
+          "usos": [
+            {
+              "material": "CC0_InoxBrushed",
+              "slot": "baseColor"
+            }
+          ],
+          "width": 2048,
+          "height": 2048,
+          "channels": 3,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": false,
+          "entropy": 2.86,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 251.8,
+              "stdev": 1.73,
+              "min": 245,
+              "max": 255
+            },
+            {
+              "mean": 250.86,
+              "stdev": 1.78,
+              "min": 244,
+              "max": 255
+            },
+            {
+              "mean": 246.1,
+              "stdev": 2.13,
+              "min": 237,
+              "max": 255
+            }
+          ],
+          "baseColorMedioLinear": [
+            0.9717,
+            0.9635,
+            0.9224
+          ],
+          "baseColorMedioHex": "#fcfbf6"
+        },
+        {
+          "index": 14,
+          "name": "Metal049A_2K-JPG_Roughness",
+          "usos": [
+            {
+              "material": "CC0_InoxBrushed",
+              "slot": "metallicRoughness",
+              "factor": [
+                1,
+                1
+              ]
+            }
+          ],
+          "width": 2048,
+          "height": 2048,
+          "channels": 3,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": false,
+          "entropy": 0.01,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 255,
+              "stdev": 0,
+              "min": 255,
+              "max": 255
+            },
+            {
+              "mean": 8.64,
+              "stdev": 1.76,
+              "min": 2,
+              "max": 20
+            },
+            {
+              "mean": 255,
+              "stdev": 0,
+              "min": 255,
+              "max": 255
+            }
+          ],
+          "roughnessMedio_G": 0.034,
+          "metallicMedio_B": 1
+        },
+        {
+          "index": 15,
+          "name": "Rubber001_2K-JPG_NormalGL",
+          "usos": [
+            {
+              "material": "CC0_EPDMSeal",
+              "slot": "normal",
+              "factor": 0.30000001192092896
+            }
+          ],
+          "width": 2048,
+          "height": 2048,
+          "channels": 3,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": false,
+          "entropy": 6.112,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 127.34,
+              "stdev": 25.34,
+              "min": 28,
+              "max": 227
+            },
+            {
+              "mean": 127.68,
+              "stdev": 25.55,
+              "min": 29,
+              "max": 232
+            },
+            {
+              "mean": 233.1,
+              "stdev": 10.68,
+              "min": 157,
+              "max": 255
+            }
+          ]
+        },
+        {
+          "index": 16,
+          "name": "Rubber001_2K-JPG_Color",
+          "usos": [
+            {
+              "material": "CC0_EPDMSeal",
+              "slot": "baseColor"
+            }
+          ],
+          "width": 2048,
+          "height": 2048,
+          "channels": 3,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": false,
+          "entropy": 5.547,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 26.29,
+              "stdev": 20.2,
+              "min": 1,
+              "max": 180
+            },
+            {
+              "mean": 27.66,
+              "stdev": 22.78,
+              "min": 1,
+              "max": 201
+            },
+            {
+              "mean": 29.05,
+              "stdev": 23.2,
+              "min": 1,
+              "max": 206
+            }
+          ],
+          "baseColorMedioLinear": [
+            0.0105,
+            0.0114,
+            0.0123
+          ],
+          "baseColorMedioHex": "#1a1c1d"
+        },
+        {
+          "index": 17,
+          "name": "Rubber001_2K-JPG_Roughness",
+          "usos": [
+            {
+              "material": "CC0_EPDMSeal",
+              "slot": "metallicRoughness",
+              "factor": [
+                0,
+                1
+              ]
+            }
+          ],
+          "width": 2048,
+          "height": 2048,
+          "channels": 3,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": false,
+          "entropy": 4.924,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 255,
+              "stdev": 0,
+              "min": 255,
+              "max": 255
+            },
+            {
+              "mean": 150.54,
+              "stdev": 15.09,
+              "min": 95,
+              "max": 222
+            },
+            {
+              "mean": 255,
+              "stdev": 0,
+              "min": 255,
+              "max": 255
+            }
+          ],
+          "roughnessMedio_G": 0.59,
+          "metallicMedio_B": 1
+        }
+      ]
+    },
+    {
+      "arquivo": "valve-demo.glb",
+      "imagens": [
+        {
+          "index": 0,
+          "name": "grip_rubber_normal",
+          "usos": [
+            {
+              "material": "Mat_Valve_GripRubber",
+              "slot": "normal",
+              "factor": 0.1599999964237213
+            }
+          ],
+          "width": 1024,
+          "height": 1024,
+          "channels": 4,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": true,
+          "entropy": 0,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 0,
+              "stdev": 0,
+              "min": 0,
+              "max": 0
+            },
+            {
+              "mean": 0,
+              "stdev": 0,
+              "min": 0,
+              "max": 0
+            },
+            {
+              "mean": 0,
+              "stdev": 0,
+              "min": 0,
+              "max": 0
+            },
+            {
+              "mean": 255,
+              "stdev": 0,
+              "min": 255,
+              "max": 255
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "name": "grip_rubber_roughness",
+          "usos": [
+            {
+              "material": "Mat_Valve_GripRubber",
+              "slot": "metallicRoughness",
+              "factor": [
+                0,
+                1
+              ]
+            }
+          ],
+          "width": 1024,
+          "height": 1024,
+          "channels": 3,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": false,
+          "entropy": 0,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 255,
+              "stdev": 0,
+              "min": 255,
+              "max": 255
+            },
+            {
+              "mean": 0,
+              "stdev": 0,
+              "min": 0,
+              "max": 0
+            },
+            {
+              "mean": 255,
+              "stdev": 0,
+              "min": 255,
+              "max": 255
+            }
+          ],
+          "roughnessMedio_G": 0,
+          "metallicMedio_B": 1
+        },
+        {
+          "index": 2,
+          "name": "cast_bronze_normal",
+          "usos": [
+            {
+              "material": "Mat_Valve_CastBronze",
+              "slot": "normal",
+              "factor": 0.23999999463558197
+            }
+          ],
+          "width": 1024,
+          "height": 1024,
+          "channels": 4,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": true,
+          "entropy": 0,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 0,
+              "stdev": 0,
+              "min": 0,
+              "max": 0
+            },
+            {
+              "mean": 0,
+              "stdev": 0,
+              "min": 0,
+              "max": 0
+            },
+            {
+              "mean": 0,
+              "stdev": 0,
+              "min": 0,
+              "max": 0
+            },
+            {
+              "mean": 255,
+              "stdev": 0,
+              "min": 255,
+              "max": 255
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "name": "cast_bronze_roughness",
+          "usos": [
+            {
+              "material": "Mat_Valve_CastBronze",
+              "slot": "metallicRoughness",
+              "factor": [
+                0.9200000166893005,
+                1
+              ]
+            }
+          ],
+          "width": 1024,
+          "height": 1024,
+          "channels": 3,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": false,
+          "entropy": 0,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 255,
+              "stdev": 0,
+              "min": 255,
+              "max": 255
+            },
+            {
+              "mean": 0,
+              "stdev": 0,
+              "min": 0,
+              "max": 0
+            },
+            {
+              "mean": 255,
+              "stdev": 0,
+              "min": 255,
+              "max": 255
+            }
+          ],
+          "roughnessMedio_G": 0,
+          "metallicMedio_B": 1
+        },
+        {
+          "index": 4,
+          "name": "machined_brass_normal",
+          "usos": [
+            {
+              "material": "Mat_Valve_MachinedBrass",
+              "slot": "normal",
+              "factor": 0.18000000715255737
+            }
+          ],
+          "width": 1024,
+          "height": 1024,
+          "channels": 4,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": true,
+          "entropy": 0,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 0,
+              "stdev": 0,
+              "min": 0,
+              "max": 0
+            },
+            {
+              "mean": 0,
+              "stdev": 0,
+              "min": 0,
+              "max": 0
+            },
+            {
+              "mean": 0,
+              "stdev": 0,
+              "min": 0,
+              "max": 0
+            },
+            {
+              "mean": 255,
+              "stdev": 0,
+              "min": 255,
+              "max": 255
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "name": "machined_brass_roughness",
+          "usos": [
+            {
+              "material": "Mat_Valve_MachinedBrass",
+              "slot": "metallicRoughness",
+              "factor": [
+                1,
+                1
+              ]
+            }
+          ],
+          "width": 1024,
+          "height": 1024,
+          "channels": 3,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": false,
+          "entropy": 0,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 255,
+              "stdev": 0,
+              "min": 255,
+              "max": 255
+            },
+            {
+              "mean": 0,
+              "stdev": 0,
+              "min": 0,
+              "max": 0
+            },
+            {
+              "mean": 255,
+              "stdev": 0,
+              "min": 255,
+              "max": 255
+            }
+          ],
+          "roughnessMedio_G": 0,
+          "metallicMedio_B": 1
+        },
+        {
+          "index": 6,
+          "name": "inox_polido_normal",
+          "usos": [
+            {
+              "material": "Mat_Inox_Polido",
+              "slot": "normal",
+              "factor": 0.10000000149011612
+            }
+          ],
+          "width": 1024,
+          "height": 1024,
+          "channels": 4,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": true,
+          "entropy": 0,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 0,
+              "stdev": 0,
+              "min": 0,
+              "max": 0
+            },
+            {
+              "mean": 0,
+              "stdev": 0,
+              "min": 0,
+              "max": 0
+            },
+            {
+              "mean": 0,
+              "stdev": 0,
+              "min": 0,
+              "max": 0
+            },
+            {
+              "mean": 255,
+              "stdev": 0,
+              "min": 255,
+              "max": 255
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "name": "inox_polido_roughness",
+          "usos": [
+            {
+              "material": "Mat_Inox_Polido",
+              "slot": "metallicRoughness",
+              "factor": [
+                1,
+                1
+              ]
+            }
+          ],
+          "width": 1024,
+          "height": 1024,
+          "channels": 3,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": false,
+          "entropy": 0,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 255,
+              "stdev": 0,
+              "min": 255,
+              "max": 255
+            },
+            {
+              "mean": 0,
+              "stdev": 0,
+              "min": 0,
+              "max": 0
+            },
+            {
+              "mean": 255,
+              "stdev": 0,
+              "min": 255,
+              "max": 255
+            }
+          ],
+          "roughnessMedio_G": 0,
+          "metallicMedio_B": 1
+        },
+        {
+          "index": 8,
+          "name": "inox_escovado_normal",
+          "usos": [
+            {
+              "material": "Mat_Inox_Escovado",
+              "slot": "normal",
+              "factor": 0.25999999046325684
+            }
+          ],
+          "width": 1024,
+          "height": 1024,
+          "channels": 4,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": true,
+          "entropy": 0,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 0,
+              "stdev": 0,
+              "min": 0,
+              "max": 0
+            },
+            {
+              "mean": 0,
+              "stdev": 0,
+              "min": 0,
+              "max": 0
+            },
+            {
+              "mean": 0,
+              "stdev": 0,
+              "min": 0,
+              "max": 0
+            },
+            {
+              "mean": 255,
+              "stdev": 0,
+              "min": 255,
+              "max": 255
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "name": "inox_escovado_roughness",
+          "usos": [
+            {
+              "material": "Mat_Inox_Escovado",
+              "slot": "metallicRoughness",
+              "factor": [
+                1,
+                1
+              ]
+            }
+          ],
+          "width": 1024,
+          "height": 1024,
+          "channels": 3,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": false,
+          "entropy": 0,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 255,
+              "stdev": 0,
+              "min": 255,
+              "max": 255
+            },
+            {
+              "mean": 0,
+              "stdev": 0,
+              "min": 0,
+              "max": 0
+            },
+            {
+              "mean": 255,
+              "stdev": 0,
+              "min": 255,
+              "max": 255
+            }
+          ],
+          "roughnessMedio_G": 0,
+          "metallicMedio_B": 1
+        },
+        {
+          "index": 10,
+          "name": "epdm_seal_normal",
+          "usos": [
+            {
+              "material": "Mat_Valve_Elastomer",
+              "slot": "normal",
+              "factor": 0.1599999964237213
+            }
+          ],
+          "width": 1024,
+          "height": 1024,
+          "channels": 4,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": true,
+          "entropy": 0,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 0,
+              "stdev": 0,
+              "min": 0,
+              "max": 0
+            },
+            {
+              "mean": 0,
+              "stdev": 0,
+              "min": 0,
+              "max": 0
+            },
+            {
+              "mean": 0,
+              "stdev": 0,
+              "min": 0,
+              "max": 0
+            },
+            {
+              "mean": 255,
+              "stdev": 0,
+              "min": 255,
+              "max": 255
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "name": "epdm_seal_roughness",
+          "usos": [
+            {
+              "material": "Mat_Valve_Elastomer",
+              "slot": "metallicRoughness",
+              "factor": [
+                0,
+                1
+              ]
+            }
+          ],
+          "width": 1024,
+          "height": 1024,
+          "channels": 3,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": false,
+          "entropy": 0,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 255,
+              "stdev": 0,
+              "min": 255,
+              "max": 255
+            },
+            {
+              "mean": 0,
+              "stdev": 0,
+              "min": 0,
+              "max": 0
+            },
+            {
+              "mean": 255,
+              "stdev": 0,
+              "min": 255,
+              "max": 255
+            }
+          ],
+          "roughnessMedio_G": 0,
+          "metallicMedio_B": 1
+        }
+      ]
+    },
+    {
+      "arquivo": "flange-demo.glb",
+      "imagens": [
+        {
+          "index": 0,
+          "name": "inox_escovado_normal",
+          "usos": [
+            {
+              "material": "Mat_Inox_Escovado",
+              "slot": "normal",
+              "factor": 0.25999999046325684
+            }
+          ],
+          "width": 1024,
+          "height": 1024,
+          "channels": 4,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": true,
+          "entropy": 0,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 0,
+              "stdev": 0,
+              "min": 0,
+              "max": 0
+            },
+            {
+              "mean": 0,
+              "stdev": 0,
+              "min": 0,
+              "max": 0
+            },
+            {
+              "mean": 0,
+              "stdev": 0,
+              "min": 0,
+              "max": 0
+            },
+            {
+              "mean": 255,
+              "stdev": 0,
+              "min": 255,
+              "max": 255
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "name": "inox_escovado_roughness",
+          "usos": [
+            {
+              "material": "Mat_Inox_Escovado",
+              "slot": "metallicRoughness",
+              "factor": [
+                1,
+                1
+              ]
+            }
+          ],
+          "width": 1024,
+          "height": 1024,
+          "channels": 3,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": false,
+          "entropy": 0,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 255,
+              "stdev": 0,
+              "min": 255,
+              "max": 255
+            },
+            {
+              "mean": 0,
+              "stdev": 0,
+              "min": 0,
+              "max": 0
+            },
+            {
+              "mean": 255,
+              "stdev": 0,
+              "min": 255,
+              "max": 255
+            }
+          ],
+          "roughnessMedio_G": 0,
+          "metallicMedio_B": 1
+        },
+        {
+          "index": 2,
+          "name": "inox_usinado_normal",
+          "usos": [
+            {
+              "material": "Mat_Inox_Usinado",
+              "slot": "normal",
+              "factor": 0.20000000298023224
+            }
+          ],
+          "width": 1024,
+          "height": 1024,
+          "channels": 4,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": true,
+          "entropy": 0,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 0,
+              "stdev": 0,
+              "min": 0,
+              "max": 0
+            },
+            {
+              "mean": 0,
+              "stdev": 0,
+              "min": 0,
+              "max": 0
+            },
+            {
+              "mean": 0,
+              "stdev": 0,
+              "min": 0,
+              "max": 0
+            },
+            {
+              "mean": 255,
+              "stdev": 0,
+              "min": 255,
+              "max": 255
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "name": "inox_usinado_roughness",
+          "usos": [
+            {
+              "material": "Mat_Inox_Usinado",
+              "slot": "metallicRoughness",
+              "factor": [
+                1,
+                1
+              ]
+            }
+          ],
+          "width": 1024,
+          "height": 1024,
+          "channels": 3,
+          "space": "srgb",
+          "depth": "uchar",
+          "hasAlpha": false,
+          "entropy": 0,
+          "isOpaque": true,
+          "porCanal": [
+            {
+              "mean": 255,
+              "stdev": 0,
+              "min": 255,
+              "max": 255
+            },
+            {
+              "mean": 0,
+              "stdev": 0,
+              "min": 0,
+              "max": 0
+            },
+            {
+              "mean": 255,
+              "stdev": 0,
+              "min": 255,
+              "max": 255
+            }
+          ],
+          "roughnessMedio_G": 0,
+          "metallicMedio_B": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "_descricao": "Perfis de orçamento. Valores são referências de projeto, não limites universais. overBudgetAction define se excesso gera WARN ou FAIL.",
+  "profiles": {
+    "DEVELOPMENT": {
+      "descricao": "Inspeção técnica sem orçamento rígido.",
+      "maxFileBytes": 150000000, "maxTextureVramBytes": 1073741824, "maxTriangles": 5000000,
+      "maxDrawCalls": 2000, "maxTextureDim": 8192, "overBudgetAction": "WARN",
+      "commercial": false, "requiredCategories": ["estrutura"]
+    },
+    "DESKTOP_PREMIUM": {
+      "descricao": "Experiência desktop de alta fidelidade.",
+      "maxFileBytes": 20000000, "maxTextureVramBytes": 268435456, "maxTriangles": 1500000,
+      "maxDrawCalls": 300, "maxTextureDim": 4096, "overBudgetAction": "WARN",
+      "commercial": false, "requiredCategories": ["estrutura", "texturas", "geometria"]
+    },
+    "MOBILE_BALANCED": {
+      "descricao": "Celulares intermediários.",
+      "maxFileBytes": 10000000, "maxTextureVramBytes": 134217728, "maxTriangles": 500000,
+      "maxDrawCalls": 120, "maxTextureDim": 2048, "overBudgetAction": "WARN",
+      "commercial": false, "requiredCategories": ["estrutura", "texturas", "geometria"]
+    },
+    "MOBILE_LOW": {
+      "descricao": "Celulares de entrada.",
+      "maxFileBytes": 5000000, "maxTextureVramBytes": 67108864, "maxTriangles": 200000,
+      "maxDrawCalls": 60, "maxTextureDim": 1024, "overBudgetAction": "FAIL",
+      "commercial": false, "requiredCategories": ["estrutura", "texturas", "geometria"]
+    },
+    "COMMERCIAL_WEB": {
+      "descricao": "Publicação comercial: bloqueia licenças restritas e exige validações obrigatórias completas.",
+      "maxFileBytes": 10000000, "maxTextureVramBytes": 268435456, "maxTriangles": 1000000,
+      "maxDrawCalls": 200, "maxTextureDim": 4096, "overBudgetAction": "FAIL",
+      "commercial": true, "requiredCategories": ["estrutura", "texturas", "geometria", "materiais", "licenciamento"]
+    }
+  },
+  "blockedLicenseClasses": ["SOMENTE_ESTUDO", "LICENCA_PENDENTE", "UTILIZACAO_RESTRITA"],
+  "assetTargets": {
+    "_nota": "Metas de investigação da missão 03.1B (MB = 10^6 bytes). Aplicadas via manifesto do asset (budget.targetBytes).",
+    "Camera_01": [5000000, 8000000],
+    "Generant": [4000000, 7000000],
+    "Valvula": [6000000, 10000000]
+  }
+}

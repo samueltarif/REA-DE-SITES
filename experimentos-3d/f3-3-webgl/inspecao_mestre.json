@@ -1,0 +1,2984 @@
+{
+  "blend": "experimentos-3d/f3-1a-realismo/blend/f3_2_identidade_A_mestre.blend",
+  "total_objects": 115,
+  "gummy_instances": 76,
+  "unique_meshes": 30,
+  "shared_meshes": {
+    "Goma_A_Domo_Mesh": 19,
+    "Goma_B_Organica_Mesh": 19,
+    "Goma_C_Autoral_Mesh": 19,
+    "Goma_D_Contato_Mesh": 19
+  },
+  "total_raw_tris": 173882,
+  "total_eval_tris": 216342,
+  "images": [
+    {
+      "name": "Metal032_2K-JPG_NormalGL.jpg",
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "filepath": "//..\\..\\..\\biblioteca-3d\\texturas\\originais\\metal032\\Metal032_2K-JPG_NormalGL.jpg"
+    },
+    {
+      "name": "Metal032_2K-JPG_Roughness.jpg",
+      "size": [
+        2048,
+        2048
+      ],
+      "colorspace": "Non-Color",
+      "filepath": "//..\\..\\..\\biblioteca-3d\\texturas\\originais\\metal032\\Metal032_2K-JPG_Roughness.jpg"
+    },
+    {
+      "name": "rotulo_A_albedo.png",
+      "size": [
+        2725,
+        540
+      ],
+      "colorspace": "sRGB",
+      "filepath": "//..\\textures\\rotulo_A_albedo.png"
+    },
+    {
+      "name": "rotulo_A_foil_mask.png",
+      "size": [
+        2725,
+        540
+      ],
+      "colorspace": "Non-Color",
+      "filepath": "//..\\textures\\rotulo_A_foil_mask.png"
+    },
+    {
+      "name": "rotulo_B_albedo.png",
+      "size": [
+        2725,
+        540
+      ],
+      "colorspace": "sRGB",
+      "filepath": "//..\\textures\\rotulo_B_albedo.png"
+    },
+    {
+      "name": "rotulo_B_foil_mask.png",
+      "size": [
+        2725,
+        540
+      ],
+      "colorspace": "Non-Color",
+      "filepath": "//..\\textures\\rotulo_B_foil_mask.png"
+    },
+    {
+      "name": "studio_small_03_2k.hdr",
+      "size": [
+        2048,
+        1024
+      ],
+      "colorspace": "Linear Rec.709",
+      "filepath": "//..\\..\\..\\biblioteca-3d\\iluminacao\\hdri\\studio_small_03_2k.hdr"
+    }
+  ],
+  "objects": [
+    {
+      "name": "Agua_Gotas_Condensacao",
+      "type": "MESH",
+      "parent": "Pivot_Frasco_Vidro",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "materials": [
+        "Agua_Cristalina_3D"
+      ],
+      "mesh_data": "Agua_Gotas_Condensacao_Mesh",
+      "verts": 840,
+      "raw_tris": 1400,
+      "eval_tris": 1400,
+      "uv_layers": [],
+      "smooth_polys": 1400,
+      "total_polys": 1400
+    },
+    {
+      "name": "Agua_Gotas_Suspensas",
+      "type": "MESH",
+      "parent": "Grupo_Agua_3D",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "materials": [
+        "Agua_Cristalina_3D"
+      ],
+      "mesh_data": "Agua_Gotas_Suspensas_Mesh",
+      "verts": 1848,
+      "raw_tris": 3520,
+      "eval_tris": 3520,
+      "uv_layers": [],
+      "smooth_polys": 3520,
+      "total_polys": 3520
+    },
+    {
+      "name": "Agua_Superficie_Ondas",
+      "type": "MESH",
+      "parent": "Grupo_Agua_3D",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "materials": [
+        "Agua_Cristalina_3D"
+      ],
+      "mesh_data": "Agua_Ondas_Piso_Mesh",
+      "verts": 4512,
+      "raw_tris": 8832,
+      "eval_tris": 8832,
+      "uv_layers": [],
+      "smooth_polys": 4416,
+      "total_polys": 4416
+    },
+    {
+      "name": "Arco_Respingo_Direito",
+      "type": "MESH",
+      "parent": "Grupo_Agua_3D",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        "Subsurf:SUBSURF"
+      ],
+      "materials": [
+        "Agua_Cristalina_3D"
+      ],
+      "mesh_data": "Arco_Respingo_Direito_Mesh",
+      "verts": 770,
+      "raw_tris": 1536,
+      "eval_tris": 6104,
+      "uv_layers": [],
+      "smooth_polys": 758,
+      "total_polys": 758
+    },
+    {
+      "name": "Arco_Respingo_Esquerdo",
+      "type": "MESH",
+      "parent": "Grupo_Agua_3D",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        "Subsurf:SUBSURF"
+      ],
+      "materials": [
+        "Agua_Cristalina_3D"
+      ],
+      "mesh_data": "Arco_Respingo_Esquerdo_Mesh",
+      "verts": 770,
+      "raw_tris": 1536,
+      "eval_tris": 6104,
+      "uv_layers": [],
+      "smooth_polys": 758,
+      "total_polys": 758
+    },
+    {
+      "name": "Back_Gummy_Glow",
+      "type": "LIGHT",
+      "parent": null,
+      "location": [
+        0.0,
+        0.62,
+        0.56
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "Ciclorama_Estudio",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        0.0,
+        5.5,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "materials": [
+        "Ciclorama_Mat"
+      ],
+      "mesh_data": "Plane",
+      "verts": 1156,
+      "raw_tris": 2178,
+      "eval_tris": 2178,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "smooth_polys": 1089,
+      "total_polys": 1089
+    },
+    {
+      "name": "Folha_Hero_Dir",
+      "type": "MESH",
+      "parent": "Grupo_Frutas_Organicas",
+      "location": [
+        0.76,
+        -0.14,
+        0.032
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        "Solidify:SOLIDIFY"
+      ],
+      "materials": [
+        "Folha_Botanica_SSS.006"
+      ],
+      "mesh_data": "Folha_Hero_Dir_Mesh",
+      "verts": 483,
+      "raw_tris": 880,
+      "eval_tris": 1928,
+      "uv_layers": [],
+      "smooth_polys": 440,
+      "total_polys": 440
+    },
+    {
+      "name": "Folha_Hero_Esq",
+      "type": "MESH",
+      "parent": "Grupo_Frutas_Organicas",
+      "location": [
+        -0.74,
+        -0.18,
+        0.028
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        "Solidify:SOLIDIFY"
+      ],
+      "materials": [
+        "Folha_Botanica_SSS.005"
+      ],
+      "mesh_data": "Folha_Hero_Esq_Mesh",
+      "verts": 483,
+      "raw_tris": 880,
+      "eval_tris": 1928,
+      "uv_layers": [],
+      "smooth_polys": 440,
+      "total_polys": 440
+    },
+    {
+      "name": "Framboesa_Hero_D2",
+      "type": "MESH",
+      "parent": "Grupo_Frutas_Organicas",
+      "location": [
+        0.45,
+        -0.46,
+        0.088
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "materials": [
+        "Framboesa_Rubi_SSS.004"
+      ],
+      "mesh_data": "Framboesa_Hero_D2_Mesh",
+      "verts": 1932,
+      "raw_tris": 3680,
+      "eval_tris": 3680,
+      "uv_layers": [],
+      "smooth_polys": 3680,
+      "total_polys": 3680
+    },
+    {
+      "name": "Framboesa_Hero_E1",
+      "type": "MESH",
+      "parent": "Grupo_Frutas_Organicas",
+      "location": [
+        -0.43,
+        -0.46,
+        0.088
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "materials": [
+        "Framboesa_Rubi_SSS.003"
+      ],
+      "mesh_data": "Framboesa_Hero_E1_Mesh",
+      "verts": 1932,
+      "raw_tris": 3680,
+      "eval_tris": 3680,
+      "uv_layers": [],
+      "smooth_polys": 3680,
+      "total_polys": 3680
+    },
+    {
+      "name": "Frasco_Rosca",
+      "type": "MESH",
+      "parent": "Frasco_Vidro",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "materials": [
+        "Vidro_Frasco_Crystal"
+      ],
+      "mesh_data": "Frasco_Rosca_Mesh",
+      "verts": 762,
+      "raw_tris": 1520,
+      "eval_tris": 1520,
+      "uv_layers": [],
+      "smooth_polys": 758,
+      "total_polys": 758
+    },
+    {
+      "name": "Frasco_Vidro",
+      "type": "MESH",
+      "parent": "Pivot_Frasco_Vidro",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        "Subsurf:SUBSURF",
+        "WeightedNormal:WEIGHTED_NORMAL"
+      ],
+      "materials": [
+        "Vidro_Frasco_Crystal"
+      ],
+      "mesh_data": "Frasco_Ampulheta_Mesh",
+      "verts": 2738,
+      "raw_tris": 5472,
+      "eval_tris": 22176,
+      "uv_layers": [],
+      "smooth_polys": 2808,
+      "total_polys": 2808
+    },
+    {
+      "name": "Goma_000_Goma_A_Domo",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        0.1253,
+        0.1439,
+        0.142
+      ],
+      "scale": [
+        0.9828,
+        0.9828,
+        0.9828
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_A_Domo_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_001_Goma_B_Organica",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        0.0616,
+        -0.0724,
+        0.142
+      ],
+      "scale": [
+        0.9871,
+        0.9871,
+        0.9871
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_B_Organica_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_002_Goma_C_Autoral",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        -0.1607,
+        -0.1286,
+        0.142
+      ],
+      "scale": [
+        1.0394,
+        1.0394,
+        1.0394
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_C_Autoral_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_003_Goma_D_Contato",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        0.0141,
+        -0.2254,
+        0.142
+      ],
+      "scale": [
+        1.0593,
+        1.0593,
+        1.0593
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_D_Contato_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_004_Goma_A_Domo",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        -0.2392,
+        0.0775,
+        0.142
+      ],
+      "scale": [
+        0.9729,
+        0.9729,
+        0.9729
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_A_Domo_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_005_Goma_B_Organica",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        0.2645,
+        -0.0479,
+        0.142
+      ],
+      "scale": [
+        1.0404,
+        1.0404,
+        1.0404
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_B_Organica_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_006_Goma_C_Autoral",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        -0.1275,
+        0.1971,
+        0.142
+      ],
+      "scale": [
+        1.0212,
+        1.0212,
+        1.0212
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_C_Autoral_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_007_Goma_D_Contato",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        -0.0539,
+        -0.0248,
+        0.142
+      ],
+      "scale": [
+        1.0394,
+        1.0394,
+        1.0394
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_D_Contato_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_008_Goma_A_Domo",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        0.1683,
+        -0.1363,
+        0.142
+      ],
+      "scale": [
+        1.0434,
+        1.0434,
+        1.0434
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_A_Domo_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_009_Goma_B_Organica",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        -0.1111,
+        0.0794,
+        0.1775
+      ],
+      "scale": [
+        1.0615,
+        1.0615,
+        1.0615
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_B_Organica_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_010_Goma_C_Autoral",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        0.2113,
+        0.0599,
+        0.1724
+      ],
+      "scale": [
+        0.9639,
+        0.9639,
+        0.9639
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_C_Autoral_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_011_Goma_D_Contato",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        -0.2513,
+        -0.0451,
+        0.157
+      ],
+      "scale": [
+        1.0387,
+        1.0387,
+        1.0387
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_D_Contato_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_012_Goma_A_Domo",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        -0.0054,
+        0.2047,
+        0.163
+      ],
+      "scale": [
+        1.0377,
+        1.0377,
+        1.0377
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_A_Domo_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_013_Goma_B_Organica",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        -0.1078,
+        -0.2418,
+        0.1602
+      ],
+      "scale": [
+        0.9986,
+        0.9986,
+        0.9986
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_B_Organica_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_014_Goma_C_Autoral",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        -0.0028,
+        -0.0248,
+        0.2543
+      ],
+      "scale": [
+        1.0151,
+        1.0151,
+        1.0151
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_C_Autoral_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_015_Goma_D_Contato",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        0.1599,
+        -0.2008,
+        0.247
+      ],
+      "scale": [
+        1.015,
+        1.015,
+        1.015
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_D_Contato_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_016_Goma_A_Domo",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        -0.2008,
+        0.1536,
+        0.2318
+      ],
+      "scale": [
+        0.966,
+        0.966,
+        0.966
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_A_Domo_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_017_Goma_B_Organica",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        0.1405,
+        0.2117,
+        0.2443
+      ],
+      "scale": [
+        1.0866,
+        1.0866,
+        1.0866
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_B_Organica_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_018_Goma_C_Autoral",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        0.1761,
+        -0.0482,
+        0.2282
+      ],
+      "scale": [
+        0.9658,
+        0.9658,
+        0.9658
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_C_Autoral_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_019_Goma_D_Contato",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        -0.0271,
+        -0.1436,
+        0.2254
+      ],
+      "scale": [
+        1.0501,
+        1.0501,
+        1.0501
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_D_Contato_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_020_Goma_A_Domo",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        0.0234,
+        0.098,
+        0.2199
+      ],
+      "scale": [
+        0.9775,
+        0.9775,
+        0.9775
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_A_Domo_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_021_Goma_B_Organica",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        -0.1253,
+        0.0313,
+        0.2913
+      ],
+      "scale": [
+        0.9749,
+        0.9749,
+        0.9749
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_B_Organica_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_022_Goma_C_Autoral",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        0.1697,
+        0.0949,
+        0.2842
+      ],
+      "scale": [
+        1.0757,
+        1.0757,
+        1.0757
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_C_Autoral_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_023_Goma_D_Contato",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        -0.0074,
+        0.2203,
+        0.2864
+      ],
+      "scale": [
+        1.0345,
+        1.0345,
+        1.0345
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_D_Contato_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_024_Goma_A_Domo",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        0.0749,
+        -0.1152,
+        0.2905
+      ],
+      "scale": [
+        1.0646,
+        1.0646,
+        1.0646
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_A_Domo_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_025_Goma_B_Organica",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        -0.1689,
+        -0.1013,
+        0.2845
+      ],
+      "scale": [
+        0.9773,
+        0.9773,
+        0.9773
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_B_Organica_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_026_Goma_C_Autoral",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        0.0446,
+        0.0709,
+        0.3394
+      ],
+      "scale": [
+        0.9934,
+        0.9934,
+        0.9934
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_C_Autoral_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_027_Goma_D_Contato",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        0.1396,
+        -0.0233,
+        0.3443
+      ],
+      "scale": [
+        1.035,
+        1.035,
+        1.035
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_D_Contato_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_028_Goma_A_Domo",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        -0.0607,
+        -0.0481,
+        0.3616
+      ],
+      "scale": [
+        0.987,
+        0.987,
+        0.987
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_A_Domo_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_029_Goma_B_Organica",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        0.1247,
+        0.1326,
+        0.4117
+      ],
+      "scale": [
+        1.0127,
+        1.0127,
+        1.0127
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_B_Organica_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_030_Goma_C_Autoral",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        0.0306,
+        -0.1662,
+        0.4004
+      ],
+      "scale": [
+        1.0101,
+        1.0101,
+        1.0101
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_C_Autoral_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_031_Goma_D_Contato",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        -0.133,
+        0.1256,
+        0.401
+      ],
+      "scale": [
+        1.0166,
+        1.0166,
+        1.0166
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_D_Contato_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_032_Goma_A_Domo",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        -0.18,
+        -0.0358,
+        0.3972
+      ],
+      "scale": [
+        0.9747,
+        0.9747,
+        0.9747
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_A_Domo_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_033_Goma_B_Organica",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        -0.04,
+        0.0563,
+        0.4612
+      ],
+      "scale": [
+        1.0222,
+        1.0222,
+        1.0222
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_B_Organica_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_034_Goma_C_Autoral",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        0.0356,
+        -0.0461,
+        0.475
+      ],
+      "scale": [
+        0.9657,
+        0.9657,
+        0.9657
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_C_Autoral_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_035_Goma_D_Contato",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        -0.0906,
+        -0.1026,
+        0.4692
+      ],
+      "scale": [
+        1.0876,
+        1.0876,
+        1.0876
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_D_Contato_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_036_Goma_A_Domo",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        0.1574,
+        -0.068,
+        0.526
+      ],
+      "scale": [
+        0.9999,
+        0.9999,
+        0.9999
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_A_Domo_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_037_Goma_B_Organica",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        0.1135,
+        0.0856,
+        0.5263
+      ],
+      "scale": [
+        0.9696,
+        0.9696,
+        0.9696
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_B_Organica_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_038_Goma_C_Autoral",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        -0.1602,
+        0.0612,
+        0.5204
+      ],
+      "scale": [
+        0.9774,
+        0.9774,
+        0.9774
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_C_Autoral_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_039_Goma_D_Contato",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        -0.0374,
+        0.1577,
+        0.5331
+      ],
+      "scale": [
+        1.0087,
+        1.0087,
+        1.0087
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_D_Contato_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_040_Goma_A_Domo",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        0.0108,
+        -0.1711,
+        0.5244
+      ],
+      "scale": [
+        1.0249,
+        1.0249,
+        1.0249
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_A_Domo_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_041_Goma_B_Organica",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        -0.0267,
+        -0.066,
+        0.5926
+      ],
+      "scale": [
+        0.9808,
+        0.9808,
+        0.9808
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_B_Organica_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_042_Goma_C_Autoral",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        -0.0646,
+        0.0522,
+        0.5993
+      ],
+      "scale": [
+        1.0441,
+        1.0441,
+        1.0441
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_C_Autoral_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_043_Goma_D_Contato",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        -0.1503,
+        -0.0971,
+        0.578
+      ],
+      "scale": [
+        1.0713,
+        1.0713,
+        1.0713
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_D_Contato_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_044_Goma_A_Domo",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        0.142,
+        0.0021,
+        0.6366
+      ],
+      "scale": [
+        0.9749,
+        0.9749,
+        0.9749
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_A_Domo_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_045_Goma_B_Organica",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        -0.054,
+        -0.1833,
+        0.6556
+      ],
+      "scale": [
+        1.0734,
+        1.0734,
+        1.0734
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_B_Organica_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_046_Goma_C_Autoral",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        0.092,
+        -0.1116,
+        0.6331
+      ],
+      "scale": [
+        0.9641,
+        0.9641,
+        0.9641
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_C_Autoral_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_047_Goma_D_Contato",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        0.056,
+        0.1408,
+        0.6541
+      ],
+      "scale": [
+        1.0415,
+        1.0415,
+        1.0415
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_D_Contato_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_048_Goma_A_Domo",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        -0.1855,
+        0.0509,
+        0.6522
+      ],
+      "scale": [
+        0.9792,
+        0.9792,
+        0.9792
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_A_Domo_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_049_Goma_B_Organica",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        -0.0402,
+        0.0355,
+        0.7201
+      ],
+      "scale": [
+        1.0334,
+        1.0334,
+        1.0334
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_B_Organica_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_050_Goma_C_Autoral",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        -0.1366,
+        0.1536,
+        0.7023
+      ],
+      "scale": [
+        0.9771,
+        0.9771,
+        0.9771
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_C_Autoral_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_051_Goma_D_Contato",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        0.0926,
+        -0.2001,
+        0.7201
+      ],
+      "scale": [
+        1.0622,
+        1.0622,
+        1.0622
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_D_Contato_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_052_Goma_A_Domo",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        0.1843,
+        0.0886,
+        0.7152
+      ],
+      "scale": [
+        0.9683,
+        0.9683,
+        0.9683
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_A_Domo_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_053_Goma_B_Organica",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        -0.1733,
+        -0.1224,
+        0.7001
+      ],
+      "scale": [
+        0.9925,
+        0.9925,
+        0.9925
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_B_Organica_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_054_Goma_C_Autoral",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        0.0444,
+        0.1647,
+        0.7755
+      ],
+      "scale": [
+        0.9759,
+        0.9759,
+        0.9759
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_C_Autoral_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_055_Goma_D_Contato",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        -0.2139,
+        0.0815,
+        0.7845
+      ],
+      "scale": [
+        1.0704,
+        1.0704,
+        1.0704
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_D_Contato_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_056_Goma_A_Domo",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        -0.0396,
+        -0.1154,
+        0.7688
+      ],
+      "scale": [
+        1.0039,
+        1.0039,
+        1.0039
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_A_Domo_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_057_Goma_B_Organica",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        0.1022,
+        -0.0808,
+        0.7612
+      ],
+      "scale": [
+        1.0438,
+        1.0438,
+        1.0438
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_B_Organica_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_058_Goma_C_Autoral",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        0.2257,
+        -0.0765,
+        0.7745
+      ],
+      "scale": [
+        1.0673,
+        1.0673,
+        1.0673
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_C_Autoral_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_059_Goma_D_Contato",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        -0.1041,
+        0.2103,
+        0.8248
+      ],
+      "scale": [
+        0.9741,
+        0.9741,
+        0.9741
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_D_Contato_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_060_Goma_A_Domo",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        -0.2549,
+        -0.0335,
+        0.8399
+      ],
+      "scale": [
+        1.0393,
+        1.0393,
+        1.0393
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_A_Domo_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_061_Goma_B_Organica",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        -0.1278,
+        -0.1725,
+        0.836
+      ],
+      "scale": [
+        1.0739,
+        1.0739,
+        1.0739
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_B_Organica_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_062_Goma_C_Autoral",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        0.1896,
+        0.0956,
+        0.8448
+      ],
+      "scale": [
+        1.0214,
+        1.0214,
+        1.0214
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_C_Autoral_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_063_Goma_D_Contato",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        0.1032,
+        -0.1911,
+        0.8436
+      ],
+      "scale": [
+        1.0314,
+        1.0314,
+        1.0314
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_D_Contato_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_064_Goma_A_Domo",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        -0.0329,
+        -0.2536,
+        0.8314
+      ],
+      "scale": [
+        1.0186,
+        1.0186,
+        1.0186
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_A_Domo_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_065_Goma_B_Organica",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        -0.0861,
+        0.0367,
+        0.8356
+      ],
+      "scale": [
+        1.0721,
+        1.0721,
+        1.0721
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_B_Organica_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_066_Goma_C_Autoral",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        0.0745,
+        0.0472,
+        0.8428
+      ],
+      "scale": [
+        0.9852,
+        0.9852,
+        0.9852
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_C_Autoral_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_067_Goma_D_Contato",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        0.0042,
+        -0.1555,
+        0.9098
+      ],
+      "scale": [
+        0.9754,
+        0.9754,
+        0.9754
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_D_Contato_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_068_Goma_A_Domo",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        0.2255,
+        -0.0867,
+        0.9064
+      ],
+      "scale": [
+        1.0134,
+        1.0134,
+        1.0134
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_A_Domo_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_069_Goma_B_Organica",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        0.0637,
+        0.1835,
+        0.9061
+      ],
+      "scale": [
+        0.9942,
+        0.9942,
+        0.9942
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_B_Organica_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_070_Goma_C_Autoral",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        -0.1501,
+        -0.0408,
+        0.9087
+      ],
+      "scale": [
+        0.9838,
+        0.9838,
+        0.9838
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_C_Autoral_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_071_Goma_D_Contato",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        -0.0405,
+        0.0075,
+        0.9475
+      ],
+      "scale": [
+        1.0707,
+        1.0707,
+        1.0707
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_D_Contato_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_072_Goma_A_Domo",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        0.1306,
+        0.04,
+        0.9535
+      ],
+      "scale": [
+        1.0759,
+        1.0759,
+        1.0759
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_A_Domo_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_073_Goma_B_Organica",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        0.1084,
+        -0.0843,
+        0.9625
+      ],
+      "scale": [
+        1.0053,
+        1.0053,
+        1.0053
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_B_Organica_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_074_Goma_C_Autoral",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        -0.1039,
+        -0.165,
+        0.9704
+      ],
+      "scale": [
+        0.9689,
+        0.9689,
+        0.9689
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_C_Autoral_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Goma_075_Goma_D_Contato",
+      "type": "MESH",
+      "parent": "Grupo_Gomas_Internas",
+      "location": [
+        -0.0713,
+        0.1678,
+        0.957
+      ],
+      "scale": [
+        0.9957,
+        0.9957,
+        0.9957
+      ],
+      "modifiers": [],
+      "materials": [
+        "Goma_Mat1_Acucar_Rubi"
+      ],
+      "mesh_data": "Goma_D_Contato_Mesh",
+      "verts": 726,
+      "raw_tris": 1420,
+      "eval_tris": 1420,
+      "uv_layers": [],
+      "smooth_polys": 1420,
+      "total_polys": 1420
+    },
+    {
+      "name": "Grupo_Agua_3D",
+      "type": "EMPTY",
+      "parent": "Produto_S_Tarif_Root",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "Grupo_Frutas_Organicas",
+      "type": "EMPTY",
+      "parent": "Produto_S_Tarif_Root",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "Grupo_Gomas_Internas",
+      "type": "EMPTY",
+      "parent": "Pivot_Frasco_Vidro",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "Morango_Hero_Cortado",
+      "type": "MESH",
+      "parent": "Grupo_Frutas_Organicas",
+      "location": [
+        -0.64,
+        -0.32,
+        0.135
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "materials": [
+        "Morango_Polpa_Cortada.001"
+      ],
+      "mesh_data": "Morango_Hero_Cortado_Mesh",
+      "verts": 2632,
+      "raw_tris": 5152,
+      "eval_tris": 5152,
+      "uv_layers": [],
+      "smooth_polys": 2576,
+      "total_polys": 2576
+    },
+    {
+      "name": "Morango_Hero_Cortado_Calice",
+      "type": "MESH",
+      "parent": "Morango_Hero_Cortado",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        "Solidify:SOLIDIFY"
+      ],
+      "materials": [
+        "Folha_Botanica_SSS.001"
+      ],
+      "mesh_data": "Morango_Hero_Cortado_Calice_Mesh",
+      "verts": 146,
+      "raw_tris": 180,
+      "eval_tris": 552,
+      "uv_layers": [],
+      "smooth_polys": 84,
+      "total_polys": 84
+    },
+    {
+      "name": "Morango_Hero_Cortado_Sementes",
+      "type": "MESH",
+      "parent": "Morango_Hero_Cortado",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "materials": [
+        "Morango_Semente_Dourada.001"
+      ],
+      "mesh_data": "Morango_Hero_Cortado_Sementes_Mesh",
+      "verts": 732,
+      "raw_tris": 1220,
+      "eval_tris": 1220,
+      "uv_layers": [],
+      "smooth_polys": 1220,
+      "total_polys": 1220
+    },
+    {
+      "name": "Morango_Hero_D1",
+      "type": "MESH",
+      "parent": "Grupo_Frutas_Organicas",
+      "location": [
+        0.64,
+        -0.26,
+        0.165
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "materials": [
+        "Morango_Pele_SSS"
+      ],
+      "mesh_data": "Morango_Hero_D1_Mesh",
+      "verts": 2632,
+      "raw_tris": 5152,
+      "eval_tris": 5152,
+      "uv_layers": [],
+      "smooth_polys": 2576,
+      "total_polys": 2576
+    },
+    {
+      "name": "Morango_Hero_D1_Calice",
+      "type": "MESH",
+      "parent": "Morango_Hero_D1",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        "Solidify:SOLIDIFY"
+      ],
+      "materials": [
+        "Folha_Botanica_SSS"
+      ],
+      "mesh_data": "Morango_Hero_D1_Calice_Mesh",
+      "verts": 209,
+      "raw_tris": 252,
+      "eval_tris": 792,
+      "uv_layers": [],
+      "smooth_polys": 120,
+      "total_polys": 120
+    },
+    {
+      "name": "Morango_Hero_D1_Sementes",
+      "type": "MESH",
+      "parent": "Morango_Hero_D1",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "materials": [
+        "Morango_Semente_Dourada"
+      ],
+      "mesh_data": "Morango_Hero_D1_Sementes_Mesh",
+      "verts": 1500,
+      "raw_tris": 2500,
+      "eval_tris": 2500,
+      "uv_layers": [],
+      "smooth_polys": 2500,
+      "total_polys": 2500
+    },
+    {
+      "name": "Morango_Hero_Fundo",
+      "type": "MESH",
+      "parent": "Grupo_Frutas_Organicas",
+      "location": [
+        -0.78,
+        0.22,
+        0.18
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "materials": [
+        "Morango_Pele_SSS.002"
+      ],
+      "mesh_data": "Morango_Hero_Fundo_Mesh",
+      "verts": 2632,
+      "raw_tris": 5152,
+      "eval_tris": 5152,
+      "uv_layers": [],
+      "smooth_polys": 2576,
+      "total_polys": 2576
+    },
+    {
+      "name": "Morango_Hero_Fundo_Calice",
+      "type": "MESH",
+      "parent": "Morango_Hero_Fundo",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        "Solidify:SOLIDIFY"
+      ],
+      "materials": [
+        "Folha_Botanica_SSS.002"
+      ],
+      "mesh_data": "Morango_Hero_Fundo_Calice_Mesh",
+      "verts": 209,
+      "raw_tris": 252,
+      "eval_tris": 792,
+      "uv_layers": [],
+      "smooth_polys": 120,
+      "total_polys": 120
+    },
+    {
+      "name": "Morango_Hero_Fundo_Sementes",
+      "type": "MESH",
+      "parent": "Morango_Hero_Fundo",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "materials": [
+        "Morango_Semente_Dourada.002"
+      ],
+      "mesh_data": "Morango_Hero_Fundo_Sementes_Mesh",
+      "verts": 1500,
+      "raw_tris": 2500,
+      "eval_tris": 2500,
+      "uv_layers": [],
+      "smooth_polys": 2500,
+      "total_polys": 2500
+    },
+    {
+      "name": "Neg_Edge_L",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        -1.35,
+        0.25,
+        1.36
+      ],
+      "scale": [
+        0.36,
+        0.82,
+        1.0
+      ],
+      "modifiers": [],
+      "materials": [
+        "Neg_Edge_L_Mat"
+      ],
+      "mesh_data": "Plane.001",
+      "verts": 4,
+      "raw_tris": 2,
+      "eval_tris": 2,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "smooth_polys": 0,
+      "total_polys": 1
+    },
+    {
+      "name": "Neg_Edge_R",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        1.35,
+        0.25,
+        1.36
+      ],
+      "scale": [
+        0.36,
+        0.82,
+        1.0
+      ],
+      "modifiers": [],
+      "materials": [
+        "Neg_Edge_R_Mat"
+      ],
+      "mesh_data": "Plane.002",
+      "verts": 4,
+      "raw_tris": 2,
+      "eval_tris": 2,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "smooth_polys": 0,
+      "total_polys": 1
+    },
+    {
+      "name": "Pivot_Frasco_Vidro",
+      "type": "EMPTY",
+      "parent": "Produto_S_Tarif_Root",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "Pivot_Rotulo",
+      "type": "EMPTY",
+      "parent": "Pivot_Frasco_Vidro",
+      "location": [
+        0.0,
+        0.0,
+        0.545
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "Pivot_Tampa_Rosca",
+      "type": "EMPTY",
+      "parent": "Pivot_Frasco_Vidro",
+      "location": [
+        0.0,
+        0.0,
+        1.044
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "Produto_S_Tarif_Root",
+      "type": "EMPTY",
+      "parent": null,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "Rotulo_S_Tarif",
+      "type": "MESH",
+      "parent": "Pivot_Rotulo",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        "Solidify:SOLIDIFY"
+      ],
+      "materials": [
+        "Rotulo_Lavanda_Metalico_A"
+      ],
+      "mesh_data": "Rotulo_Lavanda_Mesh",
+      "verts": 2813,
+      "raw_tris": 5376,
+      "eval_tris": 11248,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "smooth_polys": 2688,
+      "total_polys": 2688
+    },
+    {
+      "name": "Softbox_Bg_Lavanda",
+      "type": "LIGHT",
+      "parent": null,
+      "location": [
+        0.0,
+        0.6,
+        2.7
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "Softbox_Chrome_Front",
+      "type": "LIGHT",
+      "parent": null,
+      "location": [
+        -0.6,
+        -2.2,
+        3.1
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "Softbox_Key_L",
+      "type": "LIGHT",
+      "parent": null,
+      "location": [
+        -3.1,
+        -1.6,
+        2.3
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "Softbox_Rim_R",
+      "type": "LIGHT",
+      "parent": null,
+      "location": [
+        3.0,
+        0.6,
+        2.1
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "Tampa_Frasco",
+      "type": "MESH",
+      "parent": "Pivot_Tampa_Rosca",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [
+        "Subsurf:SUBSURF",
+        "WeightedNormal:WEIGHTED_NORMAL"
+      ],
+      "materials": [
+        "Tampa_Cromo_Espelhado"
+      ],
+      "mesh_data": "Tampa_Metal_Mesh",
+      "verts": 1154,
+      "raw_tris": 2304,
+      "eval_tris": 9504,
+      "uv_layers": [],
+      "smooth_polys": 1224,
+      "total_polys": 1224
+    },
+    {
+      "name": "Tampa_Rosca_Interna",
+      "type": "MESH",
+      "parent": "Tampa_Frasco",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "materials": [
+        "Tampa_Cromo_Espelhado"
+      ],
+      "mesh_data": "Tampa_Rosca_Interna_Mesh",
+      "verts": 404,
+      "raw_tris": 804,
+      "eval_tris": 804,
+      "uv_layers": [],
+      "smooth_polys": 402,
+      "total_polys": 402
+    },
+    {
+      "name": "Top_Dome_Strip",
+      "type": "LIGHT",
+      "parent": null,
+      "location": [
+        0.2,
+        -0.4,
+        3.4
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "materials": []
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+<!-- GERADO AUTOMATICAMENTE pela CLI da memória (build). NÃO EDITE: fonte = data/missoes -->
+# Evidências locais referenciadas
+
+> Documento gerado · revisão da memória 678 · hash-dados: 9d89d8c1446d2eae · gerado em 2026-12-22T14:44:17-03:00
+> Para alterar, edite os registros em `data/` pela CLI e rode `build`.
+
+- 3d-toolchain/asset-validator
+- AGENTS.md
+- CONTINUAR-EM-OUTRO-PC.md
+- D:\REA SITES\docs\missao-f3-3-webgl\00-RESUMO-EXECUTIVO.md
+- D:\REA SITES\docs\missao-f3-3-webgl\S-Tarif-F3-3-Entregas-Portatil.zip
+- D:\REA SITES\docs\missao-f3-3-webgl\galeria.html
+- D:\REA SITES\docs\missao-f3-4-organicos\00-RESUMO-EXECUTIVO.md
+- D:\REA SITES\docs\missao-f3-4-organicos\S-Tarif-F3-4-Entregas-Portatil.zip
+- D:\REA SITES\docs\missao-f3-4-organicos\galeria.html
+- D:\REA SITES\docs\missao-f3-7a-transicoes-auditoria\00-RESUMO-EXECUTIVO.md
+- D:\REA SITES\docs\missao-f3-7a-transicoes-auditoria\videos\navegacao-desktop-f3-7a.webm
+- D:\REA SITES\docs\missao-f3-7a-transicoes-auditoria\videos\navegacao-mobile-f3-7a.webm
+- D:\REA SITES\docs\missao-f3-8-f3-9-finalizacao\00-RELATORIO-FINAL-F3.8-F3.9.md
+- D:\REA SITES\docs\missao-f3-8-f3-9-finalizacao\comparativos\comp-10-correcao-sobreposicao.png
+- D:\REA SITES\docs\missao-f3-8-f3-9-finalizacao\videos\navegacao-desktop-f3-9.webm
+- D:\REA SITES\docs\missao-f3-8-f3-9-finalizacao\videos\navegacao-mobile-f3-9.webm
+- D:\REA SITES\docs\missao-f5-site-02\RELATORIO-M-F5.md
+- PRM-0018
+- PRM-0019
+- PRM-0021
+- PRM-0022
+- PRM-0025
+- PROJECT-MEMORY/README.md
+- Samuel Tarif (2026-12-21): autorizacao F4 - Site 02 S. Tarif Industrial.
+- backups-codigo/pos-M-F4.1-20261221/SHA256SUMS.txt
+- docs/auditoria-3d/00-RESUMO-EXECUTIVO.md
+- docs/auditoria-3d/11-PLANO-DE-IMPLEMENTACAO.md
+- docs/auditoria-3d/missao-02/00-RESUMO-EXECUTIVO.md
+- docs/auditoria-claude-03-1b/00-RESUMO-EXECUTIVO.md
+- docs/auditoria-claude-03-1b/08-CAUSAS-RAIZ.md
+- docs/auditoria-claude-03-1b/14-PLANO-MISSAO-03-1B.md
+- docs/missao-00-1-project-memory
+- docs/missao-00-1-project-memory/00-RESUMO-EXECUTIVO.md
+- docs/missao-00-1-project-memory/evidencias/testes-automatizados.txt
+- docs/missao-00-1a-sincronizacao-memoria/00-RELATORIO-FINAL.md
+- docs/missao-00-1a-sincronizacao-memoria/01-RECONCILIACAO-HISTORICA.md
+- docs/missao-00-1a-sincronizacao-memoria/02-ROADMAP-ANTIGO-X-PROPOSTO.md
+- docs/missao-00-1a-sincronizacao-memoria/03-CONTINUIDADE-E-SOBRESCRITA.md
+- docs/missao-00-1a-sincronizacao-memoria/04-TESTE-DE-NOVA-SESSAO-POR-AGENTE.md
+- docs/missao-00-1a-sincronizacao-memoria/evidencias/premium-react-engine-checks.txt
+- docs/missao-00-1a-sincronizacao-memoria/evidencias/simulacao-interrupcao.md
+- docs/missao-00-1a-sincronizacao-memoria/evidencias/simulacao-perda-de-contexto.md
+- docs/missao-00-1b-aprovacoes-requisitos-universais/00-RELATORIO-FINAL.md
+- docs/missao-00-1b-aprovacoes-requisitos-universais/evidencias/commit-premium-react-engine.txt
+- docs/missao-00-1b-aprovacoes-requisitos-universais/evidencias/premium-react-engine-requisitos-universais.txt
+- docs/missao-00-1b-aprovacoes-requisitos-universais/evidencias/testes-memoria.txt
+- docs/missao-00-1b-aprovacoes-requisitos-universais/evidencias/testes-verificadores.txt
+- docs/missao-00-1c-roadmap-oficial-f1/00-RELATORIO-FINAL.md
+- docs/missao-00-1c-roadmap-oficial-f1/PROMPT-TRANSFERENCIA-F1-ANTIGRAVITY.md
+- docs/missao-00-1c-roadmap-oficial-f1/evidencias/dashboard-topo.png
+- docs/missao-00-1c-roadmap-oficial-f1/evidencias/testes-memoria.txt
+- docs/missao-02-5/00-RESUMO-EXECUTIVO.md
+- docs/missao-03-1a-asset-research/00-RESUMO-EXECUTIVO.md
+- docs/missao-03-1b-1-validator/00-RESUMO-EXECUTIVO.md
+- docs/missao-03-1b-1-validator/04-TESTES-AUTOMATIZADOS.md
+- docs/missao-03-1b-2-pbr-fix/00-RESUMO-EXECUTIVO.md
+- docs/missao-03-1b-2-pbr-fix/04-VALIDACAO-DOS-GLBS.md
+- docs/missao-03-1b-2-pbr-fix/08-PENDENCIAS-E-LIMITACOES.md
+- docs/missao-03-1b-2-pbr-fix/baseline.json
+- docs/missao-03-1b-2-pbr-fix/comparacao-p0-p1.csv
+- docs/missao-03-1b-2-pbr-fix/hashes-antes-depois.json
+- docs/missao-03-1b-2-pbr-fix/testes/regressao-depois-sucesso.txt
+- docs/missao-03-1c-fizzi-engine/00-RESUMO-EXECUTIVO.md
+- docs/missao-03-1c-fizzi-engine/11-TESTES-E-EVIDENCIAS.md
+- docs/missao-03-1c-fizzi-engine/16-INTEGRACAO-COM-MEMORIA-PERMANENTE.md
+- docs/missao-03-1c-fizzi-engine/relatorio-visual.html
+- docs/missao-03-1c-fizzi-engine/resultados-testes.json
+- docs/missao-03-assembly-vfx/00-RESUMO-EXECUTIVO.md
+- docs/missao-03-assembly-vfx/09-PERFORMANCE-E-TESTES.md
+- docs/missao-03/00-RESUMO-EXECUTIVO.md
+- docs/missao-f1-estabilizacao-fizzi/00-RESUMO-EXECUTIVO.md
+- docs/missao-f1-estabilizacao-fizzi/02-INVENTARIO-LICENCAS-FIZZI.md
+- docs/missao-f1-estabilizacao-fizzi/03-EVIDENCIAS-TESTES-INDIVIDUAIS.md
+- docs/missao-f1-estabilizacao-fizzi/04-DESEMPENHO-GPU-E-MOBILE.md
+- docs/missao-f1-estabilizacao-fizzi/metricas/f1-validacao-pos-correcoes.json
+- docs/missao-f2-valvula-v3/RELATORIO-M-F2.md
+- docs/missao-f3-1-direcao-artistica/00-RESUMO-EXECUTIVO.md
+- docs/missao-f3-1-direcao-artistica/01-BRIEFING-E-REFERENCIA.md
+- docs/missao-f3-1-direcao-artistica/02-PROPOSTAS-ARTISTICAS-A-B-C.md
+- docs/missao-f3-1-direcao-artistica/03-STORYBOARD-CINEMATOGRAFICO.md
+- docs/missao-f3-1-direcao-artistica/04-INVENTARIO-PRODUCAO-3D.md
+- docs/missao-f3-1-direcao-artistica/05-PLANEJAMENTO-TECNICO-VIABILIDADE-R3F.md
+- docs/missao-f3-1-direcao-artistica/06-PROPOSTA-D-DIRECAO-FINAL.md
+- docs/missao-f3-1-direcao-artistica/capturas/antes-depois-integracao-ambiente.png
+- docs/missao-f3-1-direcao-artistica/capturas/final-comparativo-a-b-c-d.png
+- docs/missao-f3-1-direcao-artistica/galeria-comparativa.html
+- docs/missao-f3-1a-realismo-3d/00-RESUMO-EXECUTIVO.md
+- docs/missao-f3-1a-realismo-3d/01-PESQUISA-E-HARDWARE.md
+- docs/missao-f3-1a-realismo-3d/02-CICLOS-E-DEFEITOS-CORRIGIDOS.md
+- docs/missao-f3-1a-realismo-3d/03-AVALIACAO-WEBGL-E-LICENCAS.md
+- docs/missao-f3-1a-realismo-3d/galeria.html
+- docs/missao-f3-1a-realismo-3d/renders/15-composicao-publicitaria-completa.png
+- docs/missao-f3-1a-realismo-3d/renders/16-composicao-vertical-celular.png
+- docs/missao-f3-2-identidade-embalagem/00-RESUMO-EXECUTIVO.md
+- docs/missao-f3-2-identidade-embalagem/01-GUIA-IDENTIDADE-E-PIVOS.md
+- docs/missao-f3-2-identidade-embalagem/S-Tarif-F3-2-Entregas-Portatil.zip
+- docs/missao-f3-2-identidade-embalagem/galeria.html
+- docs/missao-f3-2-identidade-embalagem/renders/01-comparativo-antes-depois.png
+- docs/missao-f3-2-identidade-embalagem/renders/02-frasco-frontal-identidade-A.png
+- docs/missao-f3-2-identidade-embalagem/renders/03-frasco-frontal-identidade-B.png
+- docs/missao-f3-2-identidade-embalagem/renders/07-composicao-publicitaria-completa.png
+- docs/missao-f3-2-identidade-embalagem/renders/08-composicao-vertical-celular.png
+- docs/missao-f3-4a-correcoes/00-RELATORIO-M-F3.4A.md
+- docs/missao-f3-5-vfx/00-RELATORIO-M-F3.5.md
+- docs/missao-f3-5-vfx/M-F3.5-evidencias.zip
+- docs/missao-f3-5-vfx/galeria.html
+- docs/missao-f3-6-site-completo/00-RELATORIO-M-F3.6.md
+- docs/missao-f3-6-site-completo/M-F3.6-evidencias.zip
+- docs/missao-f3-7-refinamento/00-RELATORIO-M-F3.7.md
+- docs/missao-f3-7-refinamento/videos-finais/navegacao-desktop.mp4
+- docs/missao-f3-7-refinamento/videos-finais/navegacao-mobile.mp4
+- docs/missao-f4-1-refinamento-criogenico/RELATORIO-M-F4.1.md
+- docs/missao-f4-1-refinamento-criogenico/comparativos
+- docs/missao-f4-1-refinamento-criogenico/metricas-depois.json
+- docs/missao-f4-2-geada-realista/RELATORIO-M-F4.2.md
+- docs/missao-f4-2-geada-realista/comparativos/00-foto-x-f41-x-f42.jpg
+- docs/missao-f4-site-02-criogenico/00-RELATORIO-FINAL-F4.md
+- docs/missao-f4-site-02-criogenico/metricas-lab-criogenico.json
+- docs/missao-f4-site-02-criogenico/validator-desktop.json
+- docs/missao-f4-site-02-criogenico/validator-mobile.json
+- docs/missao-f4-site-02-criogenico/videos/criogenico-desktop-1440x900.webm
+- docs/missao-f4-site-02-criogenico/videos/criogenico-mobile-390x844.webm
+- docs/missao-f5-1-volante/RELATORIO-M-F5.1.md
+- docs/missao-f5-1-volante/comparativo-1-regiao-superior.jpg
+- docs/missao-f5-1-volante/comparativo-2-base.jpg
+- docs/missao-f5-1-volante/comparativo-3-volante.jpg
+- docs/organizacao-workspace/00-RESUMO-EXECUTIVO.md
+- experimentos-3d/cat-02-herose-01331/LEIA-ME.md
+- experimentos-3d/cat-02-herose-01331/comparacao/01-referencia-x-resultado.jpg
+- experimentos-3d/cat-02-herose-01331/comparacao/conferencia_glb.json
+- experimentos-3d/cat-02-herose-01331/validador/desktop/relatorio-qualidade.html
+- experimentos-3d/cat-09-generant-4gdr-500b-refinado/LEIA-ME.md
+- experimentos-3d/cat-09-generant-4gdr-500b-refinado/comparacao/01-foto-antes-depois.jpg
+- experimentos-3d/cat-09-generant-4gdr-500b-refinado/comparacao/02-detalhes-foto-antes-depois.jpg
+- experimentos-3d/cat-09-generant-4gdr-500b-refinado/validador/computador/relatorio-qualidade.html
+- experimentos-3d/cat-09-generant-4gdr-500b-refinado/validador/conferencia_glb.json
+- experimentos-3d/cat-09-generant-4gdr-500b/comparacao/01-foto-x-modelo.jpg
+- experimentos-3d/cat-09-generant-4gdr-500b/comparacao/02-cad-oficial-x-modelo.jpg
+- experimentos-3d/cat-09-generant-4gdr-500b/validador/conferencia_glb.json
+- experimentos-3d/f3-1a-realismo/blend/ciclo04_composicao_publicitaria_mestre.blend
+- experimentos-3d/f3-1a-realismo/blend/f3_2_identidade_A_mestre.blend
+- experimentos-3d/f3-1a-realismo/blend/f3_2_identidade_B_mestre.blend
+- experimentos-3d/laboratorio-catalogo/LEIA-ME.md
+- premium-react-engine/package.json
+- prompts/PRM-0013/texto-original.md
+- workspace.config.json

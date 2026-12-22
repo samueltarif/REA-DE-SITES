@@ -1,0 +1,62 @@
+{
+  "subcategory": null,
+  "tags": [
+    "visual",
+    "integracao-3d",
+    "fundo-retangular",
+    "composicao",
+    "f3"
+  ],
+  "discoveredAt": "2026-12-17",
+  "originMission": null,
+  "identifiedInMission": "M-F3.1",
+  "discoveredBy": "Antigravity",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": null,
+  "fixedAt": null,
+  "fixedBy": null,
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": null,
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-17T11:46:58-03:00",
+      "by": "Antigravity",
+      "note": "registro inicial"
+    }
+  ],
+  "fixEvidence": [],
+  "sourceLevel": null,
+  "id": "ERR-0061",
+  "title": "Produto tridimensional apresentado dentro de uma fotografia retangular desconectada do ambiente",
+  "category": "design",
+  "classification": "DEFEITO",
+  "status": "ABERTO",
+  "severity": "P1",
+  "symptoms": "Evidencia visual original: Propostas A, B e C (final-a1..a6, final-b1..b6, final-c1..c6 e print feedback-samuel-reprovacao-fundo-retangular.jpg) exibiram o frasco dentro de fotografia retangular lavanda com cantos arredondados separada do fundo da pagina. Causa: reutilizacao direta de imagem bitmap opaca retangular sem separacao por camadas/transparencia nem composicao integrada ao ambiente. Impacto estetico: quebra de profundidade, perda de realismo, vidro aparentemente opaco, ruptura entre produto e fundo da pagina e aspecto de cartao/template. Estrategia de correcao: separar conceitualmente Frasco, Tampa, Rotulo, Gomas, Agua, Respingos, Reflexos, Sombras e Ambiente; renderizar composicao sem caixa/borda/moldura/cantos arredondados com vidro transparente real deixando o cenario continuo aparecer por tras (Proposta D). Risco de reincidencia: medio caso futuras IAs usem mockups em caixa ou canvas com borda visivel.",
+  "evidence": [
+    "docs/missao-f3-1-direcao-artistica/referencias/feedback-samuel-reprovacao-fundo-retangular.jpg",
+    "docs/missao-f3-1-direcao-artistica/capturas/final-c1-fluidez-hero-1440x900.png",
+    "docs/missao-f3-1-direcao-artistica/capturas/final-a1-pureza-hero-1440x900.png",
+    "docs/missao-f3-1-direcao-artistica/capturas/final-b1-prisma-hero-1440x900.png"
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T11:46:58-03:00",
+  "updatedBy": "Antigravity"
+}

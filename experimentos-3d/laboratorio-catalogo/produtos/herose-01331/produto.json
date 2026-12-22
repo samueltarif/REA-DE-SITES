@@ -1,0 +1,58 @@
+{
+ "nome": "Válvula globo criogênica",
+ "codigo": "01331.2533.000, DN25",
+ "fabricante": "HEROSE",
+ "unidadesPorMm": 0.0045,
+ "alturaBase": 0,
+ "subirSeparado": 0,
+ "plaqueta": "Plaqueta_Codigo",
+ "vistas": [
+  {"id": "perspectiva", "titulo": "Perspectiva", "angulo": [45.3, 11]},
+  {"id": "frontal", "titulo": "Frontal", "angulo": [0, 8]},
+  {"id": "lateral", "titulo": "Lateral", "angulo": [90, 8]},
+  {"id": "superior", "titulo": "Superior", "angulo": [0, 89.9]}
+ ],
+ "pecas": [
+  {"id": "corpo", "titulo": "Corpo", "nos": ["Corpo_Inox_CF8"], "material": "Aço inoxidável fundido", "origem": "foto", "texto": "Corpo globo com pontas para solda."},
+  {"id": "castelo", "titulo": "Castelo", "nos": ["Castelo_Bronze"], "material": "Bronze", "origem": "foto", "texto": "Fecha o corpo e guia a haste.", "separa": [0, 28, 0]},
+  {"id": "junta", "titulo": "Junta do castelo", "nos": ["Junta_Castelo"], "material": "PTFE com carbono", "origem": "ilustrativa", "texto": "Veda a união entre corpo e castelo.", "separa": [0, 14, 0]},
+  {"id": "parafusos", "titulo": "Parafusos do castelo", "nos": ["Parafuso_Castelo_1", "Parafuso_Castelo_2", "Parafuso_Castelo_3", "Parafuso_Castelo_4"], "material": "Aço inoxidável", "origem": "foto", "texto": "Quatro parafusos com sextavado interno.", "separa": [0, 62, 0]},
+  {"id": "gaxeta", "titulo": "Gaxeta", "nos": ["Gaxeta_PTFE"], "material": "PTFE", "origem": "ilustrativa", "texto": "Veda a haste.", "separa": [0, 50, 0]},
+  {"id": "bucha", "titulo": "Bucha da gaxeta", "nos": ["Bucha_Gaxeta"], "material": "Latão", "origem": "ilustrativa", "texto": "Transmite o aperto da porca para a gaxeta.", "separa": [0, 62, 0]},
+  {"id": "mola", "titulo": "Mola prato", "nos": ["Mola_Prato"], "material": "Aço inoxidável", "origem": "ilustrativa", "texto": "Mantém a gaxeta comprimida.", "separa": [0, 72, 0]},
+  {"id": "porca-prensa", "titulo": "Porca da gaxeta", "nos": ["Porca_Prensa_Gaxeta"], "material": "Latão", "origem": "foto", "texto": "Aperta o conjunto da gaxeta.", "separa": [0, 82, 0]},
+  {"id": "haste", "titulo": "Haste", "nos": ["Haste_Inox"], "material": "Aço inoxidável", "origem": "ilustrativa", "texto": "Gira com o volante e desloca o obturador.", "separa": [0, 130, 0]},
+  {"id": "volante", "titulo": "Volante", "nos": ["Volante_Aluminio"], "material": "Alumínio", "origem": "foto", "texto": "Manobra manual, com 100 mm de diâmetro.", "separa": [0, 165, 0]},
+  {"id": "arruela", "titulo": "Arruela do volante", "nos": ["Arruela_Volante"], "material": "Aço inoxidável", "origem": "foto", "texto": "Apoio da porca do volante.", "separa": [0, 178, 0]},
+  {"id": "porca", "titulo": "Porca do volante", "nos": ["Porca_Volante"], "material": "Aço inoxidável", "origem": "foto", "texto": "Fixa o volante na haste.", "separa": [0, 188, 0]},
+  {"id": "obturador", "titulo": "Obturador", "nos": ["Obturador_Latao"], "material": "Latão", "origem": "ilustrativa", "texto": "Abre e fecha a passagem."},
+  {"id": "vedacao", "titulo": "Vedação do obturador", "nos": ["Vedacao_Obturador"], "material": "PTFE com carbono", "origem": "ilustrativa", "texto": "Encosta na sede do corpo."},
+  {"id": "fixador", "titulo": "Fixador da vedação", "nos": ["Fixador_Obturador"], "material": "Aço inoxidável", "origem": "ilustrativa", "texto": "Prende a vedação no obturador."}
+ ],
+ "corte": {
+  "modo": "plano",
+  "ocultar": ["Parafuso_Castelo_1", "Parafuso_Castelo_2"],
+  "inteiras": ["haste", "volante", "arruela", "porca", "parafusos", "fixador"],
+  "cores": {"Mat_Inox_CF8_Fundido": "#a9b0b8", "Mat_Bronze_Castelo": "#b98a55", "Mat_Latao_Usinado": "#cdb06c", "Mat_PTFE_Carbono": "#3b3f45", "Mat_PTFE_Natural": "#f1f1ee"}
+ },
+ "referencias": [
+  {"id": "foto", "titulo": "Foto oficial", "tipo": "imagem", "imagem": "ref-foto.jpg", "vista": [45.3, 11], "nota": "Foto do fabricante para a série 01331."},
+  {"id": "desenho", "titulo": "Desenho em corte", "tipo": "imagem", "imagem": "ref-corte.jpg", "vista": [0, 0], "corte": true, "nota": "Desenho da ficha 01331. O interior do modelo é ilustrativo."}
+ ],
+ "simulacao": {
+  "segundos": 14,
+  "enquadrarEm": 0.55,
+  "etapas": [
+   {"ate": 0.15, "titulo": "Fechada", "texto": "O obturador está apoiado na sede."},
+   {"ate": 0.5, "titulo": "Abrindo", "texto": "O volante gira, a haste sobe e o obturador se afasta da sede."},
+   {"ate": 0.65, "titulo": "Aberta", "texto": "Passagem livre. O curso é ilustrativo."},
+   {"ate": 1, "titulo": "Fechando", "texto": "O volante gira de volta e o obturador encosta na sede."}
+  ],
+  "curvas": {"haste": [[0.1, 0], [0.5, 12.1], [0.65, 12.1], [0.97, 0]]},
+  "movimentos": [{"nos": ["Conjunto_Haste_Volante"], "curva": "haste", "sentido": 1, "passo": 5, "sentidoGiro": -1}, {"nos": ["Conjunto_Obturador"], "curva": "haste", "sentido": 1}]
+ },
+ "medidas": [
+  {"titulo": "Documentadas pelo fabricante", "nota": "Tabela da ficha 01331 para DN25.", "itens": [["Face a face (FF)", "115 mm"], ["Volante (B)", "100 mm"], ["Altura (H), nominal", "140 mm"], ["Chave S2", "30 mm"]]},
+  {"titulo": "Estimadas ou ilustrativas", "nota": "Lidas da foto e do desenho. Não servem para fabricação, instalação ou segurança.", "itens": [["Altura com o volante embaixo", "127,9 mm"], ["Curso", "12,1 mm"]]}
+ ]
+}

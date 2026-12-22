@@ -1,0 +1,59 @@
+{
+  "subcategory": null,
+  "tags": [
+    "pbr",
+    "normal-map"
+  ],
+  "discoveredAt": "2026-12-16",
+  "originMission": null,
+  "identifiedInMission": null,
+  "discoveredBy": null,
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": null,
+  "fixedAt": null,
+  "fixedBy": null,
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": "REG-0001",
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-16T18:30:00-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial a partir da documentação histórica"
+    }
+  ],
+  "fixEvidence": [],
+  "sourceLevel": "RELATORIO",
+  "id": "ERR-0026",
+  "title": "Convenção de normal map OpenGL x DirectX",
+  "category": "materiais",
+  "classification": "RISCO",
+  "status": "MONITORADO",
+  "severity": "P2",
+  "symptoms": "Normal maps DirectX invertem o canal verde no glTF.",
+  "evidence": [
+    "docs/missao-03-1a-asset-research/06-BIBLIOTECA-MATERIAIS-PBR.md"
+  ],
+  "samuelItems": [
+    44
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:44-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

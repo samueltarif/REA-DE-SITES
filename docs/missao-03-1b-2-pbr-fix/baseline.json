@@ -1,0 +1,42 @@
+{
+  "git": {
+    "premiumWebLabHead": "78d47071ee5de62df8fdea105ae8c49cbf668ab9",
+    "premiumWebLabDirty": false,
+    "rootIsGit": false
+  },
+  "files": {
+    "D:\\REA SITES\\3d-toolchain\\scripts\\blender\\pbr_metals.py": {
+      "sizeBytes": 6815,
+      "sha256": "00c322895a3a23b9556d161b3b4d7f9b0feaa32fb008ae039a40b744fdc562a2"
+    },
+    "D:\\REA SITES\\3d-toolchain\\scripts\\blender\\valve_materials.py": {
+      "sizeBytes": 5123,
+      "sha256": "70cf99b60a5ba53d214a0fae9113a1cd20304f22a5c1d162833019a91ada7323"
+    },
+    "D:\\REA SITES\\biblioteca-3d\\modelos\\flange-demo\\web\\flange-demo.glb": {
+      "sizeBytes": 2679252,
+      "sha256": "85133f52c8fa67317eb2a5c82ca3515e7ff3358970a703d268c5f6f19dcc177f"
+    },
+    "D:\\REA SITES\\biblioteca-3d\\modelos\\valve-demo-blender-ref\\web\\valve-demo.glb": {
+      "sizeBytes": 960464,
+      "sha256": "2016913d8c89533910e76f2df35c7b9ee9fdf702ca732ee212f5ec34dc2824c1"
+    },
+    "D:\\REA SITES\\biblioteca-3d\\modelos\\valve-demo\\web\\valve-demo.glb": {
+      "sizeBytes": 3812800,
+      "sha256": "871241092326a5fc8e20902b7788fbd9e0e1b570eb2bc5e5880abc8e1803e0fe"
+    },
+    "D:\\REA SITES\\premium-web-lab\\public\\models\\flange-demo.glb": {
+      "sizeBytes": 2679252,
+      "sha256": "85133f52c8fa67317eb2a5c82ca3515e7ff3358970a703d268c5f6f19dcc177f"
+    },
+    "D:\\REA SITES\\premium-web-lab\\public\\models\\valve-demo-blender-ref.glb": {
+      "sizeBytes": 960464,
+      "sha256": "2016913d8c89533910e76f2df35c7b9ee9fdf702ca732ee212f5ec34dc2824c1"
+    },
+    "D:\\REA SITES\\premium-web-lab\\public\\models\\valve-demo.glb": {
+      "sizeBytes": 3812800,
+      "sha256": "871241092326a5fc8e20902b7788fbd9e0e1b570eb2bc5e5880abc8e1803e0fe"
+    }
+  },
+  "devValidatorSummary": {}
+}

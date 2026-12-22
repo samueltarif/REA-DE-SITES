@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>REA SITES — Painel da memória permanente</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div>
+      <h1 id="nome">REA SITES</h1>
+      <p class="sub" id="meta">carregando…</p>
+    </div>
+    <p class="aviso" role="note">Painel <strong>somente leitura</strong>. Nada aqui aprova ou altera a
+      memória: atualizações e aprovações são feitas pela CLI (<code>memoria.cmd</code>) e exigem
+      manifestação explícita de Samuel Tarif.</p>
+  </header>
+
+  <main>
+    <section class="kpis" id="kpis" aria-label="Indicadores"></section>
+
+    <section class="painel">
+      <h2>Agora</h2>
+      <div id="agora"></div>
+    </section>
+
+    <section class="filtros" aria-label="Filtros">
+      <input id="f-texto" type="search" placeholder="Pesquisar em missões, erros, decisões…" aria-label="Pesquisar">
+      <select id="f-agente" aria-label="Filtrar por agente"><option value="">Todos os agentes</option></select>
+      <select id="f-missao" aria-label="Filtrar por missão"><option value="">Todas as missões</option></select>
+      <select id="f-sev" aria-label="Filtrar por severidade">
+        <option value="">Todas as severidades</option><option>P0</option><option>P1</option><option>P2</option><option>P3</option>
+      </select>
+      <select id="f-estado" aria-label="Filtrar por estado"><option value="">Todos os estados</option></select>
+    </section>
+
+    <nav class="abas" role="tablist" aria-label="Categorias">
+      <button role="tab" data-aba="roadmap" aria-selected="true">Roadmap</button>
+      <button role="tab" data-aba="linha">Linha do tempo</button>
+      <button role="tab" data-aba="erros">Erros</button>
+      <button role="tab" data-aba="aprovacoes">Aprovações</button>
+      <button role="tab" data-aba="riscos">Riscos e testes</button>
+      <button role="tab" data-aba="propostas">Propostas e checkpoints</button>
+      <button role="tab" data-aba="decisoes">Decisões</button>
+      <button role="tab" data-aba="agentes">Agentes</button>
+      <button role="tab" data-aba="consumo">Consumo</button>
+      <button role="tab" data-aba="recursos">Recursos e relatórios</button>
+    </nav>
+
+    <section id="conteudo" class="painel" aria-live="polite"></section>
+  </main>
+
+  <footer class="rodape">
+    Dados: <code>dashboard/dados.js</code>, gerado por <code>memoria.cmd build</code> a partir de <code>data/</code>.
+    Percentuais mostram sempre o denominador; nenhum progresso geral é estimado.
+  </footer>
+
+  <script src="dados.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

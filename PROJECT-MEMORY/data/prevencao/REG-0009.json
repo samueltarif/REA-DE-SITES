@@ -1,0 +1,27 @@
+{
+  "id": "REG-0009",
+  "title": "Montagem e desmontagem",
+  "categories": [
+    "montagem"
+  ],
+  "cares": [
+    "Fonte única de offsets",
+    "Verificar colisões ao longo da trajetória",
+    "Peças dentro do quadro"
+  ],
+  "errors": [
+    "ERR-0017",
+    "ERR-0018"
+  ],
+  "tests": [
+    "TST-0002",
+    "TST-0106"
+  ],
+  "files": [
+    "premium-web-lab/app/three/assembly/valveAssemblyManifest.ts"
+  ],
+  "missions": [],
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:50-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

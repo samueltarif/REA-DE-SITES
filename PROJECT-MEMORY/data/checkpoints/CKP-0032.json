@@ -1,0 +1,22 @@
+{
+  "id": "CKP-0032",
+  "mission": "M-F3.1",
+  "agent": "Antigravity",
+  "at": "2026-12-17T11:56:30-03:00",
+  "kind": "AUTO_MISSION_FINISH",
+  "step": "conclusão técnica",
+  "done": [],
+  "pending": [],
+  "tests": [],
+  "resumePoint": "aguardar revisão humana de Samuel; não iniciar a missão seguinte",
+  "notes": "",
+  "activeWork": [
+    "WRK-0011"
+  ],
+  "memoryRevision": 215,
+  "dataHash": "32b8624b38eea831",
+  "files": [],
+  "rev": 1,
+  "updatedAt": "2026-12-17T11:56:30-03:00",
+  "updatedBy": "Antigravity"
+}

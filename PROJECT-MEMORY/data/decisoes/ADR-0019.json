@@ -1,0 +1,27 @@
+{
+  "id": "ADR-0019",
+  "title": "Arquitetura Fizzi como referência tecnológica principal",
+  "topic": "stack-web-comercial",
+  "date": "2026-12-17",
+  "problem": "Qual arquitetura usar como base dos sites comerciais 3D?",
+  "context": null,
+  "alternatives": null,
+  "criteria": null,
+  "decision": "Referência tecnológica principal: arquitetura do projeto Fizzi (Next.js, React, TypeScript, Three.js, React Three Fiber, Drei, GSAP, ScrollTrigger, Zustand, Tailwind CSS, Blender, FreeCAD, GLSL, gltfjsx, Asset Validator). premium-web-lab (Nuxt) e recursos anteriores preservados como patrimônio técnico reutilizável.",
+  "rationale": null,
+  "consequences": null,
+  "limitations": "Não autoriza migrações, publicação nem substituição dos projetos anteriores; não exclui tecnologias, ferramentas ou projetos.",
+  "owner": "Samuel Tarif",
+  "status": "ACEITA",
+  "evidence": "Mensagem de Samuel Tarif, 2026-12-17 08:06 BRT, texto integral em prompts/PRM-0011 §3.",
+  "supersedes": null,
+  "tags": [
+    "engine",
+    "ui-comercial",
+    "fizzi"
+  ],
+  "sourceLevel": "SAMUEL",
+  "rev": 1,
+  "updatedAt": "2026-12-17T08:22:36-03:00",
+  "updatedBy": "Claude Code"
+}

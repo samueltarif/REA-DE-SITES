@@ -1,0 +1,61 @@
+{
+  "subcategory": null,
+  "tags": [
+    "licenciamento",
+    "fizzi"
+  ],
+  "discoveredAt": "2026-12-17",
+  "originMission": "M-03.1C",
+  "identifiedInMission": "M-00.1A",
+  "discoveredBy": "Claude Code",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": "Inventario completo de licencas e origens dos recursos artisticos e dependencias do Fizzi produzido em 02-INVENTARIO-LICENCAS-FIZZI.md, incluindo inspecao da tabela name de Alpino-Variable.woff (Indian Type Foundry / Fontshare, requer credito a ITF), Draco (Apache-2.0), HDRIs (Apache-2.0/CC0), Soda-can (Apache-2.0), cloud.png (CC0-1.0) e proibicao de reuso da marca/rotulos Fizzi no Site 01.",
+  "fixedAt": "2026-12-17T10:05:52-03:00",
+  "fixedBy": "Antigravity",
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": "REG-0008",
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [
+    "ERR-0031"
+  ],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-17T08:20:16-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial"
+    }
+  ],
+  "fixEvidence": [
+    "docs/missao-f1-estabilizacao-fizzi/02-INVENTARIO-LICENCAS-FIZZI.md"
+  ],
+  "sourceLevel": "RELATORIO",
+  "id": "ERR-0044",
+  "title": "Licenças individuais dos recursos artísticos do Fizzi não verificadas",
+  "category": "licenciamento",
+  "classification": "RISCO",
+  "status": "CORRIGIDO",
+  "severity": "P1",
+  "symptoms": "A licença Apache-2.0 do repositório cobre o código; não há verificação individual de Soda-can.gltf, lobby.hdr, field.hdr, rótulos PNG, fonte Alpino, all-cans-bunched.png nem dos direitos da marca e dos textos 'Fizzi'. Uso comercial ou em portfólio exige identidade original.",
+  "evidence": [
+    "docs/missao-03-1c-fizzi-engine/13-LICENCAS-E-ATRIBUICOES.md",
+    "docs/missao-03-1c-fizzi-engine/inventario-assets.json"
+  ],
+  "rev": 2,
+  "updatedAt": "2026-12-17T10:05:52-03:00",
+  "updatedBy": "Antigravity"
+}

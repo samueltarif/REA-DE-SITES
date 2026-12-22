@@ -1,0 +1,39 @@
+{
+  "id": "CKP-0005",
+  "mission": "M-00.1A",
+  "agent": "Claude Code",
+  "at": "2026-12-17T08:25:49-03:00",
+  "kind": "MANUAL",
+  "step": "docs 01-04 da missão escritos",
+  "done": [
+    "01 reconciliação",
+    "02 roadmap",
+    "03 sobrescrita",
+    "04 teste nova sessão"
+  ],
+  "pending": [
+    "validação",
+    "relatório 00",
+    "mission finish"
+  ],
+  "tests": [],
+  "resumePoint": "validação final: build, validate, testes unitários, simulate-interruption --report, backup, simulate-loss, captura do dashboard, limites de linhas",
+  "notes": "",
+  "activeWork": [
+    "WRK-0003"
+  ],
+  "memoryRevision": 50,
+  "dataHash": "106c2fae61b42e69",
+  "files": [
+    {
+      "path": "docs/missao-00-1a-sincronizacao-memoria",
+      "exists": true,
+      "kind": "dir",
+      "files": 11,
+      "sha256": "39683b29eaaea1af19e8434dcdeeb6dab9b16ff67f24b497b8aab6364544600a"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T08:25:50-03:00",
+  "updatedBy": "Claude Code"
+}

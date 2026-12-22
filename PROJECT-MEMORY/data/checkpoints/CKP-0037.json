@@ -1,0 +1,48 @@
+{
+  "id": "CKP-0037",
+  "mission": "M-F3.1A",
+  "agent": "Antigravity",
+  "at": "2026-12-17T12:46:59-03:00",
+  "kind": "MANUAL",
+  "step": "Ciclo 02 concluido e validado visualmente (vidro, cromo/acetinado, gomas 4x3, rotulo, morango); iniciando Ciclo 03",
+  "done": [
+    "Ciclo 02 renders 02..08, fruta isolada, comparativos antes/depois, model_agua.py, run_ciclo3.py, run_ciclo4.py"
+  ],
+  "pending": [
+    "Executar run_ciclo3.py, run_ciclo4.py, galeria.html e fechamento"
+  ],
+  "tests": [],
+  "resumePoint": "Inspecionar os renders do Ciclo 03 (luzes A/B/C e cenas 09-14) e executar ajustes para Ciclo 04.",
+  "notes": "",
+  "activeWork": [
+    "WRK-0012"
+  ],
+  "memoryRevision": 231,
+  "dataHash": "fecac9f0d9164d3c",
+  "files": [
+    {
+      "path": "docs/missao-f3-1a-realismo-3d/renders/05-comparativo-gomas.png",
+      "exists": true,
+      "kind": "file",
+      "bytes": 715738,
+      "sha256": "ee59305eab99cafbe02ae85fe2acd2e12cf1c4835be8edfeb8b896d20e29f7bb"
+    },
+    {
+      "path": "docs/missao-f3-1a-realismo-3d/renders/08-macro-rotulo.png",
+      "exists": true,
+      "kind": "file",
+      "bytes": 547739,
+      "sha256": "32859d6effcf304b5a697c625cc1b8b5f77c5ec3b8b91fed66ccc75e2b85eba2"
+    },
+    {
+      "path": "experimentos-3d/f3-1a-realismo/previews/ciclo02-validacao-fruta-isolada.png",
+      "exists": true,
+      "kind": "file",
+      "bytes": 599953,
+      "sha256": "efae1c935b73fe835aca6e2d08f315266d734ab829217ab23965681e94c20e3c"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T12:47:01-03:00",
+  "updatedBy": "Antigravity"
+}

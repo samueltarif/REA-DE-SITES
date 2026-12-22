@@ -1,0 +1,59 @@
+{
+  "subcategory": null,
+  "tags": [
+    "imagens",
+    "peso",
+    "mobile",
+    "otimizacao"
+  ],
+  "discoveredAt": "2026-12-17",
+  "originMission": null,
+  "identifiedInMission": "M-F1",
+  "discoveredBy": "Claude Code",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": null,
+  "fixedAt": null,
+  "fixedBy": null,
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": null,
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-17T10:45:22-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial"
+    }
+  ],
+  "fixEvidence": [],
+  "sourceLevel": null,
+  "id": "ERR-0056",
+  "title": "Imagem alternativa mobile all-cans-bunched.png com 2.091.717 bytes",
+  "category": "desempenho",
+  "classification": "RISCO",
+  "status": "ABERTO",
+  "severity": "P3",
+  "symptoms": "PNG de 1603x1791 carregado so em telas menores que 768 px; sozinho e mais pesado que todo o restante da pagina inicial no celular (3,58 MB transferidos no total). Recomendacao para projetos futuros: imagens alternativas em AVIF/WebP com next/image e srcset responsivo, alvo de ate 250 KB por imagem acima da dobra no celular, e verificacao automatica de peso.",
+  "evidence": [
+    "docs/missao-f1-estabilizacao-fizzi/04-DESEMPENHO-GPU-E-MOBILE.md",
+    "docs/auditoria-f1-claude-code/00-RELATORIO-AUDITORIA-F1.md"
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T10:45:22-03:00",
+  "updatedBy": "Claude Code"
+}

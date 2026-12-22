@@ -1,0 +1,69 @@
+{
+  "subcategory": null,
+  "tags": [
+    "geometria",
+    "tangentes",
+    "gltf"
+  ],
+  "discoveredAt": "2026-12-16",
+  "originMission": null,
+  "identifiedInMission": "M-03.1B.1",
+  "discoveredBy": null,
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": null,
+  "fixedAt": null,
+  "fixedBy": null,
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": "REG-0005",
+  "regressionTests": [
+    "TST-0001",
+    "TST-0102"
+  ],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [
+    "TANGENTS_INVALID",
+    "DEGENERATE_TRIANGLES",
+    "KHRONOS_ACCESSOR_VECTOR3_NON_UNIT"
+  ],
+  "occurrences": [
+    {
+      "at": "2026-12-16T18:30:00-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial a partir da documentação histórica"
+    }
+  ],
+  "fixEvidence": [],
+  "sourceLevel": "TESTE",
+  "id": "ERR-0010",
+  "title": "Tangentes inválidas e triângulos degenerados",
+  "category": "geometria",
+  "classification": "DEFEITO",
+  "status": "ABERTO",
+  "severity": "P1",
+  "symptoms": "valve-demo-blender-ref: 113 tangentes nulas (5,8%); segue REPROVADO após 03.1B.2.",
+  "evidence": [
+    "docs/missao-03-1b-1-validator/00-RESUMO-EXECUTIVO.md",
+    "docs/missao-03-1b-2-pbr-fix/comparacao-p0-p1.csv"
+  ],
+  "samuelItems": [
+    19,
+    20
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:44-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

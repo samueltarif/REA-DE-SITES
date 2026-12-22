@@ -1,0 +1,62 @@
+{
+  "subcategory": null,
+  "tags": [
+    "animacao",
+    "colisao",
+    "f3"
+  ],
+  "discoveredAt": "2026-12-18",
+  "originMission": null,
+  "identifiedInMission": "M-F3.4",
+  "discoveredBy": "Claude Code",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": "Trajetorias Bezier pelo gargalo (raio 0.257) com arco no setor oposto a tampa estacionada; tampa abre 0-20% e fecha 86-100%; atraso/giro/fase por goma",
+  "fixedAt": "2026-12-18T11:15:01-03:00",
+  "fixedBy": "Claude Code",
+  "testsRun": [
+    "unit: 600 passos sem goma na tampa",
+    "framing.mjs: maxGummiesInsideLid 0, AABB 0, parede 0"
+  ],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": null,
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-18T08:32:11-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial"
+    }
+  ],
+  "fixEvidence": [
+    "docs/missao-f3-4a-correcoes/00-RELATORIO-M-F3.4A.md"
+  ],
+  "sourceLevel": null,
+  "id": "ERR-0068",
+  "title": "Gomas atravessam a tampa erguida na demonstracao (neckTarget dentro do volume da tampa)",
+  "category": "montagem",
+  "classification": "DEFEITO",
+  "status": "CORRIGIDO",
+  "severity": "P1",
+  "symptoms": "neckTarget y=1,56 dentro da tampa erguida (1,505-1,854); 14/14 gomas dentro da tampa entre 32-40% e 70-80% (vitaminasDemoTimeline.ts:124)",
+  "evidence": [
+    "D:\\REA SITES\\docs\\auditoria-f3-claude-code\\00-RELATORIO-AUDITORIA-F3.md"
+  ],
+  "rev": 2,
+  "updatedAt": "2026-12-18T11:15:01-03:00",
+  "updatedBy": "Claude Code"
+}

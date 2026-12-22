@@ -1,0 +1,48 @@
+{
+ "url": "http://127.0.0.1:3150/lab/vitaminas",
+ "at": "2026-12-21T18:04:45.854Z",
+ "results": [
+  {
+   "name": "enquadramento (6 resoluções)",
+   "exit": 0,
+   "seconds": 426,
+   "tail": "1920x1080 {\"rest\":{\"top\":0.814,\"bottom\":-0.858,\"left\":-0.575,\"right\":0.227,\"lidTop\":0.538},\"demo\":{\"samples\":279,\"framesCutTop\":0,\"framesCutBottom\":0,\"framesCutSide\":0,\"maxNdc\":{\"top\":0.869,\"side\":0.612,\"bottom\":-0.888},\"maxGummiesInsideLid\":0,\"maxGummyLidAabb\":0,\"maxWallCross\":0,\"maxWaterYRange\":0,\"maxRootTilt\":0,\"maxJarTilt\":0.09,\"maxGumTopY\":1.991,\"maxLidOverTitlePx\":0,\"maxProductUnderPanelPx\":0,\"stagesSeen\":[\"\",\"Pronta · 8 etapas\",\"01/08 · Tampa desenrosca e se afasta\"],\"firstLidHitPct\":null,\"wallEvents\":[]},\"order\":{\"direct\":\"-0.23,1.03,4.41,-0.00,0.80,0.09\",\"after\":\"-0.23,1.03,4.41,-0.00,0.80,0.09\"}}\n1440x900 {\"rest\":{\"top\":0.814,\"bottom\":-0.858,\"left\":-0.667,\"right\":0.2,\"lidTop\":0.538},\"demo\":{\"samples\":374,\"framesCutTop\":0,\"framesCutBottom\":0,\"framesCutSide\":0,\"maxNdc\":{\"top\":0.869,\"side\":0.701,\"bottom\":-0.888},\"maxGummiesInsideLid\":0,\"maxGummyLidAabb\":0,\"maxWallCross\":0,\"maxWaterYRange\":0,\"maxRootTilt\":0,\"maxJarTilt\":0.09,\"maxGumTopY\":1.991,\"maxLidOverTitlePx\":0,\"maxProductUnderPanelPx\":0,\"stagesSeen\":[\"\",\"Pronta · 8 etapas\",\"01/08 · Tampa desenrosca e se afasta\"],\"firstLidHitPct\":null,\"wallEvents\":[]},\"order\":{\"direct\":\"-0.23,1.03,4.41,-0.00,0.80,0.09\",\"after\":\"-0.23,1.03,4.41,-0.00,0.80,0.09\"}}\n1366x768 {\"rest\":{\"top\":0.814,\"bottom\":-0.858,\"left\":-0.625,\"right\":0.132,\"lidTop\":0.538},\"demo\":{\"samples\":430,\"framesCutTop\":0,\"framesCutBottom\":0,\"framesCutSide\":0,\"maxNdc\":{\"top\":0.869,\"side\":0.65,\"bottom\":-0.888},\"maxGummiesInsideLid\":0,\"maxGummyLidAabb\":0,\"maxWallCross\":0,\"maxWaterYRange\":0,\"maxRootTilt\":0,\"maxJarTilt\":0.09,\"maxGumTopY\":1.991,\"maxLidOverTitlePx\":0,\"maxProductUnderPanelPx\":0,\"stagesSeen\":[\"\",\"Pronta · 8 etapas\",\"01/08 · Tampa desenrosca e se afasta\"],\"firstLidHitPct\":null,\"wallEvents\":[]},\"order\":{\"direct\":\"-0.23,1.03,4.41,-0.00,0.80,0.09\",\"after\":\"-0.23,1.03,4.41,-0.00,0.80,0.09\"}}\n768x1024 {\"rest\":{\"top\":0.64,\"bottom\":-0.729,\"left\":-0.746,\"right\":0.75,\"lidTop\":0.41},\"demo\":{\"samples\":348,\"framesCutTop\":0,\"framesCutBottom\":0,\"framesCutSide\":0,\"maxNdc\":{\"top\":0.663,\"side\":0.877,\"bottom\":-0.752},\"maxGummiesInsideLid\":0,\"maxGummyLidAabb\":0,\"maxWallCross\":0,\"maxWaterYRange\":0,\"maxRootTilt\":0,\"maxJarTilt\":0.09,\"maxGumTopY\":1.991,\"maxLidOverTitlePx\":0,\"maxProductUnderPanelPx\":0,\"stagesSeen\":[\"\"],\"firstLidHitPct\":null,\"wallEvents\":[]},\"order\":{\"direct\":\"-0.59,1.40,11.59,0.01,0.80,0.09\",\"after\":\"-0.59,1.40,11.59,0.01,0.80,0.09\"}}\n390x844 {\"rest\":{\"top\":0.596,\"bottom\":-0.404,\"left\":-0.791,\"right\":0.831,\"lidTop\":0.43},\"demo\":{\"samples\":488,\"framesCutTop\":0,\"framesCutBottom\":0,\"framesCutSide\":0,\"maxNdc\":{\"top\":0.609,\"side\":0.891,\"bottom\":-0.485},\"maxGummiesInsideLid\":0,\"maxGummyLidAabb\":0,\"maxWallCross\":0,\"maxWaterYRange\":0,\"maxRootTilt\":0,\"maxJarTilt\":0.09,\"maxGumTopY\":2,\"maxLidOverTitlePx\":0,\"maxProductUnderPanelPx\":0,\"stagesSeen\":[\"\"],\"firstLidHitPct\":null,\"wallEvents\":[]},\"order\":{\"direct\":\"-0.02,0.92,11.75,-0.02,0.82,0.09\",\"after\":\"-0.02,0.92,11.75,-0.02,0.82,0.09\"}}\n360x800 {\"rest\":{\"top\":0.637,\"bottom\":-0.417,\"left\":-0.788,\"right\":0.828,\"lidTop\":0.464},\"demo\":{\"samples\":490,\"framesCutTop\":0,\"framesCutBottom\":0,\"framesCutSide\":0,\"maxNdc\":{\"top\":0.651,\"side\":0.889,\"bottom\":-0.51},\"maxGummiesInsideLid\":0,\"maxGummyLidAabb\":0,\"maxWallCross\":0,\"maxWaterYRange\":0,\"maxRootTilt\":0,\"maxJarTilt\":0.09,\"maxGumTopY\":2,\"maxLidOverTitlePx\":0,\"maxProductUnderPanelPx\":0,\"stagesSeen\":[\"\"],\"firstLidHitPct\":null,\"wallEvents\":[]},\"order\":{\"direct\":\"-0.02,0.94,14.76,-0.02,0.82,0.09\",\"after\":\"-0.02,0.94,14.76,-0.02,0.82,0.09\"}}\nPASS: enquadramento"
+  },
+  {
+   "name": "gaveta mobile",
+   "exit": 1,
+   "seconds": 81,
+   "tail": "390x844 {\"drawer\":{\"layout\":\"drawer\",\"top\":435,\"bottom\":815,\"h\":380,\"vh\":844,\"ratio\":0.45,\"scrollable\":true,\"controls\":32,\"below44\":0,\"footerTop\":815,\"overlapsFooter\":false},\"open\":{\"top\":0.792,\"bottom\":0.266,\"left\":-0.43,\"right\":0.443,\"lidTop\":0.702},\"demo\":{\"top\":0.8,\"bottom\":0.265,\"left\":-0.475,\"right\":0.496,\"lidTop\":0.756},\"underPanel\":0}\n360x800 {\"drawer\":{\"layout\":\"drawer\",\"top\":411,\"bottom\":771,\"h\":360,\"vh\":800,\"ratio\":0.45,\"scrollable\":true,\"controls\":32,\"below44\":0,\"footerTop\":771,\"overlapsFooter\":false},\"open\":{\"top\":0.78,\"bottom\":0.364,\"left\":-0.324,\"right\":0.332,\"lidTop\":0.707},\"demo\":{\"top\":0.793,\"bottom\":0.355,\"left\":-0.372,\"right\":0.383,\"lidTop\":0.756},\"underPanel\":0}\n768x1024 {\"drawer\":{\"layout\":\"drawer\",\"top\":530,\"bottom\":991,\"h\":461,\"vh\":1024,\"ratio\":0.45,\"scrollable\":true,\"controls\":32,\"below44\":0,\"footerTop\":991,\"overlapsFooter\":false},\"open\":{\"top\":0.735,\"bottom\":0.14,\"left\":-0.343,\"right\":0.333,\"lidTop\":0.63},\"demo\":{\"top\":0.743,\"bottom\":0.142,\"left\":-0.377,\"right\":0.38,\"lidTop\":0.697},\"underPanel\":0}\n844x390 {\"drawer\":{\"layout\":\"drawer\",\"top\":182,\"bottom\":357,\"h\":176,\"vh\":390,\"ratio\":0.45,\"scrollable\":true,\"controls\":32,\"below44\":0,\"footerTop\":357,\"overlapsFooter\":false},\"open\":{\"top\":0.471,\"bottom\":0.09,\"left\":-0.072,\"right\":0.073,\"lidTop\":0.404},\"demo\":{\"top\":0.501,\"bottom\":0.063,\"left\":-0.089,\"right\":0.092,\"lidTop\":0.465},\"underPanel\":820}\nFALHAS (2):\n- 844x390 · open: produto fora da gaveta · 401\n- 844x390 · demoOpen: produto fora da gaveta · 820"
+  },
+  {
+   "name": "ciclos 1440×900",
+   "exit": 0,
+   "seconds": 287,
+   "tail": "{\"cycles\":[[1,0,0,100,0],[2,0,0,100,0],[3,0,0,100,0],[4,0,0,100,0],[5,0,0,100,0],[6,0,0,100,0],[7,0,0,100,0],[8,0,0,100,0],[9,0,0,100,0],[10,0,0,100,0]],\"probes\":{\"replayAfterEnd\":22,\"originalModel\":\"Desktop\",\"switchModel\":{\"before\":41,\"after\":41,\"frame\":{\"ndc\":{\"top\":0.782,\"bottom\":-0.833,\"left\":-0.634,\"right\":0.245,\"lidTop\":0.642},\"cutTop\":false,\"cutBottom\":false,\"cutSide\":false,\"lidOverTitlePx\":0,\"productUnderPanelPx\":0,\"lidY\":1.283,\"gumTopY\":2.004,\"gummiesInsideLid\":0,\"gummyLidAabbOverlaps\":0,\"movingGummiesCrossingWall\":0,\"wallWho\":[],\"waterYRange\":0,\"jarTilt\":0.09,\"rootTilt\":0,\"cam\":[-0.213,1.231,5.133],\"target\":[0.057,0.961,-0.048],\"camDist\":5.195,\"fov\":30.000000000000004}},\"manualRewind\":0,\"camResetKeepsPose\":true},\"renderer\":{\"gpu\":\"ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)\",\"calls\":196,\"triangles\":200852,\"geometries\":70,\"textures\":34,\"programs\":35,\"antialias\":true,\"exposure\":1.04,\"pixelRatio\":1,\"shadows\":true,\"heapMB\":85.6}}\nPASS: ciclos 1440x900"
+  },
+  {
+   "name": "ciclos 390×844",
+   "exit": 0,
+   "seconds": 266,
+   "tail": "{\"cycles\":[[1,0,0,100,0],[2,0,0,100,0],[3,0,0,100,0],[4,0,0,100,0],[5,0,0,100,0],[6,0,0,100,0],[7,0,0,100,0],[8,0,0,100,0],[9,0,0,100,0],[10,0,0,100,0]],\"probes\":{\"replayAfterEnd\":21,\"originalModel\":\"Mobile\",\"switchModel\":{\"before\":40,\"after\":40,\"frame\":{\"ndc\":{\"top\":0.773,\"bottom\":0.265,\"left\":-0.4,\"right\":0.477,\"lidTop\":0.738},\"cutTop\":false,\"cutBottom\":false,\"cutSide\":false,\"lidOverTitlePx\":0,\"productUnderPanelPx\":0,\"lidY\":1.283,\"gumTopY\":1.95,\"gummiesInsideLid\":0,\"gummyLidAabbOverlaps\":0,\"movingGummiesCrossingWall\":0,\"wallWho\":[],\"waterYRange\":0,\"jarTilt\":0.09,\"rootTilt\":0,\"cam\":[0.032,1.103,13.596],\"target\":[0.032,0.986,-0.051],\"camDist\":13.648,\"fov\":48.79030376031388}},\"manualRewind\":0,\"camResetKeepsPose\":true},\"renderer\":{\"gpu\":\"ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)\",\"calls\":130,\"triangles\":150540,\"geometries\":70,\"textures\":34,\"programs\":34,\"antialias\":true,\"exposure\":1.04,\"pixelRatio\":1,\"shadows\":true,\"heapMB\":91.9}}\nPASS: ciclos 390x844"
+  },
+  {
+   "name": "efeitos VFX 1440×900",
+   "exit": 0,
+   "seconds": 139,
+   "tail": "1440x900 programas 33→33 · ida fps 43.6 p95 33.5 ms máx 66.7 ms\nPASS vfx 1440x900"
+  },
+  {
+   "name": "efeitos VFX 390×844",
+   "exit": 0,
+   "seconds": 129,
+   "tail": "390x844 programas 32→32 · ida fps 59.9 p95 16.8 ms máx 17 ms\nPASS vfx 390x844"
+  },
+  {
+   "name": "requisitos pt-BR e assinatura",
+   "exit": 0,
+   "seconds": 14,
+   "tail": "VERIFICAÇÃO EM EXECUÇÃO DOS REQUISITOS UNIVERSAIS — http://127.0.0.1:3150/lab/vitaminas\nResultado geral: PASS\n[PASS] computador REQ-IDI-02: lang=\"pt-BR\"\n[PASS] computador REQ-ASS-02: dentro do rodapé\n[PASS] computador REQ-ASS-03: visível=true, na tela após rolar=true\n[PASS] computador REQ-ASS-04: fonte 12px, opacidade 1\n[PASS] computador REQ-ASS-04: contraste 15.49:1 (mínimo 4.5:1)\n[PASS] celular REQ-IDI-02: lang=\"pt-BR\"\n[PASS] celular REQ-ASS-02: dentro do rodapé\n[PASS] celular REQ-ASS-03: visível=true, na tela após rolar=true\n[PASS] celular REQ-ASS-04: fonte 11px, opacidade 1\n[PASS] celular REQ-ASS-04: contraste 15.49:1 (mínimo 4.5:1)"
+  }
+ ]
+}

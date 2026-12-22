@@ -1,0 +1,27 @@
+{
+  "id": "CKP-0069",
+  "mission": "M-F3.6",
+  "agent": "Claude Code",
+  "at": "2026-12-18T13:32:48-03:00",
+  "kind": "MANUAL",
+  "step": "1/6 autorizacoes e commit F3.5",
+  "done": [
+    "PRM-0023 registrado",
+    "APR-0029 (F3.5 com ressalvas) e APR-0030 (inicio F3.6)",
+    "commit local 03afc1f (F3.5, sem push)",
+    "mission start + WRK-0019"
+  ],
+  "pending": [],
+  "tests": [],
+  "resumePoint": "Implementar site em premium-react-engine/src/app/vitaminas (engine generico src/engine/site + componentes src/components/site-vitaminas)",
+  "notes": "",
+  "activeWork": [
+    "WRK-0019"
+  ],
+  "memoryRevision": 380,
+  "dataHash": "771d83a3858b6162",
+  "files": [],
+  "rev": 1,
+  "updatedAt": "2026-12-18T13:32:48-03:00",
+  "updatedBy": "Claude Code"
+}

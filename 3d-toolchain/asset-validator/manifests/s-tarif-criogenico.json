@@ -1,0 +1,169 @@
+{
+  "$schema": "../schemas/manifest.schema.json",
+  "descricao": "Valvula Globo Criogenica S. Tarif DN25 PN50 H370 (ref. HEROSE 01321.2533.002, solda de topo, H = 370 mm). Geometria B-Rep FreeCAD + PBR CC0. M-F4.2: CAD v2 (globo convencional .002, sem mola de retenção), sem gravação no corpo (build_cryo_glbs_v3.py).",
+  "match": {
+    "paths": [
+      "premium-react-engine/public/models/s-tarif-criogenico/s-tarif-criogenico-desktop.glb",
+      "premium-react-engine/public/models/s-tarif-criogenico/s-tarif-criogenico-mobile.glb"
+    ]
+  },
+  "materials": {
+    "Mat_Inox_CF8_Fundido": {
+      "profile": "aco_inox_escovado",
+      "expectedBaseColor": "#c6cdd5",
+      "roughnessRange": [
+        0.26,
+        0.5
+      ],
+      "metallicRange": [
+        0.85,
+        1
+      ],
+      "source": "build_cryo_textures.py + biblioteca-3d cast_bronze roughness/normal (CC0)"
+    },
+    "Mat_Inox_Usinado": {
+      "profile": "aco_inox_escovado",
+      "expectedBaseColor": "#dae0e8",
+      "roughnessRange": [
+        0.18,
+        0.34
+      ],
+      "metallicRange": [
+        0.85,
+        1
+      ],
+      "source": "build_cryo_textures.py + biblioteca-3d Metal007 (CC0)"
+    },
+    "Mat_Inox_TP321": {
+      "profile": "aco_inox_escovado",
+      "expectedBaseColor": "#dae0e8",
+      "roughnessRange": [
+        0.18,
+        0.34
+      ],
+      "metallicRange": [
+        0.85,
+        1
+      ],
+      "source": "build_cryo_textures.py + biblioteca-3d Metal007 (CC0)"
+    },
+    "Mat_Inox_Polido": {
+      "profile": "aco_inox_escovado",
+      "expectedBaseColor": "#dae0e8",
+      "roughnessRange": [
+        0.18,
+        0.34
+      ],
+      "metallicRange": [
+        0.85,
+        1
+      ],
+      "source": "build_cryo_textures.py + biblioteca-3d Metal007 (CC0)"
+    },
+    "Mat_Bronze_Castelo": {
+      "profile": "bronze",
+      "expectedBaseColor": "#c09068",
+      "roughnessRange": [
+        0.25,
+        0.5
+      ],
+      "metallicRange": [
+        0.85,
+        1
+      ],
+      "source": "build_cryo_textures.py + biblioteca-3d cast_bronze (CC0)"
+    },
+    "Mat_Bronze_Mola": {
+      "profile": "bronze",
+      "expectedBaseColor": "#c09068",
+      "roughnessRange": [
+        0.25,
+        0.48
+      ],
+      "metallicRange": [
+        0.85,
+        1
+      ],
+      "source": "build_cryo_textures.py + biblioteca-3d cast_bronze (CC0)"
+    },
+    "Mat_Aluminio_Criogenico": {
+      "profile": "aluminio",
+      "expectedBaseColor": "#e0e6ee",
+      "roughnessRange": [
+        0.24,
+        0.48
+      ],
+      "metallicRange": [
+        0.85,
+        1
+      ],
+      "source": "build_cryo_textures.py + biblioteca-3d Metal007 (CC0)"
+    },
+    "Mat_PTFE_Carbono": {
+      "profile": "borracha",
+      "expectedBaseColor": "#2a2e34",
+      "roughnessRange": [
+        0.55,
+        0.7
+      ],
+      "metallicRange": [
+        0,
+        0.05
+      ],
+      "source": "build_cryo_textures.py (PTFE + 25% carbono)"
+    },
+    "Mat_Grafite_PTFE": {
+      "profile": "borracha",
+      "expectedBaseColor": "#2a2e34",
+      "roughnessRange": [
+        0.55,
+        0.7
+      ],
+      "metallicRange": [
+        0,
+        0.05
+      ],
+      "source": "build_cryo_textures.py (Gaxeta grafite/PTFE)"
+    },
+    "Mat_PTFE_Natural": {
+      "profile": "ptfe",
+      "expectedBaseColor": "#e8ecf2",
+      "roughnessRange": [
+        0.35,
+        0.55
+      ],
+      "metallicRange": [
+        0,
+        0.05
+      ],
+      "source": "build_cryo_textures.py (PTFE natural)"
+    },
+    "Mat_Latao_Usinado": {
+      "profile": "latao",
+      "expectedBaseColor": "#c09068",
+      "roughnessRange": [
+        0.25,
+        0.45
+      ],
+      "metallicRange": [
+        0.85,
+        1
+      ],
+      "source": "build_cryo_glbs_v2.py (latão CW614N usinado: obturador e porca da gaxeta, M-F4.1)"
+    }
+  },
+  "budget": {
+    "targetBytes": [
+      1500000,
+      8000000
+    ],
+    "source": "Meta Site 02 criogenico (<= 8 MB desktop, <= 4 MB mobile)"
+  },
+  "license": {
+    "declared": {
+      "classificacao": "CC0",
+      "origem": "Geometria FreeCAD/Blender autoral S. Tarif + texturas CC0 de biblioteca-3d (Metal007, cast_bronze, Ice002, Snow014) + studio_small_09 CC0.",
+      "observacao": "Sem marcas, logos ou CAD proprietarios da HEROSE; apenas referencias dimensionais publicas do tipo 01321."
+    }
+  }
+}

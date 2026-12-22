@@ -1,0 +1,47 @@
+{
+  "id": "M-03.1B.0",
+  "title": "Auditoria independente CAD -> Blender -> GLB -> Three.js",
+  "order": 3.2,
+  "state": "AGUARDANDO_REVISAO_HUMANA",
+  "objective": "Auditoria independente executada pelo Claude Code (sem alterar código).",
+  "agents": [
+    "Claude Code"
+  ],
+  "sourceLevel": "RELATORIO",
+  "historical": true,
+  "dependencies": [],
+  "evidence": [
+    "docs/auditoria-claude-03-1b/00-RESUMO-EXECUTIVO.md",
+    "docs/auditoria-claude-03-1b/08-CAUSAS-RAIZ.md",
+    "docs/auditoria-claude-03-1b/14-PLANO-MISSAO-03-1B.md"
+  ],
+  "technical": {
+    "completedAt": "2026-12-16",
+    "summary": "14 problemas + P0 extra (texturas pretas); plano 03.1B em 9 etapas.",
+    "source": "declarado em relatório técnico (não é aprovação humana)"
+  },
+  "humanReview": {
+    "status": "NAO_REGISTRADA",
+    "note": "Nenhum registro de aprovação explícita de Samuel foi localizado."
+  },
+  "authorization": {
+    "status": "NAO_REGISTRADA",
+    "note": "Missão anterior à memória; texto do prompt original indisponível."
+  },
+  "conflicts": [],
+  "notes": "",
+  "preflightCategories": [
+    "pbr",
+    "geometria",
+    "engine",
+    "vfx",
+    "otimizacao"
+  ],
+  "relatedErrors": [
+    "ERR-0001"
+  ],
+  "approvalIds": [],
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:43-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

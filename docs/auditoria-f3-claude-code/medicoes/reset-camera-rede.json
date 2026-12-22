@@ -1,0 +1,68 @@
+{
+ "alvoInicialEstimado": [
+  0,
+  0.187,
+  0
+ ],
+ "controlsPadrao": "sem controls padrão",
+ "aposInterferencia": {
+  "nodes": 106,
+  "countMismatch": false,
+  "maxPos": 0.46,
+  "maxRot": 10.0531,
+  "worst": "Pivot_Tampa_Rosca"
+ },
+ "aposRedefinirCompleto": {
+  "nodes": 106,
+  "countMismatch": false,
+  "maxPos": 0,
+  "maxRot": 0,
+  "worst": ""
+ },
+ "alvoAposTrocarPreset": [
+  0,
+  0.72,
+  0
+ ],
+ "quadroAposTrocarPreset": {
+  "ndc": {
+   "top": 1.158,
+   "bottom": -1.051,
+   "left": -0.594,
+   "right": 0.599,
+   "lidTop": 0.808
+  },
+  "cutTop": true,
+  "cutBottom": true,
+  "cutSide": false,
+  "lidY": 1.044,
+  "gumTopY": 0.97,
+  "gumMaxR": 0.269,
+  "gummiesInsideLid": 0,
+  "gummiesCrossingGlassWall": 0,
+  "waterYRange": 0.012,
+  "tilt": 0,
+  "camDist": 3.561
+ },
+ "redeCelular": {
+  "total_MB": 12.52,
+  "pesados": [
+   {
+    "url": "/_next/static/chunks/b536a0f1-7608d1db9283843d.js",
+    "kb": 665
+   },
+   {
+    "url": "/hdr/studio_small_09_2k.hdr",
+    "kb": 6165
+   },
+   {
+    "url": "/models/s-tarif/s-tarif-desktop.glb",
+    "kb": 2571
+   },
+   {
+    "url": "/models/s-tarif/s-tarif-mobile.glb",
+    "kb": 2133
+   }
+  ]
+ }
+}

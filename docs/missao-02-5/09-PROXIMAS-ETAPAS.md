@@ -1,0 +1,7 @@
+# 09 — Próximas Etapas Recomendadas
+
+1. **Avaliação estética humana em GPU real**: abrir `http://127.0.0.1:3000/lab/cad-showcase` em navegador com GPU dedicada para avaliar o reflexo metálico nos três estúdios, a suavidade da câmera controlada por scroll e a troca de acabamentos (`PBR Exportado`, `Inox Polido`, `Inox Escovado`, `Latão Usinado`).
+2. **Reinício do Antigravity e teste interativo via chat**: após reiniciar o Antigravity e abrir o Blender GUI, validar chamadas diretas do assistente ao `blender-mcp` na sessão interativa.
+3. **Otimização opcional de peso web (Draco / KTX2 ou texturas WebP/512px)**: reduzir o `.glb` de `~2,55 MB` para `< 500 KB` quando o catálogo possuir múltiplos conjuntos industriais simultâneos na mesma página, mantendo inspeção visual comparativa a cada redução.
+4. **Expansão do `3d-toolchain` para montagens multi-componente animadas**: evoluir `scrollCameraDirector.ts` e o exportador Blender para suportar vista explodida paramétrica orientada a dados (apenas para produtos reais com referências internas completas) e manômetros/válvulas oficiais.
+5. **Reaproveitamento no `shared-engine/`**: após aprovação visual desta PoC, extrair `StudioEngine`, `QualityController`, `LightingRig`, `MaterialFactory`, `glbImporter` e `scrollCameraDirector` para pacotes reutilizáveis dentro de `D:\REA SITES\shared-engine\`, servindo novos projetos em `D:\REA SITES\projetos\`.

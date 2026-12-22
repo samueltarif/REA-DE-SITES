@@ -1,0 +1,26 @@
+{
+  "flange-demo": {
+    "beforePath": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\backups\\library-glb\\flange-demo.glb",
+    "beforeBytes": 2679252,
+    "beforeSha256": "85133f52c8fa67317eb2a5c82ca3515e7ff3358970a703d268c5f6f19dcc177f",
+    "afterPath": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\staging\\flange-demo\\flange-demo.glb",
+    "afterBytes": 7987240,
+    "afterSha256": "5b6ba8e568337b5cacdde047fcc1c16a286988d760dbcc18539e235dd10e2880"
+  },
+  "valve-demo-blender-ref": {
+    "beforePath": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\backups\\library-glb\\valve-demo-blender-ref.glb",
+    "beforeBytes": 960464,
+    "beforeSha256": "2016913d8c89533910e76f2df35c7b9ee9fdf702ca732ee212f5ec34dc2824c1",
+    "afterPath": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\staging\\valve-demo-blender-ref\\valve-demo-blender-ref.glb",
+    "afterBytes": 3314052,
+    "afterSha256": "44efb9440a2e69d9ac02e4a54cd6f7f19e62f86aa5cb498bd46d34d169231e0e"
+  },
+  "valve-demo": {
+    "beforePath": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\backups\\library-glb\\valve-demo.glb",
+    "beforeBytes": 3812800,
+    "beforeSha256": "871241092326a5fc8e20902b7788fbd9e0e1b570eb2bc5e5880abc8e1803e0fe",
+    "afterPath": "D:\\REA SITES\\docs\\missao-03-1b-2-pbr-fix\\staging\\valve-demo\\valve-demo.glb",
+    "afterBytes": 21863652,
+    "afterSha256": "f1d31c71b786760a32743ee8b4c1817041df9a920b8b530476c2826cdb6314cd"
+  }
+}

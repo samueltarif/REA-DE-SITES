@@ -1,0 +1,48 @@
+{
+  "id": "CKP-0043",
+  "mission": "M-F3.2",
+  "agent": "Antigravity",
+  "at": "2026-12-17T14:20:03-03:00",
+  "kind": "MANUAL",
+  "step": "Ajustes prioritarios e prévias 02..05 inspecionados (identidades A e B, pivos 3D, lavanda perolada, gomas rubi)",
+  "done": [
+    "ERR-0063, SVGs A/B, rotulos A/B frontal+traseiro, rig_hierarquia.py, .blend A e B, renders 02..05 validados"
+  ],
+  "pending": [
+    "Renders 06..08, 01-comparativo-antes-depois.png, galeria.html portatil, build/validate/backup"
+  ],
+  "tests": [],
+  "resumePoint": "Renderizar composicoes finais 06, 07 (1920x1080) e 08 (1080x1920), compor 01-comparativo e gerar galeria HTML embutida.",
+  "notes": "",
+  "activeWork": [
+    "WRK-0013"
+  ],
+  "memoryRevision": 261,
+  "dataHash": "c213528111ff162b",
+  "files": [
+    {
+      "path": "docs/missao-f3-2-identidade-embalagem/01-GUIA-IDENTIDADE-E-PIVOS.md",
+      "exists": true,
+      "kind": "file",
+      "bytes": 6130,
+      "sha256": "05381b7159941d2ce9197e1e509332e5cca58e28efa00e0a264ba6b521fbb6a4"
+    },
+    {
+      "path": "docs/missao-f3-2-identidade-embalagem/renders/02-frasco-frontal-identidade-A.png",
+      "exists": true,
+      "kind": "file",
+      "bytes": 777585,
+      "sha256": "3a9ac86a273562bfc9b833d8c70f366596c6ba04fc63d353c44e197712252898"
+    },
+    {
+      "path": "docs/missao-f3-2-identidade-embalagem/renders/03-frasco-frontal-identidade-B.png",
+      "exists": true,
+      "kind": "file",
+      "bytes": 777596,
+      "sha256": "5cb43d4ab59d375f8f713c77e7f8abfcb827928b61900b1647f418b5339dc0dd"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T14:20:05-03:00",
+  "updatedBy": "Antigravity"
+}

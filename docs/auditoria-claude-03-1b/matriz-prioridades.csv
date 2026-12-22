@@ -1,0 +1,16 @@
+ordem;prioridade;acao;itens_resolvidos;dono_sugerido;teste_aceitacao;depende_de
+1;P0;Corrigir _save_array_png e regenerar texturas e GLBs valve/flange;P0-A;Antigravity;Nenhuma textura uniforme, captura da página sem espelho;-
+2;P0;Portão automático pós-exportação (validador + textura uniforme);P0-A,4;Claude Code;Acusa os 2 GLBs quebrados atuais;-
+3;P1;Cena de referência única (HDRI, rotação, tone mapping, exposição, câmera em JSON);11,10,2;Humano decide / Claude Code implementa;Esfera cromada+cinza com diferença < 5 %;-
+4;P1;Chão e sombra de contato;8;Antigravity;Sombra visível em todas as capturas;3
+5;P1;Refazer comparador (modos reais, métricas SSIM/ΔE, decodificadores, estresse de troca);10,12,14;Claude Code;20 trocas com memória estável;3
+6;P1;Pipeline CAD: tesselação web, weld antes de decimar, normais sem EdgeSplit;3,4;Antigravity;Vértices/posições < 1,4, validador sem erros;-
+7;P1;Bake Cycles de Base Color/ORM/Normal + lista branca de nós;1,2,5,6,12;Antigravity;Paridade ΔE < 5 e roughness ± 0,05;6
+8;P1;Script de paridade Blender × GLB;1,2,5,12;Claude Code;Falha nos GLBs atuais;-
+9;P1;Enquadramento pela caixa do estado-alvo (Blender e web);13;Antigravity (Blender) / Claude Code (web);Nenhum corte em explode 0/0,5/1 e 3 aspectos;-
+10;P2;Otimização WebP + Meshopt + orçamento de VRAM;9;Antigravity;Metas do doc 09 com aprovação visual;7
+11;P2;Engine: dispose de texturas, Draco/KTX2Loader, controlador Auto, render sob demanda, sombra dinâmica;14,F2-F11;Claude Code;renderer.info estável, Auto sobe em 60 Hz;-
+12;P2;Estado mecânico único para montagem, VFX e câmera;10 (doc),13;Antigravity;Água some quando flanges se afastam;9
+13;P2;Catálogo: sync com validação + download seguro + caminhos via config;Assets;Claude Code;Nenhum asset inspecionado com 0 polígonos;-
+14;P3;MSAA coerente e minDpr do ultra;F7,F9;Claude Code;Telemetria reflete o que é usado;-
+15;P3;KTX2 (após autorização de toktx);9;Antigravity;VRAM ≤ 64 MiB mobile;10

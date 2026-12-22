@@ -1,0 +1,18 @@
+{
+  "id": "APR-0011",
+  "mission": "M-F1",
+  "scope": "INICIO",
+  "decision": "APROVADO",
+  "planVersion": null,
+  "date": "2026-12-17T09:18:36-03:00",
+  "approver": "Samuel Tarif",
+  "approvedScope": "Início da F1 (Estabilização local do motor Fizzi), executada pelo Antigravity em sessão própria, no escopo da fase F1 do roadmap ADR-0024.",
+  "evidence": "Mensagem de Samuel Tarif no projeto REA SITES (cmsg_01VV156pVjM3DQV5Rg9qvr8hEFUSTGE9vEnR4GMev1p8L4, 2026-12-17 09:18 BRT), texto integral em prompts/PRM-0013/texto-original.md: \"Sim, autorizo a reorganização oficial do roadmap e o início da F1 — Estabilização local do motor Fizzi.\" \"A F1 será executada pelo Antigravity.\"",
+  "caveats": "Não autoriza a F3 nem outras fases. Sem deploy, push, promoção de GLBs ou atualização ampla de dependências (ADR-0026); execução local isolada (127.0.0.1).",
+  "pendingRequirements": "",
+  "recordedBy": "Claude Code",
+  "trustNote": "Registro local sem autenticação: válido somente com evidência rastreável da manifestação explícita de Samuel Tarif. Silêncio não é aprovação.",
+  "rev": 1,
+  "updatedAt": "2026-12-17T09:20:45-03:00",
+  "updatedBy": "Claude Code"
+}

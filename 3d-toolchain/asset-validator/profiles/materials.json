@@ -1,0 +1,178 @@
+{
+  "_descricao": "Perfis físicos de referência (valores EFETIVOS = fator x textura, espaço linear). Configuráveis. Só são aplicados quando um manifesto declara o perfil do material: o validador não deduz o material pelo nome.",
+  "profiles": {
+    "aco_inox_escovado": {
+      "nome": "Aço inox escovado",
+      "metallic": [
+        0.85,
+        1
+      ],
+      "roughness": [
+        0.18,
+        0.5
+      ],
+      "baseLuminance": [
+        0.35,
+        0.8
+      ],
+      "severity": "P1",
+      "action": "FAIL"
+    },
+    "aco_inox_polido": {
+      "nome": "Aço inox polido",
+      "metallic": [
+        0.85,
+        1
+      ],
+      "roughness": [
+        0,
+        0.22
+      ],
+      "baseLuminance": [
+        0.35,
+        0.8
+      ],
+      "severity": "P1",
+      "action": "FAIL"
+    },
+    "latao": {
+      "nome": "Latão",
+      "metallic": [
+        0.85,
+        1
+      ],
+      "roughness": [
+        0.08,
+        0.45
+      ],
+      "baseLuminance": [
+        0.3,
+        0.8
+      ],
+      "severity": "P1",
+      "action": "FAIL"
+    },
+    "bronze": {
+      "nome": "Bronze",
+      "metallic": [
+        0.8,
+        1
+      ],
+      "roughness": [
+        0.15,
+        0.6
+      ],
+      "baseLuminance": [
+        0.15,
+        0.6
+      ],
+      "severity": "P1",
+      "action": "FAIL"
+    },
+    "aluminio": {
+      "nome": "Alumínio",
+      "metallic": [
+        0.85,
+        1
+      ],
+      "roughness": [
+        0.1,
+        0.6
+      ],
+      "baseLuminance": [
+        0.6,
+        0.95
+      ],
+      "severity": "P1",
+      "action": "FAIL"
+    },
+    "borracha": {
+      "nome": "Borracha",
+      "metallic": [
+        0,
+        0.05
+      ],
+      "roughness": [
+        0.55,
+        1
+      ],
+      "baseLuminance": [
+        0,
+        0.3
+      ],
+      "severity": "P1",
+      "action": "FAIL"
+    },
+    "ptfe": {
+      "nome": "PTFE",
+      "metallic": [
+        0,
+        0.05
+      ],
+      "roughness": [
+        0.3,
+        0.8
+      ],
+      "baseLuminance": [
+        0.5,
+        0.95
+      ],
+      "severity": "P1",
+      "action": "FAIL"
+    },
+    "plastico": {
+      "nome": "Plástico",
+      "metallic": [
+        0,
+        0.05
+      ],
+      "roughness": [
+        0.15,
+        0.9
+      ],
+      "severity": "P1",
+      "action": "WARN"
+    },
+    "vidro": {
+      "nome": "Vidro",
+      "metallic": [
+        0,
+        0.05
+      ],
+      "roughness": [
+        0,
+        0.15
+      ],
+      "transmission": [
+        0.5,
+        1
+      ],
+      "severity": "P1",
+      "action": "FAIL"
+    },
+    "pintura_industrial": {
+      "nome": "Pintura industrial",
+      "metallic": [
+        0,
+        0.3
+      ],
+      "roughness": [
+        0.25,
+        0.85
+      ],
+      "severity": "P1",
+      "action": "WARN"
+    },
+    "artistico_generico": {
+      "nome": "Material artístico genérico",
+      "severity": "P3",
+      "action": "WARN"
+    }
+  },
+  "colorTolerance": {
+    "_nota": "CIE76 sobre a cor média efetiva (aproximação). Ação de cor é FAIL por padrão quando o manifesto declara a cor (colorAction pode rebaixar para WARN).",
+    "deltaE76Warn": 8,
+    "deltaE76Fail": 15
+  },
+  "roughnessTolerance": 0.05
+}

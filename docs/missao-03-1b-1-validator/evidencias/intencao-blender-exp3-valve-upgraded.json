@@ -1,0 +1,99 @@
+{
+  "descricao": "Intenção de materiais extraída da cena Blender exp3-valve-upgraded.blend.",
+  "match": {},
+  "source": "D:\\REA SITES\\docs\\auditoria-claude-03-1b\\dados\\blender-exp3-valve-upgraded.json",
+  "materials": {
+    "CC0_CastBronze": {
+      "source": "blender-exp3-valve-upgraded.json (Blender 5.3.1)",
+      "expectedBaseColor": "#b29373",
+      "notaCor": "Nó Mix (fator 0.55) sobre textura: não exportável para glTF sem bake.",
+      "roughnessRange": [
+        0.3,
+        0.46
+      ],
+      "notaRoughness": "Nó MapRange: faixa pretendida no Blender, não exportável sem bake.",
+      "metallicRange": [
+        0.89,
+        0.99
+      ]
+    },
+    "CC0_EPDMSeal": {
+      "source": "blender-exp3-valve-upgraded.json (Blender 5.3.1)",
+      "expectedBaseColor": "#303336",
+      "notaCor": "Nó Mix (fator 0.7) sobre textura: não exportável para glTF sem bake.",
+      "roughnessRange": [
+        0.8,
+        0.94
+      ],
+      "notaRoughness": "Nó MapRange: faixa pretendida no Blender, não exportável sem bake.",
+      "metallicRange": [
+        0,
+        0.05
+      ]
+    },
+    "CC0_InoxBrushed": {
+      "source": "blender-exp3-valve-upgraded.json (Blender 5.3.1)",
+      "roughnessRange": [
+        0.22,
+        0.38
+      ],
+      "notaRoughness": "Nó MapRange: faixa pretendida no Blender, não exportável sem bake.",
+      "metallicRange": [
+        0.95,
+        1
+      ]
+    },
+    "CC0_InoxPolished": {
+      "source": "blender-exp3-valve-upgraded.json (Blender 5.3.1)",
+      "roughnessRange": [
+        0.12,
+        0.22
+      ],
+      "notaRoughness": "Nó MapRange: faixa pretendida no Blender, não exportável sem bake.",
+      "metallicRange": [
+        0.95,
+        1
+      ]
+    },
+    "CC0_MachinedBrass": {
+      "source": "blender-exp3-valve-upgraded.json (Blender 5.3.1)",
+      "expectedBaseColor": "#f2d695",
+      "notaCor": "Nó Mix (fator 0.45) sobre textura: não exportável para glTF sem bake.",
+      "roughnessRange": [
+        0.18,
+        0.32
+      ],
+      "notaRoughness": "Nó MapRange: faixa pretendida no Blender, não exportável sem bake.",
+      "metallicRange": [
+        0.95,
+        1
+      ]
+    },
+    "CC0_RedGrip": {
+      "source": "blender-exp3-valve-upgraded.json (Blender 5.3.1)",
+      "expectedBaseColor": "#8d3b3b",
+      "notaCor": "Nó Mix (fator 0.96) sobre textura: não exportável para glTF sem bake.",
+      "roughnessRange": [
+        0.38,
+        0.56
+      ],
+      "notaRoughness": "Nó MapRange: faixa pretendida no Blender, não exportável sem bake.",
+      "metallicRange": [
+        0,
+        0.05
+      ]
+    },
+    "Mat_Cyclorama.001": {
+      "source": "blender-exp3-valve-upgraded.json (Blender 5.3.1)",
+      "expectedBaseColor": "#1d1f24",
+      "roughnessRange": [
+        0.67,
+        0.77
+      ],
+      "metallicRange": [
+        0,
+        0.05
+      ]
+    }
+  }
+}

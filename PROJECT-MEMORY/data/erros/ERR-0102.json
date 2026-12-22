@@ -1,0 +1,65 @@
+{
+  "subcategory": null,
+  "tags": [
+    "catalogo",
+    "01331",
+    "corte",
+    "visualizador"
+  ],
+  "discoveredAt": "2026-12-22",
+  "originMission": null,
+  "identifiedInMission": "M-CAT-02",
+  "discoveredBy": "Claude Code",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": "Visualizador: tampa plana por peca com contagem no estencil, desenhada no plano do corte. GLB e geometria aprovados sem mudanca.",
+  "fixedAt": "2026-12-22T14:13:42-03:00",
+  "fixedBy": "Claude Code",
+  "testsRun": [
+    "experimentos-3d/laboratorio-catalogo/testes/piscada.mjs"
+  ],
+  "resultBefore": null,
+  "resultAfter": "Pixels oscilando em seis angulos: antes 17 a 3457, depois 9 a 67 (serrilhado de borda). Quadro em tela 2x: 16,5 ms antes, cerca de 18 ms depois.",
+  "recurrenceRisk": null,
+  "prevention": null,
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-22T14:13:42-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial"
+    }
+  ],
+  "fixEvidence": [
+    "docs/catalogo-3d/pendencias/01331-corte-piscando-antes-depois.jpg",
+    "experimentos-3d/laboratorio-catalogo/publico/js/modelo.js",
+    "experimentos-3d/laboratorio-catalogo/testes/piscada.mjs"
+  ],
+  "sourceLevel": null,
+  "id": "ERR-0102",
+  "title": "Catalogo 01331: superficies piscando no corte interno",
+  "category": "geometria",
+  "classification": "DEFEITO",
+  "status": "CORRIGIDO",
+  "severity": "P2",
+  "symptoms": "Relatado por Samuel em 2026-12-22T16:08:44Z (cmsg_01VV156pVjM3DQV5Rg9qvr8hNfJ25JHpK91EhZrh6uZymi): areas da junta do castelo e do obturador piscam no corte. Causa: o corte pintava a face interna de cada peca, no mesmo lugar da face encostada da peca vizinha.",
+  "evidence": [
+    "docs/catalogo-3d/pendencias/01331-corte-piscando-antes-depois.jpg",
+    "experimentos-3d/laboratorio-catalogo/publico/js/modelo.js"
+  ],
+  "rev": 2,
+  "updatedAt": "2026-12-22T14:13:42-03:00",
+  "updatedBy": "Claude Code"
+}

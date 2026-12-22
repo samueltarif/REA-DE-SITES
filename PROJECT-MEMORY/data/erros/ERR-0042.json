@@ -1,0 +1,69 @@
+{
+  "subcategory": null,
+  "tags": [
+    "ui-comercial",
+    "mobile",
+    "fizzi"
+  ],
+  "discoveredAt": "2026-12-17",
+  "originMission": "M-03.1C",
+  "identifiedInMission": "M-00.1A",
+  "discoveredBy": "Claude Code",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": null,
+  "fixedAt": null,
+  "fixedBy": null,
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": "REG-0011",
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 1,
+  "reopenHistory": [],
+  "relatedErrors": [
+    "ERR-0030"
+  ],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-17T08:20:16-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial"
+    },
+    {
+      "at": "2026-12-17T10:22:14-03:00",
+      "by": "Antigravity",
+      "note": "Medicao em emulacao Playwright 390x844 (GPU desktop): 60.2 FPS medio (58.5 min). Medicao em aparelho celular fisico real continua BLOCKED por indisponibilidade de aparelho conectado; procedimento LAN documentado para Samuel.",
+      "evidence": [
+        "docs/missao-f1-estabilizacao-fizzi/04-DESEMPENHO-GPU-E-MOBILE.md"
+      ]
+    }
+  ],
+  "fixEvidence": [],
+  "sourceLevel": "RELATORIO",
+  "id": "ERR-0042",
+  "title": "Experiência mobile da base Fizzi limitada e sem medição em aparelho real",
+  "category": "ui-comercial",
+  "classification": "RISCO",
+  "status": "ABERTO",
+  "severity": "P2",
+  "symptoms": "Nas capturas 390 e 360 px o hero mostra só texto e botão, sem objeto 3D; a seção de latas usa imagem estática (all-cans-bunched.png). Desempenho e legibilidade em celular real não medidos.",
+  "evidence": [
+    "docs/missao-03-1c-fizzi-engine/screenshots/home-mobile-390.png",
+    "docs/missao-03-1c-fizzi-engine/screenshots/home-mobile-360.png",
+    "docs/missao-03-1c-fizzi-engine/screenshots/home-mobile-390-cans-section.png"
+  ],
+  "rev": 2,
+  "updatedAt": "2026-12-17T10:22:14-03:00",
+  "updatedBy": "Antigravity"
+}

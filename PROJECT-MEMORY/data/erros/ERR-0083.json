@@ -1,0 +1,53 @@
+{
+  "subcategory": null,
+  "tags": [],
+  "discoveredAt": "2026-12-21",
+  "originMission": null,
+  "identifiedInMission": "M-F4.1",
+  "discoveredBy": "Claude Code",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": null,
+  "fixedAt": null,
+  "fixedBy": null,
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": null,
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-21T14:30:35-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial"
+    }
+  ],
+  "fixEvidence": [],
+  "sourceLevel": null,
+  "id": "ERR-0083",
+  "title": "Placa S. Tarif com aparência de adesivo flutuante",
+  "category": "materiais",
+  "classification": "DEFEITO",
+  "status": "ABERTO",
+  "severity": "P2",
+  "symptoms": "Placa com borda sobre o corpo; substituída por gravação conformada rebaixada",
+  "evidence": [
+    "docs/missao-f4-1-refinamento-criogenico/comparativos/03-corpo-fundido.jpg"
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-21T14:30:35-03:00",
+  "updatedBy": "Claude Code"
+}

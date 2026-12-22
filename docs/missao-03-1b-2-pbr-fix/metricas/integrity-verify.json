@@ -1,0 +1,2171 @@
+{
+  "antesEm": "2026-12-16T17:56:49.965Z",
+  "depoisEm": "2026-12-16T18:40:25.426Z",
+  "total": 359,
+  "preservados": 358,
+  "alterados": [
+    {
+      "arquivo": "3d-toolchain\\scripts\\blender\\pbr_metals.py",
+      "sha256Antes": "00c322895a3a23b9556d161b3b4d7f9b0feaa32fb008ae039a40b744fdc562a2",
+      "sha256Depois": "5a5e09ed577dd288e581e2d139b0fc88a0ad7d98cd6afbb387d496c3a6fd5030",
+      "igual": false
+    }
+  ],
+  "linhas": [
+    {
+      "arquivo": "biblioteca-3d\\README.md",
+      "sha256Antes": "0f93d9962f640552c1f1abfa565943aef9ccb3cbd3118d86d074cc0d4bd4c7a7",
+      "sha256Depois": "0f93d9962f640552c1f1abfa565943aef9ccb3cbd3118d86d074cc0d4bd4c7a7",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\catalogos\\catalogo-consolidado.csv",
+      "sha256Antes": "075c99fd925c3dea8f1fae57aac40ab5e3cd06186a88864ca64b4a3ef14021d4",
+      "sha256Depois": "075c99fd925c3dea8f1fae57aac40ab5e3cd06186a88864ca64b4a3ef14021d4",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\catalogos\\catalogo-consolidado.json",
+      "sha256Antes": "9b314434ea1184588d1c74a266b5b44c0ddec49324f553fe7478a99a2976f639",
+      "sha256Depois": "9b314434ea1184588d1c74a266b5b44c0ddec49324f553fe7478a99a2976f639",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\iluminacao\\estudios\\estudio-flange-cinematografico.json",
+      "sha256Antes": "ad2087a3e1f49f5de2eb257559d1e15d39a27aa93379a469bc4d072aed3237f6",
+      "sha256Depois": "ad2087a3e1f49f5de2eb257559d1e15d39a27aa93379a469bc4d072aed3237f6",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\iluminacao\\hdri\\brown_photostudio_02_2k.hdr",
+      "sha256Antes": "153ca0cb899575c00f5b23065958d250a0f73e8789c8cf5957ccea313baf2bb6",
+      "sha256Depois": "153ca0cb899575c00f5b23065958d250a0f73e8789c8cf5957ccea313baf2bb6",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\iluminacao\\hdri\\cayley_interior_2k.hdr",
+      "sha256Antes": "848a809b90358a52cb89fb2a327fb1c16eb1783a759c58e89c1e7b5fd5b49246",
+      "sha256Depois": "848a809b90358a52cb89fb2a327fb1c16eb1783a759c58e89c1e7b5fd5b49246",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\iluminacao\\hdri\\photo_studio_01_2k.hdr",
+      "sha256Antes": "b6178cf04ea2ac9390b8794d3088a04c0254905f335f5f30d2b582c57c40f387",
+      "sha256Depois": "b6178cf04ea2ac9390b8794d3088a04c0254905f335f5f30d2b582c57c40f387",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\iluminacao\\hdri\\studio_small_03_2k.hdr",
+      "sha256Antes": "156c2946a6cd0c1d8b662cd97e8a492436331ec2418a33901a324f4420618076",
+      "sha256Depois": "156c2946a6cd0c1d8b662cd97e8a492436331ec2418a33901a324f4420618076",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\iluminacao\\hdri\\studio_small_08_2k.hdr",
+      "sha256Antes": "6e677b7421f4a14f0844dece04243c4ab3f4bf1a05bf4bb79e29368b3ecc7746",
+      "sha256Depois": "6e677b7421f4a14f0844dece04243c4ab3f4bf1a05bf4bb79e29368b3ecc7746",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\iluminacao\\hdri\\studio_small_09_2k.hdr",
+      "sha256Antes": "36724313c0fc66dab126ff90f081b85a0b1ef47be65eda1417bd20b033f0573f",
+      "sha256Depois": "36724313c0fc66dab126ff90f081b85a0b1ef47be65eda1417bd20b033f0573f",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\materiais\\borrachas\\rubber001.json",
+      "sha256Antes": "75b3b47a6761074e399efbce74099ac004b67f1fc603d6a5b92288dcc5083072",
+      "sha256Depois": "75b3b47a6761074e399efbce74099ac004b67f1fc603d6a5b92288dcc5083072",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\materiais\\borrachas\\rubber004.json",
+      "sha256Antes": "a61c8f78648cf5936e1b2b2fcadfb014bb9bb189c3fef3380847e26282237363",
+      "sha256Depois": "a61c8f78648cf5936e1b2b2fcadfb014bb9bb189c3fef3380847e26282237363",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\materiais\\metais\\inox-escovado.json",
+      "sha256Antes": "254d545aea4535e630def5ad2cbbf977db35efeccfbea66334d343320fa27610",
+      "sha256Depois": "254d545aea4535e630def5ad2cbbf977db35efeccfbea66334d343320fa27610",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\materiais\\metais\\inox-usinado.json",
+      "sha256Antes": "912eb256a940053e52a94ab824edafd2268ecdc754180bc853c8062bd4613fca",
+      "sha256Depois": "912eb256a940053e52a94ab824edafd2268ecdc754180bc853c8062bd4613fca",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\materiais\\metais\\metal007.json",
+      "sha256Antes": "6054afcdb6aeed7bf0cfe1b8210def7806f3bccde3f52c894a2f773b4a14d0dc",
+      "sha256Depois": "6054afcdb6aeed7bf0cfe1b8210def7806f3bccde3f52c894a2f773b4a14d0dc",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\materiais\\metais\\metal008.json",
+      "sha256Antes": "6c676605cf82c8003136deecd82cd4d67e70a21ff795fb07c99b536e9947e38b",
+      "sha256Depois": "6c676605cf82c8003136deecd82cd4d67e70a21ff795fb07c99b536e9947e38b",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\materiais\\metais\\metal009.json",
+      "sha256Antes": "17534686d7de52766710d77d5459672fb0a9ec4d870dba902a112267afd2d914",
+      "sha256Depois": "17534686d7de52766710d77d5459672fb0a9ec4d870dba902a112267afd2d914",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\materiais\\metais\\metal012.json",
+      "sha256Antes": "fd233ac821979b6da52f5ce90da5898e17905acb6c8a4531009ed094c2054ee5",
+      "sha256Depois": "fd233ac821979b6da52f5ce90da5898e17905acb6c8a4531009ed094c2054ee5",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\materiais\\metais\\metal032.json",
+      "sha256Antes": "e3c9cbb3a47845b58c8d088bd4cb085bb73d15fdf99e56228f20232a0a3bf1fd",
+      "sha256Depois": "e3c9cbb3a47845b58c8d088bd4cb085bb73d15fdf99e56228f20232a0a3bf1fd",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\materiais\\metais\\metal038.json",
+      "sha256Antes": "44310b3b27719478c29b61584be6f209666cfbb7cc01440622a63b10816d5a50",
+      "sha256Depois": "44310b3b27719478c29b61584be6f209666cfbb7cc01440622a63b10816d5a50",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\materiais\\metais\\metal047b.json",
+      "sha256Antes": "ea2c509193df2a38fa88d1c39b1a38411159e22882b6096d6de70ff671ee100f",
+      "sha256Depois": "ea2c509193df2a38fa88d1c39b1a38411159e22882b6096d6de70ff671ee100f",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\materiais\\metais\\metal048a.json",
+      "sha256Antes": "d6cd5a8fce698de29d731e38b0bac97dea237635a3c4ed2da84ffea39fcd5ed1",
+      "sha256Depois": "d6cd5a8fce698de29d731e38b0bac97dea237635a3c4ed2da84ffea39fcd5ed1",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\materiais\\metais\\metal049a.json",
+      "sha256Antes": "38389463f1f0724348d126f43c2b0ede37570d0e7d745b1d883b9cda026d72ad",
+      "sha256Depois": "38389463f1f0724348d126f43c2b0ede37570d0e7d745b1d883b9cda026d72ad",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\materiais\\metais\\metal055a.json",
+      "sha256Antes": "95bf5c39e89e3ef7197cc10e506fb45ae7f3d1ae4b0d70ccec5c8f8483240d77",
+      "sha256Depois": "95bf5c39e89e3ef7197cc10e506fb45ae7f3d1ae4b0d70ccec5c8f8483240d77",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\materiais\\metais\\valve-materials.json",
+      "sha256Antes": "7f5bd5ac5247f787a3e9ccd0d63dae3fef62d412a16e0cf4c0fc77742476ae29",
+      "sha256Depois": "7f5bd5ac5247f787a3e9ccd0d63dae3fef62d412a16e0cf4c0fc77742476ae29",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\materiais\\pinturas\\metal027.json",
+      "sha256Antes": "76c2064aacdc8d4b2b9ffc5f993ba1e850578326ced3f2a8fa8178f65e160972",
+      "sha256Depois": "76c2064aacdc8d4b2b9ffc5f993ba1e850578326ced3f2a8fa8178f65e160972",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\materiais\\pinturas\\paintedmetal004.json",
+      "sha256Antes": "7bd8745f8da93d7981240b0cbe02827ba6ba11d2fadc84b63385a2cd9cd0f64f",
+      "sha256Depois": "7bd8745f8da93d7981240b0cbe02827ba6ba11d2fadc84b63385a2cd9cd0f64f",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\materiais\\plasticos\\plastic010.json",
+      "sha256Antes": "9758058a20dad75ae5dad2eeaf8e4d3d3f4a20e2eba826e48db452b76de948e8",
+      "sha256Depois": "9758058a20dad75ae5dad2eeaf8e4d3d3f4a20e2eba826e48db452b76de948e8",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\materiais\\plasticos\\plastic013a.json",
+      "sha256Antes": "63299701a518c1394be6e6b4118659e61d979da5a2cc0ccd6fc27f5d357a7e71",
+      "sha256Depois": "63299701a518c1394be6e6b4118659e61d979da5a2cc0ccd6fc27f5d357a7e71",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\alarm_clock_01\\alarm_clock_01.bin",
+      "sha256Antes": "74b589dc31596fe9350e8ef6d123571955d58cee9955060d831fa0f3055758c6",
+      "sha256Depois": "74b589dc31596fe9350e8ef6d123571955d58cee9955060d831fa0f3055758c6",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\alarm_clock_01\\alarm_clock_01_2k.blend",
+      "sha256Antes": "d3349471d6b307c70731cd8509a131bbe4d9147c09166e868caa9f0b209a58e7",
+      "sha256Depois": "d3349471d6b307c70731cd8509a131bbe4d9147c09166e868caa9f0b209a58e7",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\alarm_clock_01\\alarm_clock_01_2k.gltf",
+      "sha256Antes": "d721cd6a93da98ffe1097fe6089b58ff8a83373b6f8c4f16e3dfdd9080d350e6",
+      "sha256Depois": "d721cd6a93da98ffe1097fe6089b58ff8a83373b6f8c4f16e3dfdd9080d350e6",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\alarm_clock_01\\textures\\alarm_clock_01_arm_2k.jpg",
+      "sha256Antes": "ad695b48ecbf07767653632463c4c5d794eb47420de5a459e5723d5c2e49714d",
+      "sha256Depois": "ad695b48ecbf07767653632463c4c5d794eb47420de5a459e5723d5c2e49714d",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\alarm_clock_01\\textures\\alarm_clock_01_diff_2k.jpg",
+      "sha256Antes": "077228e3132c61f92982c06b74fbb59d3e7164c915cdd41577c556322b163a67",
+      "sha256Depois": "077228e3132c61f92982c06b74fbb59d3e7164c915cdd41577c556322b163a67",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\alarm_clock_01\\textures\\alarm_clock_01_metal_2k.exr",
+      "sha256Antes": "1c833c3b0ca1920672e24efb96469a46a05c6d8711670abfd098ba12908cdcca",
+      "sha256Depois": "1c833c3b0ca1920672e24efb96469a46a05c6d8711670abfd098ba12908cdcca",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\alarm_clock_01\\textures\\alarm_clock_01_nor_gl_2k.exr",
+      "sha256Antes": "e8304d45647452a006fa94f62c0ffd4753a84b35a8d05b23ead32223a5c089d0",
+      "sha256Depois": "e8304d45647452a006fa94f62c0ffd4753a84b35a8d05b23ead32223a5c089d0",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\alarm_clock_01\\textures\\alarm_clock_01_nor_gl_2k.jpg",
+      "sha256Antes": "dcb311b01962916dc43faf9e05a96e98e6e632aa4587e9cd4c9961aea2882398",
+      "sha256Depois": "dcb311b01962916dc43faf9e05a96e98e6e632aa4587e9cd4c9961aea2882398",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\alarm_clock_01\\textures\\alarm_clock_01_rough_2k.exr",
+      "sha256Antes": "84a0cfe958fb3c1c8b4be3b2e141da19798c73bd3f3223d174e4d3832ed8d17b",
+      "sha256Depois": "84a0cfe958fb3c1c8b4be3b2e141da19798c73bd3f3223d174e4d3832ed8d17b",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\bench_vice_01\\bench_vice_01.bin",
+      "sha256Antes": "47b80c649a7791a7f3ea95d3dca929506a8c2e89506d3982a1a3380dcd3333ee",
+      "sha256Depois": "47b80c649a7791a7f3ea95d3dca929506a8c2e89506d3982a1a3380dcd3333ee",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\bench_vice_01\\bench_vice_01_2k.blend",
+      "sha256Antes": "ea86e7bf15e9d72c6d3df1774403536f372ec52f71723ca8ce3c84d771294473",
+      "sha256Depois": "ea86e7bf15e9d72c6d3df1774403536f372ec52f71723ca8ce3c84d771294473",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\bench_vice_01\\bench_vice_01_2k.gltf",
+      "sha256Antes": "b5b965f076f5464b91fdb58c11e54f35a9aff9eed2e4c2faddeffe92e3c3dbe5",
+      "sha256Depois": "b5b965f076f5464b91fdb58c11e54f35a9aff9eed2e4c2faddeffe92e3c3dbe5",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\bench_vice_01\\textures\\bench_vice_01_arm_2k.jpg",
+      "sha256Antes": "220b9d0a4fcdbc3354622334e8fa3f87d297979cef0ef334bbfb8146f2ce1583",
+      "sha256Depois": "220b9d0a4fcdbc3354622334e8fa3f87d297979cef0ef334bbfb8146f2ce1583",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\bench_vice_01\\textures\\bench_vice_01_diff_2k.jpg",
+      "sha256Antes": "543227c390f657d5bf9f014a7e9b74f3bbc46b41ce6b4370f445513af419d483",
+      "sha256Depois": "543227c390f657d5bf9f014a7e9b74f3bbc46b41ce6b4370f445513af419d483",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\bench_vice_01\\textures\\bench_vice_01_metal_2k.exr",
+      "sha256Antes": "452ec37f99f87975b14f81b7f94df23b89bc6dd7a2ec8e4d3b58edc20c2d1101",
+      "sha256Depois": "452ec37f99f87975b14f81b7f94df23b89bc6dd7a2ec8e4d3b58edc20c2d1101",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\bench_vice_01\\textures\\bench_vice_01_nor_gl_2k.exr",
+      "sha256Antes": "64c646e7b2ee3b6a94e01750f627669eecfbff4a9845fa0e2834fe1477f33aaf",
+      "sha256Depois": "64c646e7b2ee3b6a94e01750f627669eecfbff4a9845fa0e2834fe1477f33aaf",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\bench_vice_01\\textures\\bench_vice_01_nor_gl_2k.jpg",
+      "sha256Antes": "d890d29aa7f508e1be3fe0956ff720c069e192a3b971687214ad765a4ba8be5a",
+      "sha256Depois": "d890d29aa7f508e1be3fe0956ff720c069e192a3b971687214ad765a4ba8be5a",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\bench_vice_01\\textures\\bench_vice_01_rough_2k.exr",
+      "sha256Antes": "488b1a114ac40203331c91a435390da4e14d1646a8b4428af3bb50433b73559b",
+      "sha256Depois": "488b1a114ac40203331c91a435390da4e14d1646a8b4428af3bb50433b73559b",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\brass_blowtorch\\brass_blowtorch.bin",
+      "sha256Antes": "c788d94d011abafba648d5a92fe57652f2f8d166f2bfb4f9bbba7f25db9145ad",
+      "sha256Depois": "c788d94d011abafba648d5a92fe57652f2f8d166f2bfb4f9bbba7f25db9145ad",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\brass_blowtorch\\brass_blowtorch_2k.blend",
+      "sha256Antes": "f48dff9890edeed378522dbed3541d4bece63875f69a4127c9f20575612c5c0b",
+      "sha256Depois": "f48dff9890edeed378522dbed3541d4bece63875f69a4127c9f20575612c5c0b",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\brass_blowtorch\\brass_blowtorch_2k.gltf",
+      "sha256Antes": "c89ef1dbd56ac1f2def7b46f741bd556de484a088d0d519d556096f9e501780b",
+      "sha256Depois": "c89ef1dbd56ac1f2def7b46f741bd556de484a088d0d519d556096f9e501780b",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\brass_blowtorch\\textures\\brass_blowtorch_arm_2k.jpg",
+      "sha256Antes": "b97d51bc8bc5f4af52eb44a4c655a2a9b4b6b3d7f77bdd641dd68c7582724299",
+      "sha256Depois": "b97d51bc8bc5f4af52eb44a4c655a2a9b4b6b3d7f77bdd641dd68c7582724299",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\brass_blowtorch\\textures\\brass_blowtorch_diff_2k.jpg",
+      "sha256Antes": "154a4677c8fa8d5eaeffdd2785ec81220592e81636891e0731f6145344755455",
+      "sha256Depois": "154a4677c8fa8d5eaeffdd2785ec81220592e81636891e0731f6145344755455",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\brass_blowtorch\\textures\\brass_blowtorch_metal_2k.exr",
+      "sha256Antes": "ee3cba86c87dbf8a6f97ca7ab8f8fc08b6a17bed6ab9714337298904fba8b76a",
+      "sha256Depois": "ee3cba86c87dbf8a6f97ca7ab8f8fc08b6a17bed6ab9714337298904fba8b76a",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\brass_blowtorch\\textures\\brass_blowtorch_nor_gl_2k.exr",
+      "sha256Antes": "27c874ed2fe93603cb6da4778aef7d702a6b9e27b9b4143e277444de31fada07",
+      "sha256Depois": "27c874ed2fe93603cb6da4778aef7d702a6b9e27b9b4143e277444de31fada07",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\brass_blowtorch\\textures\\brass_blowtorch_nor_gl_2k.jpg",
+      "sha256Antes": "6c4ed764d03865cbb259cb8e30f7ba4df2fe03a3b1f7876328787c853dfed06e",
+      "sha256Depois": "6c4ed764d03865cbb259cb8e30f7ba4df2fe03a3b1f7876328787c853dfed06e",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\brass_blowtorch\\textures\\brass_blowtorch_rough_2k.exr",
+      "sha256Antes": "23d68aad3398e403a993266c51e6afb7aefd4eade098b24bab001773a1453b4f",
+      "sha256Depois": "23d68aad3398e403a993266c51e6afb7aefd4eade098b24bab001773a1453b4f",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\Camera_01.bin",
+      "sha256Antes": "d3d2c78458a4823bc9821c2ba3994c95d15b044c7a1444ba089b163f74c3fcf2",
+      "sha256Depois": "d3d2c78458a4823bc9821c2ba3994c95d15b044c7a1444ba089b163f74c3fcf2",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\Camera_01_2k.blend",
+      "sha256Antes": "8bb2a85f9bdc4b28abd8b9902f9fe6972db6cbc8d98dd0d47326ef53fa8da05d",
+      "sha256Depois": "8bb2a85f9bdc4b28abd8b9902f9fe6972db6cbc8d98dd0d47326ef53fa8da05d",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\Camera_01_2k.gltf",
+      "sha256Antes": "2240f4af4d7666c4abb14b3edc17f0fb68626932a32c6dc93314b998f97c8490",
+      "sha256Depois": "2240f4af4d7666c4abb14b3edc17f0fb68626932a32c6dc93314b998f97c8490",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\textures\\Camera_01_body_arm_2k.jpg",
+      "sha256Antes": "8bc0bf066da00a3710490109016256935f428cce472d53c9f4068ee0d7b83170",
+      "sha256Depois": "8bc0bf066da00a3710490109016256935f428cce472d53c9f4068ee0d7b83170",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\textures\\Camera_01_body_diff_2k.jpg",
+      "sha256Antes": "09c74009499752fd16f7b8d1ae0eda01887caaecaf967cd70ee9eb0e208cbeba",
+      "sha256Depois": "09c74009499752fd16f7b8d1ae0eda01887caaecaf967cd70ee9eb0e208cbeba",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\textures\\Camera_01_body_diff_2k.png",
+      "sha256Antes": "358942497934c45ac51944deea1058a5550487a4bab2b907e75c11aead4a11e6",
+      "sha256Depois": "358942497934c45ac51944deea1058a5550487a4bab2b907e75c11aead4a11e6",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\textures\\Camera_01_body_metallic_2k.png",
+      "sha256Antes": "44725f08bf1964fde26d6a21f2382312d897a7992bc7b38b18ce7f9c739804da",
+      "sha256Depois": "44725f08bf1964fde26d6a21f2382312d897a7992bc7b38b18ce7f9c739804da",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\textures\\Camera_01_body_nor_gl_2k.jpg",
+      "sha256Antes": "be9ccc8a41060d515b196cdf6cba2a6caac4f818dd5e45a44d824d5b79954e10",
+      "sha256Depois": "be9ccc8a41060d515b196cdf6cba2a6caac4f818dd5e45a44d824d5b79954e10",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\textures\\Camera_01_body_nor_gl_2k.png",
+      "sha256Antes": "c1c05fab3be01f2b7e3d54e9d2d1b74c4277a4e76f08e75ef5765b9a73f0f375",
+      "sha256Depois": "c1c05fab3be01f2b7e3d54e9d2d1b74c4277a4e76f08e75ef5765b9a73f0f375",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\textures\\Camera_01_body_roughness_2k.png",
+      "sha256Antes": "0cfda9ef8e7411eb4f53a1efdfe90e043ac5102044b2eacf0411c48a12ddbb2f",
+      "sha256Depois": "0cfda9ef8e7411eb4f53a1efdfe90e043ac5102044b2eacf0411c48a12ddbb2f",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\textures\\Camera_01_lens_body_arm_2k.jpg",
+      "sha256Antes": "9a1df61eee9800037cd56dde898f85db5300c334cf4818536caa1b626ef28bce",
+      "sha256Depois": "9a1df61eee9800037cd56dde898f85db5300c334cf4818536caa1b626ef28bce",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\textures\\Camera_01_lens_body_diff_2k.jpg",
+      "sha256Antes": "f6ceac4d482dc1dd117a1502c4cf4d1546f24d29e06b04df51cce856be3d5e53",
+      "sha256Depois": "f6ceac4d482dc1dd117a1502c4cf4d1546f24d29e06b04df51cce856be3d5e53",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\textures\\Camera_01_lens_body_diff_2k.png",
+      "sha256Antes": "4fc42844ed18a39bea6e38336c5dc112e53d42756f0e64632da480f0ede9159d",
+      "sha256Depois": "4fc42844ed18a39bea6e38336c5dc112e53d42756f0e64632da480f0ede9159d",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\textures\\Camera_01_lens_body_metallic_2k.png",
+      "sha256Antes": "766671287f4a8277ea84be96ed3dc382d33eb04576d5753a48fa46eb4d2bf5bf",
+      "sha256Depois": "766671287f4a8277ea84be96ed3dc382d33eb04576d5753a48fa46eb4d2bf5bf",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\textures\\Camera_01_lens_body_nor_gl_2k.jpg",
+      "sha256Antes": "27dec8a2bc83cfb7c191d5947af4b9eb521396bd8e58ff4fdc3671562525afec",
+      "sha256Depois": "27dec8a2bc83cfb7c191d5947af4b9eb521396bd8e58ff4fdc3671562525afec",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\textures\\Camera_01_lens_body_nor_gl_2k.png",
+      "sha256Antes": "4eeae2ecf23e472d0ea403b4d89896abd58b9a528c07080bb8c106c3855cdbd2",
+      "sha256Depois": "4eeae2ecf23e472d0ea403b4d89896abd58b9a528c07080bb8c106c3855cdbd2",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\textures\\Camera_01_lens_body_roughness_2k.png",
+      "sha256Antes": "778b31027e5d423e67bcb3827f26fcb79d0bee888b460a67f1fc57130334703a",
+      "sha256Depois": "778b31027e5d423e67bcb3827f26fcb79d0bee888b460a67f1fc57130334703a",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\textures\\Camera_01_strap_arm_2k.jpg",
+      "sha256Antes": "35d1642705d1b5133deef8622790366d6a6f7fb503bcb2d5443ebfe1b023dece",
+      "sha256Depois": "35d1642705d1b5133deef8622790366d6a6f7fb503bcb2d5443ebfe1b023dece",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\textures\\Camera_01_strap_diff_2k.jpg",
+      "sha256Antes": "e17f8a521c30fec4561c08cac93b3986a83609c6ec692a5a421e287566aa53e1",
+      "sha256Depois": "e17f8a521c30fec4561c08cac93b3986a83609c6ec692a5a421e287566aa53e1",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\textures\\Camera_01_strap_diff_2k.png",
+      "sha256Antes": "2c2ff41acc8944e8443c12510b12f2a8aa1672e8b75c62e19f8e9024f147f463",
+      "sha256Depois": "2c2ff41acc8944e8443c12510b12f2a8aa1672e8b75c62e19f8e9024f147f463",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\textures\\Camera_01_strap_metallic_2k.png",
+      "sha256Antes": "70491afd23f2e2f5a29e2d5feb3c66b570a23543ee81230b706f0c29f8d8aba5",
+      "sha256Depois": "70491afd23f2e2f5a29e2d5feb3c66b570a23543ee81230b706f0c29f8d8aba5",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\textures\\Camera_01_strap_nor_gl_2k.jpg",
+      "sha256Antes": "ceaf3ad4703db227e8036d9d7eec6b6ed64dcf60d28cb9d167ffba23c83c1495",
+      "sha256Depois": "ceaf3ad4703db227e8036d9d7eec6b6ed64dcf60d28cb9d167ffba23c83c1495",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\textures\\Camera_01_strap_nor_gl_2k.png",
+      "sha256Antes": "e5807532ac363828389d34516cfddff72ec5b3b7e4eea6f42cef2030790a3b3a",
+      "sha256Depois": "e5807532ac363828389d34516cfddff72ec5b3b7e4eea6f42cef2030790a3b3a",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\artisticos\\camera_01\\textures\\Camera_01_strap_roughness_2k.png",
+      "sha256Antes": "1c672d5b9c73acc191a41d932bf759e2e32ab2394acdcc82721dc3b8cf3afaec",
+      "sha256Depois": "1c672d5b9c73acc191a41d932bf759e2e32ab2394acdcc82721dc3b8cf3afaec",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\experimentais\\exp1-camera-01.blend",
+      "sha256Antes": "ebaad7785a3f17fe07748cb332924e61728b87b0baacbca267985e0cfa202bd6",
+      "sha256Depois": "ebaad7785a3f17fe07748cb332924e61728b87b0baacbca267985e0cfa202bd6",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\experimentais\\exp1-camera-01.glb",
+      "sha256Antes": "e4ad920f505ac8a0bd3ffceb7cee2b2d25bf3962bb7c2868c811ae101c39474e",
+      "sha256Depois": "e4ad920f505ac8a0bd3ffceb7cee2b2d25bf3962bb7c2868c811ae101c39474e",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\experimentais\\exp2-generant-4gdr500b.blend",
+      "sha256Antes": "5ad469f6131865c4011f5f0a7e6f68f311e614225e82c2ccb8d0cfd8e792f37e",
+      "sha256Depois": "5ad469f6131865c4011f5f0a7e6f68f311e614225e82c2ccb8d0cfd8e792f37e",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\experimentais\\exp2-generant-4gdr500b.glb",
+      "sha256Antes": "fa98897fa79fe7d2697954ef748248a83cf9bb6236abbb3733cd1928f2a0a5de",
+      "sha256Depois": "fa98897fa79fe7d2697954ef748248a83cf9bb6236abbb3733cd1928f2a0a5de",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\experimentais\\exp3-valve-upgraded.blend",
+      "sha256Antes": "7e1a89e377b4bb0fe50e4262b40114b130328a295c33b32f5fdd581143c61a80",
+      "sha256Depois": "7e1a89e377b4bb0fe50e4262b40114b130328a295c33b32f5fdd581143c61a80",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\experimentais\\exp3-valve-upgraded.glb",
+      "sha256Antes": "18a8f2b65e1a53767dc022c7e4d37bc6bd3d9e889b105e10c4fa7679d24c7767",
+      "sha256Depois": "18a8f2b65e1a53767dc022c7e4d37bc6bd3d9e889b105e10c4fa7679d24c7767",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\fabricantes\\generant-4gdr-1000b\\4GDR-1000B.glb",
+      "sha256Antes": "fc695d20c3bac1c08c0754923aa4256ffb3551d3cbf956bbdb25393becd2ffd0",
+      "sha256Depois": "fc695d20c3bac1c08c0754923aa4256ffb3551d3cbf956bbdb25393becd2ffd0",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\fabricantes\\generant-4gdr-1000b\\4GDR-1000B.step",
+      "sha256Antes": "7f4bdd8a96e23b994a6b27133315ebf450d0233ea436007fd5ec0284806694ca",
+      "sha256Depois": "7f4bdd8a96e23b994a6b27133315ebf450d0233ea436007fd5ec0284806694ca",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\fabricantes\\generant-4gdr-500b\\4GDR-500B.glb",
+      "sha256Antes": "584e75d1ebdeff4a93a1908a4b8aba01502593e23541f773dd5b55ebe48bb553",
+      "sha256Depois": "584e75d1ebdeff4a93a1908a4b8aba01502593e23541f773dd5b55ebe48bb553",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\fabricantes\\generant-4gdr-500b\\4GDR-500B.step",
+      "sha256Antes": "af84e5cfbc1cfa388ae0cdb4cc17e852970cbb9ef846b183afb1ba2992ea04ef",
+      "sha256Depois": "af84e5cfbc1cfa388ae0cdb4cc17e852970cbb9ef846b183afb1ba2992ea04ef",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\fabricantes\\generant-crv-4\\CRV-4.glb",
+      "sha256Antes": "9f27050ebcae936f4ac5b62bfdbec0831622655e4a3733d93ce08e02ece7f904",
+      "sha256Depois": "9f27050ebcae936f4ac5b62bfdbec0831622655e4a3733d93ce08e02ece7f904",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\fabricantes\\generant-crv-4\\CRV-4.step",
+      "sha256Antes": "f3b2108b28b361ac92c61b5649e49d64b125dd658878ea61223cba23a433a04d",
+      "sha256Depois": "f3b2108b28b361ac92c61b5649e49d64b125dd658878ea61223cba23a433a04d",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\fabricantes\\generant-crv-500b\\CRV-500B.glb",
+      "sha256Antes": "18ce39c2931d1429a45e9af413dda72dd502c0436074be8e2981e2bf6a21b417",
+      "sha256Depois": "18ce39c2931d1429a45e9af413dda72dd502c0436074be8e2981e2bf6a21b417",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\fabricantes\\generant-crv-500b\\CRV-500B.step",
+      "sha256Antes": "a07699fc3b8946163523b33584ae27825164ac777fc14eb7dc3d09f70bded9c2",
+      "sha256Depois": "a07699fc3b8946163523b33584ae27825164ac777fc14eb7dc3d09f70bded9c2",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\fabricantes\\generant-cv-375\\CV-375.glb",
+      "sha256Antes": "b5eaad1f3ffeba7177574dc0702f9f861ee6b6e4fa4a4aabd0806e4e86e3798e",
+      "sha256Depois": "b5eaad1f3ffeba7177574dc0702f9f861ee6b6e4fa4a4aabd0806e4e86e3798e",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\fabricantes\\generant-cv-375\\CV-375.step",
+      "sha256Antes": "7d8b589e511528d93e7311309cf71f899e618716673dcfe6e69c0f5832687feb",
+      "sha256Depois": "7d8b589e511528d93e7311309cf71f899e618716673dcfe6e69c0f5832687feb",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\fabricantes\\generant-pmv-2f\\PMV-2F.glb",
+      "sha256Antes": "b1ff3927103998f17d6a94887b9b13da7c6cf4ba177772869f68214ddee63223",
+      "sha256Depois": "b1ff3927103998f17d6a94887b9b13da7c6cf4ba177772869f68214ddee63223",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\fabricantes\\generant-pmv-2f\\PMV-2F.step",
+      "sha256Antes": "462233b2b4b9f2fb28d4fb95f0c6f1b24cca0c212b25956bd6024ad5348a4ecd",
+      "sha256Depois": "462233b2b4b9f2fb28d4fb95f0c6f1b24cca0c212b25956bd6024ad5348a4ecd",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\flange-demo\\source\\flange-demo.FCStd",
+      "sha256Antes": "25f677299fed5430aafd1f11b437784f8db433b3cb684026113f5fec1c871394",
+      "sha256Depois": "25f677299fed5430aafd1f11b437784f8db433b3cb684026113f5fec1c871394",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\flange-demo\\source\\flange-demo.blend",
+      "sha256Antes": "c89b8d3fc21f16a7447338420bb5427159fa014048f70e8a5f61b2c1f2bf9818",
+      "sha256Depois": "c89b8d3fc21f16a7447338420bb5427159fa014048f70e8a5f61b2c1f2bf9818",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\flange-demo\\source\\flange-demo.manifest.json",
+      "sha256Antes": "91cb0461c8a52b448fd6e6fdb29ff415c79bb0143171748641c6f8491e7f445e",
+      "sha256Depois": "91cb0461c8a52b448fd6e6fdb29ff415c79bb0143171748641c6f8491e7f445e",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\flange-demo\\source\\flange-demo.step",
+      "sha256Antes": "f44a2e5a43f196e342aa0286748b120f4fbe5f0a1e6e7c2df345e13723b64a1b",
+      "sha256Depois": "f44a2e5a43f196e342aa0286748b120f4fbe5f0a1e6e7c2df345e13723b64a1b",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\flange-demo\\source\\mcp-validation-test.blend",
+      "sha256Antes": "09b1dda94ac3e7cd9c5b8c8d90ac8888579c64e9276ba853682506215a36329f",
+      "sha256Depois": "09b1dda94ac3e7cd9c5b8c8d90ac8888579c64e9276ba853682506215a36329f",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\flange-demo\\source\\mcp-validation-test.glb",
+      "sha256Antes": "22b6c29497e106e832be5517211feeb0d6e49d88641b86449cfbc1595439a361",
+      "sha256Depois": "22b6c29497e106e832be5517211feeb0d6e49d88641b86449cfbc1595439a361",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\flange-demo\\web\\flange-demo.blender-report.json",
+      "sha256Antes": "0776276dba21d39ba4f778c10ce21dfe410699ef1e69c2926985ea13e05b71bb",
+      "sha256Depois": "0776276dba21d39ba4f778c10ce21dfe410699ef1e69c2926985ea13e05b71bb",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\flange-demo\\web\\flange-demo.glb",
+      "sha256Antes": "85133f52c8fa67317eb2a5c82ca3515e7ff3358970a703d268c5f6f19dcc177f",
+      "sha256Depois": "85133f52c8fa67317eb2a5c82ca3515e7ff3358970a703d268c5f6f19dcc177f",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\flange-demo\\web\\flange-demo.validation-report.json",
+      "sha256Antes": "2f2935dc0e5ee87ef977b30c803ac901706218042d86fbbf221e1e72bc4f0c2c",
+      "sha256Depois": "2f2935dc0e5ee87ef977b30c803ac901706218042d86fbbf221e1e72bc4f0c2c",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\valve-demo-blender-ref\\source\\valve-demo.blend",
+      "sha256Antes": "bcf554ba9ddd7db0b98c37cf18b5a3ff1375516f1a6c319229abbf6f970f3e4f",
+      "sha256Depois": "bcf554ba9ddd7db0b98c37cf18b5a3ff1375516f1a6c319229abbf6f970f3e4f",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\valve-demo-blender-ref\\source\\valve-demo.manifest.json",
+      "sha256Antes": "40cf0c448e45dcdbe7dd98e347d04e17e9ade88295bb1a7bf0da78c8c0edd3fd",
+      "sha256Depois": "40cf0c448e45dcdbe7dd98e347d04e17e9ade88295bb1a7bf0da78c8c0edd3fd",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\valve-demo-blender-ref\\web\\valve-demo.glb",
+      "sha256Antes": "2016913d8c89533910e76f2df35c7b9ee9fdf702ca732ee212f5ec34dc2824c1",
+      "sha256Depois": "2016913d8c89533910e76f2df35c7b9ee9fdf702ca732ee212f5ec34dc2824c1",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\valve-demo\\source\\valve-demo.FCStd",
+      "sha256Antes": "4bd4280e54113d1078545bc5ced902cf6bacb8af6d531bb64c76f06fb48ed763",
+      "sha256Depois": "4bd4280e54113d1078545bc5ced902cf6bacb8af6d531bb64c76f06fb48ed763",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\valve-demo\\source\\valve-demo.blend",
+      "sha256Antes": "7ed35433c14afa0a070c872f811bafc4a3768740f8e30b0356db68ef3abcd39c",
+      "sha256Depois": "7ed35433c14afa0a070c872f811bafc4a3768740f8e30b0356db68ef3abcd39c",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\valve-demo\\source\\valve-demo.manifest.json",
+      "sha256Antes": "5d3db95235490c30f50d1a475e3a700dae03d15aa964cbd27ea4cc028dde6373",
+      "sha256Depois": "5d3db95235490c30f50d1a475e3a700dae03d15aa964cbd27ea4cc028dde6373",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\valve-demo\\source\\valve-demo.step",
+      "sha256Antes": "3dd6d985fbb839fe16995f1a6bda1bea331b3b3faa8be2b59cc835273a523473",
+      "sha256Depois": "3dd6d985fbb839fe16995f1a6bda1bea331b3b3faa8be2b59cc835273a523473",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\valve-demo\\web\\valve-demo.blender-report.json",
+      "sha256Antes": "40b1af702ef9e3d91e5f690e723c874698f66f8020ded9d37e7ab00820f86f09",
+      "sha256Depois": "40b1af702ef9e3d91e5f690e723c874698f66f8020ded9d37e7ab00820f86f09",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\valve-demo\\web\\valve-demo.glb",
+      "sha256Antes": "871241092326a5fc8e20902b7788fbd9e0e1b570eb2bc5e5880abc8e1803e0fe",
+      "sha256Depois": "871241092326a5fc8e20902b7788fbd9e0e1b570eb2bc5e5880abc8e1803e0fe",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\modelos\\valve-demo\\web\\valve-demo.validation-report.json",
+      "sha256Antes": "528c510591f5f3478e37f79a2a772d466828a07765b2c712e00780f7b6c4534b",
+      "sha256Depois": "528c510591f5f3478e37f79a2a772d466828a07765b2c712e00780f7b6c4534b",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\flange-demo\\inox_escovado_normal.png",
+      "sha256Antes": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+      "sha256Depois": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\flange-demo\\inox_escovado_roughness.png",
+      "sha256Antes": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+      "sha256Depois": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\flange-demo\\inox_usinado_normal.png",
+      "sha256Antes": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+      "sha256Depois": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\flange-demo\\inox_usinado_roughness.png",
+      "sha256Antes": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+      "sha256Depois": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal007\\Metal007.png",
+      "sha256Antes": "a3f6c993c6e82dad8f819aefaa2c1f728a814249fbf86e2f26279b1aabb16b98",
+      "sha256Depois": "a3f6c993c6e82dad8f819aefaa2c1f728a814249fbf86e2f26279b1aabb16b98",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal007\\Metal007_2K-JPG.blend",
+      "sha256Antes": "0819ebb285c129f4591b3cf18921bb56a1af82fe40a7ec8bb1e66593ea97c484",
+      "sha256Depois": "0819ebb285c129f4591b3cf18921bb56a1af82fe40a7ec8bb1e66593ea97c484",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal007\\Metal007_2K-JPG_Color.jpg",
+      "sha256Antes": "fee001da2d64801f0edc2a09b3ab6a7753bf28eb4aa28c40f06d81a51174fa59",
+      "sha256Depois": "fee001da2d64801f0edc2a09b3ab6a7753bf28eb4aa28c40f06d81a51174fa59",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal007\\Metal007_2K-JPG_Displacement.jpg",
+      "sha256Antes": "0a6e3778b09bea679be8047411b8939fe195dccb957e7e2e624ed92191a692ae",
+      "sha256Depois": "0a6e3778b09bea679be8047411b8939fe195dccb957e7e2e624ed92191a692ae",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal007\\Metal007_2K-JPG_Metalness.jpg",
+      "sha256Antes": "1019afa4745e66910608d814458820fc5845c5918cad86b8039cff565575c9b8",
+      "sha256Depois": "1019afa4745e66910608d814458820fc5845c5918cad86b8039cff565575c9b8",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal007\\Metal007_2K-JPG_NormalDX.jpg",
+      "sha256Antes": "8e26fcb40736ea50438671c9490652376ca51e88b65997f2dc1fc7221b07db31",
+      "sha256Depois": "8e26fcb40736ea50438671c9490652376ca51e88b65997f2dc1fc7221b07db31",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal007\\Metal007_2K-JPG_NormalGL.jpg",
+      "sha256Antes": "f68e025062d34e300f2022e829df2a914eac2e043fd4f2093736e0d8d7f6d4ab",
+      "sha256Depois": "f68e025062d34e300f2022e829df2a914eac2e043fd4f2093736e0d8d7f6d4ab",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal007\\Metal007_2K-JPG_Roughness.jpg",
+      "sha256Antes": "9cbd27a1e988d16e85a0c230c800500f458e4c2f0c667880fbae5cd0c433f64d",
+      "sha256Depois": "9cbd27a1e988d16e85a0c230c800500f458e4c2f0c667880fbae5cd0c433f64d",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal008\\Metal008.png",
+      "sha256Antes": "73d6b55078d962a4bce4c2048a5ace43dd9034a378887e2379eafa087abffd68",
+      "sha256Depois": "73d6b55078d962a4bce4c2048a5ace43dd9034a378887e2379eafa087abffd68",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal008\\Metal008_2K-JPG.blend",
+      "sha256Antes": "cb93dc9ec7da16a53bac0fbe60f39e3b0f0143b3e0769199eafe5260182d7ab8",
+      "sha256Depois": "cb93dc9ec7da16a53bac0fbe60f39e3b0f0143b3e0769199eafe5260182d7ab8",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal008\\Metal008_2K-JPG_Color.jpg",
+      "sha256Antes": "8ee42fef3c489daf56b720ab9d94308faf38243eaf1e998238ee740be9906414",
+      "sha256Depois": "8ee42fef3c489daf56b720ab9d94308faf38243eaf1e998238ee740be9906414",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal008\\Metal008_2K-JPG_Displacement.jpg",
+      "sha256Antes": "613c18c81a505bd0d5fa65058ed4289465c5e1984406b0619819e67d947a676a",
+      "sha256Depois": "613c18c81a505bd0d5fa65058ed4289465c5e1984406b0619819e67d947a676a",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal008\\Metal008_2K-JPG_Metalness.jpg",
+      "sha256Antes": "9ce3e6c712f1f6be236430d5427b5ad50126b9e8ae424b579c7345644b183425",
+      "sha256Depois": "9ce3e6c712f1f6be236430d5427b5ad50126b9e8ae424b579c7345644b183425",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal008\\Metal008_2K-JPG_NormalDX.jpg",
+      "sha256Antes": "1a3c3cb33bbc46c5ad83692576f88ef2c2cb935751854b746979ba645258e84e",
+      "sha256Depois": "1a3c3cb33bbc46c5ad83692576f88ef2c2cb935751854b746979ba645258e84e",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal008\\Metal008_2K-JPG_NormalGL.jpg",
+      "sha256Antes": "af24b809e7863e1fa425d5f19edff24f20c113be65a8ebaf0edbb96c624d7bba",
+      "sha256Depois": "af24b809e7863e1fa425d5f19edff24f20c113be65a8ebaf0edbb96c624d7bba",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal008\\Metal008_2K-JPG_Roughness.jpg",
+      "sha256Antes": "46960685265bdd477251927fc41cbc7da3973544e529b9be739d9aaedc8de0f3",
+      "sha256Depois": "46960685265bdd477251927fc41cbc7da3973544e529b9be739d9aaedc8de0f3",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal009\\Metal009.png",
+      "sha256Antes": "36f5d6048885c882909c1a5181086fe432acdfc2f8b7e878bf36a5c221b208a4",
+      "sha256Depois": "36f5d6048885c882909c1a5181086fe432acdfc2f8b7e878bf36a5c221b208a4",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal009\\Metal009_2K-JPG.blend",
+      "sha256Antes": "a52d602a6883d0e766fbd647954e8921c930b7a4349a89ecc453a2d8f42f61a8",
+      "sha256Depois": "a52d602a6883d0e766fbd647954e8921c930b7a4349a89ecc453a2d8f42f61a8",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal009\\Metal009_2K-JPG_Color.jpg",
+      "sha256Antes": "209d3bb050be9f58c5af179d9712fa7799567a4cd50afd338d37674bdcff765b",
+      "sha256Depois": "209d3bb050be9f58c5af179d9712fa7799567a4cd50afd338d37674bdcff765b",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal009\\Metal009_2K-JPG_Displacement.jpg",
+      "sha256Antes": "8a7dc69978932952ac0155d7475480b3d9f860cdedd5ccc51db9d202e8f583aa",
+      "sha256Depois": "8a7dc69978932952ac0155d7475480b3d9f860cdedd5ccc51db9d202e8f583aa",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal009\\Metal009_2K-JPG_Metalness.jpg",
+      "sha256Antes": "b65d6b9091747bd81ee58adedcb6209d8ee21b2bde9298d7216989ada85ef622",
+      "sha256Depois": "b65d6b9091747bd81ee58adedcb6209d8ee21b2bde9298d7216989ada85ef622",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal009\\Metal009_2K-JPG_NormalDX.jpg",
+      "sha256Antes": "4c6fcb10e980b3f73e6e942959d33b90d8f0fdd0191850271ac1cc6de5a91513",
+      "sha256Depois": "4c6fcb10e980b3f73e6e942959d33b90d8f0fdd0191850271ac1cc6de5a91513",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal009\\Metal009_2K-JPG_NormalGL.jpg",
+      "sha256Antes": "8773d9e97a4b057ced3e538d8ecc6069d27c8948191d61daf79b9ad93d93e3b3",
+      "sha256Depois": "8773d9e97a4b057ced3e538d8ecc6069d27c8948191d61daf79b9ad93d93e3b3",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal009\\Metal009_2K-JPG_Roughness.jpg",
+      "sha256Antes": "e802f013b93cb1bd4b55cd91f02a1863233475a7f8bd0e6755cfaa447a729674",
+      "sha256Depois": "e802f013b93cb1bd4b55cd91f02a1863233475a7f8bd0e6755cfaa447a729674",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal012\\Metal012.png",
+      "sha256Antes": "618d17f35df9c9b92704226b59dca981ed61d1f7195e84fe66a49dc39bc41962",
+      "sha256Depois": "618d17f35df9c9b92704226b59dca981ed61d1f7195e84fe66a49dc39bc41962",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal012\\Metal012_2K-JPG.blend",
+      "sha256Antes": "722ec121a1eb6f27627c0d3b8e113f7d65bf03c20d850598d6571569bbed496e",
+      "sha256Depois": "722ec121a1eb6f27627c0d3b8e113f7d65bf03c20d850598d6571569bbed496e",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal012\\Metal012_2K-JPG_Color.jpg",
+      "sha256Antes": "9d429c973ff686ea31d64ac6ca804d1d3130a0e06d364a1438934f1d584b9d92",
+      "sha256Depois": "9d429c973ff686ea31d64ac6ca804d1d3130a0e06d364a1438934f1d584b9d92",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal012\\Metal012_2K-JPG_Displacement.jpg",
+      "sha256Antes": "1946e5be043db147e06b9eeaea4018a51eaac555293eeec1e8dd3cf77033f179",
+      "sha256Depois": "1946e5be043db147e06b9eeaea4018a51eaac555293eeec1e8dd3cf77033f179",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal012\\Metal012_2K-JPG_Metalness.jpg",
+      "sha256Antes": "b65d6b9091747bd81ee58adedcb6209d8ee21b2bde9298d7216989ada85ef622",
+      "sha256Depois": "b65d6b9091747bd81ee58adedcb6209d8ee21b2bde9298d7216989ada85ef622",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal012\\Metal012_2K-JPG_NormalDX.jpg",
+      "sha256Antes": "50459748b6e4bf6469c6dd851b36236702ee0421fee477f8f8ce9db4ed446156",
+      "sha256Depois": "50459748b6e4bf6469c6dd851b36236702ee0421fee477f8f8ce9db4ed446156",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal012\\Metal012_2K-JPG_NormalGL.jpg",
+      "sha256Antes": "326b329f83f7466f0a3c29a055e38b6dd00e68994891adb76ede59db8501f8d7",
+      "sha256Depois": "326b329f83f7466f0a3c29a055e38b6dd00e68994891adb76ede59db8501f8d7",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal012\\Metal012_2K-JPG_Roughness.jpg",
+      "sha256Antes": "4baa2e0d195f056abd3f3aa2c78ee0266e62a3e4856096450a93875d17c5a746",
+      "sha256Depois": "4baa2e0d195f056abd3f3aa2c78ee0266e62a3e4856096450a93875d17c5a746",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal027\\Metal027.png",
+      "sha256Antes": "e378a352bc3d932f332a113752c1bb9e48dfac5fadff0150d450712bf9123f6d",
+      "sha256Depois": "e378a352bc3d932f332a113752c1bb9e48dfac5fadff0150d450712bf9123f6d",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal027\\Metal027_2K-JPG.blend",
+      "sha256Antes": "44c13fd6720ef4bb13eac993585cf7586dbffdf94212306e348d61e71de68dff",
+      "sha256Depois": "44c13fd6720ef4bb13eac993585cf7586dbffdf94212306e348d61e71de68dff",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal027\\Metal027_2K-JPG_Color.jpg",
+      "sha256Antes": "690e45e89203ab1a1b1863e90197334eb33418cec56db403616cbc0d28fb0294",
+      "sha256Depois": "690e45e89203ab1a1b1863e90197334eb33418cec56db403616cbc0d28fb0294",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal027\\Metal027_2K-JPG_Displacement.jpg",
+      "sha256Antes": "6b46311274affae11e22f0ab99667053e5c5e32043cf7e7eb89579fadf365338",
+      "sha256Depois": "6b46311274affae11e22f0ab99667053e5c5e32043cf7e7eb89579fadf365338",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal027\\Metal027_2K-JPG_Metalness.jpg",
+      "sha256Antes": "b65d6b9091747bd81ee58adedcb6209d8ee21b2bde9298d7216989ada85ef622",
+      "sha256Depois": "b65d6b9091747bd81ee58adedcb6209d8ee21b2bde9298d7216989ada85ef622",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal027\\Metal027_2K-JPG_NormalDX.jpg",
+      "sha256Antes": "fbd16934ab0306d5b2735d484432ed77a2524c40348047eddc9cf7d6b736862a",
+      "sha256Depois": "fbd16934ab0306d5b2735d484432ed77a2524c40348047eddc9cf7d6b736862a",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal027\\Metal027_2K-JPG_NormalGL.jpg",
+      "sha256Antes": "b2a65d05e79b8a1cd327b7d2205314cd4e866680fcb3d0e9aaa2d3e751b3d524",
+      "sha256Depois": "b2a65d05e79b8a1cd327b7d2205314cd4e866680fcb3d0e9aaa2d3e751b3d524",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal027\\Metal027_2K-JPG_Roughness.jpg",
+      "sha256Antes": "e6954bfb0bb8c7d3751e93982d00449681e5b6b3b730e98e5b6430b6d008712d",
+      "sha256Depois": "e6954bfb0bb8c7d3751e93982d00449681e5b6b3b730e98e5b6430b6d008712d",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal032\\Metal032.png",
+      "sha256Antes": "3647fa0bf225ee70fe835fc7c1943fffc8d2f1aef1b836e3a6599eefbe44e798",
+      "sha256Depois": "3647fa0bf225ee70fe835fc7c1943fffc8d2f1aef1b836e3a6599eefbe44e798",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal032\\Metal032_2K-JPG.blend",
+      "sha256Antes": "c22cedd9c7f66bb1e61d78737233507be4e5b9085e289795a26055c3a0f0a8fe",
+      "sha256Depois": "c22cedd9c7f66bb1e61d78737233507be4e5b9085e289795a26055c3a0f0a8fe",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal032\\Metal032_2K-JPG_Color.jpg",
+      "sha256Antes": "f444c07a08de291049d0dda880d6fca9faae4b172f293f604c87e5e96ad30370",
+      "sha256Depois": "f444c07a08de291049d0dda880d6fca9faae4b172f293f604c87e5e96ad30370",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal032\\Metal032_2K-JPG_Displacement.jpg",
+      "sha256Antes": "9df0c2f82662c7e863d17531cbc364f7ea52ad7921f9a547e7357ba29ec2d620",
+      "sha256Depois": "9df0c2f82662c7e863d17531cbc364f7ea52ad7921f9a547e7357ba29ec2d620",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal032\\Metal032_2K-JPG_Metalness.jpg",
+      "sha256Antes": "b65d6b9091747bd81ee58adedcb6209d8ee21b2bde9298d7216989ada85ef622",
+      "sha256Depois": "b65d6b9091747bd81ee58adedcb6209d8ee21b2bde9298d7216989ada85ef622",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal032\\Metal032_2K-JPG_NormalDX.jpg",
+      "sha256Antes": "00fa3111698d0b653a8d47ab180cb0375d6f116355c31ff3659783a75d57de22",
+      "sha256Depois": "00fa3111698d0b653a8d47ab180cb0375d6f116355c31ff3659783a75d57de22",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal032\\Metal032_2K-JPG_NormalGL.jpg",
+      "sha256Antes": "b84a0bfe4639b7e3fac36d04adf1844e0e2654f987a36ece5c966ad77921cd27",
+      "sha256Depois": "b84a0bfe4639b7e3fac36d04adf1844e0e2654f987a36ece5c966ad77921cd27",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal032\\Metal032_2K-JPG_Roughness.jpg",
+      "sha256Antes": "8a0570593c028cf0eca32a0107d7bc936817f0de7076f1b8b8f48ea7745aee27",
+      "sha256Depois": "8a0570593c028cf0eca32a0107d7bc936817f0de7076f1b8b8f48ea7745aee27",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal038\\Metal038.png",
+      "sha256Antes": "8ec88342835de32a1c148e564a319408e0b4393d41ff5380e25f0ee1b9a775af",
+      "sha256Depois": "8ec88342835de32a1c148e564a319408e0b4393d41ff5380e25f0ee1b9a775af",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal038\\Metal038_2K-JPG.blend",
+      "sha256Antes": "21dbcda362d93a872a5aa93cf81aa3ccc76b69623f24abbbeaf81350c84f7039",
+      "sha256Depois": "21dbcda362d93a872a5aa93cf81aa3ccc76b69623f24abbbeaf81350c84f7039",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal038\\Metal038_2K-JPG_Color.jpg",
+      "sha256Antes": "e1e0deda1119497fa419de496019e04a94d281ad470c6595da0100f063aa1f3c",
+      "sha256Depois": "e1e0deda1119497fa419de496019e04a94d281ad470c6595da0100f063aa1f3c",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal038\\Metal038_2K-JPG_Displacement.jpg",
+      "sha256Antes": "2ea7419f1d2f242ccde6d9b453a7a164093ab35018bcbb5a9c484e3ffffb13a9",
+      "sha256Depois": "2ea7419f1d2f242ccde6d9b453a7a164093ab35018bcbb5a9c484e3ffffb13a9",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal038\\Metal038_2K-JPG_Metalness.jpg",
+      "sha256Antes": "6001a5c8c2e74a39754c64b55699dca6f5884f2272845f2a332a2ac76277238e",
+      "sha256Depois": "6001a5c8c2e74a39754c64b55699dca6f5884f2272845f2a332a2ac76277238e",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal038\\Metal038_2K-JPG_NormalDX.jpg",
+      "sha256Antes": "f859c2196bc022a6c3c5e1a9dfeb20039d4ec0de907eba0db866599f095793fc",
+      "sha256Depois": "f859c2196bc022a6c3c5e1a9dfeb20039d4ec0de907eba0db866599f095793fc",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal038\\Metal038_2K-JPG_NormalGL.jpg",
+      "sha256Antes": "a3fbbd22b384bbe94baafa21a01e60f0c27a859a9654637eff18eec5a100127f",
+      "sha256Depois": "a3fbbd22b384bbe94baafa21a01e60f0c27a859a9654637eff18eec5a100127f",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal038\\Metal038_2K-JPG_Roughness.jpg",
+      "sha256Antes": "05b1b86df140c3bace260190af8d64593f95e6f139ed79605c647ea7a6ac0185",
+      "sha256Depois": "05b1b86df140c3bace260190af8d64593f95e6f139ed79605c647ea7a6ac0185",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal047b\\Metal047B.png",
+      "sha256Antes": "2f68eeec3c6084ece1aca4369e1ad846b75d7f45362bfde043c70b8f63c68571",
+      "sha256Depois": "2f68eeec3c6084ece1aca4369e1ad846b75d7f45362bfde043c70b8f63c68571",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal047b\\Metal047B_2K-JPG.blend",
+      "sha256Antes": "b0e25b322f20b5748854dfde8dc3ab7c0497ce99eba56339ef11cca11bd34c10",
+      "sha256Depois": "b0e25b322f20b5748854dfde8dc3ab7c0497ce99eba56339ef11cca11bd34c10",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal047b\\Metal047B_2K-JPG_Color.jpg",
+      "sha256Antes": "1ea54bcbaae9bed8443ce1fbe7d7ddc59b71018ea1a22eaf3e8add6411650694",
+      "sha256Depois": "1ea54bcbaae9bed8443ce1fbe7d7ddc59b71018ea1a22eaf3e8add6411650694",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal047b\\Metal047B_2K-JPG_Displacement.jpg",
+      "sha256Antes": "892342859477660374b5e520c49595a87e1fd0cf536b157a3fa92efd9d9e1c4f",
+      "sha256Depois": "892342859477660374b5e520c49595a87e1fd0cf536b157a3fa92efd9d9e1c4f",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal047b\\Metal047B_2K-JPG_Metalness.jpg",
+      "sha256Antes": "bc3039b034bf883b608303c18609f3aa1596506bd0085d4b36ff5494e4de29c0",
+      "sha256Depois": "bc3039b034bf883b608303c18609f3aa1596506bd0085d4b36ff5494e4de29c0",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal047b\\Metal047B_2K-JPG_NormalDX.jpg",
+      "sha256Antes": "964c637580b98143f8ae318baa6d61ac8c9f5abb95849bc7f8317784fd5611cc",
+      "sha256Depois": "964c637580b98143f8ae318baa6d61ac8c9f5abb95849bc7f8317784fd5611cc",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal047b\\Metal047B_2K-JPG_NormalGL.jpg",
+      "sha256Antes": "8ee062a263a170c4b564045e3a57225822931e3914e1e573e4dfb1ad5fe623ce",
+      "sha256Depois": "8ee062a263a170c4b564045e3a57225822931e3914e1e573e4dfb1ad5fe623ce",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal047b\\Metal047B_2K-JPG_Roughness.jpg",
+      "sha256Antes": "b31ec5a2b42a1321a0e77852197e0652194e7478fa62c0b9de1d16c94bc3a581",
+      "sha256Depois": "b31ec5a2b42a1321a0e77852197e0652194e7478fa62c0b9de1d16c94bc3a581",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal048a\\Metal048A.png",
+      "sha256Antes": "03fa9376610b1e0bb86d91e0ffda5d16d5bbc3c509ff193cf883d1fe14e88b67",
+      "sha256Depois": "03fa9376610b1e0bb86d91e0ffda5d16d5bbc3c509ff193cf883d1fe14e88b67",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal048a\\Metal048A_2K-JPG.blend",
+      "sha256Antes": "f5a8e8dacef9fddb30dea43e1e04c5c2b6a21e0d846992d2cde430dcbd9724bb",
+      "sha256Depois": "f5a8e8dacef9fddb30dea43e1e04c5c2b6a21e0d846992d2cde430dcbd9724bb",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal048a\\Metal048A_2K-JPG_Color.jpg",
+      "sha256Antes": "04091139f43a4d59ecfbf8606b748f35b61493c0b3c6172fa73e9db8f1d1c490",
+      "sha256Depois": "04091139f43a4d59ecfbf8606b748f35b61493c0b3c6172fa73e9db8f1d1c490",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal048a\\Metal048A_2K-JPG_Displacement.jpg",
+      "sha256Antes": "cc6af63f697e9f678fca78b354b6fcd13afd5650aa3e030deeefc42c8b83152b",
+      "sha256Depois": "cc6af63f697e9f678fca78b354b6fcd13afd5650aa3e030deeefc42c8b83152b",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal048a\\Metal048A_2K-JPG_Metalness.jpg",
+      "sha256Antes": "86928dad393b8084db75fa77356ae91c8fd23889c33763789f9dec900266a4f5",
+      "sha256Depois": "86928dad393b8084db75fa77356ae91c8fd23889c33763789f9dec900266a4f5",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal048a\\Metal048A_2K-JPG_NormalDX.jpg",
+      "sha256Antes": "051d2d14d39492b4335f5d01ecf24dc6732be65cf7751cc1c70ec4b6ec3a14d3",
+      "sha256Depois": "051d2d14d39492b4335f5d01ecf24dc6732be65cf7751cc1c70ec4b6ec3a14d3",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal048a\\Metal048A_2K-JPG_NormalGL.jpg",
+      "sha256Antes": "ae1865ba7fa35527fb41915ba7dfd0b47c5d6432bc1b09b1d3daec544ae70961",
+      "sha256Depois": "ae1865ba7fa35527fb41915ba7dfd0b47c5d6432bc1b09b1d3daec544ae70961",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal048a\\Metal048A_2K-JPG_Roughness.jpg",
+      "sha256Antes": "db1f3aba87724dc4de89dea1072c250f4b4c4637e9cc33627b5555bca931c2ec",
+      "sha256Depois": "db1f3aba87724dc4de89dea1072c250f4b4c4637e9cc33627b5555bca931c2ec",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal049a\\Metal049A.png",
+      "sha256Antes": "6e56c8b2358615582a05d9a0dd74e2e82a7d447bfd611eba808afe31d94bf634",
+      "sha256Depois": "6e56c8b2358615582a05d9a0dd74e2e82a7d447bfd611eba808afe31d94bf634",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal049a\\Metal049A_2K-JPG.blend",
+      "sha256Antes": "05801478dc7019a27b1a3900585054afd68200bb0f0fe5ddbf2819faf3a795d1",
+      "sha256Depois": "05801478dc7019a27b1a3900585054afd68200bb0f0fe5ddbf2819faf3a795d1",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal049a\\Metal049A_2K-JPG_Color.jpg",
+      "sha256Antes": "c1a10d52fdff335204c5105531e563f4cb36e48df2cdf2f2be2fa4535a31a658",
+      "sha256Depois": "c1a10d52fdff335204c5105531e563f4cb36e48df2cdf2f2be2fa4535a31a658",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal049a\\Metal049A_2K-JPG_Displacement.jpg",
+      "sha256Antes": "545f44a28f77ec54e5b22983a051b2fb7ff1cbfe97fc59c05d09e717a52979da",
+      "sha256Depois": "545f44a28f77ec54e5b22983a051b2fb7ff1cbfe97fc59c05d09e717a52979da",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal049a\\Metal049A_2K-JPG_Metalness.jpg",
+      "sha256Antes": "840760dbcea6fb163553d93c1617950f0e190b18ceb0e1c7d7b005f57ffc5b66",
+      "sha256Depois": "840760dbcea6fb163553d93c1617950f0e190b18ceb0e1c7d7b005f57ffc5b66",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal049a\\Metal049A_2K-JPG_NormalDX.jpg",
+      "sha256Antes": "eeb740fe43e63f4f4698cce884dd9220683145221b249cbbe48de3229939ddf3",
+      "sha256Depois": "eeb740fe43e63f4f4698cce884dd9220683145221b249cbbe48de3229939ddf3",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal049a\\Metal049A_2K-JPG_NormalGL.jpg",
+      "sha256Antes": "8c85a1e25aeb40bf8c00d03e2ba7caee6ecc5692a4c33d3b12e80cdc3c1d8113",
+      "sha256Depois": "8c85a1e25aeb40bf8c00d03e2ba7caee6ecc5692a4c33d3b12e80cdc3c1d8113",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal049a\\Metal049A_2K-JPG_Roughness.jpg",
+      "sha256Antes": "037db8698cbb75d85ea377e1ce75ee0b54dcf4d481fe4ca6dfc92202bb02b81c",
+      "sha256Depois": "037db8698cbb75d85ea377e1ce75ee0b54dcf4d481fe4ca6dfc92202bb02b81c",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal055a\\Metal055A.png",
+      "sha256Antes": "451608aa0856eabb9d3bc7fac9a42e66acd59149bdf7c89157fc9f06dac2205a",
+      "sha256Depois": "451608aa0856eabb9d3bc7fac9a42e66acd59149bdf7c89157fc9f06dac2205a",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal055a\\Metal055A_2K-JPG.blend",
+      "sha256Antes": "67c2bd126d374d93f8eab678f202e2f0bf8f14827a29a846f2db4c8be6bdb1d7",
+      "sha256Depois": "67c2bd126d374d93f8eab678f202e2f0bf8f14827a29a846f2db4c8be6bdb1d7",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal055a\\Metal055A_2K-JPG_Color.jpg",
+      "sha256Antes": "89d22cbcfcb93f99d8a701e3a3c5b0f3f4d1ab94111ab5eff57fee3fdded3c13",
+      "sha256Depois": "89d22cbcfcb93f99d8a701e3a3c5b0f3f4d1ab94111ab5eff57fee3fdded3c13",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal055a\\Metal055A_2K-JPG_Displacement.jpg",
+      "sha256Antes": "398cff6cb2faad671a59a33609057db29132c2312e39dacfd15b8bfb17b44052",
+      "sha256Depois": "398cff6cb2faad671a59a33609057db29132c2312e39dacfd15b8bfb17b44052",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal055a\\Metal055A_2K-JPG_Metalness.jpg",
+      "sha256Antes": "2cfd01d8098740b27796d5cdd4202446834821d20b4db6d00190cf3927689ca8",
+      "sha256Depois": "2cfd01d8098740b27796d5cdd4202446834821d20b4db6d00190cf3927689ca8",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal055a\\Metal055A_2K-JPG_NormalDX.jpg",
+      "sha256Antes": "5f9a1f5344760fd77648c010c07d0c69c73018c9a0a553a46f0c165f973fed9b",
+      "sha256Depois": "5f9a1f5344760fd77648c010c07d0c69c73018c9a0a553a46f0c165f973fed9b",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal055a\\Metal055A_2K-JPG_NormalGL.jpg",
+      "sha256Antes": "58c391df0a2af49b289e21bac5f2b9c14a6b78b0ee8a3aa42aafd2778f2b73d8",
+      "sha256Depois": "58c391df0a2af49b289e21bac5f2b9c14a6b78b0ee8a3aa42aafd2778f2b73d8",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\metal055a\\Metal055A_2K-JPG_Roughness.jpg",
+      "sha256Antes": "b35d7663ba7a7028d007a667961d72b1ca34a541c10d28d00c833147f3ecebba",
+      "sha256Depois": "b35d7663ba7a7028d007a667961d72b1ca34a541c10d28d00c833147f3ecebba",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\paintedmetal004\\PaintedMetal004.png",
+      "sha256Antes": "c7794d9eab1024a9a3a0fbd46eda0d269b42be34822ba0bc99cab8a13d86ee13",
+      "sha256Depois": "c7794d9eab1024a9a3a0fbd46eda0d269b42be34822ba0bc99cab8a13d86ee13",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\paintedmetal004\\PaintedMetal004_2K-JPG.blend",
+      "sha256Antes": "408d9784c313cced4edc43fff94081a3057f85ce2598c2e41beac7813395a503",
+      "sha256Depois": "408d9784c313cced4edc43fff94081a3057f85ce2598c2e41beac7813395a503",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\paintedmetal004\\PaintedMetal004_2K-JPG_Color.jpg",
+      "sha256Antes": "8baf917d2c12f96615543638ed69f44fbfded2c365bcacc2e6f9cfa764de97ce",
+      "sha256Depois": "8baf917d2c12f96615543638ed69f44fbfded2c365bcacc2e6f9cfa764de97ce",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\paintedmetal004\\PaintedMetal004_2K-JPG_Displacement.jpg",
+      "sha256Antes": "157dd445d1882453b3cd9474f1ee06cd1ceac8af12c31a8697e3b26fc39b21e7",
+      "sha256Depois": "157dd445d1882453b3cd9474f1ee06cd1ceac8af12c31a8697e3b26fc39b21e7",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\paintedmetal004\\PaintedMetal004_2K-JPG_Metalness.jpg",
+      "sha256Antes": "e64dfb24a9da15dac4d1b52b1f20eec7e659d56a1a1957e92656c7e27a511945",
+      "sha256Depois": "e64dfb24a9da15dac4d1b52b1f20eec7e659d56a1a1957e92656c7e27a511945",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\paintedmetal004\\PaintedMetal004_2K-JPG_NormalDX.jpg",
+      "sha256Antes": "5eaa870c155808b372c7d3f512bb8d97ca1b9b745f1529b8e889678808217ab1",
+      "sha256Depois": "5eaa870c155808b372c7d3f512bb8d97ca1b9b745f1529b8e889678808217ab1",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\paintedmetal004\\PaintedMetal004_2K-JPG_NormalGL.jpg",
+      "sha256Antes": "57d871803c085c223511202de64f4a238288149c837e2156d53c8bc4a98eb2ba",
+      "sha256Depois": "57d871803c085c223511202de64f4a238288149c837e2156d53c8bc4a98eb2ba",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\paintedmetal004\\PaintedMetal004_2K-JPG_Opacity.jpg",
+      "sha256Antes": "55484f5b14e925eea41034ab6b02f6ce192e6044b7befdd6fcc7e6c6e938d206",
+      "sha256Depois": "55484f5b14e925eea41034ab6b02f6ce192e6044b7befdd6fcc7e6c6e938d206",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\paintedmetal004\\PaintedMetal004_2K-JPG_Roughness.jpg",
+      "sha256Antes": "4c02c7319692ca8910e2000bea35f06692d3f6dc931d31faac138ad7d0304fa1",
+      "sha256Depois": "4c02c7319692ca8910e2000bea35f06692d3f6dc931d31faac138ad7d0304fa1",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\plastic010\\Plastic010.png",
+      "sha256Antes": "202e212011063e44478dab1cff5531afb831c400c8155786b60cb1a9b9044bb0",
+      "sha256Depois": "202e212011063e44478dab1cff5531afb831c400c8155786b60cb1a9b9044bb0",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\plastic010\\Plastic010_2K-JPG.blend",
+      "sha256Antes": "238cd3ae93bfb74e5583f11fd14d5153ca53cba87cbb1656b3a6555aa590711f",
+      "sha256Depois": "238cd3ae93bfb74e5583f11fd14d5153ca53cba87cbb1656b3a6555aa590711f",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\plastic010\\Plastic010_2K-JPG_Color.jpg",
+      "sha256Antes": "9e966978debc85c05e1e4834e1ac8406d863f9267c396d1580ec2d94fdce9738",
+      "sha256Depois": "9e966978debc85c05e1e4834e1ac8406d863f9267c396d1580ec2d94fdce9738",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\plastic010\\Plastic010_2K-JPG_Displacement.jpg",
+      "sha256Antes": "9a2b7e0397fd811ac20444aeb33ae3b4057e645c46a292baa33ee18b8dea22df",
+      "sha256Depois": "9a2b7e0397fd811ac20444aeb33ae3b4057e645c46a292baa33ee18b8dea22df",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\plastic010\\Plastic010_2K-JPG_NormalDX.jpg",
+      "sha256Antes": "7427e4d1ae30d540b6bddd8c580d038ad0e0a2c1c456258d409753fa98560226",
+      "sha256Depois": "7427e4d1ae30d540b6bddd8c580d038ad0e0a2c1c456258d409753fa98560226",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\plastic010\\Plastic010_2K-JPG_NormalGL.jpg",
+      "sha256Antes": "70e36c645d2d6bc9ddc79b86d1275147c52947613fed8ed75dc6aec5d9282187",
+      "sha256Depois": "70e36c645d2d6bc9ddc79b86d1275147c52947613fed8ed75dc6aec5d9282187",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\plastic010\\Plastic010_2K-JPG_Roughness.jpg",
+      "sha256Antes": "44a1a3eb43252db6c242cd3e777a2e41819e872058e032e3cf8285cc578f35bb",
+      "sha256Depois": "44a1a3eb43252db6c242cd3e777a2e41819e872058e032e3cf8285cc578f35bb",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\plastic013a\\Plastic013A.png",
+      "sha256Antes": "098084454d084d18f61da34b3d8406bc8fbfd1eb6a9ad348f6eac09941307275",
+      "sha256Depois": "098084454d084d18f61da34b3d8406bc8fbfd1eb6a9ad348f6eac09941307275",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\plastic013a\\Plastic013A_2K-JPG.blend",
+      "sha256Antes": "e8e4c4052c476c7e370ea5893db3f30bddef13dc7253250f650e9032c0e6539b",
+      "sha256Depois": "e8e4c4052c476c7e370ea5893db3f30bddef13dc7253250f650e9032c0e6539b",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\plastic013a\\Plastic013A_2K-JPG_Color.jpg",
+      "sha256Antes": "b2adb24248eeac64141602d3ce17f6a909b6445ed9f4e274cf621aafc551b470",
+      "sha256Depois": "b2adb24248eeac64141602d3ce17f6a909b6445ed9f4e274cf621aafc551b470",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\plastic013a\\Plastic013A_2K-JPG_Displacement.jpg",
+      "sha256Antes": "8655063a69bb62f95c0f7537c4d14d0112e86355f4e80e85172f83217e8c9b9c",
+      "sha256Depois": "8655063a69bb62f95c0f7537c4d14d0112e86355f4e80e85172f83217e8c9b9c",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\plastic013a\\Plastic013A_2K-JPG_NormalDX.jpg",
+      "sha256Antes": "44f0cac7532ce213e2203941ca33faf0c291f9829d9806d4dffbd7fa598150d7",
+      "sha256Depois": "44f0cac7532ce213e2203941ca33faf0c291f9829d9806d4dffbd7fa598150d7",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\plastic013a\\Plastic013A_2K-JPG_NormalGL.jpg",
+      "sha256Antes": "d529500ecf8948aea1ac5aff86c0c2e99af95ee9a40e1a53799701862b38ce88",
+      "sha256Depois": "d529500ecf8948aea1ac5aff86c0c2e99af95ee9a40e1a53799701862b38ce88",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\plastic013a\\Plastic013A_2K-JPG_Roughness.jpg",
+      "sha256Antes": "80f0967019261c01d6989b7cedcd48b85daa4cc8c6e521f152cea6054a13cec7",
+      "sha256Depois": "80f0967019261c01d6989b7cedcd48b85daa4cc8c6e521f152cea6054a13cec7",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\rubber001\\Rubber001.png",
+      "sha256Antes": "db62868fcabdb964ba06ec3669557e6f57f09859d5ce748c0abdb7f33dd90195",
+      "sha256Depois": "db62868fcabdb964ba06ec3669557e6f57f09859d5ce748c0abdb7f33dd90195",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\rubber001\\Rubber001_2K-JPG.blend",
+      "sha256Antes": "a234a680671cfa84e301b254d1ee775913c58fb149c1b7161edfc8428c6c0930",
+      "sha256Depois": "a234a680671cfa84e301b254d1ee775913c58fb149c1b7161edfc8428c6c0930",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\rubber001\\Rubber001_2K-JPG_Color.jpg",
+      "sha256Antes": "d712c25987d3e6f40e3f37fae1ce1a4a4155d5e27cff64dadf2bbe140979dd98",
+      "sha256Depois": "d712c25987d3e6f40e3f37fae1ce1a4a4155d5e27cff64dadf2bbe140979dd98",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\rubber001\\Rubber001_2K-JPG_Displacement.jpg",
+      "sha256Antes": "30af687c33651b0fe6a5b9e74dc53c72a1f022c090924b41e24e3b6d61de7790",
+      "sha256Depois": "30af687c33651b0fe6a5b9e74dc53c72a1f022c090924b41e24e3b6d61de7790",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\rubber001\\Rubber001_2K-JPG_NormalDX.jpg",
+      "sha256Antes": "eebb36453895f9615f2d07ad3d5fcb549c29adfcbba1e3ce83f1b3f3535ea125",
+      "sha256Depois": "eebb36453895f9615f2d07ad3d5fcb549c29adfcbba1e3ce83f1b3f3535ea125",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\rubber001\\Rubber001_2K-JPG_NormalGL.jpg",
+      "sha256Antes": "61bf1b38eae723913275a1de5eb08d4ac543f11e28f4ac6f596a0644169010fc",
+      "sha256Depois": "61bf1b38eae723913275a1de5eb08d4ac543f11e28f4ac6f596a0644169010fc",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\rubber001\\Rubber001_2K-JPG_Roughness.jpg",
+      "sha256Antes": "dc137f95179a4ae42d67819750d78c3fe878d438b789cf96b33947618305a275",
+      "sha256Depois": "dc137f95179a4ae42d67819750d78c3fe878d438b789cf96b33947618305a275",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\rubber004\\Rubber004.png",
+      "sha256Antes": "b879910c7699d07150c21e1afaaa1a7fddcff53f6a03df86b9486fbb86c28c64",
+      "sha256Depois": "b879910c7699d07150c21e1afaaa1a7fddcff53f6a03df86b9486fbb86c28c64",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\rubber004\\Rubber004_2K-JPG.blend",
+      "sha256Antes": "3000aa391a996ea19f92e4b7c96841e9175e5efd6b08caaa9dd6e035b9ea83d9",
+      "sha256Depois": "3000aa391a996ea19f92e4b7c96841e9175e5efd6b08caaa9dd6e035b9ea83d9",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\rubber004\\Rubber004_2K-JPG_Color.jpg",
+      "sha256Antes": "9d560551d0beae1726f98c8a72a12441a01e28413417ebd0c8229bcec20dbcfc",
+      "sha256Depois": "9d560551d0beae1726f98c8a72a12441a01e28413417ebd0c8229bcec20dbcfc",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\rubber004\\Rubber004_2K-JPG_Displacement.jpg",
+      "sha256Antes": "de4b3a207b0a6ca65b5ccc57ac5ed547cafd9c5d28da48d54feb25780170f609",
+      "sha256Depois": "de4b3a207b0a6ca65b5ccc57ac5ed547cafd9c5d28da48d54feb25780170f609",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\rubber004\\Rubber004_2K-JPG_NormalDX.jpg",
+      "sha256Antes": "d7cdf99f10958a4c2e53b80deb2c14ee0675f0622dcdc070309559d1da999865",
+      "sha256Depois": "d7cdf99f10958a4c2e53b80deb2c14ee0675f0622dcdc070309559d1da999865",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\rubber004\\Rubber004_2K-JPG_NormalGL.jpg",
+      "sha256Antes": "59242ba156992a6cf9f8cb461be117667f8e14d0aad5a6a801f6fc825223d4df",
+      "sha256Depois": "59242ba156992a6cf9f8cb461be117667f8e14d0aad5a6a801f6fc825223d4df",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\originais\\rubber004\\Rubber004_2K-JPG_Roughness.jpg",
+      "sha256Antes": "84486ce9e73fa0dc4c70ec86ab33e94e409ebdd8ad194f164abf554a167ccdc7",
+      "sha256Depois": "84486ce9e73fa0dc4c70ec86ab33e94e409ebdd8ad194f164abf554a167ccdc7",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\valve-demo\\cast_bronze_normal.png",
+      "sha256Antes": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+      "sha256Depois": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\valve-demo\\cast_bronze_roughness.png",
+      "sha256Antes": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+      "sha256Depois": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\valve-demo\\epdm_seal_normal.png",
+      "sha256Antes": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+      "sha256Depois": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\valve-demo\\epdm_seal_roughness.png",
+      "sha256Antes": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+      "sha256Depois": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\valve-demo\\grip_rubber_normal.png",
+      "sha256Antes": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+      "sha256Depois": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\valve-demo\\grip_rubber_roughness.png",
+      "sha256Antes": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+      "sha256Depois": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\valve-demo\\inox_escovado_normal.png",
+      "sha256Antes": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+      "sha256Depois": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\valve-demo\\inox_escovado_roughness.png",
+      "sha256Antes": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+      "sha256Depois": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\valve-demo\\inox_polido_normal.png",
+      "sha256Antes": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+      "sha256Depois": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\valve-demo\\inox_polido_roughness.png",
+      "sha256Antes": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+      "sha256Depois": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\valve-demo\\inox_usinado_normal.png",
+      "sha256Antes": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+      "sha256Depois": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\valve-demo\\inox_usinado_roughness.png",
+      "sha256Antes": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+      "sha256Depois": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\valve-demo\\machined_brass_normal.png",
+      "sha256Antes": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+      "sha256Depois": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\texturas\\valve-demo\\machined_brass_roughness.png",
+      "sha256Antes": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+      "sha256Depois": "b423c3205b957f68b072235b9343520f84b1adde4b216bd44893a20e9398f704",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\validacao\\blender-art-alarm_clock_01.json",
+      "sha256Antes": "c834ba74b8b5743ee5a3b27db749c8495d9eeaf43940bd826588a6768a45ffbb",
+      "sha256Depois": "c834ba74b8b5743ee5a3b27db749c8495d9eeaf43940bd826588a6768a45ffbb",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\validacao\\blender-art-bench_vice_01.json",
+      "sha256Antes": "ebe7ba7834bc68c6c825de7900d80b38a119fc9876ba397843b3f9a294796d19",
+      "sha256Depois": "ebe7ba7834bc68c6c825de7900d80b38a119fc9876ba397843b3f9a294796d19",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\validacao\\blender-art-brass_blowtorch.json",
+      "sha256Antes": "fb9cb81a576df5d8cc57ac1bd3c3f4f0c295e01d7eb3fbd336841340522bd52c",
+      "sha256Depois": "fb9cb81a576df5d8cc57ac1bd3c3f4f0c295e01d7eb3fbd336841340522bd52c",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\validacao\\blender-art-camera_01.json",
+      "sha256Antes": "51d4ada446479754ea750a58032364af6fe5ea3166c4b85778ad8fccd79039e2",
+      "sha256Depois": "51d4ada446479754ea750a58032364af6fe5ea3166c4b85778ad8fccd79039e2",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\validacao\\blender-cad-generant-4gdr-500b-glb.json",
+      "sha256Antes": "79544f7a4990a1b1254b0dec723c332caa8d8362fbb64c5ebcfdb1c5196536cf",
+      "sha256Depois": "79544f7a4990a1b1254b0dec723c332caa8d8362fbb64c5ebcfdb1c5196536cf",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\validacao\\blender-cad-generant-crv-500b-glb.json",
+      "sha256Antes": "ab6bd35e8a13d70469bca2746723cd1894b97a9f4916257ff920cad424c30e0c",
+      "sha256Depois": "ab6bd35e8a13d70469bca2746723cd1894b97a9f4916257ff920cad424c30e0c",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\validacao\\blender-exp1-glb.json",
+      "sha256Antes": "2411edc43f213bbbcf2763ed3663c4cf6b7c7b3a81da0792277acf63f27b9985",
+      "sha256Depois": "2411edc43f213bbbcf2763ed3663c4cf6b7c7b3a81da0792277acf63f27b9985",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\validacao\\blender-exp2-glb.json",
+      "sha256Antes": "a500c30d83970ee44f1e29d7e5ec8ae38ed8fa79d7d88571fafdc3c6d8833f13",
+      "sha256Depois": "a500c30d83970ee44f1e29d7e5ec8ae38ed8fa79d7d88571fafdc3c6d8833f13",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\validacao\\blender-exp3-glb.json",
+      "sha256Antes": "f9e3d5e0e3aca707c4de3f0bf02fdefce6c652733a20d049f24fa1bd4cf735b9",
+      "sha256Depois": "f9e3d5e0e3aca707c4de3f0bf02fdefce6c652733a20d049f24fa1bd4cf735b9",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\validacao\\freecad-4gdr-1000b.json",
+      "sha256Antes": "74bb5bc17f10beacd96e2e1417b29f3ac952b02e963e4d44a0e40261b980d77e",
+      "sha256Depois": "74bb5bc17f10beacd96e2e1417b29f3ac952b02e963e4d44a0e40261b980d77e",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\validacao\\freecad-4gdr-500b.json",
+      "sha256Antes": "b427064a992472192e4aa7576ce15e4053175dc5cee28b504591074b0cc149a4",
+      "sha256Depois": "b427064a992472192e4aa7576ce15e4053175dc5cee28b504591074b0cc149a4",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\validacao\\freecad-crv-4.json",
+      "sha256Antes": "50b6a1a67f57aa763434ddd5df514f741a21bdd88cc1ed6f97763ed00b33f5e0",
+      "sha256Depois": "50b6a1a67f57aa763434ddd5df514f741a21bdd88cc1ed6f97763ed00b33f5e0",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\validacao\\freecad-crv-500b.json",
+      "sha256Antes": "909b4df08cce69b744fccef34c60d7ccb3a334194917f014abeed8d4af32b020",
+      "sha256Depois": "909b4df08cce69b744fccef34c60d7ccb3a334194917f014abeed8d4af32b020",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\validacao\\freecad-cv-375.json",
+      "sha256Antes": "4ed2bfafe642eddfd6fbdd6ceb2ae3b76da1d66ada252a07f7b4aad591004c85",
+      "sha256Depois": "4ed2bfafe642eddfd6fbdd6ceb2ae3b76da1d66ada252a07f7b4aad591004c85",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\validacao\\freecad-pmv-2f.json",
+      "sha256Antes": "edc2561f7068dfac31b202a2522f2b7be989c1773dc4fd346591b3be82dc0194",
+      "sha256Depois": "edc2561f7068dfac31b202a2522f2b7be989c1773dc4fd346591b3be82dc0194",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\gelo\\ice002\\Ice002.png",
+      "sha256Antes": "fefe31efb4fe21f6945ab7d8d42370b0761507eec4c698f6334b3f90145d86c7",
+      "sha256Depois": "fefe31efb4fe21f6945ab7d8d42370b0761507eec4c698f6334b3f90145d86c7",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\gelo\\ice002\\Ice002_2K-JPG.blend",
+      "sha256Antes": "cb8117ea1153bc70d4c1b91b03fa2b0d399592746c959ae932e9ca10cea218a7",
+      "sha256Depois": "cb8117ea1153bc70d4c1b91b03fa2b0d399592746c959ae932e9ca10cea218a7",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\gelo\\ice002\\Ice002_2K-JPG_Color.jpg",
+      "sha256Antes": "51c8739c243f91a62cdd03d239e7901ff9d6b71fa05f614822baf1905f94ddfe",
+      "sha256Depois": "51c8739c243f91a62cdd03d239e7901ff9d6b71fa05f614822baf1905f94ddfe",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\gelo\\ice002\\Ice002_2K-JPG_Displacement.jpg",
+      "sha256Antes": "3c8357ed17f2f09bba9477203abb3de031fc3057511d3298dae562b27c199ca8",
+      "sha256Depois": "3c8357ed17f2f09bba9477203abb3de031fc3057511d3298dae562b27c199ca8",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\gelo\\ice002\\Ice002_2K-JPG_NormalDX.jpg",
+      "sha256Antes": "2ccf5ca39d7a41fd48c189faa42ad07b5dfe174417cabfda717d9a5f3c7e9bbb",
+      "sha256Depois": "2ccf5ca39d7a41fd48c189faa42ad07b5dfe174417cabfda717d9a5f3c7e9bbb",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\gelo\\ice002\\Ice002_2K-JPG_NormalGL.jpg",
+      "sha256Antes": "f036a5f3b492c1223dd6b63d9ad5eb4bd27c18bd3016491f1e3c0ed1e272cc42",
+      "sha256Depois": "f036a5f3b492c1223dd6b63d9ad5eb4bd27c18bd3016491f1e3c0ed1e272cc42",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\gelo\\ice002\\Ice002_2K-JPG_Roughness.jpg",
+      "sha256Antes": "67e4bdaf10cb286efc3654d157021ee873336adc2259581558c792a393120fe0",
+      "sha256Depois": "67e4bdaf10cb286efc3654d157021ee873336adc2259581558c792a393120fe0",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\gelo\\ice003\\Ice003.png",
+      "sha256Antes": "57e8a6c29a472d231bc007059f977ad7d8de0cb41573f8998abd6f08a0c5991c",
+      "sha256Depois": "57e8a6c29a472d231bc007059f977ad7d8de0cb41573f8998abd6f08a0c5991c",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\gelo\\ice003\\Ice003_2K-JPG.blend",
+      "sha256Antes": "bf89ba14242b0134ba8c18ab3d4e1073cffda798cb488ac9fb02b33788c2865a",
+      "sha256Depois": "bf89ba14242b0134ba8c18ab3d4e1073cffda798cb488ac9fb02b33788c2865a",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\gelo\\ice003\\Ice003_2K-JPG_Color.jpg",
+      "sha256Antes": "a5cdfc4237fc9c4d0200daa7715f553e6938ee202d1e4eaa2acaf12c3626626b",
+      "sha256Depois": "a5cdfc4237fc9c4d0200daa7715f553e6938ee202d1e4eaa2acaf12c3626626b",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\gelo\\ice003\\Ice003_2K-JPG_Displacement.jpg",
+      "sha256Antes": "e22174c03ead7b594a0ed17d1a883c8ba31f6fdab9e0226dc423f1e5f9fa1255",
+      "sha256Depois": "e22174c03ead7b594a0ed17d1a883c8ba31f6fdab9e0226dc423f1e5f9fa1255",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\gelo\\ice003\\Ice003_2K-JPG_NormalDX.jpg",
+      "sha256Antes": "f18a5c53a5ed41a5aa817f4d283faeb10aaad12981b4a550da748b282f31d8e5",
+      "sha256Depois": "f18a5c53a5ed41a5aa817f4d283faeb10aaad12981b4a550da748b282f31d8e5",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\gelo\\ice003\\Ice003_2K-JPG_NormalGL.jpg",
+      "sha256Antes": "3194c255600bca13ebe20f66963b2454304429ac79cbd9ba5aef36d1fe22ad5d",
+      "sha256Depois": "3194c255600bca13ebe20f66963b2454304429ac79cbd9ba5aef36d1fe22ad5d",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\gelo\\ice003\\Ice003_2K-JPG_Roughness.jpg",
+      "sha256Antes": "2921af9a0cd4fc8cdc778ab7ea54634b16b675afd8559da2834eb1912aff803e",
+      "sha256Depois": "2921af9a0cd4fc8cdc778ab7ea54634b16b675afd8559da2834eb1912aff803e",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\vapor\\snow014\\Snow014.png",
+      "sha256Antes": "6b4b30639bb9cd54d10ab406cf9ebf8511ff587912f55a612cdadaf8d8d25c54",
+      "sha256Depois": "6b4b30639bb9cd54d10ab406cf9ebf8511ff587912f55a612cdadaf8d8d25c54",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\vapor\\snow014\\Snow014_2K-JPG.blend",
+      "sha256Antes": "b3b4d1d02246dc247bbf25bf4ccdead862a659d63f49f66be3810ab939533674",
+      "sha256Depois": "b3b4d1d02246dc247bbf25bf4ccdead862a659d63f49f66be3810ab939533674",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\vapor\\snow014\\Snow014_2K-JPG_AmbientOcclusion.jpg",
+      "sha256Antes": "f68c58ff1a5754ea38be82d630984984ba489946c4fecfb9162d54e065adcac4",
+      "sha256Depois": "f68c58ff1a5754ea38be82d630984984ba489946c4fecfb9162d54e065adcac4",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\vapor\\snow014\\Snow014_2K-JPG_Color.jpg",
+      "sha256Antes": "2885af19a9b62859d8f5659ceca1787b505cf02f9cc66c6ebb9c2d25e9a98491",
+      "sha256Depois": "2885af19a9b62859d8f5659ceca1787b505cf02f9cc66c6ebb9c2d25e9a98491",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\vapor\\snow014\\Snow014_2K-JPG_Displacement.jpg",
+      "sha256Antes": "1ba460b46c9ff06dc0d72a95188319972b2019e1d6c353964fd5cee737718f97",
+      "sha256Depois": "1ba460b46c9ff06dc0d72a95188319972b2019e1d6c353964fd5cee737718f97",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\vapor\\snow014\\Snow014_2K-JPG_NormalDX.jpg",
+      "sha256Antes": "311a4b08051bca51783972262b901b5e5c2f31df70f9eaa44b3a7923d6ad9c2c",
+      "sha256Depois": "311a4b08051bca51783972262b901b5e5c2f31df70f9eaa44b3a7923d6ad9c2c",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\vapor\\snow014\\Snow014_2K-JPG_NormalGL.jpg",
+      "sha256Antes": "fd12fe765c3b842803fc9f2111a27b58c7236533a54f1a70a670de96f254d720",
+      "sha256Depois": "fd12fe765c3b842803fc9f2111a27b58c7236533a54f1a70a670de96f254d720",
+      "igual": true
+    },
+    {
+      "arquivo": "biblioteca-3d\\vfx\\vapor\\snow014\\Snow014_2K-JPG_Roughness.jpg",
+      "sha256Antes": "cfce4eee9187e57f8ebddd38125d7c12976d57a0a71a48c11c8748088c4d62da",
+      "sha256Depois": "cfce4eee9187e57f8ebddd38125d7c12976d57a0a71a48c11c8748088c4d62da",
+      "igual": true
+    },
+    {
+      "arquivo": "premium-web-lab\\public\\models\\flange-demo.glb",
+      "sha256Antes": "85133f52c8fa67317eb2a5c82ca3515e7ff3358970a703d268c5f6f19dcc177f",
+      "sha256Depois": "85133f52c8fa67317eb2a5c82ca3515e7ff3358970a703d268c5f6f19dcc177f",
+      "igual": true
+    },
+    {
+      "arquivo": "premium-web-lab\\public\\models\\valve-demo-blender-ref.glb",
+      "sha256Antes": "2016913d8c89533910e76f2df35c7b9ee9fdf702ca732ee212f5ec34dc2824c1",
+      "sha256Depois": "2016913d8c89533910e76f2df35c7b9ee9fdf702ca732ee212f5ec34dc2824c1",
+      "igual": true
+    },
+    {
+      "arquivo": "premium-web-lab\\public\\models\\valve-demo.glb",
+      "sha256Antes": "871241092326a5fc8e20902b7788fbd9e0e1b570eb2bc5e5880abc8e1803e0fe",
+      "sha256Depois": "871241092326a5fc8e20902b7788fbd9e0e1b570eb2bc5e5880abc8e1803e0fe",
+      "igual": true
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\blender\\export_valve_demo.py",
+      "sha256Antes": "4adbc2b6829cfffb77caf95e71e260032bf637153566bd4cfad5b515acfbd36b",
+      "sha256Depois": "4adbc2b6829cfffb77caf95e71e260032bf637153566bd4cfad5b515acfbd36b",
+      "igual": true
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\blender\\import_cad_meshes.py",
+      "sha256Antes": "c5cb7126ce5b9a92155f56692f4633146a47ac84aa6ebf62dc1f1d2bc6232a48",
+      "sha256Depois": "c5cb7126ce5b9a92155f56692f4633146a47ac84aa6ebf62dc1f1d2bc6232a48",
+      "igual": true
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\blender\\pbr_metals.py",
+      "sha256Antes": "00c322895a3a23b9556d161b3b4d7f9b0feaa32fb008ae039a40b744fdc562a2",
+      "sha256Depois": "5a5e09ed577dd288e581e2d139b0fc88a0ad7d98cd6afbb387d496c3a6fd5030",
+      "igual": false
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\blender\\process_flange.py",
+      "sha256Antes": "a3ab8b5e2b3bfad277a067df6f6eef95b6bf11d628549bf4f9143b83815d8828",
+      "sha256Depois": "a3ab8b5e2b3bfad277a067df6f6eef95b6bf11d628549bf4f9143b83815d8828",
+      "igual": true
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\blender\\process_valve.py",
+      "sha256Antes": "f595414bd6df1c4a2622a0e5d2b10c04bfb812f4b539e2e37972e2874b7b5045",
+      "sha256Depois": "f595414bd6df1c4a2622a0e5d2b10c04bfb812f4b539e2e37972e2874b7b5045",
+      "igual": true
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\blender\\studio_render.py",
+      "sha256Antes": "5aab13da2631e211e1aa7fcd870afee5c128e986ccde09aa07cebb0a06c82284",
+      "sha256Depois": "5aab13da2631e211e1aa7fcd870afee5c128e986ccde09aa07cebb0a06c82284",
+      "igual": true
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\blender\\valve_materials.py",
+      "sha256Antes": "70cf99b60a5ba53d214a0fae9113a1cd20304f22a5c1d162833019a91ada7323",
+      "sha256Depois": "70cf99b60a5ba53d214a0fae9113a1cd20304f22a5c1d162833019a91ada7323",
+      "igual": true
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\blender\\valve_parts_builder.py",
+      "sha256Antes": "6910ff36175665bf19f72af244d6e8377c56d9711398c88bd5a388eb9c87158c",
+      "sha256Depois": "6910ff36175665bf19f72af244d6e8377c56d9711398c88bd5a388eb9c87158c",
+      "igual": true
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\experiments\\exp1_artistic_model.py",
+      "sha256Antes": "31d810d5553c79c92c6f9f7b815258728de527ff6414d82e03845f05c0c06887",
+      "sha256Depois": "31d810d5553c79c92c6f9f7b815258728de527ff6414d82e03845f05c0c06887",
+      "igual": true
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\experiments\\exp2_industrial_cad.py",
+      "sha256Antes": "08557f36b69b72aceff0449d4063c8152c8c2d46ba4d27a3948316025e6154d5",
+      "sha256Depois": "08557f36b69b72aceff0449d4063c8152c8c2d46ba4d27a3948316025e6154d5",
+      "igual": true
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\experiments\\exp3_valve_upgrade.py",
+      "sha256Antes": "a1e63ac2c1103fc4962931a95752107d6c44101f5313dcfba4ffe33f192a9ae7",
+      "sha256Depois": "a1e63ac2c1103fc4962931a95752107d6c44101f5313dcfba4ffe33f192a9ae7",
+      "igual": true
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\experiments\\pbr_library_loader.py",
+      "sha256Antes": "a0045833edab3ed1a43fe603a3480b95d70ff8350a801a2b268b38d5ef775e60",
+      "sha256Depois": "a0045833edab3ed1a43fe603a3480b95d70ff8350a801a2b268b38d5ef775e60",
+      "igual": true
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\experiments\\studio_lighting_pro.py",
+      "sha256Antes": "5fa8c2208bbb6d40514c89bb0ddce88fe78fe8e0077b93639bf6efb96f0b81b9",
+      "sha256Depois": "5fa8c2208bbb6d40514c89bb0ddce88fe78fe8e0077b93639bf6efb96f0b81b9",
+      "igual": true
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\freecad\\config_loader.py",
+      "sha256Antes": "4bfc3d710de09d8dcdd8fa3f0d508b5d5a7d5ce66b3d74093f4e4cb459ba0aa8",
+      "sha256Depois": "4bfc3d710de09d8dcdd8fa3f0d508b5d5a7d5ce66b3d74093f4e4cb459ba0aa8",
+      "igual": true
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\freecad\\export_flange.py",
+      "sha256Antes": "694ab89f744ca1b01cf3ee4836e4ff2b1114baf991ce888ef3027bb4b4ff21d9",
+      "sha256Depois": "694ab89f744ca1b01cf3ee4836e4ff2b1114baf991ce888ef3027bb4b4ff21d9",
+      "igual": true
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\freecad\\export_valve.py",
+      "sha256Antes": "06d586cfca610ef5cbd5a61e53da27881bb77d241445bacadfd93d3bcd2df78d",
+      "sha256Depois": "06d586cfca610ef5cbd5a61e53da27881bb77d241445bacadfd93d3bcd2df78d",
+      "igual": true
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\freecad\\flange_builder.py",
+      "sha256Antes": "c741bb3c3f78f360858cc3038aab4ffa1adb750dfc0042cf0f11b48f5bdcc562",
+      "sha256Depois": "c741bb3c3f78f360858cc3038aab4ffa1adb750dfc0042cf0f11b48f5bdcc562",
+      "igual": true
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\freecad\\valve_builder.py",
+      "sha256Antes": "b7f673eaadaa86b6945445e9144c825c2d7c6d2e79beef661f0f8c2110b7ce2e",
+      "sha256Depois": "b7f673eaadaa86b6945445e9144c825c2d7c6d2e79beef661f0f8c2110b7ce2e",
+      "igual": true
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\run_pipeline.py",
+      "sha256Antes": "3bbfaded0344e4d420c90ba4f26a3b9229456b7b74bac03e55d951ed3c167f37",
+      "sha256Depois": "3bbfaded0344e4d420c90ba4f26a3b9229456b7b74bac03e55d951ed3c167f37",
+      "igual": true
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\validation\\capture_fase_a_compare.mjs",
+      "sha256Antes": "7c6e0891bb589a8a1bc81115df94d7af70941793d01992dc8028c66eb73321e9",
+      "sha256Depois": "7c6e0891bb589a8a1bc81115df94d7af70941793d01992dc8028c66eb73321e9",
+      "igual": true
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\validation\\compare_valve_pipelines.py",
+      "sha256Antes": "8da5007b5c5ec638b94c54f7e0e6476b1c7865d9bec4edfe0f1f05062756d982",
+      "sha256Depois": "8da5007b5c5ec638b94c54f7e0e6476b1c7865d9bec4edfe0f1f05062756d982",
+      "igual": true
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\validation\\mcp_stdio_client.py",
+      "sha256Antes": "22fbbf958728e966ed554ead2e41698cfcf958ef7bd0e995c290eb75883fff35",
+      "sha256Depois": "22fbbf958728e966ed554ead2e41698cfcf958ef7bd0e995c290eb75883fff35",
+      "igual": true
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\validation\\record_experience_video.mjs",
+      "sha256Antes": "ba0659ac6e0db60b49d38865c692f3dd9e29b455f865bdcaea533fd9a0001ab2",
+      "sha256Depois": "ba0659ac6e0db60b49d38865c692f3dd9e29b455f865bdcaea533fd9a0001ab2",
+      "igual": true
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\validation\\validate_blender_mcp.py",
+      "sha256Antes": "b5e4d9bf69df7147ee8e26a804106ed412dd1f51215cc7cdf3429fc711253715",
+      "sha256Depois": "b5e4d9bf69df7147ee8e26a804106ed412dd1f51215cc7cdf3429fc711253715",
+      "igual": true
+    },
+    {
+      "arquivo": "3d-toolchain\\scripts\\validation\\validate_glb.py",
+      "sha256Antes": "4a11733d51280572988bc8bc5a5a639e0dd128ba7d6f417e4eb1c9feb98fe560",
+      "sha256Depois": "4a11733d51280572988bc8bc5a5a639e0dd128ba7d6f417e4eb1c9feb98fe560",
+      "igual": true
+    },
+    {
+      "arquivo": "3d-toolchain\\configs\\flange-demo.json",
+      "sha256Antes": "bffe86618e644659ac8c8fcaf019ec034c49f4d7eccdf027a457d4d7d1322c92",
+      "sha256Depois": "bffe86618e644659ac8c8fcaf019ec034c49f4d7eccdf027a457d4d7d1322c92",
+      "igual": true
+    },
+    {
+      "arquivo": "3d-toolchain\\configs\\valve-demo.json",
+      "sha256Antes": "ffd1ef736f86319cfcf47cb732e8e6b0e8056655119706663df538bce88c4ee0",
+      "sha256Depois": "ffd1ef736f86319cfcf47cb732e8e6b0e8056655119706663df538bce88c4ee0",
+      "igual": true
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\00-RESUMO-EXECUTIVO.md",
+      "sha256Antes": "f3c37d4bf2efb575b044631fdcc7729e6ee461e77a4edcf2edfc9286e3ac9796",
+      "sha256Depois": "f3c37d4bf2efb575b044631fdcc7729e6ee461e77a4edcf2edfc9286e3ac9796",
+      "igual": true
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\01-ARQUITETURA-REAL.md",
+      "sha256Antes": "bd54c4024c31c66045f6d20472547d44b8e67c79b1ba58891d8037594828d5cb",
+      "sha256Depois": "bd54c4024c31c66045f6d20472547d44b8e67c79b1ba58891d8037594828d5cb",
+      "igual": true
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\02-AUDITORIA-CAD-BLENDER.md",
+      "sha256Antes": "5b3994852c938041bf41528c2c8f31fca0031d693b55456cb122fcb8b4234c4d",
+      "sha256Depois": "5b3994852c938041bf41528c2c8f31fca0031d693b55456cb122fcb8b4234c4d",
+      "igual": true
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\03-AUDITORIA-GLB.md",
+      "sha256Antes": "1fd33fb9c420c82411114c82ecd4d85b47ddaa0a28e6fd97f47e4765964919e1",
+      "sha256Depois": "1fd33fb9c420c82411114c82ecd4d85b47ddaa0a28e6fd97f47e4765964919e1",
+      "igual": true
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\04-AUDITORIA-MATERIAIS-PBR.md",
+      "sha256Antes": "fb2ddec00b19cc2f045a4aab4e9a50cb9ba0234d4c2f94dd1cd057197e6dc2ff",
+      "sha256Depois": "fb2ddec00b19cc2f045a4aab4e9a50cb9ba0234d4c2f94dd1cd057197e6dc2ff",
+      "igual": true
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\05-AUDITORIA-WEBGL.md",
+      "sha256Antes": "da5da906d78c2837dc033b726d0f4d32c6d548a2250ac4a4546d9b519c4d696c",
+      "sha256Depois": "da5da906d78c2837dc033b726d0f4d32c6d548a2250ac4a4546d9b519c4d696c",
+      "igual": true
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\06-AUDITORIA-ENGINE.md",
+      "sha256Antes": "d1c9a74a3374bb2cbb81d6f34289bed8e4b75609afdda589b0c766d41cbbe643",
+      "sha256Depois": "d1c9a74a3374bb2cbb81d6f34289bed8e4b75609afdda589b0c766d41cbbe643",
+      "igual": true
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\07-AUDITORIA-VISUAL.md",
+      "sha256Antes": "5e9f9b04be7ea31a02b221a61b135eee59ff044b37eae62890dd28eb4d262dd3",
+      "sha256Depois": "5e9f9b04be7ea31a02b221a61b135eee59ff044b37eae62890dd28eb4d262dd3",
+      "igual": true
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\08-CAUSAS-RAIZ.md",
+      "sha256Antes": "98a96f2e61ffb046b0a48afbb9d4895bcdacd598f4a345f12b32379a94940d5e",
+      "sha256Depois": "98a96f2e61ffb046b0a48afbb9d4895bcdacd598f4a345f12b32379a94940d5e",
+      "igual": true
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\09-PLANO-DE-OTIMIZACAO.md",
+      "sha256Antes": "7b49ed69fe916e862ef28e6b56e58d86107745574243402dcb18164e7b7b7467",
+      "sha256Depois": "7b49ed69fe916e862ef28e6b56e58d86107745574243402dcb18164e7b7b7467",
+      "igual": true
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\10-AUDITORIA-VFX.md",
+      "sha256Antes": "896dfeeaec048502b072f965afe755e71ee21767806867790f328467308b8672",
+      "sha256Depois": "896dfeeaec048502b072f965afe755e71ee21767806867790f328467308b8672",
+      "igual": true
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\11-AUDITORIA-ASSETS.md",
+      "sha256Antes": "8cd060baa47a9101d55e892364b5cebd6802cd424afbb75e4238e89fe9ae1ef2",
+      "sha256Depois": "8cd060baa47a9101d55e892364b5cebd6802cd424afbb75e4238e89fe9ae1ef2",
+      "igual": true
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\12-ESTRATEGIA-MULTIAGENTE.md",
+      "sha256Antes": "713ff0b8b99e36c077b96a740e79db108685e96d7ccbb3ad816ffa37c08cb4b0",
+      "sha256Depois": "713ff0b8b99e36c077b96a740e79db108685e96d7ccbb3ad816ffa37c08cb4b0",
+      "igual": true
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\13-MCPS-RECOMENDADOS.md",
+      "sha256Antes": "70d80d09c9ca654d93a13207fb0c78430d869c085c93d4d105c622d2c9e0f154",
+      "sha256Depois": "70d80d09c9ca654d93a13207fb0c78430d869c085c93d4d105c622d2c9e0f154",
+      "igual": true
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\14-PLANO-MISSAO-03-1B.md",
+      "sha256Antes": "7329a428e6a8235fc2900581e3421fe45bff62aff9c83d2c75c95c7218c86e0a",
+      "sha256Depois": "7329a428e6a8235fc2900581e3421fe45bff62aff9c83d2c75c95c7218c86e0a",
+      "igual": true
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\15-LIMITACOES-E-PENDENCIAS.md",
+      "sha256Antes": "3df44191dd6a4c38de6d4f48dfd97327c0d08b3c693a43b769c3fbc9e10398fc",
+      "sha256Depois": "3df44191dd6a4c38de6d4f48dfd97327c0d08b3c693a43b769c3fbc9e10398fc",
+      "igual": true
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\analise-glb.json",
+      "sha256Antes": "470d9c3db4ffe5961da9e06f3beba2c436a8e1597eab1354574341cefafa7330",
+      "sha256Depois": "470d9c3db4ffe5961da9e06f3beba2c436a8e1597eab1354574341cefafa7330",
+      "igual": true
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\dados\\blender-exp1-camera-01.json",
+      "sha256Antes": "b8091aee2e5f281fdcc36332b5ae03fe5b58cb76abf483bbb53a07411d533c67",
+      "sha256Depois": "b8091aee2e5f281fdcc36332b5ae03fe5b58cb76abf483bbb53a07411d533c67",
+      "igual": true
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\dados\\blender-exp2-generant-4gdr500b.json",
+      "sha256Antes": "9510b87224927a4061831474fe3eff9e35281c67a1b1c2778821300c40258a81",
+      "sha256Depois": "9510b87224927a4061831474fe3eff9e35281c67a1b1c2778821300c40258a81",
+      "igual": true
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\dados\\blender-exp3-valve-upgraded.json",
+      "sha256Antes": "1a4c369c841a88109f076292a2506d22d83ee9d96d4a8bfb6cac7fd107513a74",
+      "sha256Depois": "1a4c369c841a88109f076292a2506d22d83ee9d96d4a8bfb6cac7fd107513a74",
+      "igual": true
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\dados\\blender-valve-demo.json",
+      "sha256Antes": "da6e54ff4525255d637c0d260d912938bc1103bb8fba509f9dd9d01f54c7b789",
+      "sha256Depois": "da6e54ff4525255d637c0d260d912938bc1103bb8fba509f9dd9d01f54c7b789",
+      "igual": true
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\dados\\estatisticas-imagens.json",
+      "sha256Antes": "edf6632bb66655f0981c7353b63eba0b3f981c15dd952a0a930eafa69fc67159",
+      "sha256Depois": "edf6632bb66655f0981c7353b63eba0b3f981c15dd952a0a930eafa69fc67159",
+      "igual": true
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\dados\\qualidade-geometrica.json",
+      "sha256Antes": "2106e58f35f3f6859fdbbf903e3b0f77873efd68d6f971f624fa3d4a44a191dc",
+      "sha256Depois": "2106e58f35f3f6859fdbbf903e3b0f77873efd68d6f971f624fa3d4a44a191dc",
+      "igual": true
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\dados\\teste-compressao.json",
+      "sha256Antes": "85da8881e87857ff4272ca515ac57ac078d4cab6e6ba6992b8dffe04cc843038",
+      "sha256Depois": "85da8881e87857ff4272ca515ac57ac078d4cab6e6ba6992b8dffe04cc843038",
+      "igual": true
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\inventario.json",
+      "sha256Antes": "3b5622c16c36a9aa2753dd246953fcbc8b4d555e57e76161d3d077ba738a4cc2",
+      "sha256Depois": "3b5622c16c36a9aa2753dd246953fcbc8b4d555e57e76161d3d077ba738a4cc2",
+      "igual": true
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\matriz-prioridades.csv",
+      "sha256Antes": "8d13fce256adb365ec2b649a622e908ddc1f83c5d6ce2c7a8f16b4618b12b5ac",
+      "sha256Depois": "8d13fce256adb365ec2b649a622e908ddc1f83c5d6ce2c7a8f16b4618b12b5ac",
+      "igual": true
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\matriz-problemas.csv",
+      "sha256Antes": "e8529c58c772265b7f8f97fb8b66e2ad3b87d6e15d52da7d9bbb6dfc860edaa3",
+      "sha256Depois": "e8529c58c772265b7f8f97fb8b66e2ad3b87d6e15d52da7d9bbb6dfc860edaa3",
+      "igual": true
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\scripts\\analyze_glb.mjs",
+      "sha256Antes": "f92bb50e74795218d8c2c66ae5efea5fa7a7d6cf6fc2ee999b6b151145b13eb4",
+      "sha256Depois": "f92bb50e74795218d8c2c66ae5efea5fa7a7d6cf6fc2ee999b6b151145b13eb4",
+      "igual": true
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\scripts\\blender_inspect.py",
+      "sha256Antes": "f2e0bfeb9ae1dc31b9bb28fdf55489e1dcf3b865c685911343f3ea7067d04dd5",
+      "sha256Depois": "f2e0bfeb9ae1dc31b9bb28fdf55489e1dcf3b865c685911343f3ea7067d04dd5",
+      "igual": true
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\scripts\\blender_test_pixels_colorspace.py",
+      "sha256Antes": "8e74bca86633f770277417a065e217acf8cc523cf18f682df75d0a4073549469",
+      "sha256Depois": "8e74bca86633f770277417a065e217acf8cc523cf18f682df75d0a4073549469",
+      "igual": true
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\scripts\\geometry_quality.mjs",
+      "sha256Antes": "8c40d61ddc15f3a42160860df45688571ad0f2065effc1799bdfc439303461a4",
+      "sha256Depois": "8c40d61ddc15f3a42160860df45688571ad0f2065effc1799bdfc439303461a4",
+      "igual": true
+    },
+    {
+      "arquivo": "docs\\auditoria-claude-03-1b\\scripts\\image_stats.mjs",
+      "sha256Antes": "132aff7836e191037e1e1e8adc7cf099a575a6a42c546234c2d1ba0239e13f79",
+      "sha256Depois": "132aff7836e191037e1e1e8adc7cf099a575a6a42c546234c2d1ba0239e13f79",
+      "igual": true
+    }
+  ],
+  "arquivosNovosNosCaminhosProtegidos": 5
+}

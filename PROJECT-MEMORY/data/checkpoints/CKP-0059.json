@@ -1,0 +1,75 @@
+{
+  "id": "CKP-0059",
+  "mission": "M-F3.4A",
+  "agent": "Claude Code",
+  "at": "2026-12-18T09:10:35-03:00",
+  "kind": "MANUAL",
+  "step": "Grupos 1-5 implementados: engine/product (framing, productPose, progressDriver, StageCamera, ProductStage, EnvWarmup, useSafeInsets), trajetorias e compositor unico no lab-vitaminas, gaveta mobile, materiais sem recriacao, sombra dinamica, vidro/agua",
+  "done": [
+    "typecheck PASS",
+    "check:lines PASS",
+    "test:unit 14/14",
+    "next build PASS"
+  ],
+  "pending": [
+    "regressao Playwright 6 resolucoes",
+    "desempenho",
+    "auditoria pos",
+    "relatorio e memoria"
+  ],
+  "tests": [],
+  "resumePoint": "Build de producao em next start :3140; rodar tests/regressao-f3 (framing, mobile, ciclos x2, desempenho gpu/swiftshader) e corrigir falhas; depois auditoria pos-implementacao em docs/missao-f3-4a-correcoes",
+  "notes": "",
+  "activeWork": [
+    "WRK-0017"
+  ],
+  "memoryRevision": 334,
+  "dataHash": "b3a54211bea75c4c",
+  "files": [
+    {
+      "path": "premium-react-engine/src/engine/product",
+      "exists": true,
+      "kind": "dir",
+      "files": 7,
+      "sha256": "d914eaca1ba38a0fa20e6a0a7fe60955c4f02c94dcd00a3d6616ac800c355eec"
+    },
+    {
+      "path": "premium-react-engine/src/components/lab-vitaminas",
+      "exists": true,
+      "kind": "dir",
+      "files": 13,
+      "sha256": "3246f6f582a2120f016c5425025579e6a4c09176081b976d7a23bbdf6aacc870"
+    },
+    {
+      "path": "premium-react-engine/src/app/lab/vitaminas/page.tsx",
+      "exists": true,
+      "kind": "file",
+      "bytes": 8881,
+      "sha256": "88870405d917632c98052499f9b8580fa03e0fbf65c57661a2f1c62fc5f05cbd"
+    },
+    {
+      "path": "premium-react-engine/tests/regressao-f3",
+      "exists": true,
+      "kind": "dir",
+      "files": 10,
+      "sha256": "5c171e0b551aeb5cc2251de1d41aa69bc3f56f801c7ef18ac9812341c0e63298"
+    },
+    {
+      "path": "premium-react-engine/tests/unit/product.test.mjs",
+      "exists": true,
+      "kind": "file",
+      "bytes": 7187,
+      "sha256": "488543b24c399f40b213627c2260b1a6b5ee7fbbb3dd0f1491dd01e5c2b7715b"
+    },
+    {
+      "path": "premium-react-engine/package.json",
+      "exists": true,
+      "kind": "file",
+      "bytes": 1756,
+      "sha256": "15ee3dbeadd55d9e5be3a79055069dfd80226f22a41a90c7da6e8c2b0dc4264f"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-18T09:10:41-03:00",
+  "updatedBy": "Claude Code"
+}

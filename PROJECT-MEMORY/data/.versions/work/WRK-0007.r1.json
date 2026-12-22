@@ -1,0 +1,17 @@
+{
+  "id": "WRK-0007",
+  "agent": "Antigravity",
+  "mission": "M-F1",
+  "startedAt": "2026-12-17T09:33:17-03:00",
+  "authorizedPaths": [
+    "premium-react-engine/",
+    "docs/missao-f1-estabilizacao-fizzi/"
+  ],
+  "responsibilities": "",
+  "dependencies": [],
+  "status": "ATIVO",
+  "source": "registrado pela CLI",
+  "rev": 1,
+  "updatedAt": "2026-12-17T09:33:17-03:00",
+  "updatedBy": "Antigravity"
+}

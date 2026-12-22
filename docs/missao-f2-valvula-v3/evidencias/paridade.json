@@ -1,0 +1,408 @@
+{
+ "conjunto": {
+  "Mat_Inox_CF8_Fundido": {
+   "px": 14361,
+   "lumWeb": 0.2697,
+   "lumCycles": 0.3007,
+   "difLumPct": -10.29,
+   "dE00media": 2.47,
+   "dE00mediana": 0.5,
+   "dE00albedo": 0.12,
+   "roughWeb": 0.317,
+   "roughCycles": 0.318
+  },
+  "Mat_Inox_TP321": {
+   "px": 14653,
+   "lumWeb": 0.1805,
+   "lumCycles": 0.139,
+   "difLumPct": 29.9,
+   "dE00media": 5.57,
+   "dE00mediana": 11.07,
+   "dE00albedo": 0.03,
+   "roughWeb": 0.181,
+   "roughCycles": 0.182
+  },
+  "Mat_Inox_Polido": {
+   "px": 1308,
+   "lumWeb": 0.3082,
+   "lumCycles": 0.252,
+   "difLumPct": 22.27,
+   "dE00media": 6.12,
+   "dE00mediana": 15.44,
+   "dE00albedo": 0.03,
+   "roughWeb": 0.18,
+   "roughCycles": 0.182
+  },
+  "Mat_Bronze_Castelo": {
+   "px": 3111,
+   "lumWeb": 0.1323,
+   "lumCycles": 0.1396,
+   "difLumPct": -5.19,
+   "dE00media": 1.03,
+   "dE00mediana": 0.75,
+   "dE00albedo": 0.08,
+   "roughWeb": 0.318,
+   "roughCycles": 0.318
+  },
+  "Mat_Latao_Usinado": {
+   "px": 1114,
+   "lumWeb": 0.1082,
+   "lumCycles": 0.1199,
+   "difLumPct": -9.74,
+   "dE00media": 1.89,
+   "dE00mediana": 2.83,
+   "dE00albedo": 0.08,
+   "roughWeb": 0.318,
+   "roughCycles": 0.318
+  },
+  "Mat_Aluminio_Criogenico": {
+   "px": 3027,
+   "lumWeb": 0.3749,
+   "lumCycles": 0.3293,
+   "difLumPct": 13.86,
+   "dE00media": 3.03,
+   "dE00mediana": 3.13,
+   "dE00albedo": 0.02,
+   "roughWeb": 0.319,
+   "roughCycles": 0.32
+  },
+  "Cromo": {
+   "px": 6144,
+   "lumWeb": 0.7081,
+   "lumCycles": 0.6543,
+   "difLumPct": 8.22,
+   "dE00media": 1.75,
+   "dE00mediana": 4.74,
+   "dE00albedo": 0.0,
+   "roughWeb": 0.0,
+   "roughCycles": 0.0
+  },
+  "Cinza": {
+   "px": 6260,
+   "lumWeb": 0.1862,
+   "lumCycles": 0.1804,
+   "difLumPct": 3.21,
+   "dE00media": 0.69,
+   "dE00mediana": 0.79,
+   "dE00albedo": 0.0,
+   "roughWeb": 1.0,
+   "roughCycles": 1.0
+  }
+ },
+ "castelo": {
+  "Mat_Inox_CF8_Fundido": {
+   "px": 223616,
+   "lumWeb": 0.3803,
+   "lumCycles": 0.4387,
+   "difLumPct": -13.31,
+   "dE00media": 3.17,
+   "dE00mediana": 1.02,
+   "dE00albedo": 0.49,
+   "roughWeb": 0.318,
+   "roughCycles": 0.318
+  },
+  "Mat_Inox_TP321": {
+   "px": 50530,
+   "lumWeb": 0.2366,
+   "lumCycles": 0.2,
+   "difLumPct": 18.31,
+   "dE00media": 3.95,
+   "dE00mediana": 6.04,
+   "dE00albedo": 0.04,
+   "roughWeb": 0.182,
+   "roughCycles": 0.182
+  },
+  "Mat_Inox_Polido": {
+   "px": 42766,
+   "lumWeb": 0.2998,
+   "lumCycles": 0.2757,
+   "difLumPct": 8.74,
+   "dE00media": 4.99,
+   "dE00mediana": 9.9,
+   "dE00albedo": 0.05,
+   "roughWeb": 0.182,
+   "roughCycles": 0.182
+  },
+  "Mat_Bronze_Castelo": {
+   "px": 114090,
+   "lumWeb": 0.1365,
+   "lumCycles": 0.1434,
+   "difLumPct": -4.79,
+   "dE00media": 1.01,
+   "dE00mediana": 2.47,
+   "dE00albedo": 0.06,
+   "roughWeb": 0.318,
+   "roughCycles": 0.318
+  },
+  "Cromo": {
+   "px": 25320,
+   "lumWeb": 0.7423,
+   "lumCycles": 0.6785,
+   "difLumPct": 9.4,
+   "dE00media": 2.0,
+   "dE00mediana": 9.09,
+   "dE00albedo": 0.0,
+   "roughWeb": 0.0,
+   "roughCycles": 0.0
+  },
+  "Cinza": {
+   "px": 26869,
+   "lumWeb": 0.1603,
+   "lumCycles": 0.1547,
+   "difLumPct": 3.57,
+   "dE00media": 0.71,
+   "dE00mediana": 0.59,
+   "dE00albedo": 0.0,
+   "roughWeb": 1.0,
+   "roughCycles": 1.0
+  }
+ },
+ "corte": {
+  "Mat_Inox_CF8_Fundido": {
+   "px": 276211,
+   "lumWeb": 0.1765,
+   "lumCycles": 0.0843,
+   "difLumPct": 109.39,
+   "dE00media": 12.88,
+   "dE00mediana": 4.28,
+   "dE00albedo": 0.44,
+   "roughWeb": 0.318,
+   "roughCycles": 0.318
+  },
+  "Mat_Inox_Usinado": {
+   "px": 10205,
+   "lumWeb": 0.1897,
+   "lumCycles": 0.1808,
+   "difLumPct": 4.9,
+   "dE00media": 1.47,
+   "dE00mediana": 5.81,
+   "dE00albedo": 0.03,
+   "roughWeb": 0.181,
+   "roughCycles": 0.182
+  },
+  "Mat_Inox_Polido": {
+   "px": 24129,
+   "lumWeb": 0.4425,
+   "lumCycles": 0.2395,
+   "difLumPct": 84.81,
+   "dE00media": 13.68,
+   "dE00mediana": 22.13,
+   "dE00albedo": 0.03,
+   "roughWeb": 0.182,
+   "roughCycles": 0.182
+  },
+  "Mat_Bronze_Castelo": {
+   "px": 80889,
+   "lumWeb": 0.1486,
+   "lumCycles": 0.1081,
+   "difLumPct": 37.49,
+   "dE00media": 5.7,
+   "dE00mediana": 2.04,
+   "dE00albedo": 0.09,
+   "roughWeb": 0.318,
+   "roughCycles": 0.318
+  },
+  "Mat_Latao_Usinado": {
+   "px": 37144,
+   "lumWeb": 0.1442,
+   "lumCycles": 0.1077,
+   "difLumPct": 33.82,
+   "dE00media": 5.18,
+   "dE00mediana": 4.06,
+   "dE00albedo": 0.08,
+   "roughWeb": 0.318,
+   "roughCycles": 0.318
+  },
+  "Mat_PTFE_Natural": {
+   "px": 3243,
+   "lumWeb": 0.685,
+   "lumCycles": 0.0768,
+   "difLumPct": 792.02,
+   "dE00media": 47.11,
+   "dE00mediana": 45.67,
+   "dE00albedo": 0.01,
+   "roughWeb": 0.459,
+   "roughCycles": 0.459
+  },
+  "Mat_PTFE_Carbono": {
+   "px": 547,
+   "lumWeb": 0.0504,
+   "lumCycles": 0.047,
+   "difLumPct": 7.25,
+   "dE00media": 0.74,
+   "dE00mediana": 0.76,
+   "dE00albedo": 0.05,
+   "roughWeb": 0.557,
+   "roughCycles": 0.557
+  },
+  "Cromo": {
+   "px": 14327,
+   "lumWeb": 0.7116,
+   "lumCycles": 0.5133,
+   "difLumPct": 38.61,
+   "dE00media": 7.38,
+   "dE00mediana": 19.88,
+   "dE00albedo": 0.0,
+   "roughWeb": 0.0,
+   "roughCycles": 0.0
+  },
+  "Cinza": {
+   "px": 15505,
+   "lumWeb": 0.1363,
+   "lumCycles": 0.1103,
+   "difLumPct": 23.48,
+   "dE00media": 3.65,
+   "dE00mediana": 2.85,
+   "dE00albedo": 0.0,
+   "roughWeb": 1.0,
+   "roughCycles": 1.0
+  }
+ },
+ "extensao": {
+  "Mat_Inox_TP321": {
+   "px": 329523,
+   "lumWeb": 0.2239,
+   "lumCycles": 0.1921,
+   "difLumPct": 16.52,
+   "dE00media": 3.63,
+   "dE00mediana": 7.28,
+   "dE00albedo": 0.05,
+   "roughWeb": 0.182,
+   "roughCycles": 0.182
+  }
+ },
+ "amostras": {
+  "Mat_Inox_CF8_Fundido": {
+   "px": 27070,
+   "lumWeb": 0.4115,
+   "lumCycles": 0.41,
+   "difLumPct": 0.36,
+   "dE00media": 0.7,
+   "dE00mediana": 3.24,
+   "dE00albedo": 0.1,
+   "roughWeb": 0.317,
+   "roughCycles": 0.318
+  },
+  "Mat_Inox_Usinado": {
+   "px": 26631,
+   "lumWeb": 0.5623,
+   "lumCycles": 0.4894,
+   "difLumPct": 14.91,
+   "dE00media": 3.09,
+   "dE00mediana": 9.85,
+   "dE00albedo": 0.04,
+   "roughWeb": 0.18,
+   "roughCycles": 0.182
+  },
+  "Mat_Inox_TP321": {
+   "px": 26370,
+   "lumWeb": 0.5607,
+   "lumCycles": 0.4916,
+   "difLumPct": 14.05,
+   "dE00media": 2.92,
+   "dE00mediana": 11.75,
+   "dE00albedo": 0.04,
+   "roughWeb": 0.18,
+   "roughCycles": 0.182
+  },
+  "Mat_Inox_Polido": {
+   "px": 26515,
+   "lumWeb": 0.5627,
+   "lumCycles": 0.4687,
+   "difLumPct": 20.04,
+   "dE00media": 4.06,
+   "dE00mediana": 17.71,
+   "dE00albedo": 0.03,
+   "roughWeb": 0.18,
+   "roughCycles": 0.182
+  },
+  "Mat_Bronze_Castelo": {
+   "px": 26937,
+   "lumWeb": 0.2154,
+   "lumCycles": 0.2165,
+   "difLumPct": -0.48,
+   "dE00media": 0.54,
+   "dE00mediana": 3.52,
+   "dE00albedo": 0.07,
+   "roughWeb": 0.318,
+   "roughCycles": 0.318
+  },
+  "Mat_Latao_Usinado": {
+   "px": 26795,
+   "lumWeb": 0.2177,
+   "lumCycles": 0.2414,
+   "difLumPct": -9.79,
+   "dE00media": 2.33,
+   "dE00mediana": 2.26,
+   "dE00albedo": 0.07,
+   "roughWeb": 0.318,
+   "roughCycles": 0.318
+  },
+  "Mat_Aluminio_Criogenico": {
+   "px": 26378,
+   "lumWeb": 0.5499,
+   "lumCycles": 0.5576,
+   "difLumPct": -1.37,
+   "dE00media": 0.73,
+   "dE00mediana": 1.18,
+   "dE00albedo": 0.03,
+   "roughWeb": 0.32,
+   "roughCycles": 0.32
+  },
+  "Mat_PTFE_Natural": {
+   "px": 26225,
+   "lumWeb": 0.6705,
+   "lumCycles": 0.6307,
+   "difLumPct": 6.32,
+   "dE00media": 1.37,
+   "dE00mediana": 0.42,
+   "dE00albedo": 0.02,
+   "roughWeb": 0.459,
+   "roughCycles": 0.459
+  },
+  "Mat_Grafite_PTFE": {
+   "px": 26373,
+   "lumWeb": 0.0514,
+   "lumCycles": 0.0533,
+   "difLumPct": -3.62,
+   "dE00media": 0.4,
+   "dE00mediana": 1.3,
+   "dE00albedo": 0.05,
+   "roughWeb": 0.557,
+   "roughCycles": 0.557
+  },
+  "Mat_PTFE_Carbono": {
+   "px": 26794,
+   "lumWeb": 0.0509,
+   "lumCycles": 0.0549,
+   "difLumPct": -7.43,
+   "dE00media": 0.89,
+   "dE00mediana": 0.71,
+   "dE00albedo": 0.05,
+   "roughWeb": 0.557,
+   "roughCycles": 0.557
+  },
+  "Cromo": {
+   "px": 24529,
+   "lumWeb": 0.7423,
+   "lumCycles": 0.7228,
+   "difLumPct": 2.69,
+   "dE00media": 0.59,
+   "dE00mediana": 1.66,
+   "dE00albedo": 0.0,
+   "roughWeb": 0.0,
+   "roughCycles": 0.0
+  },
+  "Cinza": {
+   "px": 24532,
+   "lumWeb": 0.1438,
+   "lumCycles": 0.1417,
+   "difLumPct": 1.44,
+   "dE00media": 0.27,
+   "dE00mediana": 0.24,
+   "dE00albedo": 0.0,
+   "roughWeb": 1.0,
+   "roughCycles": 1.0
+  }
+ }
+}

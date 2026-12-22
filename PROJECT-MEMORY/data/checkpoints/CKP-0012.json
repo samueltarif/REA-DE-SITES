@@ -1,0 +1,27 @@
+{
+  "id": "CKP-0012",
+  "mission": "M-00.1B",
+  "agent": "Claude Code",
+  "at": "2026-12-17T09:13:19-03:00",
+  "kind": "MANUAL",
+  "step": "encerramento",
+  "done": [
+    "mission finish",
+    "work finish WRK-0005",
+    "verificação compatível com pacote portátil"
+  ],
+  "pending": [],
+  "tests": [
+    "memória 61/61",
+    "verificadores 8/8"
+  ],
+  "resumePoint": "aguardar revisão humana de Samuel; não iniciar F1 nem outra missão",
+  "notes": "",
+  "activeWork": [],
+  "memoryRevision": 109,
+  "dataHash": "41e54d228149a21f",
+  "files": [],
+  "rev": 1,
+  "updatedAt": "2026-12-17T09:13:19-03:00",
+  "updatedBy": "Claude Code"
+}

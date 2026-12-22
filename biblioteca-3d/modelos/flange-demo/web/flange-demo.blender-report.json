@@ -1,0 +1,27 @@
+{
+  "modelId": "flange-demo",
+  "blenderVersion": "5.3.1",
+  "bounds": {
+    "widthM": 0.179996,
+    "depthM": 0.179998,
+    "heightM": 0.043,
+    "widthMm": 179.996,
+    "depthMm": 179.998,
+    "heightMm": 43.0
+  },
+  "vertexCount": 43960,
+  "triangleCount": 49522,
+  "objectCount": 4,
+  "materialNames": [
+    "Mat_Inox_Usinado",
+    "Mat_Inox_Escovado"
+  ],
+  "blendPath": "biblioteca-3d/modelos/flange-demo/source/flange-demo.blend",
+  "glbPath": "biblioteca-3d/modelos/flange-demo/web/flange-demo.glb",
+  "publicGlbPath": "premium-web-lab/public/models/flange-demo.glb",
+  "glbBytes": 2679252,
+  "renders": {
+    "hero": "docs/missao-02-5/evidencias/blender-render-flange-hero.png",
+    "macro": "docs/missao-02-5/evidencias/blender-render-flange-macro.png"
+  }
+}

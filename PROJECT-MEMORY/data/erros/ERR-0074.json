@@ -1,0 +1,57 @@
+{
+  "subcategory": null,
+  "tags": [
+    "git",
+    "backup",
+    "f3"
+  ],
+  "discoveredAt": "2026-12-18",
+  "originMission": null,
+  "identifiedInMission": "M-F3.4",
+  "discoveredBy": "Claude Code",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": null,
+  "fixedAt": null,
+  "fixedBy": null,
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": null,
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-18T08:32:12-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial"
+    }
+  ],
+  "fixEvidence": [],
+  "sourceLevel": null,
+  "id": "ERR-0074",
+  "title": "Trabalho F3.3/F3.4 do premium-react-engine sem checkpoint Git e fora de qualquer backup",
+  "category": "governanca",
+  "classification": "DEFEITO",
+  "status": "ABERTO",
+  "severity": "P1",
+  "symptoms": "git status: src/app/lab/vitaminas, src/components/lab-vitaminas, public/models e HDRIs nao rastreados; HEAD 34a0f04; backups da memoria e ZIPs nao contem o codigo",
+  "evidence": [
+    "D:\\REA SITES\\docs\\auditoria-f3-claude-code\\00-RELATORIO-AUDITORIA-F3.md"
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-18T08:32:12-03:00",
+  "updatedBy": "Claude Code"
+}

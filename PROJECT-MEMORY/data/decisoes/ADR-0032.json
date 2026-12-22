@@ -1,0 +1,28 @@
+{
+  "id": "ADR-0032",
+  "title": "Proposta artística do Site 01 (S. Tarif — Vitaminas em Gomas): Pureza, Prisma (recomendada) e Fluidez",
+  "topic": "f3-direcao-artistica-proposta",
+  "date": "2026-12-17",
+  "problem": "Escolher entre três direções artísticas distintas para o Site 01 preservando o Conceito F (Prata e Lavanda), marca única S. Tarif e 17 objetivos artísticos.",
+  "context": null,
+  "alternatives": null,
+  "criteria": null,
+  "decision": "Propostas produzidas na M-F3.1 (Figma 4iWekFTPd975IFQIJSBRrj + pranchas editáveis locais em docs/missao-f3-1-direcao-artistica/): (A) Pureza, (B) Prisma [recomendação técnica e visual do agente por realce máximo do cromo espelhado, vidro e gomas rubi com eficiência 3D], e (C) Fluidez. Permanece como PROPOSTA até escolha explícita de Samuel Tarif.",
+  "rationale": null,
+  "consequences": null,
+  "limitations": null,
+  "owner": "Antigravity",
+  "status": "PROPOSTA",
+  "evidence": "docs/missao-f3-1-direcao-artistica/00-RESUMO-EXECUTIVO.md e 02-PROPOSTAS-ARTISTICAS-A-B-C.md",
+  "supersedes": null,
+  "tags": [
+    "f3",
+    "direcao-artistica",
+    "proposta",
+    "figma"
+  ],
+  "sourceLevel": "PLANEJAMENTO",
+  "rev": 1,
+  "updatedAt": "2026-12-17T11:27:04-03:00",
+  "updatedBy": "Antigravity"
+}

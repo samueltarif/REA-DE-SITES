@@ -1,0 +1,222 @@
+{
+ "computador": {
+  "altura": 139.75,
+  "flange": 80.95,
+  "base_no_piso": -0.002,
+  "triangulos": 208260,
+  "pivos_no_eixo": {
+   "Parafuso_Regulagem": [
+    0.0,
+    0.0
+   ],
+   "Barra_T": [
+    0.0,
+    0.0
+   ],
+   "Mola_Regulagem": [
+    0.0,
+    0.0
+   ],
+   "Mola_Obturador": [
+    0.0,
+    0.0
+   ],
+   "Obturador": [
+    0.0,
+    0.0
+   ]
+  },
+  "arestas_abertas": {},
+  "normais_invertidas": [],
+  "cruzamentos": [],
+  "desvio_por_area_mm": {
+   "I_saliencia": {
+    "vertices": 810,
+    "max": 10.33
+   },
+   "II_ressalto": {
+    "vertices": 758,
+    "max": 1.43
+   },
+   "III_porta": {
+    "vertices": 1982,
+    "max": 1.93
+   }
+  },
+  "desvio_fora_das_areas_mm": {
+   "vertices": 20454,
+   "mediana": 0.0024,
+   "p99": 0.171,
+   "acima_0_2": 164
+  },
+  "desvio_cad_mm": {
+   "vertices": 24004,
+   "mediana": 0.0027,
+   "p95": 0.5965,
+   "p99": 6.014,
+   "max": 10.33,
+   "acima_0_2": 2607,
+   "onde": [
+    [
+     29.9,
+     3.0,
+     88.8,
+     10.33
+    ],
+    [
+     28.1,
+     -7.0,
+     88.3,
+     9.12
+    ],
+    [
+     26.9,
+     7.9,
+     87.2,
+     8.23
+    ],
+    [
+     29.8,
+     7.3,
+     83.1,
+     6.94
+    ],
+    [
+     -18.9,
+     0.2,
+     32.7,
+     6.24
+    ],
+    [
+     -19.0,
+     0.3,
+     32.2,
+     5.99
+    ],
+    [
+     19.0,
+     0.3,
+     32.9,
+     5.59
+    ],
+    [
+     30.5,
+     6.6,
+     64.3,
+     3.12
+    ]
+   ]
+  }
+ },
+ "celular": {
+  "altura": 139.75,
+  "flange": 80.95,
+  "base_no_piso": -0.002,
+  "triangulos": 95434,
+  "pivos_no_eixo": {
+   "Parafuso_Regulagem": [
+    0.0,
+    0.0
+   ],
+   "Barra_T": [
+    0.0,
+    0.0
+   ],
+   "Mola_Regulagem": [
+    0.0,
+    0.0
+   ],
+   "Mola_Obturador": [
+    0.0,
+    0.0
+   ],
+   "Obturador": [
+    0.0,
+    0.0
+   ]
+  },
+  "arestas_abertas": {
+   "Corpo": 4
+  },
+  "normais_invertidas": [],
+  "cruzamentos": [],
+  "desvio_por_area_mm": {
+   "I_saliencia": {
+    "vertices": 810,
+    "max": 10.37
+   },
+   "II_ressalto": {
+    "vertices": 758,
+    "max": 1.47
+   },
+   "III_porta": {
+    "vertices": 1982,
+    "max": 1.92
+   }
+  },
+  "desvio_fora_das_areas_mm": {
+   "vertices": 20454,
+   "mediana": 0.0024,
+   "p99": 0.176,
+   "acima_0_2": 164
+  },
+  "desvio_cad_mm": {
+   "vertices": 24004,
+   "mediana": 0.0043,
+   "p95": 0.6013,
+   "p99": 5.987,
+   "max": 10.37,
+   "acima_0_2": 2613,
+   "onde": [
+    [
+     29.9,
+     3.0,
+     88.8,
+     10.37
+    ],
+    [
+     28.1,
+     -7.0,
+     88.3,
+     9.18
+    ],
+    [
+     26.9,
+     7.9,
+     87.2,
+     8.27
+    ],
+    [
+     29.8,
+     -7.3,
+     83.1,
+     6.97
+    ],
+    [
+     -18.9,
+     0.2,
+     32.7,
+     6.21
+    ],
+    [
+     -19.0,
+     0.3,
+     32.2,
+     5.96
+    ],
+    [
+     19.0,
+     0.3,
+     32.9,
+     5.56
+    ],
+    [
+     30.5,
+     -6.6,
+     64.3,
+     3.1
+    ]
+   ]
+  }
+ }
+}

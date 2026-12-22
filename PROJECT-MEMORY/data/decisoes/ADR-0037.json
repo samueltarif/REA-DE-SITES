@@ -1,0 +1,31 @@
+{
+  "id": "ADR-0037",
+  "title": "Nova diretriz artistica universal de minimalismo e leveza para todos os proximos sites",
+  "topic": "Direcao artistica",
+  "date": "2026-12-21",
+  "problem": "Como consolidar a identidade visual clean, minimalista e leve para os proximos sites a partir do Site 02?",
+  "context": null,
+  "alternatives": null,
+  "criteria": null,
+  "decision": "Todos os proximos sites (Site 02+) adotam design clean/minimalista/sofisticado com fundos integrados discretos, transparencias elegantes, transicoes quase imperceptiveis, rodapes leves sem grandes faixas de degrade escuro, sem excesso de blur/cards/caixas/divisorias, com espacos negativos, pt-BR integral, marca S. Tarif e assinatura no rodape; sem alterar o Site 01.",
+  "rationale": null,
+  "consequences": null,
+  "limitations": null,
+  "owner": "Samuel Tarif",
+  "status": "ACEITA",
+  "evidence": "Samuel Tarif (2026-12-21, F4 §2): Registrar permanentemente para todos os proximos sites.",
+  "supersedes": null,
+  "tags": [],
+  "sourceLevel": "SAMUEL",
+  "rev": 2,
+  "updatedAt": "2026-12-21T10:55:46-03:00",
+  "updatedBy": "Antigravity",
+  "approvalId": "APR-0041",
+  "acceptedAt": "2026-12-21T10:55:46-03:00",
+  "previous": {
+    "status": "PROPOSTA",
+    "decision": "Todos os proximos sites (Site 02+) adotam design clean/minimalista/sofisticado com fundos integrados discretos, transparencias elegantes, transicoes quase imperceptiveis, rodapes leves sem grandes faixas de degrade escuro, sem excesso de blur/cards/caixas/divisorias, com espacos negativos, pt-BR integral, marca S. Tarif e assinatura no rodape; sem alterar o Site 01.",
+    "title": "Nova diretriz artistica universal de minimalismo e leveza para todos os proximos sites",
+    "owner": "Samuel Tarif"
+  }
+}

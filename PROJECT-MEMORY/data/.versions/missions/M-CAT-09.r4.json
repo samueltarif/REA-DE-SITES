@@ -1,0 +1,48 @@
+{
+  "id": "M-CAT-09",
+  "title": "Catalogo industrial, item 09: regulador Generant 4GDR-500B-V-C e laboratorio do catalogo",
+  "order": 5.3,
+  "state": "EM_EXECUCAO",
+  "objective": "Estudo 3D local do regulador e visualizador local reutilizavel, sem push, deploy ou integracao",
+  "sourceLevel": "PLANEJAMENTO",
+  "agents": [],
+  "historical": false,
+  "dependencies": [
+    "M-CAT-02"
+  ],
+  "evidence": [],
+  "conflicts": [],
+  "notes": "",
+  "preflightCategories": [],
+  "relatedErrors": [],
+  "approvalIds": [
+    "APR-0055"
+  ],
+  "humanReview": {
+    "status": "NAO_APLICAVEL"
+  },
+  "authorization": {
+    "status": "APROVADO",
+    "approvalId": "APR-0055"
+  },
+  "technical": {},
+  "rev": 4,
+  "updatedAt": "2026-12-22T12:04:02-03:00",
+  "updatedBy": "Claude Code",
+  "stateHistory": [
+    {
+      "from": "PLANEJADA",
+      "to": "AUTORIZADA",
+      "at": "2026-12-22T12:04:02-03:00",
+      "by": "Claude Code",
+      "note": "autorização registrada"
+    },
+    {
+      "from": "AUTORIZADA",
+      "to": "EM_EXECUCAO",
+      "at": "2026-12-22T12:04:02-03:00",
+      "by": "Claude Code",
+      "note": "início da execução"
+    }
+  ]
+}

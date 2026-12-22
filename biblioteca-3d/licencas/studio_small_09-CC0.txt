@@ -1,0 +1,7 @@
+Asset: studio_small_09
+Platform: Poly Haven HDRI
+License: CC0 1.0 Universal (Public Domain)
+License URL: https://polyhaven.com/license
+Source Page: https://polyhaven.com/a/studio_small_09
+
+Derivado (M-F3.7, 2026-12-18): studio_small_09_1k.hdr = redução 2048x1024 -> 1024x512 (OpenCV INTER_AREA) do arquivo CC0 acima, para o site /vitaminas. Mesma licença CC0.

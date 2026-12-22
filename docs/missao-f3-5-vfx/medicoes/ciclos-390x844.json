@@ -1,0 +1,312 @@
+{
+ "fails": [],
+ "R": {
+  "tag": "390x844",
+  "cycles": [
+   {
+    "cycle": 1,
+    "perturb": false,
+    "endFwd": 100,
+    "endRev": 0,
+    "nodes": 73,
+    "countMismatch": false,
+    "maxPos": 0,
+    "maxRot": 0,
+    "maxScale": 0,
+    "worst": ""
+   },
+   {
+    "cycle": 2,
+    "perturb": true,
+    "endFwd": 100,
+    "endRev": 0,
+    "nodes": 73,
+    "countMismatch": false,
+    "maxPos": 0,
+    "maxRot": 0,
+    "maxScale": 0,
+    "worst": ""
+   },
+   {
+    "cycle": 3,
+    "perturb": true,
+    "endFwd": 100,
+    "endRev": 0,
+    "nodes": 73,
+    "countMismatch": false,
+    "maxPos": 0,
+    "maxRot": 0,
+    "maxScale": 0,
+    "worst": ""
+   },
+   {
+    "cycle": 4,
+    "perturb": true,
+    "endFwd": 100,
+    "endRev": 0,
+    "nodes": 73,
+    "countMismatch": false,
+    "maxPos": 0,
+    "maxRot": 0,
+    "maxScale": 0,
+    "worst": ""
+   },
+   {
+    "cycle": 5,
+    "perturb": true,
+    "endFwd": 100,
+    "endRev": 0,
+    "nodes": 73,
+    "countMismatch": false,
+    "maxPos": 0,
+    "maxRot": 0,
+    "maxScale": 0,
+    "worst": ""
+   },
+   {
+    "cycle": 6,
+    "perturb": true,
+    "endFwd": 100,
+    "endRev": 0,
+    "nodes": 73,
+    "countMismatch": false,
+    "maxPos": 0,
+    "maxRot": 0,
+    "maxScale": 0,
+    "worst": ""
+   },
+   {
+    "cycle": 7,
+    "perturb": true,
+    "endFwd": 100,
+    "endRev": 0,
+    "nodes": 73,
+    "countMismatch": false,
+    "maxPos": 0,
+    "maxRot": 0,
+    "maxScale": 0,
+    "worst": ""
+   },
+   {
+    "cycle": 8,
+    "perturb": false,
+    "endFwd": 100,
+    "endRev": 0,
+    "nodes": 73,
+    "countMismatch": false,
+    "maxPos": 0,
+    "maxRot": 0,
+    "maxScale": 0,
+    "worst": ""
+   },
+   {
+    "cycle": 9,
+    "perturb": false,
+    "endFwd": 100,
+    "endRev": 0,
+    "nodes": 73,
+    "countMismatch": false,
+    "maxPos": 0,
+    "maxRot": 0,
+    "maxScale": 0,
+    "worst": ""
+   },
+   {
+    "cycle": 10,
+    "perturb": false,
+    "endFwd": 100,
+    "endRev": 0,
+    "nodes": 73,
+    "countMismatch": false,
+    "maxPos": 0,
+    "maxRot": 0,
+    "maxScale": 0,
+    "worst": ""
+   }
+  ],
+  "probes": {
+   "replayAfterEnd": 21,
+   "originalModel": "Mobile",
+   "switchModel": {
+    "before": 40,
+    "after": 40,
+    "frame": {
+     "ndc": {
+      "top": 0.772,
+      "bottom": 0.265,
+      "left": -0.4,
+      "right": 0.477,
+      "lidTop": 0.737
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.283,
+     "gumTopY": 1.95,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0.09,
+     "rootTilt": 0,
+     "cam": [
+      0.032,
+      1.104,
+      13.607
+     ],
+     "target": [
+      0.032,
+      0.987,
+      -0.051
+     ],
+     "camDist": 13.659,
+     "fov": 48.79030376031388
+    }
+   },
+   "manualRewind": 0,
+   "camResetKeepsPose": true
+  },
+  "fwd": {
+   "samples": 491,
+   "framesCutTop": 0,
+   "framesCutBottom": 0,
+   "framesCutSide": 0,
+   "maxNdc": {
+    "top": 0.803,
+    "side": 0.54,
+    "bottom": 0.198
+   },
+   "maxGummiesInsideLid": 0,
+   "maxGummyLidAabb": 0,
+   "maxWallCross": 0,
+   "maxWaterYRange": 0,
+   "maxRootTilt": 0,
+   "maxJarTilt": 0.09,
+   "maxGumTopY": 2.086,
+   "maxLidOverTitlePx": 0,
+   "maxProductUnderPanelPx": 521,
+   "stagesSeen": [
+    "Pronta · 8 etapas",
+    "01/08 · Tampa desenrosca e se afasta",
+    "02/08 · Frasco inclina suavemente",
+    "03/08 · Gomas saem pelo gargalo",
+    "04/08 · Trajetórias curvas das gomas",
+    "05/08 · Gomas e frutas suspensas no ar",
+    "06/08 · Gomas e frutas retornam",
+    "07/08 · Frasco volta ao prumo",
+    "08/08 · Tampa volta e fecha",
+    "Ciclo completo (reversível)"
+   ],
+   "firstLidHitPct": null,
+   "wallEvents": []
+  },
+  "rev": {
+   "samples": 490,
+   "framesCutTop": 0,
+   "framesCutBottom": 0,
+   "framesCutSide": 0,
+   "maxNdc": {
+    "top": 0.815,
+    "side": 0.575,
+    "bottom": 0.257
+   },
+   "maxGummiesInsideLid": 0,
+   "maxGummyLidAabb": 0,
+   "maxWallCross": 0,
+   "maxWaterYRange": 0,
+   "maxRootTilt": 0,
+   "maxJarTilt": 0.09,
+   "maxGumTopY": 2.086,
+   "maxLidOverTitlePx": 0,
+   "maxProductUnderPanelPx": 0,
+   "stagesSeen": [
+    "Ciclo completo (reversível)",
+    "08/08 · Tampa volta e fecha",
+    "07/08 · Frasco volta ao prumo",
+    "06/08 · Gomas e frutas retornam",
+    "05/08 · Gomas e frutas suspensas no ar",
+    "04/08 · Trajetórias curvas das gomas",
+    "03/08 · Gomas saem pelo gargalo",
+    "02/08 · Frasco inclina suavemente",
+    "01/08 · Tampa desenrosca e se afasta",
+    "Pronta · 8 etapas"
+   ],
+   "firstLidHitPct": null,
+   "wallEvents": []
+  },
+  "manual": {
+   "samples": 553,
+   "framesCutTop": 0,
+   "framesCutBottom": 0,
+   "framesCutSide": 0,
+   "maxNdc": {
+    "top": 0.804,
+    "side": 0.54,
+    "bottom": 0.257
+   },
+   "maxGummiesInsideLid": 0,
+   "maxGummyLidAabb": 0,
+   "maxWallCross": 0,
+   "maxWaterYRange": 0,
+   "maxRootTilt": 0,
+   "maxJarTilt": 0.09,
+   "maxGumTopY": 2.097,
+   "maxLidOverTitlePx": 0,
+   "maxProductUnderPanelPx": 0,
+   "stagesSeen": [
+    "Pronta · 8 etapas",
+    "01/08 · Tampa desenrosca e se afasta",
+    "02/08 · Frasco inclina suavemente",
+    "03/08 · Gomas saem pelo gargalo",
+    "04/08 · Trajetórias curvas das gomas",
+    "05/08 · Gomas e frutas suspensas no ar",
+    "06/08 · Gomas e frutas retornam"
+   ],
+   "firstLidHitPct": null,
+   "wallEvents": []
+  },
+  "rapid": {
+   "samples": 623,
+   "framesCutTop": 0,
+   "framesCutBottom": 0,
+   "framesCutSide": 0,
+   "maxNdc": {
+    "top": 0.798,
+    "side": 0.53,
+    "bottom": 0.258
+   },
+   "maxGummiesInsideLid": 0,
+   "maxGummyLidAabb": 0,
+   "maxWallCross": 0,
+   "maxWaterYRange": 0,
+   "maxRootTilt": 0,
+   "maxJarTilt": 0,
+   "maxGumTopY": 1.149,
+   "maxLidOverTitlePx": 0,
+   "maxProductUnderPanelPx": 0,
+   "stagesSeen": [
+    "Pronta · 8 etapas",
+    "01/08 · Tampa desenrosca e se afasta"
+   ],
+   "firstLidHitPct": null,
+   "wallEvents": []
+  },
+  "renderer": {
+   "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+   "calls": 130,
+   "triangles": 125770,
+   "geometries": 70,
+   "textures": 28,
+   "programs": 34,
+   "antialias": true,
+   "exposure": 1.04,
+   "pixelRatio": 1,
+   "shadows": true,
+   "heapMB": 80.5
+  },
+  "errors": []
+ }
+}

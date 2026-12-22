@@ -1,0 +1,133 @@
+{
+  "file": "biblioteca-3d/modelos/experimentais/exp2-generant-4gdr500b.glb",
+  "blenderVersion": "5.3.1",
+  "meshCount": 7,
+  "materialCount": 2,
+  "imageCount": 6,
+  "missingImages": [],
+  "totalVertices": 126968,
+  "totalTriangles": 81996,
+  "nonManifoldEdges": 125320,
+  "allMeshesHaveUv": true,
+  "boundsM": {
+    "width": 0.081,
+    "depth": 0.1398,
+    "height": 0.081
+  },
+  "webglCostEstimate": "MODERADO",
+  "suitableForCutaway": true,
+  "parts": [
+    {
+      "name": "GDR500B_Shell_01",
+      "parent": "Generant_4GDR_500B_Assembly",
+      "locationM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 124464,
+      "triangles": 79778,
+      "hasUv": true,
+      "nonManifoldEdges": 122816,
+      "materials": [
+        "Mat_CAD_BrassBody"
+      ]
+    },
+    {
+      "name": "GDR500B_Shell_02",
+      "parent": "Generant_4GDR_500B_Assembly",
+      "locationM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 442,
+      "triangles": 384,
+      "hasUv": true,
+      "nonManifoldEdges": 442,
+      "materials": [
+        "Mat_CAD_Inox"
+      ]
+    },
+    {
+      "name": "GDR500B_Shell_03",
+      "parent": "Generant_4GDR_500B_Assembly",
+      "locationM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 418,
+      "triangles": 370,
+      "hasUv": true,
+      "nonManifoldEdges": 418,
+      "materials": [
+        "Mat_CAD_Inox"
+      ]
+    },
+    {
+      "name": "GDR500B_Shell_04",
+      "parent": "Generant_4GDR_500B_Assembly",
+      "locationM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 412,
+      "triangles": 368,
+      "hasUv": true,
+      "nonManifoldEdges": 412,
+      "materials": [
+        "Mat_CAD_Inox"
+      ]
+    },
+    {
+      "name": "GDR500B_Shell_05",
+      "parent": "Generant_4GDR_500B_Assembly",
+      "locationM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 414,
+      "triangles": 366,
+      "hasUv": true,
+      "nonManifoldEdges": 414,
+      "materials": [
+        "Mat_CAD_Inox"
+      ]
+    },
+    {
+      "name": "GDR500B_Shell_06",
+      "parent": "Generant_4GDR_500B_Assembly",
+      "locationM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 406,
+      "triangles": 366,
+      "hasUv": true,
+      "nonManifoldEdges": 406,
+      "materials": [
+        "Mat_CAD_Inox"
+      ]
+    },
+    {
+      "name": "GDR500B_Shell_07",
+      "parent": "Generant_4GDR_500B_Assembly",
+      "locationM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 412,
+      "triangles": 364,
+      "hasUv": true,
+      "nonManifoldEdges": 412,
+      "materials": [
+        "Mat_CAD_Inox"
+      ]
+    }
+  ]
+}

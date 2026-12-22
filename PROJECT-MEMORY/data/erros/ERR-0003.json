@@ -1,0 +1,66 @@
+{
+  "subcategory": null,
+  "tags": [
+    "qualidade",
+    "auto",
+    "telemetria"
+  ],
+  "discoveredAt": "2026-12-16",
+  "originMission": null,
+  "identifiedInMission": "M-03.1B.0",
+  "discoveredBy": "Claude Code",
+  "files": [
+    "premium-web-lab/app/three/core/qualityController.ts"
+  ],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": "Limiar de subida abaixo do intervalo de quadro em 60 Hz.",
+  "confidence": "ALTA (aritmética)",
+  "reproduction": null,
+  "proposedFix": "Medir tempo de GPU/CPU do quadro, não o intervalo de RAF.",
+  "appliedFix": null,
+  "fixedAt": null,
+  "fixedBy": null,
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": "REG-0003",
+  "regressionTests": [
+    "TST-0104"
+  ],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [
+    "F8"
+  ],
+  "occurrences": [
+    {
+      "at": "2026-12-16T18:30:00-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial a partir da documentação histórica"
+    }
+  ],
+  "fixEvidence": [],
+  "sourceLevel": "CODIGO",
+  "id": "ERR-0003",
+  "title": "Controlador Auto nunca sobe acima de 'alto' em monitor de 60 Hz",
+  "category": "qualidade",
+  "classification": "DEFEITO",
+  "status": "ABERTO",
+  "severity": "P2",
+  "symptoms": "p95 < 14,5 ms nunca ocorre com RAF a ~16,7 ms.",
+  "evidence": [
+    "docs/auditoria-claude-03-1b/06-AUDITORIA-ENGINE.md"
+  ],
+  "samuelItems": [
+    1
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:44-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

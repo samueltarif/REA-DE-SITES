@@ -1,0 +1,304 @@
+{
+ "modelo": "HEROSE 01331.2533.000",
+ "unidade": "mm",
+ "documentadas": {
+  "FF": 115.0,
+  "H": 140.0,
+  "B": 100.0,
+  "S1": 7.0,
+  "S2": 30.0,
+  "RA": 33.7,
+  "a": 2.0,
+  "pesoKg": 2.0
+ },
+ "foto": {
+  "placaInoxBase": 28.8,
+  "placaInoxTopo": 43.3,
+  "placaBronzeBase": 44.3,
+  "placaBronzeTopo": 57.5,
+  "anelTopo": 66.5,
+  "anelRaio": 12.85,
+  "colarRaio": 11.85,
+  "porcaBase": 75.7,
+  "porcaTopo": 97.0,
+  "cuboBase": 102.35,
+  "cuboRaioBase": 8.9,
+  "cuboRaioTopo": 12.2,
+  "aroTopo": 127.9,
+  "pontaHaste": 125.4,
+  "meioPlaca": 27.5,
+  "chanfroCanto": 5.9,
+  "raioCanto": 8.4,
+  "parafusoXY": 18.0,
+  "cabecaRaio": 7.95,
+  "cabecaAltura": 10.0
+ },
+ "corte": {
+  "camaraRaio": 17.5,
+  "sedeZ": 2.9,
+  "sedeFuro": 12.5,
+  "septoBase": -4.1,
+  "espigaBase": 39.8,
+  "gaxetaBase": 73.3,
+  "colarTopo": 85.0,
+  "hasteRaio": 5.6,
+  "roscaRaio": 7.0,
+  "nervuraEspessura": 8.4
+ },
+ "estimadas": {
+  "parede": 3.7,
+  "pescocoRaio": 21.5,
+  "pescocoFilete": 3.5,
+  "bojoTopo": 6.5,
+  "passoRosca": 3.0,
+  "batenteRaio": 7.8,
+  "rebaixoCubo": 4.6
+ },
+ "corpo": {
+  "ressaltoX": 42.56,
+  "ressaltoRaio": 20.88,
+  "bojo": {
+   "meiaLargura": 29.56,
+   "fundo": 29.84,
+   "expoente": 2.16,
+   "concordancia": 1.59,
+   "meioComprimento": 41.84
+  },
+  "erroContornoPx": {
+   "medio": 0.64,
+   "max": 1.77
+  }
+ },
+ "cursoMm": 12.1,
+ "faceCubo": 118.30000000000001,
+ "massaSemVolanteKg": 1.62,
+ "FFmedido": 115.0,
+ "conflitos": [],
+ "pecas": [
+  {
+   "nome": "Corpo_Inox_CF8",
+   "material": "Mat_Inox_CF8_Fundido",
+   "pivoZ": 0,
+   "grupo": "fixo",
+   "obj": "meshes/Corpo_Inox_CF8.obj",
+   "faces": 30800,
+   "valida": true,
+   "solidos": 1,
+   "z": [
+    -29.84,
+    43.3
+   ],
+   "volumeMm3": 103511.2
+  },
+  {
+   "nome": "Castelo_Bronze",
+   "material": "Mat_Bronze_Castelo",
+   "pivoZ": 44.3,
+   "grupo": "fixo",
+   "obj": "meshes/Castelo_Bronze.obj",
+   "faces": 8000,
+   "valida": true,
+   "solidos": 1,
+   "z": [
+    39.8,
+    85.0
+   ],
+   "volumeMm3": 43487.6
+  },
+  {
+   "nome": "Junta_Castelo",
+   "material": "Mat_PTFE_Carbono",
+   "pivoZ": 43.3,
+   "grupo": "fixo",
+   "obj": "meshes/Junta_Castelo.obj",
+   "faces": 1008,
+   "valida": true,
+   "solidos": 1,
+   "z": [
+    43.3,
+    44.3
+   ],
+   "volumeMm3": 675.0
+  },
+  {
+   "nome": "Parafuso_Castelo",
+   "material": "Mat_Inox_Polido",
+   "pivoZ": 0,
+   "grupo": "fixo",
+   "obj": "meshes/Parafuso_Castelo.obj",
+   "faces": 1320,
+   "valida": true,
+   "solidos": 1,
+   "z": [
+    -26.5,
+    10.0
+   ],
+   "volumeMm3": 3661.4
+  },
+  {
+   "nome": "Porca_Prensa_Gaxeta",
+   "material": "Mat_Latao_Usinado",
+   "pivoZ": 75.7,
+   "grupo": "fixo",
+   "obj": "meshes/Porca_Prensa_Gaxeta.obj",
+   "faces": 1344,
+   "valida": true,
+   "solidos": 1,
+   "z": [
+    75.7,
+    97.0
+   ],
+   "volumeMm3": 8806.9
+  },
+  {
+   "nome": "Bucha_Gaxeta",
+   "material": "Mat_Latao_Usinado",
+   "pivoZ": 83.8,
+   "grupo": "fixo",
+   "obj": "meshes/Bucha_Gaxeta.obj",
+   "faces": 1580,
+   "valida": true,
+   "solidos": 2,
+   "z": [
+    73.3,
+    90.0
+   ],
+   "volumeMm3": 1417.2
+  },
+  {
+   "nome": "Mola_Prato",
+   "material": "Mat_Inox_Polido",
+   "pivoZ": 90.2,
+   "grupo": "fixo",
+   "obj": "meshes/Mola_Prato.obj",
+   "faces": 1188,
+   "valida": true,
+   "solidos": 1,
+   "z": [
+    90.2,
+    91.7
+   ],
+   "volumeMm3": 140.1
+  },
+  {
+   "nome": "Gaxeta_PTFE",
+   "material": "Mat_PTFE_Natural",
+   "pivoZ": 75.3,
+   "grupo": "fixo",
+   "obj": "meshes/Gaxeta_PTFE.obj",
+   "faces": 1896,
+   "valida": true,
+   "solidos": 3,
+   "z": [
+    75.3,
+    83.69
+   ],
+   "volumeMm3": 1074.8
+  },
+  {
+   "nome": "Haste_Inox",
+   "material": "Mat_Inox_Usinado",
+   "pivoZ": 0,
+   "grupo": "gira",
+   "obj": "meshes/Haste_Inox.obj",
+   "faces": 22098,
+   "valida": true,
+   "solidos": 2,
+   "z": [
+    11.2,
+    125.4
+   ],
+   "volumeMm3": 10402.6
+  },
+  {
+   "nome": "Obturador_Latao",
+   "material": "Mat_Latao_Usinado",
+   "pivoZ": 2.9,
+   "grupo": "sobe",
+   "obj": "meshes/Obturador_Latao.obj",
+   "faces": 3484,
+   "valida": true,
+   "solidos": 2,
+   "z": [
+    -2.6,
+    25.0
+   ],
+   "volumeMm3": 15445.0
+  },
+  {
+   "nome": "Vedacao_Obturador",
+   "material": "Mat_PTFE_Carbono",
+   "pivoZ": 2.9,
+   "grupo": "sobe",
+   "obj": "meshes/Vedacao_Obturador.obj",
+   "faces": 632,
+   "valida": true,
+   "solidos": 1,
+   "z": [
+    2.9,
+    5.9
+   ],
+   "volumeMm3": 1717.7
+  },
+  {
+   "nome": "Fixador_Obturador",
+   "material": "Mat_Inox_Polido",
+   "pivoZ": 1.4,
+   "grupo": "sobe",
+   "obj": "meshes/Fixador_Obturador.obj",
+   "faces": 1292,
+   "valida": true,
+   "solidos": 1,
+   "z": [
+    -2.5,
+    2.8
+   ],
+   "volumeMm3": 471.9
+  },
+  {
+   "nome": "Saia_Cubo",
+   "material": "Aluminio acetinado",
+   "pivoZ": 0,
+   "grupo": "gira",
+   "obj": "meshes/Saia_Cubo.obj",
+   "faces": 3100,
+   "valida": true,
+   "solidos": 1,
+   "z": [
+    102.35,
+    111.3
+   ],
+   "volumeMm3": 2714.1
+  },
+  {
+   "nome": "Arruela_Volante",
+   "material": "Mat_Inox_Polido",
+   "pivoZ": 118.30000000000001,
+   "grupo": "gira",
+   "obj": "meshes/Arruela_Volante.obj",
+   "faces": 790,
+   "valida": true,
+   "solidos": 1,
+   "z": [
+    118.3,
+    119.1
+   ],
+   "volumeMm3": 79.5
+  },
+  {
+   "nome": "Porca_Volante",
+   "material": "Mat_Inox_Polido",
+   "pivoZ": 119.10000000000001,
+   "grupo": "gira",
+   "obj": "meshes/Porca_Volante.obj",
+   "faces": 976,
+   "valida": true,
+   "solidos": 1,
+   "z": [
+    119.1,
+    122.7
+   ],
+   "volumeMm3": 208.5
+  }
+ ]
+}

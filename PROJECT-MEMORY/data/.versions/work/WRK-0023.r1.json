@@ -1,0 +1,17 @@
+{
+  "id": "WRK-0023",
+  "agent": "Antigravity",
+  "mission": "M-F3.9",
+  "startedAt": "2026-12-21T10:03:23-03:00",
+  "authorizedPaths": [
+    "docs/missao-f3-8-f3-9-finalizacao/",
+    "PROJECT-MEMORY/"
+  ],
+  "responsibilities": "",
+  "dependencies": [],
+  "status": "ATIVO",
+  "source": "registrado pela CLI",
+  "rev": 1,
+  "updatedAt": "2026-12-21T10:03:23-03:00",
+  "updatedBy": "Antigravity"
+}

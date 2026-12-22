@@ -1,0 +1,44 @@
+{
+  "id": "CKP-0047",
+  "mission": "M-F3.3",
+  "agent": "Antigravity",
+  "at": "2026-12-17T15:09:44-03:00",
+  "kind": "MANUAL",
+  "step": "Rota /lab/vitaminas implementada, asset-validator 4 relatorios emitidos, Playwright em execucao",
+  "done": [],
+  "pending": [],
+  "tests": [],
+  "resumePoint": "Inspecionar capturas Playwright, renderizar referencias Blender A+B, montar comparativos 01..09 e galeria portatil",
+  "notes": "",
+  "activeWork": [
+    "WRK-0014"
+  ],
+  "memoryRevision": 278,
+  "dataHash": "b1922b3beee1e5a0",
+  "files": [
+    {
+      "path": "premium-react-engine/src/app/lab/vitaminas/page.tsx",
+      "exists": true,
+      "kind": "file",
+      "bytes": 6585,
+      "sha256": "85d2b20f5fd606eaefd064fe9c521b9a3e1053ee512a6f48cbe7d8a20850184c"
+    },
+    {
+      "path": "premium-react-engine/src/components/lab-vitaminas/",
+      "exists": true,
+      "kind": "dir",
+      "files": 7,
+      "sha256": "2208e679c8d473227c55b2a28c074af839faedbf017a8d2a85cad4da12d7895c"
+    },
+    {
+      "path": "docs/missao-f3-3-webgl/02-OTIMIZACAO-E-ASSET-VALIDATOR.md",
+      "exists": true,
+      "kind": "file",
+      "bytes": 4108,
+      "sha256": "43edf1fdf5b854bdce40e7dcd1670c8dfab2cab81d9566b374fd43d2842a3d4f"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T15:09:46-03:00",
+  "updatedBy": "Antigravity"
+}

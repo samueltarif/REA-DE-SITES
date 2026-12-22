@@ -1,0 +1,54 @@
+{
+  "id": "M-F3.4A",
+  "title": "F3.4A — Correções, estabilização, regressão e auditoria pós-implementação",
+  "order": 3.445,
+  "state": "EM_EXECUCAO",
+  "objective": "Corrigir ERR-0066..0076 apontados na auditoria F3.1-F3.4 (camera, enquadramento da demo, gomas x tampa, hierarquia da agua, controles, mobile, iluminacao, carga mobile, sombra), criar testes de regressao e auditar o resultado. F3.5 NAO autorizada.",
+  "sourceLevel": "PLANEJAMENTO",
+  "agents": [
+    "Claude Code"
+  ],
+  "historical": false,
+  "dependencies": [
+    "M-F3.4"
+  ],
+  "evidence": [
+    "PRM-0021"
+  ],
+  "conflicts": [],
+  "notes": "",
+  "preflightCategories": [
+    "qualidade"
+  ],
+  "relatedErrors": [],
+  "approvalIds": [
+    "APR-0025"
+  ],
+  "humanReview": {
+    "status": "NAO_APLICAVEL"
+  },
+  "authorization": {
+    "status": "APROVADO",
+    "approvalId": "APR-0025"
+  },
+  "technical": {},
+  "rev": 4,
+  "updatedAt": "2026-12-18T08:41:52-03:00",
+  "updatedBy": "Claude Code",
+  "stateHistory": [
+    {
+      "from": "PLANEJADA",
+      "to": "AUTORIZADA",
+      "at": "2026-12-18T08:41:52-03:00",
+      "by": "Claude Code",
+      "note": "autorização registrada"
+    },
+    {
+      "from": "AUTORIZADA",
+      "to": "EM_EXECUCAO",
+      "at": "2026-12-18T08:41:52-03:00",
+      "by": "Claude Code",
+      "note": "início da execução"
+    }
+  ]
+}

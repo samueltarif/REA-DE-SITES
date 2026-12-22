@@ -1,0 +1,86 @@
+{
+  "id": "M-F3.1",
+  "title": "F3.1 — Direção artística e propostas visuais",
+  "order": 3.41,
+  "state": "EM_REVISAO",
+  "objective": "Definir direção artística e propostas visuais para o Site 01 (Vitaminas em Gomas, marca única S. Tarif), preservando os 17 objetivos artísticos e apresentando evidências visuais para revisão de Samuel antes da F3.2.",
+  "sourceLevel": "PLANEJAMENTO",
+  "agents": [],
+  "historical": false,
+  "dependencies": [
+    "M-F1"
+  ],
+  "evidence": [
+    "docs/missao-f3-1-direcao-artistica/00-RESUMO-EXECUTIVO.md",
+    "docs/missao-f3-1-direcao-artistica/01-BRIEFING-E-REFERENCIA.md",
+    "docs/missao-f3-1-direcao-artistica/02-PROPOSTAS-ARTISTICAS-A-B-C.md",
+    "docs/missao-f3-1-direcao-artistica/03-STORYBOARD-CINEMATOGRAFICO.md",
+    "docs/missao-f3-1-direcao-artistica/04-INVENTARIO-PRODUCAO-3D.md"
+  ],
+  "conflicts": [],
+  "notes": "Subetapa F3.1 da F3. Produto fictício demonstrativo; marca única S. Tarif; pt-BR integral e assinatura no rodapé; exige aprovação visual de Samuel antes da F3.2.",
+  "preflightCategories": [
+    "ui-comercial",
+    "camera",
+    "qualidade"
+  ],
+  "relatedErrors": [],
+  "approvalIds": [
+    "APR-0014",
+    "APR-0015"
+  ],
+  "humanReview": {
+    "status": "REPROVADA",
+    "byScope": {
+      "VISUAL": "REPROVADO"
+    }
+  },
+  "authorization": {
+    "status": "APROVADO",
+    "approvalId": "APR-0014"
+  },
+  "technical": {
+    "completedAt": "2026-12-17T11:27:05-03:00",
+    "summary": "Direção artística M-F3.1 concluída tecnicamente: arquivo Figma 4iWekFTPd975IFQIJSBRrj criado com tokens/componentes e 3 propostas (Pureza, Prisma, Fluidez); alternativa local editável em HTML/CSS/SVG renderizada por Playwright e inspecionada visualmente em 1440x900, 390x844 e 360x800; storyboard de 10 cenas e inventário 3D de 14 recursos documentados. Aguarda escolha artística e revisão de Samuel Tarif."
+  },
+  "rev": 9,
+  "updatedAt": "2026-12-17T11:46:56-03:00",
+  "updatedBy": "Antigravity",
+  "stateHistory": [
+    {
+      "from": "PLANEJADA",
+      "to": "AUTORIZADA",
+      "at": "2026-12-17T11:04:19-03:00",
+      "by": "Antigravity",
+      "note": "Início da F3 limitado à F3.1 aprovado por Samuel Tarif (APR-0014; PRM-0015). Aguarda briefing artístico de Samuel antes da execução artística."
+    },
+    {
+      "from": "AUTORIZADA",
+      "to": "EM_EXECUCAO",
+      "at": "2026-12-17T11:11:11-03:00",
+      "by": "Antigravity",
+      "note": "início da execução"
+    },
+    {
+      "from": "EM_EXECUCAO",
+      "to": "CONCLUIDA_TECNICAMENTE",
+      "at": "2026-12-17T11:27:05-03:00",
+      "by": "Antigravity",
+      "note": "Direção artística M-F3.1 concluída tecnicamente: arquivo Figma 4iWekFTPd975IFQIJSBRrj criado com tokens/componentes e 3 propostas (Pureza, Prisma, Fluidez); alternativa local editável em HTML/CSS/SVG renderizada por Playwright e inspecionada visualmente em 1440x900, 390x844 e 360x800; storyboard de 10 cenas e inventário 3D de 14 recursos documentados. Aguarda escolha artística e revisão de Samuel Tarif."
+    },
+    {
+      "from": "CONCLUIDA_TECNICAMENTE",
+      "to": "AGUARDANDO_REVISAO_HUMANA",
+      "at": "2026-12-17T11:27:05-03:00",
+      "by": "Antigravity",
+      "note": "aguardando revisão humana obrigatória"
+    },
+    {
+      "from": "AGUARDANDO_REVISAO_HUMANA",
+      "to": "EM_REVISAO",
+      "at": "2026-12-17T11:46:56-03:00",
+      "by": "Antigravity",
+      "note": "Reprovacao visual da Rodada 01 (fundo retangular) e abertura de revisao para Rodada 02 (PRM-0016)."
+    }
+  ]
+}

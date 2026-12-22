@@ -1,0 +1,19 @@
+{
+  "id": "VAL-0013",
+  "mission": "M-F3.7",
+  "agent": "Claude Code",
+  "date": "2026-12-18T19:35:59-03:00",
+  "result": "PARCIAL",
+  "evidence": [
+    "docs/missao-f3-7-refinamento/00-RELATORIO-M-F3.7.md",
+    "docs/missao-f3-7-refinamento/testes/qualidade.txt",
+    "docs/missao-f3-7-refinamento/desempenho/comparacao.md",
+    "docs/missao-f3-7-refinamento/videos-finais/navegacao-desktop.mp4",
+    "docs/missao-f3-7-refinamento/videos-finais/navegacao-mobile.mp4"
+  ],
+  "summary": "Autoauditoria F3.7: tipos/lint/linhas ok; 35/35 unitarios; 26/26 funcionais; requisitos universais e regressao do lab PASS; colisao em repouso 0 em 360/390/768, residual ingredientes->experiencia no desktop; desempenho headless/emulado. Nao e aprovacao.",
+  "isHumanApproval": false,
+  "rev": 1,
+  "updatedAt": "2026-12-18T19:35:59-03:00",
+  "updatedBy": "Claude Code"
+}

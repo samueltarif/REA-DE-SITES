@@ -1,0 +1,18 @@
+{
+  "id": "PRM-0020",
+  "mission": "M-F3.4",
+  "version": "1",
+  "date": "2026-12-17T16:24:02-03:00",
+  "agent": "Antigravity",
+  "author": "Samuel Tarif",
+  "objective": "Aprovar M-F3.3 com ressalvas apos testes humanos no navegador, investigar os 10 pontos apontados por Samuel e executar M-F3.4 (refinamento WebGL de gomas, frutas e materiais organicos + preparacao e demonstracao de animacoes em 8 etapas no /lab/vitaminas).",
+  "textStatus": "ORIGINAL",
+  "textFile": "prompts/PRM-0020/texto-original.md",
+  "result": "Em execucao",
+  "status": "EM_USO",
+  "changes": [],
+  "evidenceDocs": [],
+  "rev": 1,
+  "updatedAt": "2026-12-17T16:24:02-03:00",
+  "updatedBy": "Antigravity"
+}

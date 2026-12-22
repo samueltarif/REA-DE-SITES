@@ -1,0 +1,56 @@
+{
+  "file": "biblioteca-3d/modelos/experimentais/exp1-camera-01.glb",
+  "blenderVersion": "5.3.1",
+  "meshCount": 2,
+  "materialCount": 4,
+  "imageCount": 9,
+  "missingImages": [],
+  "totalVertices": 21331,
+  "totalTriangles": 26987,
+  "nonManifoldEdges": 15055,
+  "allMeshesHaveUv": true,
+  "boundsM": {
+    "width": 0.2139,
+    "depth": 0.2628,
+    "height": 0.0778
+  },
+  "webglCostEstimate": "BAIXO",
+  "suitableForCutaway": true,
+  "parts": [
+    {
+      "name": "Camera_01",
+      "parent": null,
+      "locationM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 17703,
+      "triangles": 22319,
+      "hasUv": true,
+      "nonManifoldEdges": 12537,
+      "materials": [
+        "Camera_01_lens_body",
+        "Camera_01_lens",
+        "Camera_01_body",
+        "Camera_01_strap"
+      ]
+    },
+    {
+      "name": "Camera_01_strap",
+      "parent": null,
+      "locationM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 3628,
+      "triangles": 4668,
+      "hasUv": true,
+      "nonManifoldEdges": 2518,
+      "materials": [
+        "Camera_01_strap"
+      ]
+    }
+  ]
+}

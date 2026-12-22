@@ -1,0 +1,18 @@
+{
+  "id": "PRM-0004",
+  "mission": "M-ORG",
+  "version": "1",
+  "date": "DESCONHECIDA",
+  "agent": "Antigravity",
+  "author": "Samuel Tarif / ChatGPT (não confirmado)",
+  "objective": "Reorganização segura do workspace",
+  "textStatus": "RECONSTRUCAO_DOCUMENTAL",
+  "textFile": null,
+  "result": "ver missão M-ORG",
+  "status": "HISTORICO",
+  "changes": [],
+  "reconstruction": "Resumo reconstruído a partir do relatório da missão; NÃO é transcrição.",
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:54-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

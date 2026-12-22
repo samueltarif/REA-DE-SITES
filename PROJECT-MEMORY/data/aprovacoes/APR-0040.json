@@ -1,0 +1,18 @@
+{
+  "id": "APR-0040",
+  "mission": "M-F3.9",
+  "scope": "VISUAL",
+  "decision": "APROVADO_COM_RESSALVAS",
+  "planVersion": null,
+  "date": "2026-12-21T10:42:35-03:00",
+  "approver": "Samuel Tarif",
+  "approvedScope": "",
+  "evidence": "Samuel Tarif (2026-12-21): 'Samuel Tarif aprova com ressalvas a F3.8 e F3.9 e autoriza o encerramento do Site 01 apos a correcao abaixo.' Correcao do morango (ERR-0080) aplicada e verificada.",
+  "caveats": "Preservar pendencias tecnicas ERR-0039, ERR-0042, ERR-0054 a ERR-0060 e ERR-0078; commit apenas local sem push/deploy.",
+  "pendingRequirements": "Testes em smartphone real (ERR-0042) e fase F8 de seguranca (ERR-0039).",
+  "recordedBy": "Antigravity",
+  "trustNote": "Registro local sem autenticação: válido somente com evidência rastreável da manifestação explícita de Samuel Tarif. Silêncio não é aprovação.",
+  "rev": 1,
+  "updatedAt": "2026-12-21T10:42:35-03:00",
+  "updatedBy": "Antigravity"
+}

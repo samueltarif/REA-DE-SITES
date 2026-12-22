@@ -1,0 +1,34 @@
+{
+  "modelId": "valve-demo",
+  "sourcePipeline": "freecad-to-blender",
+  "blenderVersion": "5.3.1",
+  "bounds": {
+    "widthM": 0.227,
+    "depthM": 0.104,
+    "heightM": 0.17,
+    "widthMm": 227.0,
+    "depthMm": 104.0,
+    "heightMm": 170.0
+  },
+  "vertexCount": 62958,
+  "triangleCount": 80068,
+  "objectCount": 9,
+  "materialNames": [
+    "Mat_Inox_Usinado",
+    "Mat_Inox_Escovado",
+    "Mat_Inox_Polido",
+    "Mat_Valve_CastBronze",
+    "Mat_Valve_MachinedBrass",
+    "Mat_Valve_Elastomer",
+    "Mat_Valve_GripRubber"
+  ],
+  "blendPath": "biblioteca-3d/modelos/valve-demo/source/valve-demo.blend",
+  "glbPath": "biblioteca-3d/modelos/valve-demo/web/valve-demo.glb",
+  "publicGlbPath": "premium-web-lab/public/models/valve-demo.glb",
+  "glbBytes": 3812800,
+  "renders": {
+    "hero": "docs/missao-03-assembly-vfx/evidencias/blender-fc-valve-hero.png",
+    "cutaway": "docs/missao-03-assembly-vfx/evidencias/blender-fc-valve-cutaway.png",
+    "exploded": "docs/missao-03-assembly-vfx/evidencias/blender-fc-valve-exploded.png"
+  }
+}

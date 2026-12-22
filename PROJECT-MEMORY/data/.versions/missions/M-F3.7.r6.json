@@ -1,0 +1,63 @@
+{
+  "id": "M-F3.7",
+  "title": "F3.7 — Otimização desktop e mobile",
+  "order": 3.47,
+  "state": "CONCLUIDA_TECNICAMENTE",
+  "objective": "Otimizar desempenho e responsividade desktop e mobile (produto visível na primeira tela mobile, imagens otimizadas, orçamento de GPU/frame time), aguardando revisão de Samuel antes da F3.8.",
+  "sourceLevel": "PLANEJAMENTO",
+  "agents": [],
+  "historical": false,
+  "dependencies": [
+    "M-F3.6"
+  ],
+  "evidence": [
+    "docs/missao-f3-7-refinamento/00-RELATORIO-M-F3.7.md",
+    "docs/missao-f3-7-refinamento/videos-finais/navegacao-desktop.mp4",
+    "docs/missao-f3-7-refinamento/videos-finais/navegacao-mobile.mp4"
+  ],
+  "conflicts": [],
+  "notes": "NÃO autorizada. Inclui medição em GPU física e validação mobile (ERR-0042, ERR-0054..0056).",
+  "preflightCategories": [
+    "fizzi",
+    "qualidade"
+  ],
+  "relatedErrors": [],
+  "approvalIds": [
+    "APR-0032",
+    "APR-0033"
+  ],
+  "humanReview": {
+    "status": "NAO_APLICAVEL"
+  },
+  "authorization": {
+    "status": "APROVADO",
+    "approvalId": "APR-0032"
+  },
+  "technical": {},
+  "rev": 6,
+  "updatedAt": "2026-12-18T19:36:14-03:00",
+  "updatedBy": "Claude Code",
+  "stateHistory": [
+    {
+      "from": "PLANEJADA",
+      "to": "AUTORIZADA",
+      "at": "2026-12-18T15:40:07-03:00",
+      "by": "Claude Code",
+      "note": "autorização registrada"
+    },
+    {
+      "from": "AUTORIZADA",
+      "to": "EM_EXECUCAO",
+      "at": "2026-12-18T15:40:07-03:00",
+      "by": "Claude Code",
+      "note": "início da execução"
+    },
+    {
+      "from": "EM_EXECUCAO",
+      "to": "CONCLUIDA_TECNICAMENTE",
+      "at": "2026-12-18T19:36:14-03:00",
+      "by": "Claude Code",
+      "note": "Refinamento comercial (ADR-0036), cinematografico, responsividade e desempenho de /vitaminas; aguardando revisao humana."
+    }
+  ]
+}

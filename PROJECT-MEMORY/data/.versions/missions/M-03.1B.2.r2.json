@@ -1,0 +1,49 @@
+{
+  "id": "M-03.1B.2",
+  "title": "Correção das texturas PBR pretas",
+  "order": 3.22,
+  "state": "EM_EXECUCAO",
+  "historical": true,
+  "agents": [
+    "Antigravity"
+  ],
+  "sourceLevel": "INFERIDO",
+  "objective": "Corrigir a ordem colorspace/pixels em pbr_metals.py, regenerar texturas e GLBs.",
+  "dependencies": [
+    "M-03.1B.1"
+  ],
+  "relatedErrors": [
+    "ERR-0001",
+    "ERR-0006",
+    "ERR-0038"
+  ],
+  "evidence": [
+    "docs/missao-03-1b-2-pbr-fix/baseline.json",
+    "docs/missao-03-1b-2-pbr-fix/comparacao-p0-p1.csv",
+    "docs/missao-03-1b-2-pbr-fix/hashes-antes-depois.json",
+    "docs/missao-03-1b-2-pbr-fix/testes/regressao-depois-sucesso.txt"
+  ],
+  "technical": {},
+  "humanReview": {
+    "status": "PENDENTE"
+  },
+  "authorization": {
+    "status": "NAO_REGISTRADA",
+    "note": "Samuel informou que o prompt foi preparado pelo ChatGPT; o texto e a autorização não estão na memória."
+  },
+  "conflicts": [
+    "Relatório final em Markdown publicado pelo Antigravity em 2026-12-16 15:40 BRT, depois da carga inicial da memória (15:38). Autorização de início continua NAO_REGISTRADA."
+  ],
+  "notes": "Verificado em 2026-12-16 por Claude Code (somente leitura): pbr_metals.py mudou (sha256 00c32289… -> 5a5e09ed…); teste de regressão Python passa; GLBs em staging eliminaram os P0; GLBs públicos em premium-web-lab/public/models têm o MESMO hash da baseline (não promovidos); valve-demo em staging cresceu de 3,81 MB para 21,86 MB; valve-demo-blender-ref segue REPROVADO por P1 (tangentes/triângulos degenerados). Atualizado em 2026-12-17: relatório declara 9→0 P0 em staging, valve-demo 21,86 MB (P2 orçamento, para 03.1B.3), valve-demo-blender-ref segue REPROVADO; GLBs públicos continuam com o hash da baseline.",
+  "preflightCategories": [
+    "pbr",
+    "materiais",
+    "texturas",
+    "gltf",
+    "validacao"
+  ],
+  "approvalIds": [],
+  "rev": 2,
+  "updatedAt": "2026-12-17T07:50:48-03:00",
+  "updatedBy": "Claude Code"
+}

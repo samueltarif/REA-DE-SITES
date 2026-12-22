@@ -1,0 +1,113 @@
+{
+  "id": "REQ-RND",
+  "title": "Renderização",
+  "category": "RND",
+  "source": "Prompt Missão 00.1 (Samuel Tarif, 2026-12-16) §11",
+  "items": [
+    {
+      "id": "REQ-RND-01",
+      "text": "Geometria tridimensional real",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-RND-02",
+      "text": "Three.js e WebGL",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-RND-03",
+      "text": "Avaliação futura de WebGPU quando pertinente",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-RND-04",
+      "text": "Materiais PBR",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-RND-05",
+      "text": "Texturas profissionais",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-RND-06",
+      "text": "Iluminação cinematográfica",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-RND-07",
+      "text": "HDRI",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-RND-08",
+      "text": "Reflexos controlados",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-RND-09",
+      "text": "Sombras de contato",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-RND-10",
+      "text": "Microdetalhes",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-RND-11",
+      "text": "Transparência",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-RND-12",
+      "text": "Refração",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-RND-13",
+      "text": "Anisotropia",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-RND-14",
+      "text": "Acabamento industrial",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-RND-15",
+      "text": "Acabamento artístico",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-RND-16",
+      "text": "Qualidade adaptativa",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-RND-17",
+      "text": "Compatibilidade mobile",
+      "mandatory": true,
+      "status": "PENDENTE"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:48-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

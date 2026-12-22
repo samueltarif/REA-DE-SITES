@@ -1,0 +1,14 @@
+# Bytes preservados: as listas SHA-256 dependem disso.
+* -text
+# Arquivos grandes no Git LFS
+*.glb filter=lfs diff=lfs merge=lfs -text
+*.hdr filter=lfs diff=lfs merge=lfs -text
+*.exr filter=lfs diff=lfs merge=lfs -text
+*.blend filter=lfs diff=lfs merge=lfs -text
+*.FCStd filter=lfs diff=lfs merge=lfs -text
+*.fcstd filter=lfs diff=lfs merge=lfs -text
+*.step filter=lfs diff=lfs merge=lfs -text
+*.obj filter=lfs diff=lfs merge=lfs -text
+biblioteca-3d/**/*.jpg filter=lfs diff=lfs merge=lfs -text
+biblioteca-3d/**/*.png filter=lfs diff=lfs merge=lfs -text
+biblioteca-3d/**/*.bin filter=lfs diff=lfs merge=lfs -text

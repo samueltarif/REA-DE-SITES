@@ -1,0 +1,19 @@
+{
+  "id": "WRK-0006",
+  "agent": "Claude Code",
+  "mission": "M-00.1C",
+  "startedAt": "2026-12-17T09:20:31-03:00",
+  "authorizedPaths": [
+    "PROJECT-MEMORY/",
+    "docs/missao-00-1c-roadmap-oficial-f1/",
+    "AGENTS.md",
+    "CLAUDE.md"
+  ],
+  "responsibilities": "",
+  "dependencies": [],
+  "status": "ATIVO",
+  "source": "registrado pela CLI",
+  "rev": 1,
+  "updatedAt": "2026-12-17T09:20:31-03:00",
+  "updatedBy": "Claude Code"
+}

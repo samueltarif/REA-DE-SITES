@@ -1,0 +1,57 @@
+{
+  "subcategory": null,
+  "tags": [
+    "WEBGL_R3F",
+    "camera",
+    "f3"
+  ],
+  "discoveredAt": "2026-12-18",
+  "originMission": null,
+  "identifiedInMission": "M-F3.4",
+  "discoveredBy": "Claude Code",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": null,
+  "fixedAt": null,
+  "fixedBy": null,
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": null,
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-18T08:32:10-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial"
+    }
+  ],
+  "fixEvidence": [],
+  "sourceLevel": null,
+  "id": "ERR-0066",
+  "title": "Camera do /lab/vitaminas olha para o chao: CameraRig encerra a transicao antes de mover o alvo (tampa e frasco cortados em repouso)",
+  "category": "camera",
+  "classification": "DEFEITO",
+  "status": "ABERTO",
+  "severity": "P0",
+  "symptoms": "Alvo da orbita fica em y~0,19 em vez de 0,72; tampa em NDC 1,35 em 1920/1440/1366/768; VitaminasCameraRig.tsx encerra pela distancia da posicao apenas",
+  "evidence": [
+    "D:\\REA SITES\\docs\\auditoria-f3-claude-code\\00-RELATORIO-AUDITORIA-F3.md"
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-18T08:32:10-03:00",
+  "updatedBy": "Claude Code"
+}

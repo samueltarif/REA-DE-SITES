@@ -1,0 +1,28 @@
+{
+  "id": "REG-0012",
+  "title": "Iluminação e tone mapping",
+  "categories": [
+    "iluminacao"
+  ],
+  "cares": [
+    "Um tone mapper por pipeline",
+    "Mesmo HDRI/exposição na comparação",
+    "Sombras de contato"
+  ],
+  "errors": [
+    "ERR-0011",
+    "ERR-0013",
+    "ERR-0014"
+  ],
+  "tests": [
+    "TST-0108"
+  ],
+  "files": [
+    "premium-web-lab/app/three/core/rendererSetup.ts",
+    "premium-web-lab/app/three/lighting/lightingRig.ts"
+  ],
+  "missions": [],
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:50-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

@@ -1,0 +1,208 @@
+{
+  "geradoEm": "2026-12-16T17:44:15.816Z",
+  "a": "2026-12-16T17:44:03.666Z",
+  "b": "2026-12-16T17:44:15.422Z",
+  "assets": [
+    {
+      "arquivo": "D:\\REA SITES\\biblioteca-3d\\modelos\\experimentais\\exp1-camera-01.glb",
+      "situacao": "mesmo arquivo",
+      "vereditoA": "Aprovado com ressalvas",
+      "vereditoB": "Reprovado",
+      "bytesA": 35621200,
+      "bytesB": 35621200,
+      "resolvidos": [],
+      "novos": [
+        "FAIL P2 performance/BUDGET_maxFileBytes "
+      ]
+    },
+    {
+      "arquivo": "D:\\REA SITES\\biblioteca-3d\\modelos\\experimentais\\exp2-generant-4gdr500b.glb",
+      "situacao": "mesmo arquivo",
+      "vereditoA": "Reprovado",
+      "vereditoB": "Reprovado",
+      "bytesA": 25693008,
+      "bytesB": 25693008,
+      "resolvidos": [
+        "WARN P3 licenciamento/LICENSE_COMMERCIAL "
+      ],
+      "novos": [
+        "FAIL P2 performance/BUDGET_maxFileBytes ",
+        "FAIL P1 licenciamento/LICENSE_COMMERCIAL "
+      ]
+    },
+    {
+      "arquivo": "D:\\REA SITES\\biblioteca-3d\\modelos\\experimentais\\exp3-valve-upgraded.glb",
+      "situacao": "mesmo arquivo",
+      "vereditoA": "Reprovado",
+      "vereditoB": "Reprovado",
+      "bytesA": 69478040,
+      "bytesB": 69478040,
+      "resolvidos": [],
+      "novos": [
+        "FAIL P2 performance/BUDGET_maxFileBytes ",
+        "FAIL P2 performance/BUDGET_maxTextureVramBytes "
+      ]
+    },
+    {
+      "arquivo": "D:\\REA SITES\\biblioteca-3d\\modelos\\fabricantes\\generant-4gdr-1000b\\4GDR-1000B.glb",
+      "situacao": "mesmo arquivo",
+      "vereditoA": "Aprovado com ressalvas",
+      "vereditoB": "Reprovado",
+      "bytesA": 1388180,
+      "bytesB": 1388180,
+      "resolvidos": [
+        "WARN P3 licenciamento/LICENSE_COMMERCIAL "
+      ],
+      "novos": [
+        "FAIL P2 performance/BUDGET_maxDrawCalls ",
+        "FAIL P1 licenciamento/LICENSE_COMMERCIAL "
+      ]
+    },
+    {
+      "arquivo": "D:\\REA SITES\\biblioteca-3d\\modelos\\fabricantes\\generant-4gdr-500b\\4GDR-500B.glb",
+      "situacao": "mesmo arquivo",
+      "vereditoA": "Aprovado com ressalvas",
+      "vereditoB": "Reprovado",
+      "bytesA": 1224252,
+      "bytesB": 1224252,
+      "resolvidos": [
+        "WARN P3 licenciamento/LICENSE_COMMERCIAL "
+      ],
+      "novos": [
+        "FAIL P2 performance/BUDGET_maxDrawCalls ",
+        "FAIL P1 licenciamento/LICENSE_COMMERCIAL "
+      ]
+    },
+    {
+      "arquivo": "D:\\REA SITES\\biblioteca-3d\\modelos\\fabricantes\\generant-crv-4\\CRV-4.glb",
+      "situacao": "mesmo arquivo",
+      "vereditoA": "Aprovado com ressalvas",
+      "vereditoB": "Reprovado",
+      "bytesA": 338104,
+      "bytesB": 338104,
+      "resolvidos": [
+        "WARN P3 licenciamento/LICENSE_COMMERCIAL "
+      ],
+      "novos": [
+        "FAIL P2 performance/BUDGET_maxDrawCalls ",
+        "FAIL P1 licenciamento/LICENSE_COMMERCIAL "
+      ]
+    },
+    {
+      "arquivo": "D:\\REA SITES\\biblioteca-3d\\modelos\\fabricantes\\generant-crv-500b\\CRV-500B.glb",
+      "situacao": "mesmo arquivo",
+      "vereditoA": "Aprovado com ressalvas",
+      "vereditoB": "Reprovado",
+      "bytesA": 342436,
+      "bytesB": 342436,
+      "resolvidos": [
+        "WARN P3 licenciamento/LICENSE_COMMERCIAL "
+      ],
+      "novos": [
+        "FAIL P2 performance/BUDGET_maxDrawCalls ",
+        "FAIL P1 licenciamento/LICENSE_COMMERCIAL "
+      ]
+    },
+    {
+      "arquivo": "D:\\REA SITES\\biblioteca-3d\\modelos\\fabricantes\\generant-cv-375\\CV-375.glb",
+      "situacao": "mesmo arquivo",
+      "vereditoA": "Aprovado com ressalvas",
+      "vereditoB": "Bloqueado para utilização comercial",
+      "bytesA": 249240,
+      "bytesB": 249240,
+      "resolvidos": [
+        "WARN P3 licenciamento/LICENSE_COMMERCIAL "
+      ],
+      "novos": [
+        "FAIL P1 licenciamento/LICENSE_COMMERCIAL "
+      ]
+    },
+    {
+      "arquivo": "D:\\REA SITES\\biblioteca-3d\\modelos\\fabricantes\\generant-pmv-2f\\PMV-2F.glb",
+      "situacao": "mesmo arquivo",
+      "vereditoA": "Aprovado com ressalvas",
+      "vereditoB": "Reprovado",
+      "bytesA": 564120,
+      "bytesB": 564120,
+      "resolvidos": [
+        "WARN P3 licenciamento/LICENSE_COMMERCIAL "
+      ],
+      "novos": [
+        "FAIL P2 performance/BUDGET_maxDrawCalls ",
+        "FAIL P1 licenciamento/LICENSE_COMMERCIAL "
+      ]
+    },
+    {
+      "arquivo": "D:\\REA SITES\\biblioteca-3d\\modelos\\flange-demo\\source\\mcp-validation-test.glb",
+      "situacao": "mesmo arquivo",
+      "vereditoA": "Aprovado tecnicamente",
+      "vereditoB": "Bloqueado para utilização comercial",
+      "bytesA": 9344,
+      "bytesB": 9344,
+      "resolvidos": [],
+      "novos": [
+        "FAIL P1 licenciamento/LICENSE_UNKNOWN "
+      ]
+    },
+    {
+      "arquivo": "D:\\REA SITES\\biblioteca-3d\\modelos\\flange-demo\\web\\flange-demo.glb",
+      "situacao": "mesmo arquivo",
+      "vereditoA": "Reprovado",
+      "vereditoB": "Reprovado",
+      "bytesA": 2679252,
+      "bytesB": 2679252,
+      "resolvidos": [],
+      "novos": []
+    },
+    {
+      "arquivo": "D:\\REA SITES\\biblioteca-3d\\modelos\\valve-demo-blender-ref\\web\\valve-demo.glb",
+      "situacao": "mesmo arquivo",
+      "vereditoA": "Reprovado",
+      "vereditoB": "Reprovado",
+      "bytesA": 960464,
+      "bytesB": 960464,
+      "resolvidos": [],
+      "novos": []
+    },
+    {
+      "arquivo": "D:\\REA SITES\\biblioteca-3d\\modelos\\valve-demo\\web\\valve-demo.glb",
+      "situacao": "mesmo arquivo",
+      "vereditoA": "Reprovado",
+      "vereditoB": "Reprovado",
+      "bytesA": 3812800,
+      "bytesB": 3812800,
+      "resolvidos": [],
+      "novos": []
+    },
+    {
+      "arquivo": "D:\\REA SITES\\premium-web-lab\\public\\models\\flange-demo.glb",
+      "situacao": "mesmo arquivo",
+      "vereditoA": "Reprovado",
+      "vereditoB": "Reprovado",
+      "bytesA": 2679252,
+      "bytesB": 2679252,
+      "resolvidos": [],
+      "novos": []
+    },
+    {
+      "arquivo": "D:\\REA SITES\\premium-web-lab\\public\\models\\valve-demo-blender-ref.glb",
+      "situacao": "mesmo arquivo",
+      "vereditoA": "Reprovado",
+      "vereditoB": "Reprovado",
+      "bytesA": 960464,
+      "bytesB": 960464,
+      "resolvidos": [],
+      "novos": []
+    },
+    {
+      "arquivo": "D:\\REA SITES\\premium-web-lab\\public\\models\\valve-demo.glb",
+      "situacao": "mesmo arquivo",
+      "vereditoA": "Reprovado",
+      "vereditoB": "Reprovado",
+      "bytesA": 3812800,
+      "bytesB": 3812800,
+      "resolvidos": [],
+      "novos": []
+    }
+  ]
+}

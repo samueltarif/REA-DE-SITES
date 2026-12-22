@@ -1,0 +1,20 @@
+{
+  "id": "CKP-0116",
+  "mission": "M-CAT-09",
+  "agent": "Claude Code",
+  "at": "2026-12-22T12:04:04-03:00",
+  "kind": "MANUAL",
+  "step": "CAD oficial localizado e conferido",
+  "done": [],
+  "pending": [],
+  "tests": [],
+  "resumePoint": "Separar pecas em experimentos-3d/cat-09-generant-4gdr-500b/cad_gdr.py",
+  "notes": "",
+  "activeWork": [],
+  "memoryRevision": 634,
+  "dataHash": "8fd6c4fb4042e9e1",
+  "files": [],
+  "rev": 1,
+  "updatedAt": "2026-12-22T12:04:06-03:00",
+  "updatedBy": "Claude Code"
+}

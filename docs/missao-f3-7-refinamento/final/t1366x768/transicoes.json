@@ -1,0 +1,7467 @@
+{
+ "url": "http://127.0.0.1:3143/vitaminas",
+ "size": "1366x768",
+ "errors": [],
+ "rel": [
+  {
+   "sentido": "desce",
+   "id": "inicio",
+   "f": 0,
+   "s": 0,
+   "rect": [
+    582,
+    162,
+    1307,
+    744
+   ],
+   "pior": {
+    "frac": 0.18,
+    "vis": 0.18,
+    "txt": "S. TARIF · VITAMINAS EM GOMAS"
+   },
+   "elems": [
+    {
+     "txt": "S. TARIF · VITAMINAS EM GOMAS",
+     "r": [
+      64,
+      194,
+      692,
+      212
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Pequenas gomas. Grandes momentos.",
+     "r": [
+      64,
+      232,
+      692,
+      415
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Gomas macias de morango e framboesa para",
+     "r": [
+      64,
+      435,
+      504,
+      490
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Descobrir",
+     "r": [
+      64,
+      526,
+      217,
+      574
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Escolher meu kit",
+     "r": [
+      229,
+      526,
+      407,
+      574
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "desce-00-inicio-0.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "inicio",
+   "f": 0.25,
+   "s": 0.25,
+   "rect": [
+    467,
+    171,
+    1198,
+    748
+   ],
+   "pior": {
+    "frac": 0.1,
+    "vis": 0.1,
+    "txt": "Pequenas gomas. Grandes momentos."
+   },
+   "elems": [
+    {
+     "txt": "S. TARIF · VITAMINAS EM GOMAS",
+     "r": [
+      64,
+      2,
+      692,
+      20
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Pequenas gomas. Grandes momentos.",
+     "r": [
+      64,
+      40,
+      692,
+      223
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Gomas macias de morango e framboesa para",
+     "r": [
+      64,
+      243,
+      504,
+      298
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Descobrir",
+     "r": [
+      64,
+      334,
+      217,
+      382
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Escolher meu kit",
+     "r": [
+      229,
+      334,
+      407,
+      382
+     ],
+     "op": 1
+    },
+    {
+     "txt": "O sabor das frutas vermelhas.",
+     "r": [
+      786,
+      763,
+      1302,
+      907
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "desce-01-inicio-25.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "inicio",
+   "f": 0.5,
+   "s": 0.5,
+   "rect": [
+    93,
+    167,
+    870,
+    766
+   ],
+   "pior": {
+    "frac": 0.47,
+    "vis": 0.47,
+    "txt": "Escolher meu kit"
+   },
+   "elems": [
+    {
+     "txt": "Pequenas gomas. Grandes momentos.",
+     "r": [
+      64,
+      -152,
+      692,
+      31
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Gomas macias de morango e framboesa para",
+     "r": [
+      64,
+      51,
+      504,
+      106
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Descobrir",
+     "r": [
+      64,
+      142,
+      217,
+      190
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Escolher meu kit",
+     "r": [
+      229,
+      142,
+      407,
+      190
+     ],
+     "op": 1
+    },
+    {
+     "txt": "O sabor das frutas vermelhas.",
+     "r": [
+      786,
+      571,
+      1302,
+      715
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Morango maduro na primeira nota, framboe",
+     "r": [
+      786,
+      767,
+      1266,
+      845
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "desce-02-inicio-50.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "inicio",
+   "f": 0.75,
+   "s": 0.75,
+   "rect": [
+    -8,
+    157,
+    736,
+    792
+   ],
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "elems": [
+    {
+     "txt": "O sabor das frutas vermelhas.",
+     "r": [
+      786,
+      379,
+      1302,
+      523
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Morango maduro na primeira nota, framboe",
+     "r": [
+      786,
+      547,
+      1266,
+      625
+     ],
+     "op": 1
+    },
+    {
+     "txt": "SABOR",
+     "r": [
+      786,
+      718,
+      843,
+      736
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Morango e framboesa",
+     "r": [
+      1086,
+      710,
+      1266,
+      738
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "desce-03-inicio-75.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "sabor",
+   "f": 0,
+   "s": 1,
+   "rect": [
+    -23,
+    152,
+    737,
+    799
+   ],
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "elems": [
+    {
+     "txt": "O sabor das frutas vermelhas.",
+     "r": [
+      786,
+      187,
+      1302,
+      331
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Morango maduro na primeira nota, framboe",
+     "r": [
+      786,
+      355,
+      1266,
+      433
+     ],
+     "op": 1
+    },
+    {
+     "txt": "SABOR",
+     "r": [
+      786,
+      498,
+      843,
+      516
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Morango e framboesa",
+     "r": [
+      1086,
+      490,
+      1266,
+      518
+     ],
+     "op": 1
+    },
+    {
+     "txt": "TEXTURA",
+     "r": [
+      786,
+      559,
+      859,
+      577
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Macia e mastigável",
+     "r": [
+      1107,
+      551,
+      1266,
+      580
+     ],
+     "op": 1
+    },
+    {
+     "txt": "PRATICIDADE",
+     "r": [
+      786,
+      621,
+      896,
+      639
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Sem água, sem preparo",
+     "r": [
+      1073,
+      613,
+      1266,
+      641
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "desce-04-sabor-0.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "sabor",
+   "f": 0.25,
+   "s": 1.25,
+   "rect": [
+    -19,
+    98,
+    734,
+    756
+   ],
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "elems": [
+    {
+     "txt": "O sabor das frutas vermelhas.",
+     "r": [
+      786,
+      -15,
+      1302,
+      129
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Morango maduro na primeira nota, framboe",
+     "r": [
+      786,
+      153,
+      1266,
+      231
+     ],
+     "op": 1
+    },
+    {
+     "txt": "SABOR",
+     "r": [
+      786,
+      296,
+      843,
+      314
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Morango e framboesa",
+     "r": [
+      1086,
+      288,
+      1266,
+      316
+     ],
+     "op": 1
+    },
+    {
+     "txt": "TEXTURA",
+     "r": [
+      786,
+      357,
+      859,
+      375
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Macia e mastigável",
+     "r": [
+      1107,
+      349,
+      1266,
+      378
+     ],
+     "op": 1
+    },
+    {
+     "txt": "PRATICIDADE",
+     "r": [
+      786,
+      419,
+      896,
+      437
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Sem água, sem preparo",
+     "r": [
+      1073,
+      411,
+      1266,
+      439
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Seu novo ritual diário.",
+     "r": [
+      64,
+      762,
+      624,
+      821
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "desce-05-sabor-25.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "sabor",
+   "f": 0.5,
+   "s": 1.499,
+   "rect": [
+    390,
+    298,
+    1277,
+    1115
+   ],
+   "pior": {
+    "frac": 0.42,
+    "vis": 0.42,
+    "txt": "Seu novo ritual diário."
+   },
+   "elems": [
+    {
+     "txt": "Morango maduro na primeira nota, framboe",
+     "r": [
+      786,
+      -48,
+      1266,
+      30
+     ],
+     "op": 1
+    },
+    {
+     "txt": "SABOR",
+     "r": [
+      786,
+      95,
+      843,
+      113
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Morango e framboesa",
+     "r": [
+      1086,
+      87,
+      1266,
+      115
+     ],
+     "op": 1
+    },
+    {
+     "txt": "TEXTURA",
+     "r": [
+      786,
+      156,
+      859,
+      174
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Macia e mastigável",
+     "r": [
+      1107,
+      148,
+      1266,
+      177
+     ],
+     "op": 1
+    },
+    {
+     "txt": "PRATICIDADE",
+     "r": [
+      786,
+      218,
+      896,
+      236
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Sem água, sem preparo",
+     "r": [
+      1073,
+      210,
+      1266,
+      238
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Seu novo ritual diário.",
+     "r": [
+      64,
+      561,
+      624,
+      620
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "desce-06-sabor-50.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "sabor",
+   "f": 0.75,
+   "s": 1.75,
+   "rect": [
+    483,
+    284,
+    1219,
+    872
+   ],
+   "pior": {
+    "frac": 0.25,
+    "vis": 0.25,
+    "txt": "Seu novo ritual diário."
+   },
+   "elems": [
+    {
+     "txt": "PRATICIDADE",
+     "r": [
+      786,
+      16,
+      896,
+      34
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Sem água, sem preparo",
+     "r": [
+      1073,
+      8,
+      1266,
+      36
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Seu novo ritual diário.",
+     "r": [
+      64,
+      359,
+      624,
+      418
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "desce-07-sabor-75.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "ritual",
+   "f": 0,
+   "s": 1.999,
+   "rect": [
+    483,
+    258,
+    1156,
+    801
+   ],
+   "pior": {
+    "frac": 0.02,
+    "vis": 0,
+    "txt": "E o seu momento começa aqui."
+   },
+   "elems": [
+    {
+     "txt": "Seu novo ritual diário.",
+     "r": [
+      64,
+      158,
+      624,
+      217
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Um giro, e o frasco se abre.",
+     "r": [
+      88,
+      593,
+      484,
+      616
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Nada de água, nada de preparo.",
+     "r": [
+      96,
+      628,
+      492,
+      652
+     ],
+     "op": 0.3
+    },
+    {
+     "txt": "As gomas vêm até você.",
+     "r": [
+      96,
+      664,
+      492,
+      687
+     ],
+     "op": 0.3
+    },
+    {
+     "txt": "E o seu momento começa aqui.",
+     "r": [
+      96,
+      699,
+      492,
+      722
+     ],
+     "op": 0.3
+    }
+   ],
+   "arquivo": "desce-08-ritual-0.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "ritual",
+   "f": 0.25,
+   "s": 2.25,
+   "rect": [
+    209,
+    1,
+    1721,
+    1037
+   ],
+   "pior": {
+    "frac": 0.74,
+    "vis": 0.74,
+    "txt": "Seu novo ritual diário."
+   },
+   "elems": [
+    {
+     "txt": "Seu novo ritual diário.",
+     "r": [
+      64,
+      158,
+      624,
+      217
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Um giro, e o frasco se abre.",
+     "r": [
+      88,
+      592,
+      484,
+      616
+     ],
+     "op": 0.55
+    },
+    {
+     "txt": "Nada de água, nada de preparo.",
+     "r": [
+      88,
+      628,
+      484,
+      651
+     ],
+     "op": 1
+    },
+    {
+     "txt": "As gomas vêm até você.",
+     "r": [
+      96,
+      663,
+      492,
+      687
+     ],
+     "op": 0.3
+    },
+    {
+     "txt": "E o seu momento começa aqui.",
+     "r": [
+      96,
+      699,
+      492,
+      722
+     ],
+     "op": 0.3
+    }
+   ],
+   "arquivo": "desce-09-ritual-25.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "ritual",
+   "f": 0.5,
+   "s": 2.5,
+   "rect": [
+    457,
+    155,
+    1355,
+    1004
+   ],
+   "pior": {
+    "frac": 0.3,
+    "vis": 0.3,
+    "txt": "Seu novo ritual diário."
+   },
+   "elems": [
+    {
+     "txt": "Seu novo ritual diário.",
+     "r": [
+      64,
+      158,
+      624,
+      217
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Um giro, e o frasco se abre.",
+     "r": [
+      88,
+      592,
+      484,
+      616
+     ],
+     "op": 0.55
+    },
+    {
+     "txt": "Nada de água, nada de preparo.",
+     "r": [
+      88,
+      628,
+      484,
+      651
+     ],
+     "op": 0.55
+    },
+    {
+     "txt": "As gomas vêm até você.",
+     "r": [
+      88,
+      663,
+      484,
+      687
+     ],
+     "op": 0.551199
+    },
+    {
+     "txt": "E o seu momento começa aqui.",
+     "r": [
+      88,
+      699,
+      484,
+      722
+     ],
+     "op": 0.994298
+    }
+   ],
+   "arquivo": "desce-10-ritual-50.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "ritual",
+   "f": 0.75,
+   "s": 2.75,
+   "rect": [
+    528,
+    192,
+    1310,
+    860
+   ],
+   "pior": {
+    "frac": 0.1,
+    "vis": 0.1,
+    "txt": "O que tem em cada goma?"
+   },
+   "elems": [
+    {
+     "txt": "Seu novo ritual diário.",
+     "r": [
+      64,
+      -34,
+      624,
+      25
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Um giro, e o frasco se abre.",
+     "r": [
+      88,
+      401,
+      484,
+      424
+     ],
+     "op": 0.55
+    },
+    {
+     "txt": "Nada de água, nada de preparo.",
+     "r": [
+      88,
+      436,
+      484,
+      460
+     ],
+     "op": 0.55
+    },
+    {
+     "txt": "As gomas vêm até você.",
+     "r": [
+      88,
+      472,
+      484,
+      495
+     ],
+     "op": 0.55
+    },
+    {
+     "txt": "E o seu momento começa aqui.",
+     "r": [
+      88,
+      507,
+      484,
+      530
+     ],
+     "op": 1
+    },
+    {
+     "txt": "O que tem em cada goma?",
+     "r": [
+      64,
+      723,
+      580,
+      866
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "desce-11-ritual-75.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "ingredientes",
+   "f": 0,
+   "s": 3,
+   "rect": [
+    596,
+    177,
+    1535,
+    979
+   ],
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "elems": [
+    {
+     "txt": "O que tem em cada goma?",
+     "r": [
+      64,
+      147,
+      580,
+      290
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Morango e framboesa",
+     "r": [
+      101,
+      351,
+      418,
+      380
+     ],
+     "op": 1
+    },
+    {
+     "txt": "O sabor das frutas vermelhas do começo a",
+     "r": [
+      101,
+      384,
+      418,
+      407
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Pectina vegetal",
+     "r": [
+      103,
+      448,
+      424,
+      476
+     ],
+     "op": 1
+    },
+    {
+     "txt": "A base que deixa cada goma macia e masti",
+     "r": [
+      103,
+      480,
+      424,
+      503
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Toque de limão",
+     "r": [
+      103,
+      544,
+      331,
+      573
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Um final leve, que equilibra o doce.",
+     "r": [
+      103,
+      577,
+      331,
+      600
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Mix de vitaminas",
+     "r": [
+      103,
+      641,
+      396,
+      669
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Composição ilustrativa desta apresentaçã",
+     "r": [
+      103,
+      673,
+      396,
+      696
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Composição fictícia, criada para esta de",
+     "r": [
+      64,
+      764,
+      564,
+      803
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "desce-12-ingredientes-0.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "ingredientes",
+   "f": 0.25,
+   "s": 3.25,
+   "rect": [
+    589,
+    191,
+    1532,
+    986
+   ],
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "elems": [
+    {
+     "txt": "O que tem em cada goma?",
+     "r": [
+      64,
+      -74,
+      580,
+      69
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Morango e framboesa",
+     "r": [
+      101,
+      130,
+      418,
+      159
+     ],
+     "op": 1
+    },
+    {
+     "txt": "O sabor das frutas vermelhas do começo a",
+     "r": [
+      101,
+      163,
+      418,
+      186
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Pectina vegetal",
+     "r": [
+      103,
+      227,
+      424,
+      255
+     ],
+     "op": 1
+    },
+    {
+     "txt": "A base que deixa cada goma macia e masti",
+     "r": [
+      103,
+      259,
+      424,
+      282
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Toque de limão",
+     "r": [
+      103,
+      323,
+      331,
+      352
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Um final leve, que equilibra o doce.",
+     "r": [
+      103,
+      356,
+      331,
+      379
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Mix de vitaminas",
+     "r": [
+      103,
+      420,
+      396,
+      448
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Composição ilustrativa desta apresentaçã",
+     "r": [
+      103,
+      452,
+      396,
+      475
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Composição fictícia, criada para esta de",
+     "r": [
+      64,
+      515,
+      564,
+      554
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "desce-13-ingredientes-25.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "ingredientes",
+   "f": 0.5,
+   "s": 3.5,
+   "rect": [
+    393,
+    215,
+    1429,
+    1030
+   ],
+   "pior": {
+    "frac": 1,
+    "vis": 1,
+    "txt": "Uma experiência a cada mordida."
+   },
+   "elems": [
+    {
+     "txt": "Pectina vegetal",
+     "r": [
+      103,
+      6,
+      424,
+      34
+     ],
+     "op": 1
+    },
+    {
+     "txt": "A base que deixa cada goma macia e masti",
+     "r": [
+      103,
+      38,
+      424,
+      61
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Toque de limão",
+     "r": [
+      103,
+      102,
+      331,
+      131
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Um final leve, que equilibra o doce.",
+     "r": [
+      103,
+      135,
+      331,
+      158
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Mix de vitaminas",
+     "r": [
+      103,
+      199,
+      396,
+      227
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Composição ilustrativa desta apresentaçã",
+     "r": [
+      103,
+      231,
+      396,
+      254
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Composição fictícia, criada para esta de",
+     "r": [
+      64,
+      294,
+      564,
+      333
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Uma experiência a cada mordida.",
+     "r": [
+      786,
+      734,
+      1302,
+      877
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "desce-14-ingredientes-50.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "ingredientes",
+   "f": 0.75,
+   "s": 3.75,
+   "rect": [
+    17,
+    -51,
+    1001,
+    839
+   ],
+   "pior": {
+    "frac": 1,
+    "vis": 1,
+    "txt": "04\n\nMix de vitaminas\n\nComposição ilustra"
+   },
+   "elems": [
+    {
+     "txt": "Mix de vitaminas",
+     "r": [
+      103,
+      -22,
+      396,
+      6
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Composição ilustrativa desta apresentaçã",
+     "r": [
+      103,
+      10,
+      396,
+      33
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Composição fictícia, criada para esta de",
+     "r": [
+      64,
+      73,
+      564,
+      112
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Uma experiência a cada mordida.",
+     "r": [
+      786,
+      513,
+      1302,
+      656
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Primeiro o perfume de fruta fresca. Depo",
+     "r": [
+      786,
+      708,
+      1256,
+      760
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "desce-15-ingredientes-75.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "experiencia",
+   "f": 0,
+   "s": 4,
+   "rect": [
+    -117,
+    -235,
+    832,
+    680
+   ],
+   "pior": {
+    "frac": 0.1,
+    "vis": 0.1,
+    "txt": "Primeiro o perfume de fruta fresca. Depo"
+   },
+   "elems": [
+    {
+     "txt": "Uma experiência a cada mordida.",
+     "r": [
+      786,
+      292,
+      1302,
+      435
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Primeiro o perfume de fruta fresca. Depo",
+     "r": [
+      786,
+      459,
+      1256,
+      511
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "desce-16-experiencia-0.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "experiencia",
+   "f": 0.25,
+   "s": 4.25,
+   "rect": [
+    -19,
+    -338,
+    983,
+    703
+   ],
+   "pior": {
+    "frac": 0.42,
+    "vis": 0.42,
+    "txt": "Primeiro o perfume de fruta fresca. Depo"
+   },
+   "elems": [
+    {
+     "txt": "Uma experiência a cada mordida.",
+     "r": [
+      786,
+      81,
+      1302,
+      224
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Primeiro o perfume de fruta fresca. Depo",
+     "r": [
+      786,
+      248,
+      1256,
+      300
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "desce-17-experiencia-25.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "experiencia",
+   "f": 0.5,
+   "s": 4.5,
+   "rect": [
+    273,
+    -815,
+    1451,
+    792
+   ],
+   "pior": {
+    "frac": 1,
+    "vis": 1,
+    "txt": "Uma experiência a cada mordida."
+   },
+   "elems": [
+    {
+     "txt": "Uma experiência a cada mordida.",
+     "r": [
+      786,
+      -130,
+      1302,
+      13
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Primeiro o perfume de fruta fresca. Depo",
+     "r": [
+      786,
+      37,
+      1256,
+      89
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Macias por dentro. Brilhantes por fora.",
+     "r": [
+      64,
+      681,
+      580,
+      825
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "desce-18-experiencia-50.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "experiencia",
+   "f": 0.75,
+   "s": 4.75,
+   "rect": [
+    246,
+    86,
+    2002,
+    1512
+   ],
+   "pior": {
+    "frac": 0.65,
+    "vis": 0.65,
+    "txt": "Macias por dentro. Brilhantes por fora."
+   },
+   "elems": [
+    {
+     "txt": "Macias por dentro. Brilhantes por fora.",
+     "r": [
+      64,
+      470,
+      580,
+      614
+     ],
+     "op": 1
+    },
+    {
+     "txt": "A cor profunda de uma fruta vermelha no ",
+     "r": [
+      64,
+      638,
+      534,
+      716
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "desce-19-experiencia-75.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "gomas",
+   "f": 0,
+   "s": 4.999,
+   "rect": [
+    445,
+    327,
+    2137,
+    1740
+   ],
+   "pior": {
+    "frac": 0.86,
+    "vis": 0.86,
+    "txt": "é só abrir e aproveitar"
+   },
+   "elems": [
+    {
+     "txt": "Macias por dentro. Brilhantes por fora.",
+     "r": [
+      64,
+      259,
+      580,
+      403
+     ],
+     "op": 1
+    },
+    {
+     "txt": "A cor profunda de uma fruta vermelha no ",
+     "r": [
+      64,
+      427,
+      534,
+      505
+     ],
+     "op": 1
+    },
+    {
+     "txt": "60",
+     "r": [
+      64,
+      562,
+      220,
+      616
+     ],
+     "op": 1
+    },
+    {
+     "txt": "gomas por frasco",
+     "r": [
+      64,
+      624,
+      220,
+      642
+     ],
+     "op": 1
+    },
+    {
+     "txt": "quantidade ilustrativa",
+     "r": [
+      64,
+      646,
+      220,
+      663
+     ],
+     "op": 1
+    },
+    {
+     "txt": "2",
+     "r": [
+      244,
+      562,
+      400,
+      616
+     ],
+     "op": 1
+    },
+    {
+     "txt": "frutas vermelhas",
+     "r": [
+      244,
+      624,
+      400,
+      642
+     ],
+     "op": 1
+    },
+    {
+     "txt": "morango e framboesa",
+     "r": [
+      244,
+      646,
+      400,
+      663
+     ],
+     "op": 1
+    },
+    {
+     "txt": "0",
+     "r": [
+      424,
+      562,
+      580,
+      616
+     ],
+     "op": 1
+    },
+    {
+     "txt": "preparo",
+     "r": [
+      424,
+      624,
+      580,
+      642
+     ],
+     "op": 1
+    },
+    {
+     "txt": "é só abrir e aproveitar",
+     "r": [
+      424,
+      646,
+      580,
+      663
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "desce-20-gomas-0.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "gomas",
+   "f": 0.25,
+   "s": 5.25,
+   "rect": [
+    461,
+    327,
+    2114,
+    1714
+   ],
+   "pior": {
+    "frac": 0.76,
+    "vis": 0.76,
+    "txt": "0"
+   },
+   "elems": [
+    {
+     "txt": "Macias por dentro. Brilhantes por fora.",
+     "r": [
+      64,
+      38,
+      580,
+      182
+     ],
+     "op": 1
+    },
+    {
+     "txt": "A cor profunda de uma fruta vermelha no ",
+     "r": [
+      64,
+      206,
+      534,
+      284
+     ],
+     "op": 1
+    },
+    {
+     "txt": "60",
+     "r": [
+      64,
+      341,
+      220,
+      395
+     ],
+     "op": 1
+    },
+    {
+     "txt": "gomas por frasco",
+     "r": [
+      64,
+      403,
+      220,
+      421
+     ],
+     "op": 1
+    },
+    {
+     "txt": "quantidade ilustrativa",
+     "r": [
+      64,
+      425,
+      220,
+      442
+     ],
+     "op": 1
+    },
+    {
+     "txt": "2",
+     "r": [
+      244,
+      341,
+      400,
+      395
+     ],
+     "op": 1
+    },
+    {
+     "txt": "frutas vermelhas",
+     "r": [
+      244,
+      403,
+      400,
+      421
+     ],
+     "op": 1
+    },
+    {
+     "txt": "morango e framboesa",
+     "r": [
+      244,
+      425,
+      400,
+      442
+     ],
+     "op": 1
+    },
+    {
+     "txt": "0",
+     "r": [
+      424,
+      341,
+      580,
+      395
+     ],
+     "op": 1
+    },
+    {
+     "txt": "preparo",
+     "r": [
+      424,
+      403,
+      580,
+      421
+     ],
+     "op": 1
+    },
+    {
+     "txt": "é só abrir e aproveitar",
+     "r": [
+      424,
+      425,
+      580,
+      442
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "desce-21-gomas-25.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "gomas",
+   "f": 0.5,
+   "s": 5.5,
+   "rect": [
+    -69,
+    202,
+    875,
+    1031
+   ],
+   "pior": {
+    "frac": 1,
+    "vis": 1,
+    "txt": "quantidade ilustrativa"
+   },
+   "elems": [
+    {
+     "txt": "A cor profunda de uma fruta vermelha no ",
+     "r": [
+      64,
+      -15,
+      534,
+      63
+     ],
+     "op": 1
+    },
+    {
+     "txt": "60",
+     "r": [
+      64,
+      120,
+      220,
+      174
+     ],
+     "op": 1
+    },
+    {
+     "txt": "gomas por frasco",
+     "r": [
+      64,
+      182,
+      220,
+      200
+     ],
+     "op": 1
+    },
+    {
+     "txt": "quantidade ilustrativa",
+     "r": [
+      64,
+      204,
+      220,
+      221
+     ],
+     "op": 1
+    },
+    {
+     "txt": "2",
+     "r": [
+      244,
+      120,
+      400,
+      174
+     ],
+     "op": 1
+    },
+    {
+     "txt": "frutas vermelhas",
+     "r": [
+      244,
+      182,
+      400,
+      200
+     ],
+     "op": 1
+    },
+    {
+     "txt": "morango e framboesa",
+     "r": [
+      244,
+      204,
+      400,
+      221
+     ],
+     "op": 1
+    },
+    {
+     "txt": "0",
+     "r": [
+      424,
+      120,
+      580,
+      174
+     ],
+     "op": 1
+    },
+    {
+     "txt": "preparo",
+     "r": [
+      424,
+      182,
+      580,
+      200
+     ],
+     "op": 1
+    },
+    {
+     "txt": "é só abrir e aproveitar",
+     "r": [
+      424,
+      204,
+      580,
+      221
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Escolha seu kit.",
+     "r": [
+      786,
+      575,
+      1302,
+      647
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Para conhecer, para dividir ou para nunc",
+     "r": [
+      786,
+      695,
+      1256,
+      744
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "desce-22-gomas-50.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "gomas",
+   "f": 0.75,
+   "s": 5.75,
+   "rect": [
+    90,
+    82,
+    958,
+    929
+   ],
+   "pior": {
+    "frac": 0.37,
+    "vis": 0.37,
+    "txt": "Para conhecer, para dividir ou para nunc"
+   },
+   "elems": [
+    {
+     "txt": "Escolha seu kit.",
+     "r": [
+      786,
+      354,
+      1302,
+      426
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Para conhecer, para dividir ou para nunc",
+     "r": [
+      786,
+      446,
+      1256,
+      495
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "desce-23-gomas-75.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "kits",
+   "f": 0,
+   "s": 6,
+   "rect": [
+    63,
+    182,
+    768,
+    774
+   ],
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "elems": [
+    {
+     "txt": "Escolha seu kit.",
+     "r": [
+      786,
+      133,
+      1302,
+      205
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Para conhecer, para dividir ou para nunc",
+     "r": [
+      786,
+      225,
+      1256,
+      274
+     ],
+     "op": 1
+    },
+    {
+     "txt": "−",
+     "r": [
+      904,
+      574,
+      948,
+      618
+     ],
+     "op": 1
+    },
+    {
+     "txt": "+",
+     "r": [
+      972,
+      574,
+      1016,
+      618
+     ],
+     "op": 1
+    },
+    {
+     "txt": "TOTAL",
+     "r": [
+      1148,
+      569,
+      1286,
+      586
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Adicionar à sacola",
+     "r": [
+      786,
+      671,
+      1286,
+      719
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Produto demonstrativo. Valores fictícios",
+     "r": [
+      786,
+      731,
+      1286,
+      749
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "desce-24-kits-0.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "kits",
+   "f": 0.25,
+   "s": 6.25,
+   "rect": [
+    177,
+    184,
+    804,
+    712
+   ],
+   "pior": {
+    "frac": 0.04,
+    "vis": 0.04,
+    "txt": "Clube S. Tarif\n1 frasco por mês · pause "
+   },
+   "elems": [
+    {
+     "txt": "Para conhecer, para dividir ou para nunc",
+     "r": [
+      786,
+      14,
+      1256,
+      63
+     ],
+     "op": 1
+    },
+    {
+     "txt": "−",
+     "r": [
+      904,
+      363,
+      948,
+      407
+     ],
+     "op": 1
+    },
+    {
+     "txt": "+",
+     "r": [
+      972,
+      363,
+      1016,
+      407
+     ],
+     "op": 1
+    },
+    {
+     "txt": "TOTAL",
+     "r": [
+      1148,
+      358,
+      1286,
+      375
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Adicionar à sacola",
+     "r": [
+      786,
+      460,
+      1286,
+      508
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Produto demonstrativo. Valores fictícios",
+     "r": [
+      786,
+      520,
+      1286,
+      538
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "desce-25-kits-25.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "kits",
+   "f": 0.5,
+   "s": 6.5,
+   "rect": [
+    462,
+    172,
+    942,
+    572
+   ],
+   "pior": {
+    "frac": 0.47,
+    "vis": 0.47,
+    "txt": "−"
+   },
+   "elems": [
+    {
+     "txt": "−",
+     "r": [
+      904,
+      152,
+      948,
+      196
+     ],
+     "op": 1
+    },
+    {
+     "txt": "+",
+     "r": [
+      972,
+      152,
+      1016,
+      196
+     ],
+     "op": 1
+    },
+    {
+     "txt": "TOTAL",
+     "r": [
+      1148,
+      147,
+      1286,
+      164
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Adicionar à sacola",
+     "r": [
+      786,
+      249,
+      1286,
+      297
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Produto demonstrativo. Valores fictícios",
+     "r": [
+      786,
+      309,
+      1286,
+      327
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Perguntas frequentes.",
+     "r": [
+      64,
+      557,
+      683,
+      629
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Qual é o sabor das gomas?",
+     "r": [
+      64,
+      662,
+      664,
+      733
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Morango e framboesa, com um leve toque c",
+     "r": [
+      64,
+      733,
+      584,
+      806
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "desce-26-kits-50.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "kits",
+   "f": 0.75,
+   "s": 6.75,
+   "rect": [
+    601,
+    184,
+    1229,
+    697
+   ],
+   "pior": {
+    "frac": 0.13,
+    "vis": 0.13,
+    "txt": "Perguntas frequentes."
+   },
+   "elems": [
+    {
+     "txt": "Adicionar à sacola",
+     "r": [
+      786,
+      38,
+      1286,
+      86
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Produto demonstrativo. Valores fictícios",
+     "r": [
+      786,
+      98,
+      1286,
+      116
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Perguntas frequentes.",
+     "r": [
+      64,
+      346,
+      683,
+      418
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Qual é o sabor das gomas?",
+     "r": [
+      64,
+      451,
+      664,
+      522
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Morango e framboesa, com um leve toque c",
+     "r": [
+      64,
+      522,
+      584,
+      595
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Como é a textura?",
+     "r": [
+      64,
+      596,
+      664,
+      668
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Macia e mastigável: cede devagar a cada ",
+     "r": [
+      64,
+      668,
+      584,
+      741
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Quantas gomas vêm em cada frasco?",
+     "r": [
+      64,
+      669,
+      664,
+      740
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Cada frasco traz 60 gomas. Como todo o p",
+     "r": [
+      64,
+      740,
+      584,
+      813
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Qual kit escolher?",
+     "r": [
+      64,
+      741,
+      664,
+      813
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "desce-27-kits-75.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "duvidas",
+   "f": 0,
+   "s": 6.999,
+   "rect": [
+    646,
+    182,
+    1302,
+    757
+   ],
+   "pior": {
+    "frac": 0.03,
+    "vis": 0.03,
+    "txt": "Qual é o sabor das gomas?"
+   },
+   "elems": [
+    {
+     "txt": "Perguntas frequentes.",
+     "r": [
+      64,
+      135,
+      683,
+      207
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Qual é o sabor das gomas?",
+     "r": [
+      64,
+      240,
+      664,
+      311
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Morango e framboesa, com um leve toque c",
+     "r": [
+      64,
+      311,
+      584,
+      384
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Como é a textura?",
+     "r": [
+      64,
+      385,
+      664,
+      457
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Macia e mastigável: cede devagar a cada ",
+     "r": [
+      64,
+      457,
+      584,
+      530
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Quantas gomas vêm em cada frasco?",
+     "r": [
+      64,
+      458,
+      664,
+      529
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Cada frasco traz 60 gomas. Como todo o p",
+     "r": [
+      64,
+      529,
+      584,
+      602
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Qual kit escolher?",
+     "r": [
+      64,
+      530,
+      664,
+      602
+     ],
+     "op": 1
+    },
+    {
+     "txt": "O frasco individual é ideal para conhece",
+     "r": [
+      64,
+      602,
+      584,
+      675
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Como guardar?",
+     "r": [
+      64,
+      603,
+      664,
+      675
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Mantenha o frasco bem fechado, em local ",
+     "r": [
+      64,
+      675,
+      584,
+      747
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Já posso comprar?",
+     "r": [
+      64,
+      676,
+      664,
+      747
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Ainda não. S. Tarif Vitaminas em Gomas é",
+     "r": [
+      64,
+      747,
+      584,
+      820
+     ],
+     "op": 0
+    }
+   ],
+   "arquivo": "desce-28-duvidas-0.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "duvidas",
+   "f": 0.25,
+   "s": 7.25,
+   "rect": [
+    794,
+    204,
+    1252,
+    792
+   ],
+   "pior": {
+    "frac": 0.21,
+    "vis": 0.21,
+    "txt": "Torne seu dia mais saboroso."
+   },
+   "elems": [
+    {
+     "txt": "Qual é o sabor das gomas?",
+     "r": [
+      64,
+      28,
+      664,
+      99
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Morango e framboesa, com um leve toque c",
+     "r": [
+      64,
+      99,
+      584,
+      172
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Como é a textura?",
+     "r": [
+      64,
+      173,
+      664,
+      245
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Macia e mastigável: cede devagar a cada ",
+     "r": [
+      64,
+      245,
+      584,
+      318
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Quantas gomas vêm em cada frasco?",
+     "r": [
+      64,
+      246,
+      664,
+      317
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Cada frasco traz 60 gomas. Como todo o p",
+     "r": [
+      64,
+      317,
+      584,
+      390
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Qual kit escolher?",
+     "r": [
+      64,
+      318,
+      664,
+      390
+     ],
+     "op": 1
+    },
+    {
+     "txt": "O frasco individual é ideal para conhece",
+     "r": [
+      64,
+      390,
+      584,
+      463
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Como guardar?",
+     "r": [
+      64,
+      391,
+      664,
+      463
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Mantenha o frasco bem fechado, em local ",
+     "r": [
+      64,
+      463,
+      584,
+      535
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Já posso comprar?",
+     "r": [
+      64,
+      464,
+      664,
+      535
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Ainda não. S. Tarif Vitaminas em Gomas é",
+     "r": [
+      64,
+      535,
+      584,
+      608
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Torne seu dia mais saboroso.",
+     "r": [
+      369,
+      748,
+      997,
+      815
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "desce-29-duvidas-25.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "duvidas",
+   "f": 0.5,
+   "s": 7.5,
+   "rect": [
+    766,
+    281,
+    1375,
+    792
+   ],
+   "pior": {
+    "frac": 0.37,
+    "vis": 0.37,
+    "txt": "Torne seu dia mais saboroso."
+   },
+   "elems": [
+    {
+     "txt": "Como é a textura?",
+     "r": [
+      64,
+      -38,
+      664,
+      34
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Macia e mastigável: cede devagar a cada ",
+     "r": [
+      64,
+      34,
+      584,
+      107
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Quantas gomas vêm em cada frasco?",
+     "r": [
+      64,
+      35,
+      664,
+      106
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Cada frasco traz 60 gomas. Como todo o p",
+     "r": [
+      64,
+      106,
+      584,
+      179
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Qual kit escolher?",
+     "r": [
+      64,
+      107,
+      664,
+      179
+     ],
+     "op": 1
+    },
+    {
+     "txt": "O frasco individual é ideal para conhece",
+     "r": [
+      64,
+      179,
+      584,
+      252
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Como guardar?",
+     "r": [
+      64,
+      180,
+      664,
+      252
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Mantenha o frasco bem fechado, em local ",
+     "r": [
+      64,
+      252,
+      584,
+      324
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Já posso comprar?",
+     "r": [
+      64,
+      253,
+      664,
+      324
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Ainda não. S. Tarif Vitaminas em Gomas é",
+     "r": [
+      64,
+      324,
+      584,
+      397
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Torne seu dia mais saboroso.",
+     "r": [
+      369,
+      537,
+      997,
+      604
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "desce-30-duvidas-50.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "duvidas",
+   "f": 0.75,
+   "s": 7.75,
+   "rect": [
+    748,
+    275,
+    1320,
+    790
+   ],
+   "pior": {
+    "frac": 0.4,
+    "vis": 0.4,
+    "txt": "Torne seu dia mais saboroso."
+   },
+   "elems": [
+    {
+     "txt": "O frasco individual é ideal para conhece",
+     "r": [
+      64,
+      -32,
+      584,
+      41
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Como guardar?",
+     "r": [
+      64,
+      -31,
+      664,
+      41
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Mantenha o frasco bem fechado, em local ",
+     "r": [
+      64,
+      41,
+      584,
+      113
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Já posso comprar?",
+     "r": [
+      64,
+      42,
+      664,
+      113
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Ainda não. S. Tarif Vitaminas em Gomas é",
+     "r": [
+      64,
+      113,
+      584,
+      186
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Torne seu dia mais saboroso.",
+     "r": [
+      369,
+      326,
+      997,
+      393
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "desce-31-duvidas-75.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "final",
+   "f": 0,
+   "s": 8,
+   "rect": [
+    352,
+    215,
+    1015,
+    731
+   ],
+   "pior": {
+    "frac": 1,
+    "vis": 1,
+    "txt": "Escolher meu kit"
+   },
+   "elems": [
+    {
+     "txt": "Torne seu dia mais saboroso.",
+     "r": [
+      369,
+      115,
+      997,
+      182
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Escolher meu kit",
+     "r": [
+      494,
+      674,
+      694,
+      722
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Voltar ao início",
+     "r": [
+      706,
+      674,
+      872,
+      722
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "desce-32-final-0.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "final",
+   "f": 0.25,
+   "s": 8.25,
+   "rect": [
+    339,
+    23,
+    1026,
+    549
+   ],
+   "pior": {
+    "frac": 1,
+    "vis": 1,
+    "txt": "Escolher meu kit"
+   },
+   "elems": [
+    {
+     "txt": "Escolher meu kit",
+     "r": [
+      494,
+      482,
+      694,
+      530
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Voltar ao início",
+     "r": [
+      706,
+      482,
+      872,
+      530
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "desce-33-final-25.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "final",
+   "f": 0.5,
+   "s": 8.402,
+   "rect": [
+    346,
+    -94,
+    1018,
+    423
+   ],
+   "pior": {
+    "frac": 1,
+    "vis": 1,
+    "txt": "Escolher meu kit"
+   },
+   "elems": [
+    {
+     "txt": "Escolher meu kit",
+     "r": [
+      494,
+      365,
+      694,
+      413
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Voltar ao início",
+     "r": [
+      706,
+      365,
+      872,
+      413
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "desce-34-final-50.png"
+  },
+  {
+   "sentido": "desce",
+   "id": "final",
+   "f": 0.75,
+   "s": 8.402,
+   "rect": [
+    360,
+    -95,
+    1009,
+    433
+   ],
+   "pior": {
+    "frac": 1,
+    "vis": 1,
+    "txt": "Escolher meu kit"
+   },
+   "elems": [
+    {
+     "txt": "Escolher meu kit",
+     "r": [
+      494,
+      365,
+      694,
+      413
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Voltar ao início",
+     "r": [
+      706,
+      365,
+      872,
+      413
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "desce-35-final-75.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "final",
+   "f": 0.75,
+   "s": 8.402,
+   "rect": [
+    350,
+    -94,
+    1015,
+    421
+   ],
+   "pior": {
+    "frac": 1,
+    "vis": 1,
+    "txt": "Escolher meu kit"
+   },
+   "elems": [
+    {
+     "txt": "Escolher meu kit",
+     "r": [
+      494,
+      365,
+      694,
+      413
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Voltar ao início",
+     "r": [
+      706,
+      365,
+      872,
+      413
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "sobe-00-final-75.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "final",
+   "f": 0.5,
+   "s": 8.402,
+   "rect": [
+    339,
+    -94,
+    1026,
+    431
+   ],
+   "pior": {
+    "frac": 1,
+    "vis": 1,
+    "txt": "Escolher meu kit"
+   },
+   "elems": [
+    {
+     "txt": "Escolher meu kit",
+     "r": [
+      494,
+      365,
+      694,
+      413
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Voltar ao início",
+     "r": [
+      706,
+      365,
+      872,
+      413
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "sobe-01-final-50.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "final",
+   "f": 0.25,
+   "s": 8.25,
+   "rect": [
+    353,
+    22,
+    1013,
+    543
+   ],
+   "pior": {
+    "frac": 1,
+    "vis": 1,
+    "txt": "Escolher meu kit"
+   },
+   "elems": [
+    {
+     "txt": "Escolher meu kit",
+     "r": [
+      494,
+      482,
+      694,
+      530
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Voltar ao início",
+     "r": [
+      706,
+      482,
+      872,
+      530
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "sobe-02-final-25.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "final",
+   "f": 0,
+   "s": 8,
+   "rect": [
+    360,
+    214,
+    1010,
+    738
+   ],
+   "pior": {
+    "frac": 1,
+    "vis": 1,
+    "txt": "Escolher meu kit"
+   },
+   "elems": [
+    {
+     "txt": "Torne seu dia mais saboroso.",
+     "r": [
+      369,
+      115,
+      997,
+      182
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Escolher meu kit",
+     "r": [
+      494,
+      674,
+      694,
+      722
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Voltar ao início",
+     "r": [
+      706,
+      674,
+      872,
+      722
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "sobe-03-final-0.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "duvidas",
+   "f": 0.75,
+   "s": 7.75,
+   "rect": [
+    739,
+    274,
+    1292,
+    803
+   ],
+   "pior": {
+    "frac": 0.41,
+    "vis": 0.41,
+    "txt": "Torne seu dia mais saboroso."
+   },
+   "elems": [
+    {
+     "txt": "O frasco individual é ideal para conhece",
+     "r": [
+      64,
+      -32,
+      584,
+      41
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Como guardar?",
+     "r": [
+      64,
+      -31,
+      664,
+      41
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Mantenha o frasco bem fechado, em local ",
+     "r": [
+      64,
+      41,
+      584,
+      113
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Já posso comprar?",
+     "r": [
+      64,
+      42,
+      664,
+      113
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Ainda não. S. Tarif Vitaminas em Gomas é",
+     "r": [
+      64,
+      113,
+      584,
+      186
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Torne seu dia mais saboroso.",
+     "r": [
+      369,
+      326,
+      997,
+      393
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "sobe-04-duvidas-75.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "duvidas",
+   "f": 0.5,
+   "s": 7.501,
+   "rect": [
+    780,
+    281,
+    1372,
+    794
+   ],
+   "pior": {
+    "frac": 0.35,
+    "vis": 0.35,
+    "txt": "Torne seu dia mais saboroso."
+   },
+   "elems": [
+    {
+     "txt": "Como é a textura?",
+     "r": [
+      64,
+      -38,
+      664,
+      34
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Macia e mastigável: cede devagar a cada ",
+     "r": [
+      64,
+      34,
+      584,
+      107
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Quantas gomas vêm em cada frasco?",
+     "r": [
+      64,
+      35,
+      664,
+      106
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Cada frasco traz 60 gomas. Como todo o p",
+     "r": [
+      64,
+      106,
+      584,
+      179
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Qual kit escolher?",
+     "r": [
+      64,
+      107,
+      664,
+      179
+     ],
+     "op": 1
+    },
+    {
+     "txt": "O frasco individual é ideal para conhece",
+     "r": [
+      64,
+      179,
+      584,
+      252
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Como guardar?",
+     "r": [
+      64,
+      180,
+      664,
+      252
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Mantenha o frasco bem fechado, em local ",
+     "r": [
+      64,
+      252,
+      584,
+      324
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Já posso comprar?",
+     "r": [
+      64,
+      253,
+      664,
+      324
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Ainda não. S. Tarif Vitaminas em Gomas é",
+     "r": [
+      64,
+      324,
+      584,
+      397
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Torne seu dia mais saboroso.",
+     "r": [
+      369,
+      537,
+      997,
+      604
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "sobe-05-duvidas-50.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "duvidas",
+   "f": 0.25,
+   "s": 7.251,
+   "rect": [
+    767,
+    204,
+    1264,
+    793
+   ],
+   "pior": {
+    "frac": 0.25,
+    "vis": 0.25,
+    "txt": "Torne seu dia mais saboroso."
+   },
+   "elems": [
+    {
+     "txt": "Qual é o sabor das gomas?",
+     "r": [
+      64,
+      28,
+      664,
+      99
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Morango e framboesa, com um leve toque c",
+     "r": [
+      64,
+      99,
+      584,
+      172
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Como é a textura?",
+     "r": [
+      64,
+      173,
+      664,
+      245
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Macia e mastigável: cede devagar a cada ",
+     "r": [
+      64,
+      245,
+      584,
+      318
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Quantas gomas vêm em cada frasco?",
+     "r": [
+      64,
+      246,
+      664,
+      317
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Cada frasco traz 60 gomas. Como todo o p",
+     "r": [
+      64,
+      317,
+      584,
+      390
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Qual kit escolher?",
+     "r": [
+      64,
+      318,
+      664,
+      390
+     ],
+     "op": 1
+    },
+    {
+     "txt": "O frasco individual é ideal para conhece",
+     "r": [
+      64,
+      390,
+      584,
+      463
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Como guardar?",
+     "r": [
+      64,
+      391,
+      664,
+      463
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Mantenha o frasco bem fechado, em local ",
+     "r": [
+      64,
+      463,
+      584,
+      535
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Já posso comprar?",
+     "r": [
+      64,
+      464,
+      664,
+      535
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Ainda não. S. Tarif Vitaminas em Gomas é",
+     "r": [
+      64,
+      535,
+      584,
+      608
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Torne seu dia mais saboroso.",
+     "r": [
+      369,
+      748,
+      997,
+      815
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "sobe-06-duvidas-25.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "duvidas",
+   "f": 0,
+   "s": 7,
+   "rect": [
+    644,
+    182,
+    1319,
+    753
+   ],
+   "pior": {
+    "frac": 0.03,
+    "vis": 0.03,
+    "txt": "Já posso comprar?"
+   },
+   "elems": [
+    {
+     "txt": "Perguntas frequentes.",
+     "r": [
+      64,
+      135,
+      683,
+      207
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Qual é o sabor das gomas?",
+     "r": [
+      64,
+      240,
+      664,
+      311
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Morango e framboesa, com um leve toque c",
+     "r": [
+      64,
+      311,
+      584,
+      384
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Como é a textura?",
+     "r": [
+      64,
+      385,
+      664,
+      457
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Macia e mastigável: cede devagar a cada ",
+     "r": [
+      64,
+      457,
+      584,
+      530
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Quantas gomas vêm em cada frasco?",
+     "r": [
+      64,
+      458,
+      664,
+      529
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Cada frasco traz 60 gomas. Como todo o p",
+     "r": [
+      64,
+      529,
+      584,
+      602
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Qual kit escolher?",
+     "r": [
+      64,
+      530,
+      664,
+      602
+     ],
+     "op": 1
+    },
+    {
+     "txt": "O frasco individual é ideal para conhece",
+     "r": [
+      64,
+      602,
+      584,
+      675
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Como guardar?",
+     "r": [
+      64,
+      603,
+      664,
+      675
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Mantenha o frasco bem fechado, em local ",
+     "r": [
+      64,
+      675,
+      584,
+      747
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Já posso comprar?",
+     "r": [
+      64,
+      676,
+      664,
+      747
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Ainda não. S. Tarif Vitaminas em Gomas é",
+     "r": [
+      64,
+      747,
+      584,
+      820
+     ],
+     "op": 0
+    }
+   ],
+   "arquivo": "sobe-07-duvidas-0.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "kits",
+   "f": 0.75,
+   "s": 6.75,
+   "rect": [
+    600,
+    184,
+    1228,
+    700
+   ],
+   "pior": {
+    "frac": 0.13,
+    "vis": 0.13,
+    "txt": "Perguntas frequentes."
+   },
+   "elems": [
+    {
+     "txt": "Adicionar à sacola",
+     "r": [
+      786,
+      38,
+      1286,
+      86
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Produto demonstrativo. Valores fictícios",
+     "r": [
+      786,
+      98,
+      1286,
+      116
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Perguntas frequentes.",
+     "r": [
+      64,
+      346,
+      683,
+      418
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Qual é o sabor das gomas?",
+     "r": [
+      64,
+      451,
+      664,
+      522
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Morango e framboesa, com um leve toque c",
+     "r": [
+      64,
+      522,
+      584,
+      595
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Como é a textura?",
+     "r": [
+      64,
+      596,
+      664,
+      668
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Macia e mastigável: cede devagar a cada ",
+     "r": [
+      64,
+      668,
+      584,
+      741
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Quantas gomas vêm em cada frasco?",
+     "r": [
+      64,
+      669,
+      664,
+      740
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Cada frasco traz 60 gomas. Como todo o p",
+     "r": [
+      64,
+      740,
+      584,
+      813
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Qual kit escolher?",
+     "r": [
+      64,
+      741,
+      664,
+      813
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "sobe-08-kits-75.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "kits",
+   "f": 0.5,
+   "s": 6.5,
+   "rect": [
+    456,
+    173,
+    947,
+    570
+   ],
+   "pior": {
+    "frac": 0.52,
+    "vis": 0.52,
+    "txt": "−"
+   },
+   "elems": [
+    {
+     "txt": "−",
+     "r": [
+      904,
+      152,
+      948,
+      196
+     ],
+     "op": 1
+    },
+    {
+     "txt": "+",
+     "r": [
+      972,
+      152,
+      1016,
+      196
+     ],
+     "op": 1
+    },
+    {
+     "txt": "TOTAL",
+     "r": [
+      1148,
+      147,
+      1286,
+      164
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Adicionar à sacola",
+     "r": [
+      786,
+      249,
+      1286,
+      297
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Produto demonstrativo. Valores fictícios",
+     "r": [
+      786,
+      309,
+      1286,
+      327
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Perguntas frequentes.",
+     "r": [
+      64,
+      557,
+      683,
+      629
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Qual é o sabor das gomas?",
+     "r": [
+      64,
+      662,
+      664,
+      733
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Morango e framboesa, com um leve toque c",
+     "r": [
+      64,
+      733,
+      584,
+      806
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "sobe-09-kits-50.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "kits",
+   "f": 0.25,
+   "s": 6.251,
+   "rect": [
+    177,
+    184,
+    806,
+    712
+   ],
+   "pior": {
+    "frac": 0.04,
+    "vis": 0.04,
+    "txt": "Clube S. Tarif\n1 frasco por mês · pause "
+   },
+   "elems": [
+    {
+     "txt": "Para conhecer, para dividir ou para nunc",
+     "r": [
+      786,
+      14,
+      1256,
+      63
+     ],
+     "op": 1
+    },
+    {
+     "txt": "−",
+     "r": [
+      904,
+      363,
+      948,
+      407
+     ],
+     "op": 1
+    },
+    {
+     "txt": "+",
+     "r": [
+      972,
+      363,
+      1016,
+      407
+     ],
+     "op": 1
+    },
+    {
+     "txt": "TOTAL",
+     "r": [
+      1148,
+      358,
+      1286,
+      375
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Adicionar à sacola",
+     "r": [
+      786,
+      460,
+      1286,
+      508
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Produto demonstrativo. Valores fictícios",
+     "r": [
+      786,
+      520,
+      1286,
+      538
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "sobe-10-kits-25.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "kits",
+   "f": 0,
+   "s": 6.001,
+   "rect": [
+    65,
+    182,
+    756,
+    776
+   ],
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "elems": [
+    {
+     "txt": "Escolha seu kit.",
+     "r": [
+      786,
+      133,
+      1302,
+      205
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Para conhecer, para dividir ou para nunc",
+     "r": [
+      786,
+      225,
+      1256,
+      274
+     ],
+     "op": 1
+    },
+    {
+     "txt": "−",
+     "r": [
+      904,
+      574,
+      948,
+      618
+     ],
+     "op": 1
+    },
+    {
+     "txt": "+",
+     "r": [
+      972,
+      574,
+      1016,
+      618
+     ],
+     "op": 1
+    },
+    {
+     "txt": "TOTAL",
+     "r": [
+      1148,
+      569,
+      1286,
+      586
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Adicionar à sacola",
+     "r": [
+      786,
+      671,
+      1286,
+      719
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Produto demonstrativo. Valores fictícios",
+     "r": [
+      786,
+      731,
+      1286,
+      749
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "sobe-11-kits-0.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "gomas",
+   "f": 0.75,
+   "s": 5.751,
+   "rect": [
+    94,
+    82,
+    945,
+    928
+   ],
+   "pior": {
+    "frac": 0.34,
+    "vis": 0.34,
+    "txt": "Para conhecer, para dividir ou para nunc"
+   },
+   "elems": [
+    {
+     "txt": "Escolha seu kit.",
+     "r": [
+      786,
+      354,
+      1302,
+      426
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Para conhecer, para dividir ou para nunc",
+     "r": [
+      786,
+      446,
+      1256,
+      495
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "sobe-12-gomas-75.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "gomas",
+   "f": 0.5,
+   "s": 5.5,
+   "rect": [
+    -71,
+    201,
+    872,
+    1029
+   ],
+   "pior": {
+    "frac": 1,
+    "vis": 1,
+    "txt": "quantidade ilustrativa"
+   },
+   "elems": [
+    {
+     "txt": "A cor profunda de uma fruta vermelha no ",
+     "r": [
+      64,
+      -15,
+      534,
+      63
+     ],
+     "op": 1
+    },
+    {
+     "txt": "60",
+     "r": [
+      64,
+      120,
+      220,
+      174
+     ],
+     "op": 1
+    },
+    {
+     "txt": "gomas por frasco",
+     "r": [
+      64,
+      182,
+      220,
+      200
+     ],
+     "op": 1
+    },
+    {
+     "txt": "quantidade ilustrativa",
+     "r": [
+      64,
+      204,
+      220,
+      221
+     ],
+     "op": 1
+    },
+    {
+     "txt": "2",
+     "r": [
+      244,
+      120,
+      400,
+      174
+     ],
+     "op": 1
+    },
+    {
+     "txt": "frutas vermelhas",
+     "r": [
+      244,
+      182,
+      400,
+      200
+     ],
+     "op": 1
+    },
+    {
+     "txt": "morango e framboesa",
+     "r": [
+      244,
+      204,
+      400,
+      221
+     ],
+     "op": 1
+    },
+    {
+     "txt": "0",
+     "r": [
+      424,
+      120,
+      580,
+      174
+     ],
+     "op": 1
+    },
+    {
+     "txt": "preparo",
+     "r": [
+      424,
+      182,
+      580,
+      200
+     ],
+     "op": 1
+    },
+    {
+     "txt": "é só abrir e aproveitar",
+     "r": [
+      424,
+      204,
+      580,
+      221
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Escolha seu kit.",
+     "r": [
+      786,
+      575,
+      1302,
+      647
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Para conhecer, para dividir ou para nunc",
+     "r": [
+      786,
+      695,
+      1256,
+      744
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "sobe-13-gomas-50.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "gomas",
+   "f": 0.25,
+   "s": 5.25,
+   "rect": [
+    446,
+    327,
+    2118,
+    1706
+   ],
+   "pior": {
+    "frac": 0.86,
+    "vis": 0.86,
+    "txt": "0"
+   },
+   "elems": [
+    {
+     "txt": "Macias por dentro. Brilhantes por fora.",
+     "r": [
+      64,
+      38,
+      580,
+      182
+     ],
+     "op": 1
+    },
+    {
+     "txt": "A cor profunda de uma fruta vermelha no ",
+     "r": [
+      64,
+      206,
+      534,
+      284
+     ],
+     "op": 1
+    },
+    {
+     "txt": "60",
+     "r": [
+      64,
+      341,
+      220,
+      395
+     ],
+     "op": 1
+    },
+    {
+     "txt": "gomas por frasco",
+     "r": [
+      64,
+      403,
+      220,
+      421
+     ],
+     "op": 1
+    },
+    {
+     "txt": "quantidade ilustrativa",
+     "r": [
+      64,
+      425,
+      220,
+      442
+     ],
+     "op": 1
+    },
+    {
+     "txt": "2",
+     "r": [
+      244,
+      341,
+      400,
+      395
+     ],
+     "op": 1
+    },
+    {
+     "txt": "frutas vermelhas",
+     "r": [
+      244,
+      403,
+      400,
+      421
+     ],
+     "op": 1
+    },
+    {
+     "txt": "morango e framboesa",
+     "r": [
+      244,
+      425,
+      400,
+      442
+     ],
+     "op": 1
+    },
+    {
+     "txt": "0",
+     "r": [
+      424,
+      341,
+      580,
+      395
+     ],
+     "op": 1
+    },
+    {
+     "txt": "preparo",
+     "r": [
+      424,
+      403,
+      580,
+      421
+     ],
+     "op": 1
+    },
+    {
+     "txt": "é só abrir e aproveitar",
+     "r": [
+      424,
+      425,
+      580,
+      442
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "sobe-14-gomas-25.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "gomas",
+   "f": 0,
+   "s": 5,
+   "rect": [
+    448,
+    327,
+    2120,
+    1709
+   ],
+   "pior": {
+    "frac": 0.84,
+    "vis": 0.84,
+    "txt": "é só abrir e aproveitar"
+   },
+   "elems": [
+    {
+     "txt": "Macias por dentro. Brilhantes por fora.",
+     "r": [
+      64,
+      259,
+      580,
+      403
+     ],
+     "op": 1
+    },
+    {
+     "txt": "A cor profunda de uma fruta vermelha no ",
+     "r": [
+      64,
+      427,
+      534,
+      505
+     ],
+     "op": 1
+    },
+    {
+     "txt": "60",
+     "r": [
+      64,
+      562,
+      220,
+      616
+     ],
+     "op": 1
+    },
+    {
+     "txt": "gomas por frasco",
+     "r": [
+      64,
+      624,
+      220,
+      642
+     ],
+     "op": 1
+    },
+    {
+     "txt": "quantidade ilustrativa",
+     "r": [
+      64,
+      646,
+      220,
+      663
+     ],
+     "op": 1
+    },
+    {
+     "txt": "2",
+     "r": [
+      244,
+      562,
+      400,
+      616
+     ],
+     "op": 1
+    },
+    {
+     "txt": "frutas vermelhas",
+     "r": [
+      244,
+      624,
+      400,
+      642
+     ],
+     "op": 1
+    },
+    {
+     "txt": "morango e framboesa",
+     "r": [
+      244,
+      646,
+      400,
+      663
+     ],
+     "op": 1
+    },
+    {
+     "txt": "0",
+     "r": [
+      424,
+      562,
+      580,
+      616
+     ],
+     "op": 1
+    },
+    {
+     "txt": "preparo",
+     "r": [
+      424,
+      624,
+      580,
+      642
+     ],
+     "op": 1
+    },
+    {
+     "txt": "é só abrir e aproveitar",
+     "r": [
+      424,
+      646,
+      580,
+      663
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "sobe-15-gomas-0.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "experiencia",
+   "f": 0.75,
+   "s": 4.75,
+   "rect": [
+    271,
+    90,
+    1994,
+    1498
+   ],
+   "pior": {
+    "frac": 0.6,
+    "vis": 0.6,
+    "txt": "Macias por dentro. Brilhantes por fora."
+   },
+   "elems": [
+    {
+     "txt": "Macias por dentro. Brilhantes por fora.",
+     "r": [
+      64,
+      470,
+      580,
+      614
+     ],
+     "op": 1
+    },
+    {
+     "txt": "A cor profunda de uma fruta vermelha no ",
+     "r": [
+      64,
+      638,
+      534,
+      716
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "sobe-16-experiencia-75.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "experiencia",
+   "f": 0.5,
+   "s": 4.5,
+   "rect": [
+    282,
+    -793,
+    1437,
+    784
+   ],
+   "pior": {
+    "frac": 1,
+    "vis": 1,
+    "txt": "Uma experiência a cada mordida."
+   },
+   "elems": [
+    {
+     "txt": "Uma experiência a cada mordida.",
+     "r": [
+      786,
+      -130,
+      1302,
+      13
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Primeiro o perfume de fruta fresca. Depo",
+     "r": [
+      786,
+      37,
+      1256,
+      89
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Macias por dentro. Brilhantes por fora.",
+     "r": [
+      64,
+      681,
+      580,
+      825
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "sobe-17-experiencia-50.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "experiencia",
+   "f": 0.25,
+   "s": 4.251,
+   "rect": [
+    -22,
+    -337,
+    978,
+    703
+   ],
+   "pior": {
+    "frac": 0.41,
+    "vis": 0.41,
+    "txt": "Primeiro o perfume de fruta fresca. Depo"
+   },
+   "elems": [
+    {
+     "txt": "Uma experiência a cada mordida.",
+     "r": [
+      786,
+      81,
+      1302,
+      224
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Primeiro o perfume de fruta fresca. Depo",
+     "r": [
+      786,
+      248,
+      1256,
+      300
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "sobe-18-experiencia-25.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "experiencia",
+   "f": 0,
+   "s": 4.001,
+   "rect": [
+    -128,
+    -240,
+    832,
+    683
+   ],
+   "pior": {
+    "frac": 0.1,
+    "vis": 0.1,
+    "txt": "Primeiro o perfume de fruta fresca. Depo"
+   },
+   "elems": [
+    {
+     "txt": "Uma experiência a cada mordida.",
+     "r": [
+      786,
+      292,
+      1302,
+      435
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Primeiro o perfume de fruta fresca. Depo",
+     "r": [
+      786,
+      459,
+      1256,
+      511
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "sobe-19-experiencia-0.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "ingredientes",
+   "f": 0.75,
+   "s": 3.751,
+   "rect": [
+    23,
+    -52,
+    1000,
+    838
+   ],
+   "pior": {
+    "frac": 1,
+    "vis": 1,
+    "txt": "04\n\nMix de vitaminas\n\nComposição ilustra"
+   },
+   "elems": [
+    {
+     "txt": "Mix de vitaminas",
+     "r": [
+      103,
+      -22,
+      396,
+      6
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Composição ilustrativa desta apresentaçã",
+     "r": [
+      103,
+      10,
+      396,
+      33
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Composição fictícia, criada para esta de",
+     "r": [
+      64,
+      73,
+      564,
+      112
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Uma experiência a cada mordida.",
+     "r": [
+      786,
+      513,
+      1302,
+      656
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Primeiro o perfume de fruta fresca. Depo",
+     "r": [
+      786,
+      708,
+      1256,
+      760
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "sobe-20-ingredientes-75.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "ingredientes",
+   "f": 0.5,
+   "s": 3.5,
+   "rect": [
+    401,
+    215,
+    1427,
+    1025
+   ],
+   "pior": {
+    "frac": 1,
+    "vis": 1,
+    "txt": "Uma experiência a cada mordida."
+   },
+   "elems": [
+    {
+     "txt": "Pectina vegetal",
+     "r": [
+      103,
+      6,
+      424,
+      34
+     ],
+     "op": 1
+    },
+    {
+     "txt": "A base que deixa cada goma macia e masti",
+     "r": [
+      103,
+      38,
+      424,
+      61
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Toque de limão",
+     "r": [
+      103,
+      102,
+      331,
+      131
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Um final leve, que equilibra o doce.",
+     "r": [
+      103,
+      135,
+      331,
+      158
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Mix de vitaminas",
+     "r": [
+      103,
+      199,
+      396,
+      227
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Composição ilustrativa desta apresentaçã",
+     "r": [
+      103,
+      231,
+      396,
+      254
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Composição fictícia, criada para esta de",
+     "r": [
+      64,
+      294,
+      564,
+      333
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Uma experiência a cada mordida.",
+     "r": [
+      786,
+      734,
+      1302,
+      877
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "sobe-21-ingredientes-50.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "ingredientes",
+   "f": 0.25,
+   "s": 3.25,
+   "rect": [
+    579,
+    191,
+    1527,
+    984
+   ],
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "elems": [
+    {
+     "txt": "O que tem em cada goma?",
+     "r": [
+      64,
+      -74,
+      580,
+      69
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Morango e framboesa",
+     "r": [
+      101,
+      130,
+      418,
+      159
+     ],
+     "op": 1
+    },
+    {
+     "txt": "O sabor das frutas vermelhas do começo a",
+     "r": [
+      101,
+      163,
+      418,
+      186
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Pectina vegetal",
+     "r": [
+      103,
+      227,
+      424,
+      255
+     ],
+     "op": 1
+    },
+    {
+     "txt": "A base que deixa cada goma macia e masti",
+     "r": [
+      103,
+      259,
+      424,
+      282
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Toque de limão",
+     "r": [
+      103,
+      323,
+      331,
+      352
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Um final leve, que equilibra o doce.",
+     "r": [
+      103,
+      356,
+      331,
+      379
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Mix de vitaminas",
+     "r": [
+      103,
+      420,
+      396,
+      448
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Composição ilustrativa desta apresentaçã",
+     "r": [
+      103,
+      452,
+      396,
+      475
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Composição fictícia, criada para esta de",
+     "r": [
+      64,
+      515,
+      564,
+      554
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "sobe-22-ingredientes-25.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "ingredientes",
+   "f": 0,
+   "s": 3,
+   "rect": [
+    593,
+    177,
+    1534,
+    979
+   ],
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "elems": [
+    {
+     "txt": "O que tem em cada goma?",
+     "r": [
+      64,
+      147,
+      580,
+      290
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Morango e framboesa",
+     "r": [
+      101,
+      351,
+      418,
+      380
+     ],
+     "op": 1
+    },
+    {
+     "txt": "O sabor das frutas vermelhas do começo a",
+     "r": [
+      101,
+      384,
+      418,
+      407
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Pectina vegetal",
+     "r": [
+      103,
+      448,
+      424,
+      476
+     ],
+     "op": 1
+    },
+    {
+     "txt": "A base que deixa cada goma macia e masti",
+     "r": [
+      103,
+      480,
+      424,
+      503
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Toque de limão",
+     "r": [
+      103,
+      544,
+      331,
+      573
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Um final leve, que equilibra o doce.",
+     "r": [
+      103,
+      577,
+      331,
+      600
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Mix de vitaminas",
+     "r": [
+      103,
+      641,
+      396,
+      669
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Composição ilustrativa desta apresentaçã",
+     "r": [
+      103,
+      673,
+      396,
+      696
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Composição fictícia, criada para esta de",
+     "r": [
+      64,
+      764,
+      564,
+      803
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "sobe-23-ingredientes-0.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "ritual",
+   "f": 0.75,
+   "s": 2.75,
+   "rect": [
+    533,
+    192,
+    1314,
+    863
+   ],
+   "pior": {
+    "frac": 0.09,
+    "vis": 0.09,
+    "txt": "O que tem em cada goma?"
+   },
+   "elems": [
+    {
+     "txt": "Seu novo ritual diário.",
+     "r": [
+      64,
+      -34,
+      624,
+      25
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Um giro, e o frasco se abre.",
+     "r": [
+      88,
+      401,
+      484,
+      424
+     ],
+     "op": 0.55
+    },
+    {
+     "txt": "Nada de água, nada de preparo.",
+     "r": [
+      88,
+      436,
+      484,
+      460
+     ],
+     "op": 0.55
+    },
+    {
+     "txt": "As gomas vêm até você.",
+     "r": [
+      88,
+      472,
+      484,
+      495
+     ],
+     "op": 0.55
+    },
+    {
+     "txt": "E o seu momento começa aqui.",
+     "r": [
+      88,
+      507,
+      484,
+      530
+     ],
+     "op": 1
+    },
+    {
+     "txt": "O que tem em cada goma?",
+     "r": [
+      64,
+      723,
+      580,
+      866
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "sobe-24-ritual-75.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "ritual",
+   "f": 0.5,
+   "s": 2.5,
+   "rect": [
+    457,
+    155,
+    1357,
+    1006
+   ],
+   "pior": {
+    "frac": 0.3,
+    "vis": 0.3,
+    "txt": "Seu novo ritual diário."
+   },
+   "elems": [
+    {
+     "txt": "Seu novo ritual diário.",
+     "r": [
+      64,
+      158,
+      624,
+      217
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Um giro, e o frasco se abre.",
+     "r": [
+      88,
+      592,
+      484,
+      616
+     ],
+     "op": 0.55
+    },
+    {
+     "txt": "Nada de água, nada de preparo.",
+     "r": [
+      88,
+      628,
+      484,
+      651
+     ],
+     "op": 0.55
+    },
+    {
+     "txt": "As gomas vêm até você.",
+     "r": [
+      88,
+      663,
+      484,
+      687
+     ],
+     "op": 0.55
+    },
+    {
+     "txt": "E o seu momento começa aqui.",
+     "r": [
+      88,
+      699,
+      484,
+      722
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "sobe-25-ritual-50.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "ritual",
+   "f": 0.25,
+   "s": 2.25,
+   "rect": [
+    212,
+    0,
+    1721,
+    1037
+   ],
+   "pior": {
+    "frac": 0.74,
+    "vis": 0.74,
+    "txt": "Seu novo ritual diário."
+   },
+   "elems": [
+    {
+     "txt": "Seu novo ritual diário.",
+     "r": [
+      64,
+      158,
+      624,
+      217
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Um giro, e o frasco se abre.",
+     "r": [
+      88,
+      592,
+      484,
+      616
+     ],
+     "op": 0.55
+    },
+    {
+     "txt": "Nada de água, nada de preparo.",
+     "r": [
+      88,
+      628,
+      484,
+      651
+     ],
+     "op": 1
+    },
+    {
+     "txt": "As gomas vêm até você.",
+     "r": [
+      96,
+      663,
+      492,
+      687
+     ],
+     "op": 0.3
+    },
+    {
+     "txt": "E o seu momento começa aqui.",
+     "r": [
+      96,
+      699,
+      492,
+      722
+     ],
+     "op": 0.3
+    }
+   ],
+   "arquivo": "sobe-26-ritual-25.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "ritual",
+   "f": 0,
+   "s": 2,
+   "rect": [
+    481,
+    258,
+    1156,
+    801
+   ],
+   "pior": {
+    "frac": 0.01,
+    "vis": 0.01,
+    "txt": "Um giro, e o frasco se abre."
+   },
+   "elems": [
+    {
+     "txt": "Seu novo ritual diário.",
+     "r": [
+      64,
+      158,
+      624,
+      217
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Um giro, e o frasco se abre.",
+     "r": [
+      88,
+      593,
+      484,
+      616
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Nada de água, nada de preparo.",
+     "r": [
+      96,
+      628,
+      492,
+      652
+     ],
+     "op": 0.3
+    },
+    {
+     "txt": "As gomas vêm até você.",
+     "r": [
+      96,
+      664,
+      492,
+      687
+     ],
+     "op": 0.3
+    },
+    {
+     "txt": "E o seu momento começa aqui.",
+     "r": [
+      96,
+      699,
+      492,
+      722
+     ],
+     "op": 0.3
+    }
+   ],
+   "arquivo": "sobe-27-ritual-0.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "sabor",
+   "f": 0.75,
+   "s": 1.751,
+   "rect": [
+    484,
+    283,
+    1219,
+    875
+   ],
+   "pior": {
+    "frac": 0.25,
+    "vis": 0.25,
+    "txt": "Seu novo ritual diário."
+   },
+   "elems": [
+    {
+     "txt": "PRATICIDADE",
+     "r": [
+      786,
+      16,
+      896,
+      34
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Sem água, sem preparo",
+     "r": [
+      1073,
+      8,
+      1266,
+      36
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Seu novo ritual diário.",
+     "r": [
+      64,
+      359,
+      624,
+      418
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "sobe-28-sabor-75.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "sabor",
+   "f": 0.5,
+   "s": 1.5,
+   "rect": [
+    389,
+    296,
+    1274,
+    1118
+   ],
+   "pior": {
+    "frac": 0.42,
+    "vis": 0.42,
+    "txt": "Seu novo ritual diário."
+   },
+   "elems": [
+    {
+     "txt": "Morango maduro na primeira nota, framboe",
+     "r": [
+      786,
+      -48,
+      1266,
+      30
+     ],
+     "op": 1
+    },
+    {
+     "txt": "SABOR",
+     "r": [
+      786,
+      95,
+      843,
+      113
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Morango e framboesa",
+     "r": [
+      1086,
+      87,
+      1266,
+      115
+     ],
+     "op": 1
+    },
+    {
+     "txt": "TEXTURA",
+     "r": [
+      786,
+      156,
+      859,
+      174
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Macia e mastigável",
+     "r": [
+      1107,
+      148,
+      1266,
+      177
+     ],
+     "op": 1
+    },
+    {
+     "txt": "PRATICIDADE",
+     "r": [
+      786,
+      218,
+      896,
+      236
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Sem água, sem preparo",
+     "r": [
+      1073,
+      210,
+      1266,
+      238
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Seu novo ritual diário.",
+     "r": [
+      64,
+      561,
+      624,
+      620
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "sobe-29-sabor-50.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "sabor",
+   "f": 0.25,
+   "s": 1.251,
+   "rect": [
+    -16,
+    99,
+    740,
+    755
+   ],
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "elems": [
+    {
+     "txt": "O sabor das frutas vermelhas.",
+     "r": [
+      786,
+      -15,
+      1302,
+      129
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Morango maduro na primeira nota, framboe",
+     "r": [
+      786,
+      153,
+      1266,
+      231
+     ],
+     "op": 1
+    },
+    {
+     "txt": "SABOR",
+     "r": [
+      786,
+      296,
+      843,
+      314
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Morango e framboesa",
+     "r": [
+      1086,
+      288,
+      1266,
+      316
+     ],
+     "op": 1
+    },
+    {
+     "txt": "TEXTURA",
+     "r": [
+      786,
+      357,
+      859,
+      375
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Macia e mastigável",
+     "r": [
+      1107,
+      349,
+      1266,
+      378
+     ],
+     "op": 1
+    },
+    {
+     "txt": "PRATICIDADE",
+     "r": [
+      786,
+      419,
+      896,
+      437
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Sem água, sem preparo",
+     "r": [
+      1073,
+      411,
+      1266,
+      439
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Seu novo ritual diário.",
+     "r": [
+      64,
+      762,
+      624,
+      821
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "sobe-30-sabor-25.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "sabor",
+   "f": 0,
+   "s": 1,
+   "rect": [
+    -21,
+    152,
+    741,
+    797
+   ],
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "elems": [
+    {
+     "txt": "O sabor das frutas vermelhas.",
+     "r": [
+      786,
+      187,
+      1302,
+      331
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Morango maduro na primeira nota, framboe",
+     "r": [
+      786,
+      355,
+      1266,
+      433
+     ],
+     "op": 1
+    },
+    {
+     "txt": "SABOR",
+     "r": [
+      786,
+      498,
+      843,
+      516
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Morango e framboesa",
+     "r": [
+      1086,
+      490,
+      1266,
+      518
+     ],
+     "op": 1
+    },
+    {
+     "txt": "TEXTURA",
+     "r": [
+      786,
+      559,
+      859,
+      577
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Macia e mastigável",
+     "r": [
+      1107,
+      551,
+      1266,
+      580
+     ],
+     "op": 1
+    },
+    {
+     "txt": "PRATICIDADE",
+     "r": [
+      786,
+      621,
+      896,
+      639
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Sem água, sem preparo",
+     "r": [
+      1073,
+      613,
+      1266,
+      641
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "sobe-31-sabor-0.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "inicio",
+   "f": 0.75,
+   "s": 0.75,
+   "rect": [
+    -15,
+    156,
+    729,
+    795
+   ],
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "elems": [
+    {
+     "txt": "O sabor das frutas vermelhas.",
+     "r": [
+      786,
+      379,
+      1302,
+      523
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Morango maduro na primeira nota, framboe",
+     "r": [
+      786,
+      547,
+      1266,
+      625
+     ],
+     "op": 1
+    },
+    {
+     "txt": "SABOR",
+     "r": [
+      786,
+      718,
+      843,
+      736
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Morango e framboesa",
+     "r": [
+      1086,
+      710,
+      1266,
+      738
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "sobe-32-inicio-75.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "inicio",
+   "f": 0.5,
+   "s": 0.5,
+   "rect": [
+    102,
+    168,
+    861,
+    763
+   ],
+   "pior": {
+    "frac": 0.46,
+    "vis": 0.46,
+    "txt": "Escolher meu kit"
+   },
+   "elems": [
+    {
+     "txt": "Pequenas gomas. Grandes momentos.",
+     "r": [
+      64,
+      -152,
+      692,
+      31
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Gomas macias de morango e framboesa para",
+     "r": [
+      64,
+      51,
+      504,
+      106
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Descobrir",
+     "r": [
+      64,
+      142,
+      217,
+      190
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Escolher meu kit",
+     "r": [
+      229,
+      142,
+      407,
+      190
+     ],
+     "op": 1
+    },
+    {
+     "txt": "O sabor das frutas vermelhas.",
+     "r": [
+      786,
+      571,
+      1302,
+      715
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Morango maduro na primeira nota, framboe",
+     "r": [
+      786,
+      767,
+      1266,
+      845
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "sobe-33-inicio-50.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "inicio",
+   "f": 0.25,
+   "s": 0.25,
+   "rect": [
+    461,
+    170,
+    1206,
+    756
+   ],
+   "pior": {
+    "frac": 0.11,
+    "vis": 0.11,
+    "txt": "Pequenas gomas. Grandes momentos."
+   },
+   "elems": [
+    {
+     "txt": "S. TARIF · VITAMINAS EM GOMAS",
+     "r": [
+      64,
+      2,
+      692,
+      20
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Pequenas gomas. Grandes momentos.",
+     "r": [
+      64,
+      40,
+      692,
+      223
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Gomas macias de morango e framboesa para",
+     "r": [
+      64,
+      243,
+      504,
+      298
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Descobrir",
+     "r": [
+      64,
+      334,
+      217,
+      382
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Escolher meu kit",
+     "r": [
+      229,
+      334,
+      407,
+      382
+     ],
+     "op": 1
+    },
+    {
+     "txt": "O sabor das frutas vermelhas.",
+     "r": [
+      786,
+      763,
+      1302,
+      907
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "sobe-34-inicio-25.png"
+  },
+  {
+   "sentido": "sobe",
+   "id": "inicio",
+   "f": 0,
+   "s": 0,
+   "rect": [
+    588,
+    171,
+    1311,
+    761
+   ],
+   "pior": {
+    "frac": 0.17,
+    "vis": 0.17,
+    "txt": "S. TARIF · VITAMINAS EM GOMAS"
+   },
+   "elems": [
+    {
+     "txt": "S. TARIF · VITAMINAS EM GOMAS",
+     "r": [
+      64,
+      194,
+      692,
+      212
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Pequenas gomas. Grandes momentos.",
+     "r": [
+      64,
+      232,
+      692,
+      415
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Gomas macias de morango e framboesa para",
+     "r": [
+      64,
+      435,
+      504,
+      490
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Descobrir",
+     "r": [
+      64,
+      526,
+      217,
+      574
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Escolher meu kit",
+     "r": [
+      229,
+      526,
+      407,
+      574
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "sobe-35-inicio-0.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "inicio",
+   "f": 0.25,
+   "s": 0.131,
+   "rect": [
+    548,
+    169,
+    1276,
+    751
+   ],
+   "pior": {
+    "frac": 0.07,
+    "vis": 0.07,
+    "txt": "Pequenas gomas. Grandes momentos."
+   },
+   "elems": [
+    {
+     "txt": "S. TARIF · VITAMINAS EM GOMAS",
+     "r": [
+      64,
+      2,
+      692,
+      20
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Pequenas gomas. Grandes momentos.",
+     "r": [
+      64,
+      40,
+      692,
+      223
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Gomas macias de morango e framboesa para",
+     "r": [
+      64,
+      243,
+      504,
+      298
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Descobrir",
+     "r": [
+      64,
+      334,
+      217,
+      382
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Escolher meu kit",
+     "r": [
+      229,
+      334,
+      407,
+      382
+     ],
+     "op": 1
+    },
+    {
+     "txt": "O sabor das frutas vermelhas.",
+     "r": [
+      786,
+      763,
+      1302,
+      907
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "mov-00-inicio-25.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "inicio",
+   "f": 0.75,
+   "s": 0.503,
+   "rect": [
+    50,
+    158,
+    814,
+    751
+   ],
+   "pior": {
+    "frac": 0.5,
+    "vis": 0.5,
+    "txt": "SABOR"
+   },
+   "elems": [
+    {
+     "txt": "O sabor das frutas vermelhas.",
+     "r": [
+      786,
+      379,
+      1302,
+      523
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Morango maduro na primeira nota, framboe",
+     "r": [
+      786,
+      559,
+      1266,
+      637
+     ],
+     "op": 1
+    },
+    {
+     "txt": "SABOR",
+     "r": [
+      786,
+      718,
+      843,
+      736
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Morango e framboesa",
+     "r": [
+      1086,
+      710,
+      1266,
+      738
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "mov-01-inicio-75.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "sabor",
+   "f": 0.25,
+   "s": 1.04,
+   "rect": [
+    -21,
+    155,
+    733,
+    803
+   ],
+   "pior": {
+    "frac": 0.69,
+    "vis": 0.69,
+    "txt": "Seu novo ritual diário."
+   },
+   "elems": [
+    {
+     "txt": "O sabor das frutas vermelhas.",
+     "r": [
+      786,
+      -15,
+      1302,
+      129
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Morango maduro na primeira nota, framboe",
+     "r": [
+      786,
+      153,
+      1266,
+      231
+     ],
+     "op": 1
+    },
+    {
+     "txt": "SABOR",
+     "r": [
+      786,
+      305,
+      843,
+      323
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Morango e framboesa",
+     "r": [
+      1086,
+      297,
+      1266,
+      326
+     ],
+     "op": 1
+    },
+    {
+     "txt": "TEXTURA",
+     "r": [
+      786,
+      367,
+      859,
+      385
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Macia e mastigável",
+     "r": [
+      1107,
+      359,
+      1266,
+      387
+     ],
+     "op": 1
+    },
+    {
+     "txt": "PRATICIDADE",
+     "r": [
+      786,
+      428,
+      896,
+      446
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Sem água, sem preparo",
+     "r": [
+      1073,
+      420,
+      1266,
+      449
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Seu novo ritual diário.",
+     "r": [
+      64,
+      762,
+      624,
+      821
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "mov-02-sabor-25.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "sabor",
+   "f": 0.75,
+   "s": 1.507,
+   "rect": [
+    448,
+    349,
+    1347,
+    1193
+   ],
+   "pior": {
+    "frac": 0.31,
+    "vis": 0.31,
+    "txt": "Seu novo ritual diário."
+   },
+   "elems": [
+    {
+     "txt": "PRATICIDADE",
+     "r": [
+      786,
+      16,
+      896,
+      34
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Sem água, sem preparo",
+     "r": [
+      1073,
+      8,
+      1266,
+      36
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Seu novo ritual diário.",
+     "r": [
+      64,
+      359,
+      624,
+      418
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "mov-03-sabor-75.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "ritual",
+   "f": 0.25,
+   "s": 2.013,
+   "rect": [
+    482,
+    259,
+    1157,
+    799
+   ],
+   "pior": {
+    "frac": 0.02,
+    "vis": 0,
+    "txt": "E o seu momento começa aqui."
+   },
+   "elems": [
+    {
+     "txt": "Seu novo ritual diário.",
+     "r": [
+      64,
+      158,
+      624,
+      217
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Um giro, e o frasco se abre.",
+     "r": [
+      88,
+      592,
+      484,
+      616
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Nada de água, nada de preparo.",
+     "r": [
+      96,
+      628,
+      492,
+      651
+     ],
+     "op": 0.3
+    },
+    {
+     "txt": "As gomas vêm até você.",
+     "r": [
+      96,
+      663,
+      492,
+      687
+     ],
+     "op": 0.3
+    },
+    {
+     "txt": "E o seu momento começa aqui.",
+     "r": [
+      96,
+      699,
+      492,
+      722
+     ],
+     "op": 0.3
+    }
+   ],
+   "arquivo": "mov-04-ritual-25.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "ritual",
+   "f": 0.75,
+   "s": 2.519,
+   "rect": [
+    425,
+    118,
+    1285,
+    916
+   ],
+   "pior": {
+    "frac": 0.3,
+    "vis": 0.3,
+    "txt": "O que tem em cada goma?"
+   },
+   "elems": [
+    {
+     "txt": "Seu novo ritual diário.",
+     "r": [
+      64,
+      -34,
+      624,
+      25
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Um giro, e o frasco se abre.",
+     "r": [
+      88,
+      401,
+      484,
+      424
+     ],
+     "op": 0.55
+    },
+    {
+     "txt": "Nada de água, nada de preparo.",
+     "r": [
+      88,
+      436,
+      484,
+      460
+     ],
+     "op": 0.994442
+    },
+    {
+     "txt": "As gomas vêm até você.",
+     "r": [
+      96,
+      472,
+      492,
+      495
+     ],
+     "op": 0.308645
+    },
+    {
+     "txt": "E o seu momento começa aqui.",
+     "r": [
+      96,
+      507,
+      492,
+      530
+     ],
+     "op": 0.3
+    },
+    {
+     "txt": "O que tem em cada goma?",
+     "r": [
+      64,
+      723,
+      580,
+      866
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "mov-05-ritual-75.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "ingredientes",
+   "f": 0.25,
+   "s": 3.023,
+   "rect": [
+    608,
+    178,
+    1529,
+    973
+   ],
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "elems": [
+    {
+     "txt": "O que tem em cada goma?",
+     "r": [
+      64,
+      -74,
+      580,
+      69
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Morango e framboesa",
+     "r": [
+      101,
+      141,
+      418,
+      170
+     ],
+     "op": 1
+    },
+    {
+     "txt": "O sabor das frutas vermelhas do começo a",
+     "r": [
+      101,
+      174,
+      418,
+      197
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Pectina vegetal",
+     "r": [
+      103,
+      238,
+      424,
+      267
+     ],
+     "op": 1
+    },
+    {
+     "txt": "A base que deixa cada goma macia e masti",
+     "r": [
+      103,
+      271,
+      424,
+      293
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Toque de limão",
+     "r": [
+      103,
+      334,
+      331,
+      363
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Um final leve, que equilibra o doce.",
+     "r": [
+      103,
+      367,
+      331,
+      390
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Mix de vitaminas",
+     "r": [
+      103,
+      431,
+      396,
+      460
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Composição ilustrativa desta apresentaçã",
+     "r": [
+      103,
+      464,
+      396,
+      486
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Composição fictícia, criada para esta de",
+     "r": [
+      64,
+      526,
+      564,
+      565
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "mov-06-ingredientes-25.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "ingredientes",
+   "f": 0.75,
+   "s": 3.522,
+   "rect": [
+    280,
+    237,
+    1321,
+    1057
+   ],
+   "pior": {
+    "frac": 1,
+    "vis": 1,
+    "txt": "Uma experiência a cada mordida."
+   },
+   "elems": [
+    {
+     "txt": "Mix de vitaminas",
+     "r": [
+      103,
+      -22,
+      396,
+      6
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Composição ilustrativa desta apresentaçã",
+     "r": [
+      103,
+      10,
+      396,
+      33
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Composição fictícia, criada para esta de",
+     "r": [
+      64,
+      73,
+      564,
+      112
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Uma experiência a cada mordida.",
+     "r": [
+      786,
+      513,
+      1302,
+      656
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Primeiro o perfume de fruta fresca. Depo",
+     "r": [
+      786,
+      708,
+      1256,
+      760
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "mov-07-ingredientes-75.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "experiencia",
+   "f": 0.25,
+   "s": 4.031,
+   "rect": [
+    -114,
+    -241,
+    841,
+    682
+   ],
+   "pior": {
+    "frac": 0.12,
+    "vis": 0.12,
+    "txt": "Primeiro o perfume de fruta fresca. Depo"
+   },
+   "elems": [
+    {
+     "txt": "Uma experiência a cada mordida.",
+     "r": [
+      786,
+      81,
+      1302,
+      224
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Primeiro o perfume de fruta fresca. Depo",
+     "r": [
+      786,
+      258,
+      1256,
+      310
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "mov-08-experiencia-25.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "experiencia",
+   "f": 0.75,
+   "s": 4.514,
+   "rect": [
+    239,
+    -861,
+    1417,
+    793
+   ],
+   "pior": {
+    "frac": 0.66,
+    "vis": 0.66,
+    "txt": "Macias por dentro. Brilhantes por fora."
+   },
+   "elems": [
+    {
+     "txt": "Macias por dentro. Brilhantes por fora.",
+     "r": [
+      64,
+      470,
+      580,
+      614
+     ],
+     "op": 1
+    },
+    {
+     "txt": "A cor profunda de uma fruta vermelha no ",
+     "r": [
+      64,
+      649,
+      534,
+      727
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "mov-09-experiencia-75.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "gomas",
+   "f": 0.25,
+   "s": 5.021,
+   "rect": [
+    481,
+    327,
+    2106,
+    1703
+   ],
+   "pior": {
+    "frac": 0.63,
+    "vis": 0.63,
+    "txt": "é só abrir e aproveitar"
+   },
+   "elems": [
+    {
+     "txt": "Macias por dentro. Brilhantes por fora.",
+     "r": [
+      64,
+      38,
+      580,
+      182
+     ],
+     "op": 1
+    },
+    {
+     "txt": "A cor profunda de uma fruta vermelha no ",
+     "r": [
+      64,
+      206,
+      534,
+      284
+     ],
+     "op": 1
+    },
+    {
+     "txt": "60",
+     "r": [
+      64,
+      351,
+      220,
+      406
+     ],
+     "op": 1
+    },
+    {
+     "txt": "gomas por frasco",
+     "r": [
+      64,
+      414,
+      220,
+      432
+     ],
+     "op": 1
+    },
+    {
+     "txt": "quantidade ilustrativa",
+     "r": [
+      64,
+      436,
+      220,
+      452
+     ],
+     "op": 1
+    },
+    {
+     "txt": "2",
+     "r": [
+      244,
+      351,
+      400,
+      406
+     ],
+     "op": 1
+    },
+    {
+     "txt": "frutas vermelhas",
+     "r": [
+      244,
+      414,
+      400,
+      432
+     ],
+     "op": 1
+    },
+    {
+     "txt": "morango e framboesa",
+     "r": [
+      244,
+      436,
+      400,
+      452
+     ],
+     "op": 1
+    },
+    {
+     "txt": "0",
+     "r": [
+      424,
+      351,
+      580,
+      406
+     ],
+     "op": 1
+    },
+    {
+     "txt": "preparo",
+     "r": [
+      424,
+      414,
+      580,
+      432
+     ],
+     "op": 1
+    },
+    {
+     "txt": "é só abrir e aproveitar",
+     "r": [
+      424,
+      436,
+      580,
+      452
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "mov-10-gomas-25.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "gomas",
+   "f": 0.75,
+   "s": 5.519,
+   "rect": [
+    -94,
+    184,
+    843,
+    1008
+   ],
+   "pior": {
+    "frac": 0.12,
+    "vis": 0.12,
+    "txt": "Para conhecer, para dividir ou para nunc"
+   },
+   "elems": [
+    {
+     "txt": "Escolha seu kit.",
+     "r": [
+      786,
+      354,
+      1302,
+      426
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Para conhecer, para dividir ou para nunc",
+     "r": [
+      786,
+      457,
+      1256,
+      506
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "mov-11-gomas-75.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "kits",
+   "f": 0.25,
+   "s": 6.023,
+   "rect": [
+    63,
+    183,
+    762,
+    773
+   ],
+   "pior": {
+    "frac": 0,
+    "vis": 0,
+    "txt": ""
+   },
+   "elems": [
+    {
+     "txt": "Para conhecer, para dividir ou para nunc",
+     "r": [
+      786,
+      14,
+      1256,
+      63
+     ],
+     "op": 1
+    },
+    {
+     "txt": "−",
+     "r": [
+      904,
+      363,
+      948,
+      407
+     ],
+     "op": 1
+    },
+    {
+     "txt": "+",
+     "r": [
+      972,
+      363,
+      1016,
+      407
+     ],
+     "op": 1
+    },
+    {
+     "txt": "TOTAL",
+     "r": [
+      1148,
+      358,
+      1286,
+      375
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Adicionar à sacola",
+     "r": [
+      786,
+      460,
+      1286,
+      508
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Produto demonstrativo. Valores fictícios",
+     "r": [
+      786,
+      520,
+      1286,
+      538
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "mov-12-kits-25.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "kits",
+   "f": 0.75,
+   "s": 6.513,
+   "rect": [
+    430,
+    182,
+    924,
+    587
+   ],
+   "pior": {
+    "frac": 0.41,
+    "vis": 0.41,
+    "txt": "Perguntas frequentes."
+   },
+   "elems": [
+    {
+     "txt": "Adicionar à sacola",
+     "r": [
+      786,
+      38,
+      1286,
+      86
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Produto demonstrativo. Valores fictícios",
+     "r": [
+      786,
+      98,
+      1286,
+      116
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Perguntas frequentes.",
+     "r": [
+      64,
+      346,
+      683,
+      418
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Qual é o sabor das gomas?",
+     "r": [
+      64,
+      463,
+      664,
+      535
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Morango e framboesa, com um leve toque c",
+     "r": [
+      64,
+      535,
+      584,
+      607
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Como é a textura?",
+     "r": [
+      64,
+      608,
+      664,
+      680
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Macia e mastigável: cede devagar a cada ",
+     "r": [
+      64,
+      680,
+      584,
+      753
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Quantas gomas vêm em cada frasco?",
+     "r": [
+      64,
+      681,
+      664,
+      753
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Cada frasco traz 60 gomas. Como todo o p",
+     "r": [
+      64,
+      753,
+      584,
+      825
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Qual kit escolher?",
+     "r": [
+      64,
+      754,
+      664,
+      825
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "mov-13-kits-75.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "duvidas",
+   "f": 0.25,
+   "s": 7.017,
+   "rect": [
+    648,
+    181,
+    1297,
+    757
+   ],
+   "pior": {
+    "frac": 0.08,
+    "vis": 0.08,
+    "txt": "Torne seu dia mais saboroso."
+   },
+   "elems": [
+    {
+     "txt": "Qual é o sabor das gomas?",
+     "r": [
+      64,
+      28,
+      664,
+      99
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Morango e framboesa, com um leve toque c",
+     "r": [
+      64,
+      99,
+      584,
+      172
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Como é a textura?",
+     "r": [
+      64,
+      173,
+      664,
+      245
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Macia e mastigável: cede devagar a cada ",
+     "r": [
+      64,
+      245,
+      584,
+      318
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Quantas gomas vêm em cada frasco?",
+     "r": [
+      64,
+      246,
+      664,
+      317
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Cada frasco traz 60 gomas. Como todo o p",
+     "r": [
+      64,
+      317,
+      584,
+      390
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Qual kit escolher?",
+     "r": [
+      64,
+      318,
+      664,
+      390
+     ],
+     "op": 1
+    },
+    {
+     "txt": "O frasco individual é ideal para conhece",
+     "r": [
+      64,
+      390,
+      584,
+      463
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Como guardar?",
+     "r": [
+      64,
+      391,
+      664,
+      463
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Mantenha o frasco bem fechado, em local ",
+     "r": [
+      64,
+      463,
+      584,
+      535
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Já posso comprar?",
+     "r": [
+      64,
+      464,
+      664,
+      535
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Ainda não. S. Tarif Vitaminas em Gomas é",
+     "r": [
+      64,
+      535,
+      584,
+      608
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Torne seu dia mais saboroso.",
+     "r": [
+      369,
+      748,
+      997,
+      815
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "mov-14-duvidas-25.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "duvidas",
+   "f": 0.75,
+   "s": 7.511,
+   "rect": [
+    776,
+    281,
+    1376,
+    793
+   ],
+   "pior": {
+    "frac": 0.35,
+    "vis": 0.35,
+    "txt": "Torne seu dia mais saboroso."
+   },
+   "elems": [
+    {
+     "txt": "O frasco individual é ideal para conhece",
+     "r": [
+      64,
+      -32,
+      584,
+      41
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Como guardar?",
+     "r": [
+      64,
+      -31,
+      664,
+      41
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Mantenha o frasco bem fechado, em local ",
+     "r": [
+      64,
+      41,
+      584,
+      113
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Já posso comprar?",
+     "r": [
+      64,
+      42,
+      664,
+      113
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Ainda não. S. Tarif Vitaminas em Gomas é",
+     "r": [
+      64,
+      113,
+      584,
+      186
+     ],
+     "op": 0
+    },
+    {
+     "txt": "Torne seu dia mais saboroso.",
+     "r": [
+      369,
+      326,
+      997,
+      393
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "mov-15-duvidas-75.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "final",
+   "f": 0.25,
+   "s": 8.028,
+   "rect": [
+    348,
+    193,
+    1016,
+    709
+   ],
+   "pior": {
+    "frac": 1,
+    "vis": 1,
+    "txt": "Escolher meu kit"
+   },
+   "elems": [
+    {
+     "txt": "Escolher meu kit",
+     "r": [
+      494,
+      492,
+      694,
+      540
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Voltar ao início",
+     "r": [
+      706,
+      492,
+      872,
+      540
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "mov-16-final-25.png"
+  },
+  {
+   "sentido": "mov",
+   "id": "final",
+   "f": 0.75,
+   "s": 8.331,
+   "rect": [
+    358,
+    -40,
+    1012,
+    484
+   ],
+   "pior": {
+    "frac": 1,
+    "vis": 1,
+    "txt": "Escolher meu kit"
+   },
+   "elems": [
+    {
+     "txt": "Escolher meu kit",
+     "r": [
+      494,
+      365,
+      694,
+      413
+     ],
+     "op": 1
+    },
+    {
+     "txt": "Voltar ao início",
+     "r": [
+      706,
+      365,
+      872,
+      413
+     ],
+     "op": 1
+    }
+   ],
+   "arquivo": "mov-17-final-75.png"
+  }
+ ]
+}

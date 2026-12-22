@@ -1,0 +1,27 @@
+{
+  "id": "ADR-0027",
+  "title": "Commit LOCAL inicial do premium-react-engine como ponto de recuperação",
+  "topic": "checkpoint-git-premium-react-engine",
+  "date": "2026-12-17",
+  "problem": "premium-react-engine sem nenhum commit (ERR-0046).",
+  "context": null,
+  "alternatives": null,
+  "criteria": null,
+  "decision": "Autorizado exclusivamente o primeiro commit LOCAL, após conferência de arquivos, segredos, .env, node_modules, caches e integridade. Sem push, publicação de repositório, deploy ou alteração do código gráfico.",
+  "rationale": null,
+  "consequences": null,
+  "limitations": "Vale só para este primeiro commit; commits seguintes exigem novo pedido explícito.",
+  "owner": "Samuel Tarif",
+  "status": "ACEITA",
+  "evidence": "Samuel Tarif, PRM-0012 §6: \"Autorizo exclusivamente o primeiro commit LOCAL do premium-react-engine como ponto de recuperação.\" \"Não realizar push. Não publicar repositórios. Não realizar deploy. Não modificar o código gráfico.\"",
+  "supersedes": null,
+  "tags": [
+    "governanca",
+    "fizzi",
+    "checkpoint"
+  ],
+  "sourceLevel": "SAMUEL",
+  "rev": 1,
+  "updatedAt": "2026-12-17T09:02:32-03:00",
+  "updatedBy": "Claude Code"
+}

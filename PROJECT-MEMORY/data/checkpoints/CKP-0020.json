@@ -1,0 +1,40 @@
+{
+  "id": "CKP-0020",
+  "mission": "M-F1",
+  "agent": "Antigravity",
+  "at": "2026-12-17T10:03:21-03:00",
+  "kind": "MANUAL",
+  "step": "diagnostico-gpu-e-reproducao-err0040",
+  "done": [
+    "GPU fisica Intel UHD Graphics medida (59.4 FPS idle / 55.5 FPS scroll)",
+    "ERR-0040 reproduzido e confirmado (#D9F99D preso no topo)",
+    "Alpino-Variable WOFF name table auditada (ITF/Fontshare)",
+    "Dependencia externa cloud.png identificada em SkyDive"
+  ],
+  "pending": [
+    "Aguardar fim do baseline test:e2e",
+    "Aplicar correcoes locais e revalidar",
+    "Capturar 6 resolucoes e video em pt-BR",
+    "Relatorio e mission finish"
+  ],
+  "tests": [],
+  "resumePoint": "Concluir baseline test:e2e, criar inventario de licencas (ERR-0044), registrar erro de dependencia externa cloud.png e aplicar correcoes locais (ERR-0040, cloud.png, ERR-0052 pt-BR e assinatura)",
+  "notes": "",
+  "activeWork": [
+    "WRK-0007"
+  ],
+  "memoryRevision": 138,
+  "dataHash": "a08c67e15c0dd29a",
+  "files": [
+    {
+      "path": "docs/missao-f1-estabilizacao-fizzi/metricas/f1-diagnostico-baseline.json",
+      "exists": true,
+      "kind": "file",
+      "bytes": 28613,
+      "sha256": "bfca517f3e129a617996e1d24b30de75f638acf519e317d2893dcc2563c7e1a4"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T10:03:25-03:00",
+  "updatedBy": "Antigravity"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "CKP-0019",
+  "mission": "M-F1",
+  "agent": "Antigravity",
+  "at": "2026-12-17T09:33:54-03:00",
+  "kind": "MANUAL",
+  "step": "inicio-e-validacao-protocolo",
+  "done": [
+    "Protocolo de continuidade validado",
+    "WRK-0007 iniciado",
+    "ERR-0047 encerrado com evidencia"
+  ],
+  "pending": [
+    "Verificar ferramentas/MCPs e Figma",
+    "Auditar licencas Fizzi (ERR-0044)",
+    "Medir FPS em GPU fisica e verificar mobile/scroll (ERR-0040/0041/0042)",
+    "Executar testes individuais (ERR-0045)",
+    "Atender pt-BR e assinatura (ERR-0052)",
+    "Relatorio final"
+  ],
+  "tests": [],
+  "resumePoint": "Verificar ferramentas/MCPs, verificar Git recovery point (TST-0113) e executar os 4 testes base (check:lines, typecheck, test:unit, test:e2e)",
+  "notes": "",
+  "activeWork": [
+    "WRK-0007"
+  ],
+  "memoryRevision": 137,
+  "dataHash": "f0d08740dcdfae39",
+  "files": [
+    {
+      "path": "docs/missao-f1-estabilizacao-fizzi/evidencias/01-protocolo-nova-sessao.txt",
+      "exists": true,
+      "kind": "file",
+      "bytes": 1544,
+      "sha256": "e893465169f2d58ea0c22877d505b7c41e93e35b4d9842037fd36e4198a671b1"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T09:33:54-03:00",
+  "updatedBy": "Antigravity"
+}

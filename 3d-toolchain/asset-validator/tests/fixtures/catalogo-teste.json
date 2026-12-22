@@ -1,0 +1,8 @@
+{
+  "descricao": "Catálogo fictício usado apenas pelos testes automatizados.",
+  "assets": [
+    { "id": "teste-somente-estudo", "nome": "Fixture estudo", "fabricante": "Fixture", "autor": "Fixture", "url_pagina": "https://example.invalid/estudo", "licenca": "Somente estudo", "classificacao_licenca": "SOMENTE_ESTUDO", "atribuicao_necessaria": false, "permissao_comercial": "Não", "permissao_webgl_interativo": "Somente estudo", "sha256": "0000000000000000000000000000000000000000000000000000000000000000" },
+    { "id": "teste-comercial", "nome": "Fixture comercial", "fabricante": "Fixture", "autor": "Fixture", "url_pagina": "https://example.invalid/comercial", "licenca": "CC0 1.0", "classificacao_licenca": "COMERCIAL_WEB_APROVADO", "atribuicao_necessaria": false, "permissao_comercial": "Sim", "permissao_webgl_interativo": "Sim", "sha256": "1111111111111111111111111111111111111111111111111111111111111111" },
+    { "id": "teste-pendente", "nome": "Fixture pendente", "autor": "Fixture", "url_pagina": "https://example.invalid/pendente", "licenca": "A confirmar", "classificacao_licenca": "LICENCA_PENDENTE", "atribuicao_necessaria": true, "permissao_comercial": "A confirmar", "permissao_webgl_interativo": "A confirmar", "sha256": "2222222222222222222222222222222222222222222222222222222222222222" }
+  ]
+}

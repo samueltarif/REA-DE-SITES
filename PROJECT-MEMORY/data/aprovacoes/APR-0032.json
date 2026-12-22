@@ -1,0 +1,18 @@
+{
+  "id": "APR-0032",
+  "mission": "M-F3.7",
+  "scope": "INICIO",
+  "decision": "APROVADO",
+  "planVersion": null,
+  "date": "2026-12-18T15:38:23-03:00",
+  "approver": "Samuel Tarif",
+  "approvedScope": "Execucao da M-F3.7 (refinamento comercial, artistico e otimizacao do /vitaminas) pelo Claude Code, incluindo registro de diretriz universal na memoria. Sem push/deploy. Proxima missao NAO autorizada; aprovacao da F3.7 reservada a Samuel.",
+  "evidence": "PRM-0024 (Samuel Tarif, 2026-12-18T15:38:23-03:00): 'Inicio e execucao da F3.7.' / 'Pode iniciar e executar integralmente.'",
+  "caveats": "",
+  "pendingRequirements": "",
+  "recordedBy": "Claude Code",
+  "trustNote": "Registro local sem autenticação: válido somente com evidência rastreável da manifestação explícita de Samuel Tarif. Silêncio não é aprovação.",
+  "rev": 1,
+  "updatedAt": "2026-12-18T15:40:00-03:00",
+  "updatedBy": "Claude Code"
+}

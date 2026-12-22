@@ -1,0 +1,27 @@
+{
+  "id": "ADR-0029",
+  "title": "Figma como ferramenta de direção artística e planejamento visual (MCP em validação)",
+  "topic": "figma-direcao-artistica",
+  "date": "2026-12-17",
+  "problem": "Registrar a ferramenta para direção artística e planejamento visual dos sites.",
+  "context": null,
+  "alternatives": null,
+  "criteria": null,
+  "decision": "Figma adotado como ferramenta de direção artística e planejamento visual (moodboards, wireframes, layout, tipografia, paleta e storyboard de câmera/scroll). Integração MCP em validação: em 2026-12-17 o Claude Code confirmou conexão autenticada do MCP oficial do Figma (whoami OK, plano starter); nenhum arquivo foi lido ou criado. Não substitui o 3D real interativo nem a aprovação de Samuel.",
+  "rationale": null,
+  "consequences": null,
+  "limitations": "Orçamento R$ 0,00: somente plano gratuito/atual, sem upgrade. Integração MCP só é considerada validada após teste de leitura e escrita em arquivo de teste aprovado por Samuel. Textos de layout em pt-BR e assinatura obrigatória preservada.",
+  "owner": "Claude Code",
+  "status": "PROPOSTA",
+  "evidence": "Samuel Tarif, PRM-0013 (cmsg_01VV156pVjM3DQV5Rg9qvr8hEFUSTGE9vEnR4GMev1p8L4, 2026-12-17 09:18 BRT), item 6: \"Registrar o Figma como ferramenta de direção artística e planejamento visual, com integração MCP em validação.\"",
+  "supersedes": null,
+  "tags": [
+    "ferramentas",
+    "figma",
+    "direcao-artistica"
+  ],
+  "sourceLevel": "PLANEJAMENTO",
+  "rev": 1,
+  "updatedAt": "2026-12-17T09:21:10-03:00",
+  "updatedBy": "Claude Code"
+}

@@ -1,0 +1,60 @@
+{
+  "subcategory": null,
+  "tags": [
+    "f4",
+    "geada",
+    "fluxo",
+    "refinamento-futuro",
+    "site-02"
+  ],
+  "discoveredAt": "2026-12-22",
+  "originMission": null,
+  "identifiedInMission": "M-F4.2",
+  "discoveredBy": "Claude Code",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": null,
+  "fixedAt": null,
+  "fixedBy": null,
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": null,
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-22T07:38:42-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial"
+    }
+  ],
+  "fixEvidence": [],
+  "sourceLevel": null,
+  "id": "ERR-0092",
+  "title": "Refinamentos futuros da válvula criogênica: irregularidade da geada, tonalidade, microtextura e fluxo interno",
+  "category": "visual",
+  "classification": "REQUISITO_PENDENTE",
+  "status": "ABERTO",
+  "severity": "P3",
+  "symptoms": "Ressalvas da aprovação da M-F4.2: geada mais regular que na foto, tom menos cinza, cristais menores e fluxo interno ainda pouco natural",
+  "evidence": [
+    "docs/missao-f4-2-geada-realista/RELATORIO-M-F4.2.md",
+    "docs/missao-f4-2-geada-realista/comparativos/00-foto-x-f41-x-f42.jpg"
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-22T07:38:42-03:00",
+  "updatedBy": "Claude Code"
+}

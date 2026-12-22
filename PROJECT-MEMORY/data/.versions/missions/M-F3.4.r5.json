@@ -1,0 +1,61 @@
+{
+  "id": "M-F3.4",
+  "title": "F3.4 — Gomas, frutas e materiais orgânicos",
+  "order": 3.44,
+  "state": "CONCLUIDA_TECNICAMENTE",
+  "objective": "Modelar gomas tridimensionais translúcidas, frutas realistas e materiais PBR orgânicos, com evidências visuais para revisão de Samuel antes da F3.5.",
+  "sourceLevel": "PLANEJAMENTO",
+  "agents": [],
+  "historical": false,
+  "dependencies": [
+    "M-F3.3"
+  ],
+  "evidence": [
+    "D:\\REA SITES\\docs\\missao-f3-4-organicos\\00-RESUMO-EXECUTIVO.md",
+    "D:\\REA SITES\\docs\\missao-f3-4-organicos\\galeria.html",
+    "D:\\REA SITES\\docs\\missao-f3-4-organicos\\S-Tarif-F3-4-Entregas-Portatil.zip"
+  ],
+  "conflicts": [],
+  "notes": "NÃO autorizada. Exige revisão visual de Samuel após a etapa anterior.",
+  "preflightCategories": [
+    "qualidade"
+  ],
+  "relatedErrors": [],
+  "approvalIds": [
+    "APR-0024"
+  ],
+  "humanReview": {
+    "status": "NAO_APLICAVEL"
+  },
+  "authorization": {
+    "status": "APROVADO",
+    "approvalId": "APR-0024"
+  },
+  "technical": {},
+  "rev": 5,
+  "updatedAt": "2026-12-17T17:02:08-03:00",
+  "updatedBy": "Antigravity",
+  "stateHistory": [
+    {
+      "from": "PLANEJADA",
+      "to": "AUTORIZADA",
+      "at": "2026-12-17T16:26:35-03:00",
+      "by": "Antigravity",
+      "note": "autorização registrada"
+    },
+    {
+      "from": "AUTORIZADA",
+      "to": "EM_EXECUCAO",
+      "at": "2026-12-17T16:26:35-03:00",
+      "by": "Antigravity",
+      "note": "início da execução"
+    },
+    {
+      "from": "EM_EXECUCAO",
+      "to": "CONCLUIDA_TECNICAMENTE",
+      "at": "2026-12-17T17:02:08-03:00",
+      "by": "Antigravity",
+      "note": "M-F3.4 concluida tecnicamente: materiais organicos refinados (gomas rubi gelatinosas, morango cortado UV, framboesas AO, folhas com nervuras), 10 achados dos testes humanos corrigidos, 3 GLBs revalidados (exit 0) e demonstracao animada em 8 etapas reversivel no /lab/vitaminas. F3.5 nao iniciada."
+    }
+  ]
+}

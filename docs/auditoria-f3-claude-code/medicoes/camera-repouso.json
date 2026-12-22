@@ -1,0 +1,194 @@
+{
+ "1920x1080": {
+  "fov": 30,
+  "aspect": 1.939,
+  "pos": [
+   -0.18,
+   0.9,
+   3.45
+  ],
+  "up": [
+   0,
+   1,
+   0
+  ],
+  "quatW": 0.9945,
+  "canvas": [
+   57,
+   1920,
+   990
+  ],
+  "lidTopNdcY": 1.344,
+  "baseNdcY": -0.191,
+  "lidTopPx": -113,
+  "basePx": 647,
+  "header": 57,
+  "size": {
+   "width": 1920,
+   "height": 990,
+   "top": 57,
+   "left": 0,
+   "updateStyle": true
+  }
+ },
+ "1440x900": {
+  "fov": 30,
+  "aspect": 1.778,
+  "pos": [
+   -0.18,
+   0.9,
+   3.45
+  ],
+  "up": [
+   0,
+   1,
+   0
+  ],
+  "quatW": 0.9945,
+  "canvas": [
+   57,
+   1440,
+   810
+  ],
+  "lidTopNdcY": 1.346,
+  "baseNdcY": -0.19,
+  "lidTopPx": -83,
+  "basePx": 539,
+  "header": 57,
+  "size": {
+   "width": 1440,
+   "height": 810,
+   "top": 57,
+   "left": 0,
+   "updateStyle": true
+  }
+ },
+ "1366x768": {
+  "fov": 30,
+  "aspect": 2.015,
+  "pos": [
+   -0.18,
+   0.9,
+   3.45
+  ],
+  "up": [
+   0,
+   1,
+   0
+  ],
+  "quatW": 0.994,
+  "canvas": [
+   57,
+   1366,
+   678
+  ],
+  "lidTopNdcY": 1.381,
+  "baseNdcY": -0.158,
+  "lidTopPx": -72,
+  "basePx": 450,
+  "header": 57,
+  "size": {
+   "width": 1366,
+   "height": 678,
+   "top": 57,
+   "left": 0,
+   "updateStyle": true
+  }
+ },
+ "768x1024": {
+  "fov": 30,
+  "aspect": 0.859,
+  "pos": [
+   -0.18,
+   0.9,
+   3.45
+  ],
+  "up": [
+   0,
+   1,
+   0
+  ],
+  "quatW": 0.9943,
+  "canvas": [
+   97,
+   768,
+   894
+  ],
+  "lidTopNdcY": 1.357,
+  "baseNdcY": -0.18,
+  "lidTopPx": -63,
+  "basePx": 624,
+  "header": 97,
+  "size": {
+   "width": 768,
+   "height": 894,
+   "top": 97,
+   "left": 0,
+   "updateStyle": true
+  }
+ },
+ "390x844": {
+  "fov": 33,
+  "aspect": 0.62,
+  "pos": [
+   0,
+   0.94,
+   4.65
+  ],
+  "up": [
+   0,
+   1,
+   0
+  ],
+  "quatW": 0.997,
+  "canvas": [
+   185,
+   390,
+   630
+  ],
+  "lidTopNdcY": 0.866,
+  "baseNdcY": -0.155,
+  "lidTopPx": 227,
+  "basePx": 548,
+  "header": 185,
+  "size": {
+   "width": 390,
+   "height": 629.5,
+   "top": 185,
+   "left": 0,
+   "updateStyle": true
+  }
+ },
+ "360x800": {
+  "fov": 33,
+  "aspect": 0.615,
+  "pos": [
+   0,
+   0.94,
+   4.65
+  ],
+  "up": [
+   0,
+   1,
+   0
+  ],
+  "quatW": 0.9967,
+  "canvas": [
+   185,
+   360,
+   586
+  ],
+  "lidTopNdcY": 0.893,
+  "baseNdcY": -0.129,
+  "lidTopPx": 216,
+  "basePx": 515,
+  "header": 185,
+  "size": {
+   "width": 360,
+   "height": 585.5,
+   "top": 185,
+   "left": 0,
+   "updateStyle": true
+  }
+ }
+}

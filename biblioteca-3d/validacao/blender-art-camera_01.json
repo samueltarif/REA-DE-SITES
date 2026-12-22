@@ -1,0 +1,56 @@
+{
+  "file": "biblioteca-3d/modelos/artisticos/camera_01/Camera_01_2k.blend",
+  "blenderVersion": "5.3.1",
+  "meshCount": 2,
+  "materialCount": 4,
+  "imageCount": 12,
+  "missingImages": [],
+  "totalVertices": 14099,
+  "totalTriangles": 26987,
+  "nonManifoldEdges": 1087,
+  "allMeshesHaveUv": true,
+  "boundsM": {
+    "width": 0.2139,
+    "depth": 0.2628,
+    "height": 0.0778
+  },
+  "webglCostEstimate": "BAIXO",
+  "suitableForCutaway": true,
+  "parts": [
+    {
+      "name": "Camera_01",
+      "parent": null,
+      "locationM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 11763,
+      "triangles": 22319,
+      "hasUv": true,
+      "nonManifoldEdges": 1087,
+      "materials": [
+        "Camera_01_lens_body",
+        "Camera_01_lens",
+        "Camera_01_body",
+        "Camera_01_strap"
+      ]
+    },
+    {
+      "name": "Camera_01_strap",
+      "parent": null,
+      "locationM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 2336,
+      "triangles": 4668,
+      "hasUv": true,
+      "nonManifoldEdges": 0,
+      "materials": [
+        "Camera_01_strap"
+      ]
+    }
+  ]
+}

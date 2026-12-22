@@ -1,0 +1,29 @@
+{
+  "id": "CKP-0009",
+  "mission": "M-00.1B",
+  "agent": "Claude Code",
+  "at": "2026-12-17T09:01:57-03:00",
+  "kind": "MANUAL",
+  "step": "aprovações registradas",
+  "done": [
+    "PRM-0012 preservado",
+    "APR-0004 INICIO M-00.1B",
+    "APR-0005/0006 encerramento M-00.1 e M-00.1A (APROVADA)",
+    "APR-0007/0008 ADR-0023/0024 ACEITAS",
+    "APR-0009 referências REF-0001/0002/0005/0006/0011",
+    "CLI: decision accept, reference approve, site-reqs; validate com requisitos-universais"
+  ],
+  "pending": [],
+  "tests": [],
+  "resumePoint": "registrar REQ-IDI/REQ-ASS, baseline, project.json, ADR-0025..0027, REG/TST; depois verificador de site e commit",
+  "notes": "",
+  "activeWork": [
+    "WRK-0005"
+  ],
+  "memoryRevision": 84,
+  "dataHash": "0ce949fb1dc8c46e",
+  "files": [],
+  "rev": 1,
+  "updatedAt": "2026-12-17T09:01:58-03:00",
+  "updatedBy": "Claude Code"
+}

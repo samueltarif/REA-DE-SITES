@@ -1,0 +1,161 @@
+{
+ "loadMs": 5756,
+ "errors": [],
+ "info": {
+  "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "calls": 193,
+  "triangles": 152924,
+  "geometries": 41,
+  "textures": 16,
+  "programs": 25,
+  "antialias": true,
+  "exposure": 1.04,
+  "pixelRatio": 1,
+  "shadows": true,
+  "heapMB": 52.7
+ },
+ "nodes": [
+  "Scene pos=0.000,0.000,0.000 rot=0.00,0.00,0.00 sc=1.00",
+  "  Produto_S_Tarif_Root pos=0.000,0.000,0.000 rot=0.00,0.00,0.00 sc=1.00",
+  "    Grupo_Agua_3D pos=0.000,0.000,0.000 rot=0.00,0.00,0.00 sc=1.00",
+  "      Agua_Gotas_Suspensas [mesh] pos=0.000,0.000,0.000 rot=0.00,0.00,0.00 sc=1.00",
+  "      Agua_Superficie_Ondas [mesh] pos=0.000,0.000,0.000 rot=0.00,0.00,0.00 sc=1.00",
+  "      Arco_Respingo_Direito [mesh] pos=0.000,0.000,0.000 rot=0.00,0.00,0.00 sc=1.00",
+  "      Arco_Respingo_Esquerdo [mesh] pos=0.000,0.000,0.000 rot=0.00,0.00,0.00 sc=1.00",
+  "    Grupo_Frutas_Organicas pos=0.000,0.000,0.000 rot=0.00,0.00,0.00 sc=1.00",
+  "      Folha_Hero_Dir [mesh] pos=0.760,0.032,0.140 rot=0.15,0.44,0.08 sc=1.00",
+  "      Folha_Hero_Esq [mesh] pos=-0.740,0.028,0.180 rot=3.00,-0.57,2.90 sc=1.00",
+  "      Framboesa_Hero_D2 [mesh] pos=0.450,0.088,0.460 rot=-0.42,1.22,0.05 sc=1.00",
+  "      Framboesa_Hero_E1 [mesh] pos=-0.430,0.088,0.460 rot=0.27,0.43,0.07 sc=1.04",
+  "      Morango_Hero_Cortado [mesh] pos=-0.640,0.135,0.320 rot=-2.11,-1.19,-1.77 sc=1.00",
+  "      Morango_Hero_D1 [mesh] pos=0.640,0.165,0.260 rot=0.15,-0.41,0.34 sc=1.00",
+  "      … +1",
+  "    Pivot_Frasco_Vidro pos=0.000,0.000,0.000 rot=0.00,0.00,0.00 sc=1.00",
+  "      Agua_Gotas_Condensacao [mesh] pos=0.000,0.000,0.000 rot=0.00,0.00,0.00 sc=1.00",
+  "      Frasco_Vidro [mesh] pos=0.000,0.000,0.000 rot=0.00,0.00,0.00 sc=1.00",
+  "      Grupo_Gomas_Internas pos=0.000,0.000,0.000 rot=0.00,0.00,0.00 sc=1.00",
+  "        … +70",
+  "      Pivot_Rotulo pos=0.000,0.545,0.000 rot=0.00,0.00,0.00 sc=1.00",
+  "      Pivot_Tampa_Rosca pos=0.000,1.044,0.000 rot=0.00,0.00,0.00 sc=1.00"
+ ],
+ "boxes": {
+  "Produto_S_Tarif_Root": {
+   "min": [
+    -6.2,
+    -0.07,
+    -6.2
+   ],
+   "max": [
+    6.2,
+    1.71,
+    6.2
+   ]
+  },
+  "Pivot_Tampa_Rosca": {
+   "min": [
+    -0.384,
+    1.045,
+    -0.384
+   ],
+   "max": [
+    0.384,
+    1.394,
+    0.384
+   ]
+  },
+  "Pivot_Frasco_Vidro": {
+   "min": [
+    -0.414,
+    -0.006,
+    -0.414
+   ],
+   "max": [
+    0.414,
+    1.394,
+    0.419
+   ]
+  },
+  "Pivot_Rotulo": {
+   "min": [
+    -0.344,
+    0.372,
+    -0.344
+   ],
+   "max": [
+    0.344,
+    0.718,
+    0.344
+   ]
+  },
+  "Grupo_Gomas_Internas": {
+   "min": [
+    -0.412,
+    -0.006,
+    -0.379
+   ],
+   "max": [
+    0.407,
+    1.128,
+    0.416
+   ]
+  },
+  "Grupo_Frutas_Organicas": {
+   "min": [
+    -0.951,
+    -0.07,
+    -0.429
+   ],
+   "max": [
+    0.914,
+    0.413,
+    0.612
+   ]
+  },
+  "Grupo_Agua_3D": {
+   "min": [
+    -6.2,
+    -0.011,
+    -6.2
+   ],
+   "max": [
+    6.2,
+    1.71,
+    6.2
+   ]
+  }
+ },
+ "meshes": 101,
+ "sharedGeo": 4,
+ "mats": [
+  "Agua_Cristalina_3D",
+  "Folha_Botanica_SSS.006",
+  "Folha_Botanica_SSS.005",
+  "Framboesa_Rubi_SSS.004",
+  "Framboesa_Rubi_SSS.003",
+  "Morango_Polpa_Cortada.001",
+  "Folha_Botanica_SSS.001",
+  "Morango_Semente_Dourada.001",
+  "Morango_Pele_SSS",
+  "Folha_Botanica_SSS",
+  "Morango_Semente_Dourada",
+  "Morango_Pele_SSS.002",
+  "Folha_Botanica_SSS.002",
+  "Morango_Semente_Dourada.002",
+  "Vidro_Frasco_Crystal",
+  "Goma_Mat1_Acucar_Rubi_v0",
+  "Goma_Mat2_Gel_Umido_v1",
+  "Goma_Mat1_Acucar_Rubi_v2",
+  "Goma_Mat2_Gel_Umido_v3",
+  "Goma_Mat3_Aveludada_v4",
+  "Goma_Mat2_Gel_Umido_v0",
+  "Goma_Mat1_Acucar_Rubi_v1",
+  "Goma_Mat2_Gel_Umido_v2",
+  "Goma_Mat1_Acucar_Rubi_v3",
+  "Rotulo_Lavanda_Metalico_A",
+  "Tampa_Cromo_Espelhado",
+  ""
+ ],
+ "uniqueGeo": 29,
+ "gummies": 76,
+ "gummyParent": "Grupo_Gomas_Internas"
+}

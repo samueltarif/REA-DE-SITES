@@ -1,0 +1,420 @@
+{
+ "1920x1080": {
+  "loadMs": 1417,
+  "shots": [
+   "capturas/vis-1920x1080-lavanda-sem-painel.png",
+   "capturas/vis-1920x1080-porcelana-sem-painel.png",
+   "capturas/vis-1920x1080-violeta-sem-painel.png",
+   "capturas/vis-1920x1080-variante-master.png",
+   "capturas/vis-1920x1080-variante-mobile.png"
+  ],
+  "quality": {
+   "Econômico": {
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "calls": 193,
+    "triangles": 152924,
+    "geometries": 44,
+    "textures": 29,
+    "programs": 74,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": false,
+    "heapMB": 66.1
+   },
+   "Alto": {
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "calls": 193,
+    "triangles": 152924,
+    "geometries": 44,
+    "textures": 29,
+    "programs": 74,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": true,
+    "heapMB": 63.5
+   },
+   "Ultra": {
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "calls": 193,
+    "triangles": 152924,
+    "geometries": 44,
+    "textures": 29,
+    "programs": 74,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": true,
+    "heapMB": 73.4
+   },
+   "Auto": {
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "calls": 193,
+    "triangles": 152924,
+    "geometries": 44,
+    "textures": 29,
+    "programs": 74,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": true,
+    "heapMB": 56.3
+   }
+  },
+  "errors": []
+ },
+ "1440x900": {
+  "loadMs": 1277,
+  "shots": [
+   "capturas/vis-1440x900-lavanda-sem-painel.png",
+   "capturas/vis-1440x900-porcelana-sem-painel.png",
+   "capturas/vis-1440x900-violeta-sem-painel.png",
+   "capturas/vis-1440x900-variante-master.png",
+   "capturas/vis-1440x900-variante-mobile.png"
+  ],
+  "quality": {
+   "Econômico": {
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "calls": 193,
+    "triangles": 152924,
+    "geometries": 44,
+    "textures": 29,
+    "programs": 60,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": false,
+    "heapMB": 55.3
+   },
+   "Alto": {
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "calls": 193,
+    "triangles": 152924,
+    "geometries": 44,
+    "textures": 29,
+    "programs": 60,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": true,
+    "heapMB": 56.4
+   },
+   "Ultra": {
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "calls": 193,
+    "triangles": 152924,
+    "geometries": 44,
+    "textures": 29,
+    "programs": 60,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": true,
+    "heapMB": 58.3
+   },
+   "Auto": {
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "calls": 193,
+    "triangles": 152924,
+    "geometries": 44,
+    "textures": 29,
+    "programs": 60,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": true,
+    "heapMB": 60.5
+   }
+  },
+  "errors": []
+ },
+ "1366x768": {
+  "loadMs": 8620,
+  "shots": [
+   "capturas/vis-1366x768-lavanda-sem-painel.png",
+   "capturas/vis-1366x768-porcelana-sem-painel.png",
+   "capturas/vis-1366x768-violeta-sem-painel.png",
+   "capturas/vis-1366x768-variante-master.png",
+   "capturas/vis-1366x768-variante-mobile.png"
+  ],
+  "quality": {
+   "Econômico": {
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "calls": 193,
+    "triangles": 152924,
+    "geometries": 44,
+    "textures": 29,
+    "programs": 60,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": false,
+    "heapMB": 60
+   },
+   "Alto": {
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "calls": 193,
+    "triangles": 152924,
+    "geometries": 44,
+    "textures": 29,
+    "programs": 60,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": true,
+    "heapMB": 62.2
+   },
+   "Ultra": {
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "calls": 193,
+    "triangles": 152924,
+    "geometries": 44,
+    "textures": 29,
+    "programs": 60,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": true,
+    "heapMB": 67.1
+   },
+   "Auto": {
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "calls": 193,
+    "triangles": 152924,
+    "geometries": 44,
+    "textures": 29,
+    "programs": 60,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": true,
+    "heapMB": 60.2
+   }
+  },
+  "errors": []
+ },
+ "768x1024": {
+  "loadMs": 1072,
+  "shots": [
+   "capturas/vis-768x1024-lavanda-sem-painel.png",
+   "capturas/vis-768x1024-porcelana-sem-painel.png",
+   "capturas/vis-768x1024-violeta-sem-painel.png",
+   "capturas/vis-768x1024-variante-master.png",
+   "capturas/vis-768x1024-variante-mobile.png"
+  ],
+  "quality": {
+   "Econômico": {
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "calls": 193,
+    "triangles": 152924,
+    "geometries": 44,
+    "textures": 29,
+    "programs": 60,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": false,
+    "heapMB": 57
+   },
+   "Alto": {
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "calls": 193,
+    "triangles": 152924,
+    "geometries": 44,
+    "textures": 29,
+    "programs": 60,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": true,
+    "heapMB": 63.7
+   },
+   "Ultra": {
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "calls": 193,
+    "triangles": 152924,
+    "geometries": 44,
+    "textures": 29,
+    "programs": 60,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": true,
+    "heapMB": 69.8
+   },
+   "Auto": {
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "calls": 193,
+    "triangles": 152924,
+    "geometries": 44,
+    "textures": 29,
+    "programs": 60,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": true,
+    "heapMB": 66.1
+   }
+  },
+  "errors": []
+ },
+ "390x844": {
+  "loadMs": 1036,
+  "shots": [
+   "capturas/vis-390x844-lavanda-sem-painel.png",
+   "capturas/vis-390x844-porcelana-sem-painel.png",
+   "capturas/vis-390x844-violeta-sem-painel.png",
+   "capturas/vis-390x844-variante-master.png",
+   "capturas/vis-390x844-variante-mobile.png"
+  ],
+  "quality": {
+   "Econômico": {
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "calls": 127,
+    "triangles": 107424,
+    "geometries": 44,
+    "textures": 28,
+    "programs": 60,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": false,
+    "heapMB": 67.7
+   },
+   "Alto": {
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "calls": 127,
+    "triangles": 107424,
+    "geometries": 44,
+    "textures": 28,
+    "programs": 60,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": true,
+    "heapMB": 61.8
+   },
+   "Ultra": {
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "calls": 127,
+    "triangles": 107424,
+    "geometries": 44,
+    "textures": 28,
+    "programs": 60,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": true,
+    "heapMB": 68.5
+   },
+   "Auto": {
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "calls": 127,
+    "triangles": 107424,
+    "geometries": 44,
+    "textures": 28,
+    "programs": 60,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": true,
+    "heapMB": 75.5
+   }
+  },
+  "panel": {
+   "rect": {
+    "top": 235,
+    "bottom": 842,
+    "h": 608,
+    "w": 312
+   },
+   "scrollable": true,
+   "buttons": 31,
+   "below44px": 26,
+   "minH": 16,
+   "vh": 844,
+   "footerTop": 815
+  },
+  "errors": []
+ },
+ "360x800": {
+  "loadMs": 1223,
+  "shots": [
+   "capturas/vis-360x800-lavanda-sem-painel.png",
+   "capturas/vis-360x800-porcelana-sem-painel.png",
+   "capturas/vis-360x800-violeta-sem-painel.png",
+   "capturas/vis-360x800-variante-master.png",
+   "capturas/vis-360x800-variante-mobile.png"
+  ],
+  "quality": {
+   "Econômico": {
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "calls": 127,
+    "triangles": 107424,
+    "geometries": 44,
+    "textures": 28,
+    "programs": 60,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": false,
+    "heapMB": 62.3
+   },
+   "Alto": {
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "calls": 127,
+    "triangles": 107424,
+    "geometries": 44,
+    "textures": 28,
+    "programs": 60,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": true,
+    "heapMB": 68.9
+   },
+   "Ultra": {
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "calls": 127,
+    "triangles": 107424,
+    "geometries": 44,
+    "textures": 28,
+    "programs": 60,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": true,
+    "heapMB": 63.5
+   },
+   "Auto": {
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "calls": 127,
+    "triangles": 107424,
+    "geometries": 44,
+    "textures": 28,
+    "programs": 60,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": true,
+    "heapMB": 71
+   }
+  },
+  "panel": {
+   "rect": {
+    "top": 235,
+    "bottom": 811,
+    "h": 576,
+    "w": 312
+   },
+   "scrollable": true,
+   "buttons": 31,
+   "below44px": 26,
+   "minH": 16,
+   "vh": 800,
+   "footerTop": 771
+  },
+  "errors": []
+ }
+}

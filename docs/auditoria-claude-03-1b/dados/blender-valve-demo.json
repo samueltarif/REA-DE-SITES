@@ -1,0 +1,1259 @@
+{
+ "blend": "D:\\REA SITES\\biblioteca-3d\\modelos\\valve-demo\\source\\valve-demo.blend",
+ "blenderVersion": "5.3.1",
+ "scene": {
+  "engine": "BLENDER_EEVEE",
+  "viewTransform": "AgX",
+  "look": "None",
+  "exposure": 0.0,
+  "gamma": 1.0,
+  "displayDevice": "sRGB",
+  "unitScale": 1.0,
+  "resolution": [
+   1920,
+   1080
+  ],
+  "filmTransparent": false,
+  "cyclesSamples": null
+ },
+ "world": null,
+ "objects": [
+  {
+   "name": "Valve_BodyCore",
+   "parent": "Valve_Demo_Assembly",
+   "verts": 7913,
+   "edges": 16327,
+   "faces": 8434,
+   "tris": 8434,
+   "boundaryEdges": 7352,
+   "nonManifoldEdges": 0,
+   "wireEdges": 0,
+   "islands": 25,
+   "smoothFacesPct": 100.0,
+   "sharpEdges": 0,
+   "hasCustomNormals": false,
+   "uvLayers": [
+    "UVMap"
+   ],
+   "materials": [
+    "Mat_Valve_CastBronze"
+   ],
+   "modifiers": [],
+   "dimensions_m": [
+    0.164,
+    0.068,
+    0.108
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Valve_CutawayCap",
+   "parent": "Valve_Demo_Assembly",
+   "verts": 4524,
+   "edges": 9000,
+   "faces": 4492,
+   "tris": 4492,
+   "boundaryEdges": 4524,
+   "nonManifoldEdges": 0,
+   "wireEdges": 0,
+   "islands": 16,
+   "smoothFacesPct": 100.0,
+   "sharpEdges": 0,
+   "hasCustomNormals": false,
+   "uvLayers": [
+    "UVMap"
+   ],
+   "materials": [
+    "Mat_Valve_CastBronze"
+   ],
+   "modifiers": [],
+   "dimensions_m": [
+    0.164,
+    0.044,
+    0.088
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Valve_InletFlange",
+   "parent": "Valve_Demo_Assembly",
+   "verts": 9104,
+   "edges": 18136,
+   "faces": 9056,
+   "tris": 9056,
+   "boundaryEdges": 9104,
+   "nonManifoldEdges": 0,
+   "wireEdges": 0,
+   "islands": 44,
+   "smoothFacesPct": 100.0,
+   "sharpEdges": 0,
+   "hasCustomNormals": false,
+   "uvLayers": [
+    "UVMap"
+   ],
+   "materials": [
+    "Mat_Inox_Escovado"
+   ],
+   "modifiers": [],
+   "dimensions_m": [
+    0.025,
+    0.104,
+    0.104
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Valve_OutletFlange",
+   "parent": "Valve_Demo_Assembly",
+   "verts": 9104,
+   "edges": 18136,
+   "faces": 9056,
+   "tris": 9056,
+   "boundaryEdges": 9104,
+   "nonManifoldEdges": 0,
+   "wireEdges": 0,
+   "islands": 44,
+   "smoothFacesPct": 100.0,
+   "sharpEdges": 0,
+   "hasCustomNormals": false,
+   "uvLayers": [
+    "UVMap"
+   ],
+   "materials": [
+    "Mat_Inox_Escovado"
+   ],
+   "modifiers": [],
+   "dimensions_m": [
+    0.025,
+    0.104,
+    0.104
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Valve_SeatSeal",
+   "parent": "Valve_Demo_Assembly",
+   "verts": 4480,
+   "edges": 8960,
+   "faces": 4480,
+   "tris": 4480,
+   "boundaryEdges": 4480,
+   "nonManifoldEdges": 0,
+   "wireEdges": 0,
+   "islands": 8,
+   "smoothFacesPct": 100.0,
+   "sharpEdges": 0,
+   "hasCustomNormals": false,
+   "uvLayers": [
+    "UVMap"
+   ],
+   "materials": [
+    "Mat_Valve_Elastomer"
+   ],
+   "modifiers": [],
+   "dimensions_m": [
+    0.059,
+    0.055,
+    0.055
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Valve_ControlBall",
+   "parent": "Valve_Demo_Assembly",
+   "verts": 17319,
+   "edges": 50685,
+   "faces": 33370,
+   "tris": 33370,
+   "boundaryEdges": 1260,
+   "nonManifoldEdges": 0,
+   "wireEdges": 0,
+   "islands": 7,
+   "smoothFacesPct": 100.0,
+   "sharpEdges": 0,
+   "hasCustomNormals": false,
+   "uvLayers": [
+    "UVMap"
+   ],
+   "materials": [
+    "Mat_Inox_Polido"
+   ],
+   "modifiers": [],
+   "dimensions_m": [
+    0.0382,
+    0.048,
+    0.0478
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Valve_BonnetGland",
+   "parent": "Valve_Demo_Assembly",
+   "verts": 4936,
+   "edges": 10274,
+   "faces": 5344,
+   "tris": 5344,
+   "boundaryEdges": 4516,
+   "nonManifoldEdges": 0,
+   "wireEdges": 0,
+   "islands": 15,
+   "smoothFacesPct": 100.0,
+   "sharpEdges": 0,
+   "hasCustomNormals": false,
+   "uvLayers": [
+    "UVMap"
+   ],
+   "materials": [
+    "Mat_Valve_MachinedBrass"
+   ],
+   "modifiers": [],
+   "dimensions_m": [
+    0.054,
+    0.0468,
+    0.032
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Valve_ControlStem",
+   "parent": "Valve_Demo_Assembly",
+   "verts": 3384,
+   "edges": 6750,
+   "faces": 3372,
+   "tris": 3372,
+   "boundaryEdges": 3384,
+   "nonManifoldEdges": 0,
+   "wireEdges": 0,
+   "islands": 12,
+   "smoothFacesPct": 100.0,
+   "sharpEdges": 0,
+   "hasCustomNormals": false,
+   "uvLayers": [
+    "UVMap"
+   ],
+   "materials": [
+    "Mat_Inox_Polido"
+   ],
+   "modifiers": [],
+   "dimensions_m": [
+    0.022,
+    0.022,
+    0.0845
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Valve_ActuatorWheel",
+   "parent": "Valve_Demo_Assembly",
+   "verts": 2194,
+   "edges": 4654,
+   "faces": 2464,
+   "tris": 2464,
+   "boundaryEdges": 1916,
+   "nonManifoldEdges": 0,
+   "wireEdges": 0,
+   "islands": 6,
+   "smoothFacesPct": 100.0,
+   "sharpEdges": 0,
+   "hasCustomNormals": false,
+   "uvLayers": [
+    "UVMap"
+   ],
+   "materials": [
+    "Mat_Valve_GripRubber"
+   ],
+   "modifiers": [],
+   "dimensions_m": [
+    0.1375,
+    0.031,
+    0.014
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "lights": [],
+ "cameras": [],
+ "materials": {
+  "Mat_Inox_Escovado": {
+   "nodes": [
+    {
+     "name": "Material Output",
+     "type": "ShaderNodeOutputMaterial"
+    },
+    {
+     "name": "Principled BSDF",
+     "type": "ShaderNodeBsdfPrincipled",
+     "inputs": {
+      "Base Color": [
+       0.62,
+       0.65,
+       0.69,
+       1.0
+      ],
+      "Metallic": 1.0,
+      "IOR": 1.5,
+      "Alpha": 1.0,
+      "Thin Wall": 0.0,
+      "Diffuse Roughness": 0.0,
+      "Subsurface Weight": 0.0,
+      "Subsurface Radius": [
+       1.0,
+       0.2,
+       0.1
+      ],
+      "Subsurface Scale": 0.005,
+      "Subsurface Anisotropy": 0.0,
+      "Specular IOR Level": 0.55,
+      "Specular Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Anisotropic": 0.55,
+      "Anisotropic Rotation": 0.0,
+      "Tangent": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Transmission Weight": 0.0,
+      "Transmission Dispersion Scale": 0.0,
+      "Transmission Dispersion Abbe Number": 20.0,
+      "Coat Weight": 0.0,
+      "Coat Roughness": 0.03,
+      "Coat IOR": 1.5,
+      "Coat Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Coat Normal": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Sheen Weight": 0.0,
+      "Sheen Roughness": 0.5,
+      "Sheen Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Emission Color": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Emission Strength": 0.0,
+      "Thin Film Thickness": 0.0,
+      "Thin Film IOR": 1.33
+     }
+    },
+    {
+     "name": "Texture Coordinate",
+     "type": "ShaderNodeTexCoord"
+    },
+    {
+     "name": "Mapping",
+     "type": "ShaderNodeMapping",
+     "inputs": {
+      "Location": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Rotation": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Scale": [
+       12.0,
+       12.0,
+       12.0
+      ]
+     }
+    },
+    {
+     "name": "Image Texture",
+     "type": "ShaderNodeTexImage",
+     "image": "inox_escovado_roughness",
+     "colorspace": "Non-Color",
+     "size": [
+      1024,
+      1024
+     ],
+     "source": "//..\\..\\..\\texturas\\valve-demo\\inox_escovado_roughness.png",
+     "packed": true,
+     "projection": "FLAT",
+     "interpolation": "Linear"
+    },
+    {
+     "name": "Image Texture.001",
+     "type": "ShaderNodeTexImage",
+     "image": "inox_escovado_normal",
+     "colorspace": "Non-Color",
+     "size": [
+      1024,
+      1024
+     ],
+     "source": "//..\\..\\..\\texturas\\valve-demo\\inox_escovado_normal.png",
+     "packed": true,
+     "projection": "FLAT",
+     "interpolation": "Linear"
+    },
+    {
+     "name": "Normal Map",
+     "type": "ShaderNodeNormalMap",
+     "inputs": {
+      "Strength": 0.26
+     }
+    }
+   ],
+   "links": [
+    "Texture Coordinate.UV -> Mapping.Vector",
+    "Mapping.Vector -> Image Texture.Vector",
+    "Image Texture.Color -> Principled BSDF.Roughness",
+    "Mapping.Vector -> Image Texture.001.Vector",
+    "Image Texture.001.Color -> Normal Map.Color",
+    "Normal Map.Normal -> Principled BSDF.Normal",
+    "Principled BSDF.BSDF -> Material Output.Surface"
+   ]
+  },
+  "Mat_Inox_Polido": {
+   "nodes": [
+    {
+     "name": "Material Output",
+     "type": "ShaderNodeOutputMaterial"
+    },
+    {
+     "name": "Principled BSDF",
+     "type": "ShaderNodeBsdfPrincipled",
+     "inputs": {
+      "Base Color": [
+       0.76,
+       0.78,
+       0.82,
+       1.0
+      ],
+      "Metallic": 1.0,
+      "IOR": 1.5,
+      "Alpha": 1.0,
+      "Thin Wall": 0.0,
+      "Diffuse Roughness": 0.0,
+      "Subsurface Weight": 0.0,
+      "Subsurface Radius": [
+       1.0,
+       0.2,
+       0.1
+      ],
+      "Subsurface Scale": 0.005,
+      "Subsurface Anisotropy": 0.0,
+      "Specular IOR Level": 0.55,
+      "Specular Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Anisotropic": 0.22,
+      "Anisotropic Rotation": 0.0,
+      "Tangent": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Transmission Weight": 0.0,
+      "Transmission Dispersion Scale": 0.0,
+      "Transmission Dispersion Abbe Number": 20.0,
+      "Coat Weight": 0.0,
+      "Coat Roughness": 0.03,
+      "Coat IOR": 1.5,
+      "Coat Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Coat Normal": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Sheen Weight": 0.0,
+      "Sheen Roughness": 0.5,
+      "Sheen Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Emission Color": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Emission Strength": 0.0,
+      "Thin Film Thickness": 0.0,
+      "Thin Film IOR": 1.33
+     }
+    },
+    {
+     "name": "Texture Coordinate",
+     "type": "ShaderNodeTexCoord"
+    },
+    {
+     "name": "Mapping",
+     "type": "ShaderNodeMapping",
+     "inputs": {
+      "Location": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Rotation": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Scale": [
+       8.0,
+       8.0,
+       8.0
+      ]
+     }
+    },
+    {
+     "name": "Image Texture",
+     "type": "ShaderNodeTexImage",
+     "image": "inox_polido_roughness",
+     "colorspace": "Non-Color",
+     "size": [
+      1024,
+      1024
+     ],
+     "source": "//..\\..\\..\\texturas\\valve-demo\\inox_polido_roughness.png",
+     "packed": true,
+     "projection": "FLAT",
+     "interpolation": "Linear"
+    },
+    {
+     "name": "Image Texture.001",
+     "type": "ShaderNodeTexImage",
+     "image": "inox_polido_normal",
+     "colorspace": "Non-Color",
+     "size": [
+      1024,
+      1024
+     ],
+     "source": "//..\\..\\..\\texturas\\valve-demo\\inox_polido_normal.png",
+     "packed": true,
+     "projection": "FLAT",
+     "interpolation": "Linear"
+    },
+    {
+     "name": "Normal Map",
+     "type": "ShaderNodeNormalMap",
+     "inputs": {
+      "Strength": 0.1
+     }
+    }
+   ],
+   "links": [
+    "Texture Coordinate.UV -> Mapping.Vector",
+    "Mapping.Vector -> Image Texture.Vector",
+    "Image Texture.Color -> Principled BSDF.Roughness",
+    "Mapping.Vector -> Image Texture.001.Vector",
+    "Image Texture.001.Color -> Normal Map.Color",
+    "Normal Map.Normal -> Principled BSDF.Normal",
+    "Principled BSDF.BSDF -> Material Output.Surface"
+   ]
+  },
+  "Mat_Valve_CastBronze": {
+   "nodes": [
+    {
+     "name": "Material Output",
+     "type": "ShaderNodeOutputMaterial"
+    },
+    {
+     "name": "Principled BSDF",
+     "type": "ShaderNodeBsdfPrincipled",
+     "inputs": {
+      "Base Color": [
+       0.48,
+       0.35,
+       0.21,
+       1.0
+      ],
+      "Metallic": 0.92,
+      "IOR": 1.5,
+      "Alpha": 1.0,
+      "Thin Wall": 0.0,
+      "Diffuse Roughness": 0.0,
+      "Subsurface Weight": 0.0,
+      "Subsurface Radius": [
+       1.0,
+       0.2,
+       0.1
+      ],
+      "Subsurface Scale": 0.005,
+      "Subsurface Anisotropy": 0.0,
+      "Specular IOR Level": 0.55,
+      "Specular Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Anisotropic": 0.08,
+      "Anisotropic Rotation": 0.0,
+      "Tangent": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Transmission Weight": 0.0,
+      "Transmission Dispersion Scale": 0.0,
+      "Transmission Dispersion Abbe Number": 20.0,
+      "Coat Weight": 0.0,
+      "Coat Roughness": 0.03,
+      "Coat IOR": 1.5,
+      "Coat Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Coat Normal": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Sheen Weight": 0.0,
+      "Sheen Roughness": 0.5,
+      "Sheen Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Emission Color": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Emission Strength": 0.0,
+      "Thin Film Thickness": 0.0,
+      "Thin Film IOR": 1.33
+     }
+    },
+    {
+     "name": "Texture Coordinate",
+     "type": "ShaderNodeTexCoord"
+    },
+    {
+     "name": "Mapping",
+     "type": "ShaderNodeMapping",
+     "inputs": {
+      "Location": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Rotation": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Scale": [
+       10.0,
+       10.0,
+       10.0
+      ]
+     }
+    },
+    {
+     "name": "Image Texture",
+     "type": "ShaderNodeTexImage",
+     "image": "cast_bronze_roughness",
+     "colorspace": "Non-Color",
+     "size": [
+      1024,
+      1024
+     ],
+     "source": "//..\\..\\..\\texturas\\valve-demo\\cast_bronze_roughness.png",
+     "packed": true,
+     "projection": "FLAT",
+     "interpolation": "Linear"
+    },
+    {
+     "name": "Image Texture.001",
+     "type": "ShaderNodeTexImage",
+     "image": "cast_bronze_normal",
+     "colorspace": "Non-Color",
+     "size": [
+      1024,
+      1024
+     ],
+     "source": "//..\\..\\..\\texturas\\valve-demo\\cast_bronze_normal.png",
+     "packed": true,
+     "projection": "FLAT",
+     "interpolation": "Linear"
+    },
+    {
+     "name": "Normal Map",
+     "type": "ShaderNodeNormalMap",
+     "inputs": {
+      "Strength": 0.24
+     }
+    }
+   ],
+   "links": [
+    "Texture Coordinate.UV -> Mapping.Vector",
+    "Mapping.Vector -> Image Texture.Vector",
+    "Image Texture.Color -> Principled BSDF.Roughness",
+    "Mapping.Vector -> Image Texture.001.Vector",
+    "Image Texture.001.Color -> Normal Map.Color",
+    "Normal Map.Normal -> Principled BSDF.Normal",
+    "Principled BSDF.BSDF -> Material Output.Surface"
+   ]
+  },
+  "Mat_Valve_Elastomer": {
+   "nodes": [
+    {
+     "name": "Material Output",
+     "type": "ShaderNodeOutputMaterial"
+    },
+    {
+     "name": "Principled BSDF",
+     "type": "ShaderNodeBsdfPrincipled",
+     "inputs": {
+      "Base Color": [
+       0.04,
+       0.045,
+       0.055,
+       1.0
+      ],
+      "Metallic": 0.0,
+      "IOR": 1.5,
+      "Alpha": 1.0,
+      "Thin Wall": 0.0,
+      "Diffuse Roughness": 0.0,
+      "Subsurface Weight": 0.0,
+      "Subsurface Radius": [
+       1.0,
+       0.2,
+       0.1
+      ],
+      "Subsurface Scale": 0.005,
+      "Subsurface Anisotropy": 0.0,
+      "Specular IOR Level": 0.24,
+      "Specular Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Anisotropic": 0.0,
+      "Anisotropic Rotation": 0.0,
+      "Tangent": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Transmission Weight": 0.0,
+      "Transmission Dispersion Scale": 0.0,
+      "Transmission Dispersion Abbe Number": 20.0,
+      "Coat Weight": 0.0,
+      "Coat Roughness": 0.03,
+      "Coat IOR": 1.5,
+      "Coat Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Coat Normal": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Sheen Weight": 0.0,
+      "Sheen Roughness": 0.5,
+      "Sheen Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Emission Color": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Emission Strength": 0.0,
+      "Thin Film Thickness": 0.0,
+      "Thin Film IOR": 1.33
+     }
+    },
+    {
+     "name": "Texture Coordinate",
+     "type": "ShaderNodeTexCoord"
+    },
+    {
+     "name": "Mapping",
+     "type": "ShaderNodeMapping",
+     "inputs": {
+      "Location": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Rotation": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Scale": [
+       8.0,
+       8.0,
+       8.0
+      ]
+     }
+    },
+    {
+     "name": "Image Texture",
+     "type": "ShaderNodeTexImage",
+     "image": "epdm_seal_roughness",
+     "colorspace": "Non-Color",
+     "size": [
+      1024,
+      1024
+     ],
+     "source": "//..\\..\\..\\texturas\\valve-demo\\epdm_seal_roughness.png",
+     "packed": true,
+     "projection": "FLAT",
+     "interpolation": "Linear"
+    },
+    {
+     "name": "Image Texture.001",
+     "type": "ShaderNodeTexImage",
+     "image": "epdm_seal_normal",
+     "colorspace": "Non-Color",
+     "size": [
+      1024,
+      1024
+     ],
+     "source": "//..\\..\\..\\texturas\\valve-demo\\epdm_seal_normal.png",
+     "packed": true,
+     "projection": "FLAT",
+     "interpolation": "Linear"
+    },
+    {
+     "name": "Normal Map",
+     "type": "ShaderNodeNormalMap",
+     "inputs": {
+      "Strength": 0.16
+     }
+    }
+   ],
+   "links": [
+    "Texture Coordinate.UV -> Mapping.Vector",
+    "Mapping.Vector -> Image Texture.Vector",
+    "Image Texture.Color -> Principled BSDF.Roughness",
+    "Mapping.Vector -> Image Texture.001.Vector",
+    "Image Texture.001.Color -> Normal Map.Color",
+    "Normal Map.Normal -> Principled BSDF.Normal",
+    "Principled BSDF.BSDF -> Material Output.Surface"
+   ]
+  },
+  "Mat_Valve_GripRubber": {
+   "nodes": [
+    {
+     "name": "Material Output",
+     "type": "ShaderNodeOutputMaterial"
+    },
+    {
+     "name": "Principled BSDF",
+     "type": "ShaderNodeBsdfPrincipled",
+     "inputs": {
+      "Base Color": [
+       0.13,
+       0.024,
+       0.02,
+       1.0
+      ],
+      "Metallic": 0.0,
+      "IOR": 1.5,
+      "Alpha": 1.0,
+      "Thin Wall": 0.0,
+      "Diffuse Roughness": 0.0,
+      "Subsurface Weight": 0.0,
+      "Subsurface Radius": [
+       1.0,
+       0.2,
+       0.1
+      ],
+      "Subsurface Scale": 0.005,
+      "Subsurface Anisotropy": 0.0,
+      "Specular IOR Level": 0.24,
+      "Specular Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Anisotropic": 0.0,
+      "Anisotropic Rotation": 0.0,
+      "Tangent": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Transmission Weight": 0.0,
+      "Transmission Dispersion Scale": 0.0,
+      "Transmission Dispersion Abbe Number": 20.0,
+      "Coat Weight": 0.0,
+      "Coat Roughness": 0.03,
+      "Coat IOR": 1.5,
+      "Coat Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Coat Normal": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Sheen Weight": 0.0,
+      "Sheen Roughness": 0.5,
+      "Sheen Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Emission Color": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Emission Strength": 0.0,
+      "Thin Film Thickness": 0.0,
+      "Thin Film IOR": 1.33
+     }
+    },
+    {
+     "name": "Texture Coordinate",
+     "type": "ShaderNodeTexCoord"
+    },
+    {
+     "name": "Mapping",
+     "type": "ShaderNodeMapping",
+     "inputs": {
+      "Location": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Rotation": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Scale": [
+       8.0,
+       8.0,
+       8.0
+      ]
+     }
+    },
+    {
+     "name": "Image Texture",
+     "type": "ShaderNodeTexImage",
+     "image": "grip_rubber_roughness",
+     "colorspace": "Non-Color",
+     "size": [
+      1024,
+      1024
+     ],
+     "source": "//..\\..\\..\\texturas\\valve-demo\\grip_rubber_roughness.png",
+     "packed": true,
+     "projection": "FLAT",
+     "interpolation": "Linear"
+    },
+    {
+     "name": "Image Texture.001",
+     "type": "ShaderNodeTexImage",
+     "image": "grip_rubber_normal",
+     "colorspace": "Non-Color",
+     "size": [
+      1024,
+      1024
+     ],
+     "source": "//..\\..\\..\\texturas\\valve-demo\\grip_rubber_normal.png",
+     "packed": true,
+     "projection": "FLAT",
+     "interpolation": "Linear"
+    },
+    {
+     "name": "Normal Map",
+     "type": "ShaderNodeNormalMap",
+     "inputs": {
+      "Strength": 0.16
+     }
+    }
+   ],
+   "links": [
+    "Texture Coordinate.UV -> Mapping.Vector",
+    "Mapping.Vector -> Image Texture.Vector",
+    "Image Texture.Color -> Principled BSDF.Roughness",
+    "Mapping.Vector -> Image Texture.001.Vector",
+    "Image Texture.001.Color -> Normal Map.Color",
+    "Normal Map.Normal -> Principled BSDF.Normal",
+    "Principled BSDF.BSDF -> Material Output.Surface"
+   ]
+  },
+  "Mat_Valve_MachinedBrass": {
+   "nodes": [
+    {
+     "name": "Material Output",
+     "type": "ShaderNodeOutputMaterial"
+    },
+    {
+     "name": "Principled BSDF",
+     "type": "ShaderNodeBsdfPrincipled",
+     "inputs": {
+      "Base Color": [
+       0.74,
+       0.56,
+       0.27,
+       1.0
+      ],
+      "Metallic": 1.0,
+      "IOR": 1.5,
+      "Alpha": 1.0,
+      "Thin Wall": 0.0,
+      "Diffuse Roughness": 0.0,
+      "Subsurface Weight": 0.0,
+      "Subsurface Radius": [
+       1.0,
+       0.2,
+       0.1
+      ],
+      "Subsurface Scale": 0.005,
+      "Subsurface Anisotropy": 0.0,
+      "Specular IOR Level": 0.55,
+      "Specular Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Anisotropic": 0.35,
+      "Anisotropic Rotation": 0.0,
+      "Tangent": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Transmission Weight": 0.0,
+      "Transmission Dispersion Scale": 0.0,
+      "Transmission Dispersion Abbe Number": 20.0,
+      "Coat Weight": 0.0,
+      "Coat Roughness": 0.03,
+      "Coat IOR": 1.5,
+      "Coat Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Coat Normal": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Sheen Weight": 0.0,
+      "Sheen Roughness": 0.5,
+      "Sheen Tint": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Emission Color": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Emission Strength": 0.0,
+      "Thin Film Thickness": 0.0,
+      "Thin Film IOR": 1.33
+     }
+    },
+    {
+     "name": "Texture Coordinate",
+     "type": "ShaderNodeTexCoord"
+    },
+    {
+     "name": "Mapping",
+     "type": "ShaderNodeMapping",
+     "inputs": {
+      "Location": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Rotation": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "Scale": [
+       10.0,
+       10.0,
+       10.0
+      ]
+     }
+    },
+    {
+     "name": "Image Texture",
+     "type": "ShaderNodeTexImage",
+     "image": "machined_brass_roughness",
+     "colorspace": "Non-Color",
+     "size": [
+      1024,
+      1024
+     ],
+     "source": "//..\\..\\..\\texturas\\valve-demo\\machined_brass_roughness.png",
+     "packed": true,
+     "projection": "FLAT",
+     "interpolation": "Linear"
+    },
+    {
+     "name": "Image Texture.001",
+     "type": "ShaderNodeTexImage",
+     "image": "machined_brass_normal",
+     "colorspace": "Non-Color",
+     "size": [
+      1024,
+      1024
+     ],
+     "source": "//..\\..\\..\\texturas\\valve-demo\\machined_brass_normal.png",
+     "packed": true,
+     "projection": "FLAT",
+     "interpolation": "Linear"
+    },
+    {
+     "name": "Normal Map",
+     "type": "ShaderNodeNormalMap",
+     "inputs": {
+      "Strength": 0.18
+     }
+    }
+   ],
+   "links": [
+    "Texture Coordinate.UV -> Mapping.Vector",
+    "Mapping.Vector -> Image Texture.Vector",
+    "Image Texture.Color -> Principled BSDF.Roughness",
+    "Mapping.Vector -> Image Texture.001.Vector",
+    "Image Texture.001.Color -> Normal Map.Color",
+    "Normal Map.Normal -> Principled BSDF.Normal",
+    "Principled BSDF.BSDF -> Material Output.Surface"
+   ]
+  }
+ }
+}

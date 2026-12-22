@@ -1,0 +1,18 @@
+{
+  "id": "APR-0031",
+  "mission": "M-F3.6",
+  "scope": "VISUAL",
+  "decision": "APROVADO_COM_RESSALVAS",
+  "planVersion": null,
+  "date": "2026-12-18T15:38:23-03:00",
+  "approver": "Samuel Tarif",
+  "approvedScope": "Encerramento da M-F3.6 com ressalvas e commit local de checkpoint da F3.6 no premium-react-engine (sem push/deploy). Resultado visual agradou; preservar identidade, composicao e arquitetura.",
+  "evidence": "PRM-0024 (Samuel Tarif, 2026-12-18T15:38:23-03:00): 'Aprovacao da F3.6 com ressalvas. Commit local de checkpoint da F3.6, sem push.'",
+  "caveats": "Ressalvas viram escopo da F3.7: sobreposicoes mobile (video navegacao-mobile 00:16, 00:52, 00:58), conteudo tecnico/embalagem nos textos, cromo da tampa escuro. Pendencias anteriores preservadas.",
+  "pendingRequirements": "",
+  "recordedBy": "Claude Code",
+  "trustNote": "Registro local sem autenticação: válido somente com evidência rastreável da manifestação explícita de Samuel Tarif. Silêncio não é aprovação.",
+  "rev": 1,
+  "updatedAt": "2026-12-18T15:40:00-03:00",
+  "updatedBy": "Claude Code"
+}

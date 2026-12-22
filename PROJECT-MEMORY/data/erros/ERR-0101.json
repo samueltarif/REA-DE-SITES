@@ -1,0 +1,58 @@
+{
+  "subcategory": null,
+  "tags": [
+    "01321",
+    "site-02",
+    "corpo"
+  ],
+  "discoveredAt": "2026-12-22",
+  "originMission": null,
+  "identifiedInMission": "M-CAT-09",
+  "discoveredBy": "Claude Code",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": null,
+  "fixedAt": null,
+  "fixedBy": null,
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": null,
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-22T12:56:08-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial"
+    }
+  ],
+  "fixEvidence": [],
+  "sourceLevel": null,
+  "id": "ERR-0101",
+  "title": "HEROSE 01321: pontas do corpo sem o ressalto cilindrico da foto oficial",
+  "category": "geometria",
+  "classification": "REQUISITO_PENDENTE",
+  "status": "ABERTO",
+  "severity": "P2",
+  "symptoms": "Samuel circulou as duas pontas em 2026-12-22. Na foto oficial o corpo termina em ressalto cilindrico seguido de um tubo reto de menor diametro. No modelo (f4-criogenico/freecad/v2/cad_corpo.py, BOWL_SECTIONS) o bojo afina em curva continua ate a boca. A 01331, com as mesmas cotas de ponta, ja tem o ressalto. Correcao afeta o Site 02 aprovado e aguarda autorizacao.",
+  "evidence": [
+    "docs/catalogo-3d/pendencias/01321-referencia-pontas.png",
+    "docs/catalogo-3d/pendencias/01321-modelo-atual-pontas.png"
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-22T12:56:08-03:00",
+  "updatedBy": "Claude Code"
+}

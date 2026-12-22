@@ -1,0 +1,65 @@
+{
+  "subcategory": null,
+  "tags": [
+    "threejs",
+    "transmission",
+    "vidro",
+    "gomas",
+    "webgl"
+  ],
+  "discoveredAt": "2026-12-17",
+  "originMission": null,
+  "identifiedInMission": "M-F3.3",
+  "discoveredBy": "Antigravity",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": "Convertido Goma_Mat* para MeshPhysicalMaterial sem transmission (emissive rubi + sheen + clearcoat) e Vidro_Frasco_Crystal com transparent=false + transmission=0.96.",
+  "fixedAt": "2026-12-17T15:35:26-03:00",
+  "fixedBy": "Antigravity",
+  "testsRun": [
+    "Playwright /lab/vitaminas D3D11 + inspect vp-1440x900.png"
+  ],
+  "resultBefore": null,
+  "resultAfter": "Gomas rubi visiveis e refratadas atraves do vidro em 44-60 FPS (Intel UHD D3D11).",
+  "recurrenceRisk": null,
+  "prevention": null,
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-17T15:34:46-03:00",
+      "by": "Antigravity",
+      "note": "registro inicial"
+    }
+  ],
+  "fixEvidence": [
+    "D:\\REA SITES\\premium-react-engine\\src\\components\\lab-vitaminas\\vitaminasMaterials.ts",
+    "D:\\REA SITES\\docs\\missao-f3-3-webgl\\capturas\\vp-1440x900.png"
+  ],
+  "sourceLevel": null,
+  "id": "ERR-0064",
+  "title": "Three.js WebGL: objetos internos com transmission>0 somem atras de frasco transmissivo",
+  "category": "WEBGL_R3F",
+  "classification": "DEFEITO",
+  "status": "CORRIGIDO",
+  "severity": "P1",
+  "symptoms": "Gomas internas (Goma_Mat*) com transmission>0 nao entram no transmissionRenderTarget de Vidro_Frasco_Crystal, deixando o interior do vidro branco/vazio.",
+  "evidence": [
+    "D:\\REA SITES\\premium-react-engine\\src\\components\\lab-vitaminas\\vitaminasMaterials.ts",
+    "D:\\REA SITES\\docs\\missao-f3-3-webgl\\capturas\\vp-1440x900.png"
+  ],
+  "rev": 2,
+  "updatedAt": "2026-12-17T15:35:26-03:00",
+  "updatedBy": "Antigravity"
+}

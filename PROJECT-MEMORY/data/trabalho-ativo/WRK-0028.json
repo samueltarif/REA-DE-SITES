@@ -1,0 +1,21 @@
+{
+  "id": "WRK-0028",
+  "agent": "Claude Code",
+  "mission": "M-F2",
+  "startedAt": "2026-12-22T07:54:59-03:00",
+  "authorizedPaths": [
+    "premium-react-engine/",
+    "experimentos-3d/f4-criogenico/",
+    "docs/missao-f2-valvula-v3/",
+    "PROJECT-MEMORY/",
+    "backups-codigo/"
+  ],
+  "responsibilities": "",
+  "dependencies": [],
+  "status": "CONCLUIDO",
+  "source": "registrado pela CLI",
+  "rev": 2,
+  "updatedAt": "2026-12-22T08:25:06-03:00",
+  "updatedBy": "Claude Code",
+  "finishedAt": "2026-12-22T08:25:06-03:00"
+}

@@ -1,0 +1,99 @@
+{
+  "mode": "depois",
+  "url": "http://127.0.0.1:3147/vitaminas",
+  "loadBreakdown": {
+    "dclMs": 65,
+    "first4FramesMs": 6030,
+    "loaderGoneMs": 7952,
+    "curtainAnimMs": 1922,
+    "marks": {
+      "canvas": 336.3,
+      "loaderDetached": 7511.3
+    },
+    "glb": [
+      {
+        "name": "s-tarif/s-tarif-desktop.glb",
+        "type": "fetch",
+        "sizeKB": 1247.9,
+        "startMs": 467.4,
+        "durMs": 101.2
+      }
+    ],
+    "hdr": [
+      {
+        "name": "hdr/studio_small_09_1k.hdr",
+        "type": "fetch",
+        "sizeKB": 1577.7,
+        "startMs": 463.6,
+        "durMs": 13.5
+      }
+    ],
+    "jsTotalKB": 461.4,
+    "longestResources": [
+      {
+        "name": "s-tarif/s-tarif-desktop.glb",
+        "type": "fetch",
+        "sizeKB": 1247.9,
+        "startMs": 467.4,
+        "durMs": 101.2
+      },
+      {
+        "name": "chunks/b536a0f1-7376c893d88ce946.js",
+        "type": "script",
+        "sizeKB": 165.3,
+        "startMs": 26,
+        "durMs": 92.4
+      },
+      {
+        "name": "app/layout-074ca1d959a8553a.js",
+        "type": "script",
+        "sizeKB": 7.4,
+        "startMs": 26.9,
+        "durMs": 87.2
+      },
+      {
+        "name": "chunks/897-b641d737f2ccdc69.js",
+        "type": "script",
+        "sizeKB": 3.6,
+        "startMs": 26.8,
+        "durMs": 79.1
+      },
+      {
+        "name": "chunks/454-dc5106b727991dac.js",
+        "type": "script",
+        "sizeKB": 14.1,
+        "startMs": 26.7,
+        "durMs": 78.8
+      },
+      {
+        "name": "chunks/300-1935321d230f77fd.js",
+        "type": "script",
+        "sizeKB": 3.7,
+        "startMs": 26.7,
+        "durMs": 77.1
+      }
+    ]
+  },
+  "desktop": {
+    "scrollPerf": {
+      "frames": 231,
+      "medianMs": 33.3,
+      "p99Ms": 66.7,
+      "fpsMedian": 30,
+      "over33": 54,
+      "over50": 5
+    }
+  },
+  "mobile": {
+    "loaderGoneMs": 3006,
+    "scrollPerf": {
+      "frames": 373,
+      "medianMs": 16.7,
+      "p99Ms": 33.4,
+      "fpsMedian": 59.9,
+      "over33": 2,
+      "over50": 0
+    }
+  },
+  "errors": []
+}

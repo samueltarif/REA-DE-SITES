@@ -1,0 +1,21 @@
+{
+  "id": "AG-CLAUDE",
+  "name": "Claude Code",
+  "kind": "IA",
+  "responsibilities": [
+    "Engenharia gráfica",
+    "Auditoria independente",
+    "Validadores",
+    "Automação",
+    "Análise de GLB",
+    "Otimização",
+    "Ferramentas de diagnóstico",
+    "Arquitetura",
+    "Memória permanente",
+    "Revisão técnica do trabalho do Antigravity"
+  ],
+  "source": "Prompt Missão 00.1 §22",
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:54-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

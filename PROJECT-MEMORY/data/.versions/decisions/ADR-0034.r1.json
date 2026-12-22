@@ -1,0 +1,25 @@
+{
+  "id": "ADR-0034",
+  "title": "Direcao artistica 3D realista S. Tarif (Cycles/AgX, Luz B hero e pipeline WebGL)",
+  "topic": "Direcao Visual 3D e Materiais S. Tarif",
+  "date": "2026-12-17",
+  "problem": "A prototipagem vetorial (ERR-0062) foi reprovada visualmente por gomas esfericas, vidro opaco e liquidos simplificados.",
+  "context": null,
+  "alternatives": null,
+  "criteria": null,
+  "decision": "Propor a Samuel a aprovacao da base artistica 3D gerada na M-F3.1A em Blender 5.3.1 Cycles/AgX: frasco ampulheta com rosca helicoidal verdadeira, tampa cromada espelhada (variante prata acetinada CC0 Metal032), rotulo lavanda metalico pt-BR, gomas rubi com Volume Absorption e microbolhas, morangos com aquenios escavados/sementes e agua 3D continua sem moldura (Setup Luz B hero + variantes A/C), usando os arquivos .blend como mestres de baking/retopologia para WebGL nas etapas F3.3-F3.7.",
+  "rationale": null,
+  "consequences": null,
+  "limitations": "Renderizado em Cycles CPU sem GPU CUDA/HIP; materiais volumetricos e malhas high-poly exigirao baking e InstancedMesh no Three.js.",
+  "owner": "Samuel Tarif",
+  "status": "PROPOSTA",
+  "evidence": "docs/missao-f3-1a-realismo-3d/00-RESUMO-EXECUTIVO.md",
+  "supersedes": null,
+  "tags": [
+    "f3-1a,blender,cycles,pbr,s-tarif,proposta"
+  ],
+  "sourceLevel": "PROPOSTA_IA",
+  "rev": 1,
+  "updatedAt": "2026-12-17T13:31:21-03:00",
+  "updatedBy": "Antigravity"
+}

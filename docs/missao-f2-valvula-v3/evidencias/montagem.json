@@ -1,0 +1,376 @@
+{
+ "rota": [
+  {
+   "vivos": 1,
+   "ativos": 1,
+   "geometrias": 28,
+   "texturas": 29,
+   "programas": 33,
+   "heapMB": 30.5
+  },
+  {
+   "vivos": 2,
+   "ativos": 1,
+   "geometrias": 27,
+   "texturas": 28,
+   "programas": 34,
+   "heapMB": 32
+  },
+  {
+   "vivos": 4,
+   "ativos": 1,
+   "geometrias": 27,
+   "texturas": 28,
+   "programas": 34,
+   "heapMB": 32.5
+  },
+  {
+   "vivos": 6,
+   "ativos": 1,
+   "geometrias": 28,
+   "texturas": 24,
+   "programas": 32,
+   "heapMB": 33.2
+  },
+  {
+   "vivos": 8,
+   "ativos": 1,
+   "geometrias": 27,
+   "texturas": 28,
+   "programas": 34,
+   "heapMB": 34
+  },
+  {
+   "vivos": 10,
+   "ativos": 1,
+   "geometrias": 27,
+   "texturas": 28,
+   "programas": 34,
+   "heapMB": 34.9
+  },
+  {
+   "vivos": 12,
+   "ativos": 1,
+   "geometrias": 27,
+   "texturas": 28,
+   "programas": 34,
+   "heapMB": 35.4
+  },
+  {
+   "vivos": 14,
+   "ativos": 1,
+   "geometrias": 27,
+   "texturas": 28,
+   "programas": 34,
+   "heapMB": 36.1
+  },
+  {
+   "vivos": 16,
+   "ativos": 1,
+   "geometrias": 27,
+   "texturas": 28,
+   "programas": 34,
+   "heapMB": 36.7
+  },
+  {
+   "vivos": 18,
+   "ativos": 1,
+   "geometrias": 27,
+   "texturas": 28,
+   "programas": 34,
+   "heapMB": 37.3
+  },
+  {
+   "vivos": 20,
+   "ativos": 1,
+   "geometrias": 27,
+   "texturas": 28,
+   "programas": 34,
+   "heapMB": 37.9
+  },
+  {
+   "vivos": 22,
+   "ativos": 1,
+   "geometrias": 27,
+   "texturas": 28,
+   "programas": 34,
+   "heapMB": 38.5
+  },
+  {
+   "vivos": 24,
+   "ativos": 1,
+   "geometrias": 27,
+   "texturas": 28,
+   "programas": 34,
+   "heapMB": 39.2
+  },
+  {
+   "vivos": 26,
+   "ativos": 1,
+   "geometrias": 27,
+   "texturas": 28,
+   "programas": 34,
+   "heapMB": 39.8
+  },
+  {
+   "vivos": 28,
+   "ativos": 1,
+   "geometrias": 27,
+   "texturas": 28,
+   "programas": 34,
+   "heapMB": 40.4
+  },
+  {
+   "vivos": 30,
+   "ativos": 1,
+   "geometrias": 27,
+   "texturas": 28,
+   "programas": 34,
+   "heapMB": 41.1
+  },
+  {
+   "vivos": 32,
+   "ativos": 1,
+   "geometrias": 27,
+   "texturas": 28,
+   "programas": 34,
+   "heapMB": 41.6
+  },
+  {
+   "vivos": 34,
+   "ativos": 1,
+   "geometrias": 27,
+   "texturas": 28,
+   "programas": 34,
+   "heapMB": 42.3
+  },
+  {
+   "vivos": 36,
+   "ativos": 1,
+   "geometrias": 27,
+   "texturas": 28,
+   "programas": 34,
+   "heapMB": 43
+  },
+  {
+   "vivos": 38,
+   "ativos": 1,
+   "geometrias": 27,
+   "texturas": 28,
+   "programas": 34,
+   "heapMB": 43.6
+  },
+  {
+   "vivos": 40,
+   "ativos": 1,
+   "geometrias": 27,
+   "texturas": 28,
+   "programas": 34,
+   "heapMB": 44.2
+  }
+ ],
+ "troca": [
+  {
+   "vivos": 40,
+   "ativos": 1,
+   "geometrias": 42,
+   "texturas": 45,
+   "programas": 32,
+   "heapMB": 49.9
+  },
+  {
+   "vivos": 40,
+   "ativos": 1,
+   "geometrias": 42,
+   "texturas": 45,
+   "programas": 32,
+   "heapMB": 49.9
+  },
+  {
+   "vivos": 40,
+   "ativos": 1,
+   "geometrias": 42,
+   "texturas": 45,
+   "programas": 32,
+   "heapMB": 50
+  },
+  {
+   "vivos": 40,
+   "ativos": 1,
+   "geometrias": 42,
+   "texturas": 45,
+   "programas": 32,
+   "heapMB": 50
+  },
+  {
+   "vivos": 40,
+   "ativos": 1,
+   "geometrias": 42,
+   "texturas": 45,
+   "programas": 32,
+   "heapMB": 50.1
+  },
+  {
+   "vivos": 40,
+   "ativos": 1,
+   "geometrias": 42,
+   "texturas": 45,
+   "programas": 32,
+   "heapMB": 50.1
+  },
+  {
+   "vivos": 40,
+   "ativos": 1,
+   "geometrias": 42,
+   "texturas": 45,
+   "programas": 32,
+   "heapMB": 50.2
+  },
+  {
+   "vivos": 40,
+   "ativos": 1,
+   "geometrias": 42,
+   "texturas": 45,
+   "programas": 32,
+   "heapMB": 50.2
+  },
+  {
+   "vivos": 40,
+   "ativos": 1,
+   "geometrias": 42,
+   "texturas": 45,
+   "programas": 32,
+   "heapMB": 50.2
+  },
+  {
+   "vivos": 40,
+   "ativos": 1,
+   "geometrias": 42,
+   "texturas": 45,
+   "programas": 32,
+   "heapMB": 50.2
+  },
+  {
+   "vivos": 40,
+   "ativos": 1,
+   "geometrias": 42,
+   "texturas": 45,
+   "programas": 32,
+   "heapMB": 50.2
+  },
+  {
+   "vivos": 40,
+   "ativos": 1,
+   "geometrias": 42,
+   "texturas": 45,
+   "programas": 32,
+   "heapMB": 50.2
+  },
+  {
+   "vivos": 40,
+   "ativos": 1,
+   "geometrias": 42,
+   "texturas": 45,
+   "programas": 32,
+   "heapMB": 50.2
+  },
+  {
+   "vivos": 40,
+   "ativos": 1,
+   "geometrias": 42,
+   "texturas": 45,
+   "programas": 32,
+   "heapMB": 50.2
+  },
+  {
+   "vivos": 40,
+   "ativos": 1,
+   "geometrias": 42,
+   "texturas": 45,
+   "programas": 32,
+   "heapMB": 50.2
+  },
+  {
+   "vivos": 40,
+   "ativos": 1,
+   "geometrias": 42,
+   "texturas": 45,
+   "programas": 32,
+   "heapMB": 50.2
+  },
+  {
+   "vivos": 40,
+   "ativos": 1,
+   "geometrias": 42,
+   "texturas": 45,
+   "programas": 32,
+   "heapMB": 50.2
+  },
+  {
+   "vivos": 40,
+   "ativos": 1,
+   "geometrias": 42,
+   "texturas": 45,
+   "programas": 32,
+   "heapMB": 50.2
+  },
+  {
+   "vivos": 40,
+   "ativos": 1,
+   "geometrias": 42,
+   "texturas": 45,
+   "programas": 32,
+   "heapMB": 50.3
+  },
+  {
+   "vivos": 40,
+   "ativos": 1,
+   "geometrias": 42,
+   "texturas": 45,
+   "programas": 32,
+   "heapMB": 50.3
+  }
+ ],
+ "erros": [
+  "THREE.WebGLRenderer: Context Lost.",
+  "THREE.WebGLRenderer: Context Lost.",
+  "THREE.WebGLRenderer: Context Lost.",
+  "THREE.WebGLRenderer: Context Lost.",
+  "THREE.WebGLRenderer: Context Lost.",
+  "THREE.WebGLRenderer: Context Lost.",
+  "THREE.WebGLRenderer: Context Lost.",
+  "THREE.WebGLRenderer: Context Lost.",
+  "THREE.WebGLRenderer: Context Lost.",
+  "THREE.WebGLRenderer: Context Lost.",
+  "THREE.WebGLRenderer: Context Lost.",
+  "THREE.WebGLRenderer: Context Lost.",
+  "THREE.WebGLRenderer: Context Lost.",
+  "THREE.WebGLRenderer: Context Lost.",
+  "THREE.WebGLRenderer: Context Lost.",
+  "THREE.WebGLRenderer: Context Lost.",
+  "THREE.WebGLRenderer: Context Lost.",
+  "THREE.WebGLRenderer: Context Lost.",
+  "THREE.WebGLRenderer: Context Lost.",
+  "THREE.WebGLRenderer: Context Lost.",
+  "THREE.WebGLRenderer: Context Lost.",
+  "THREE.WebGLRenderer: Context Lost.",
+  "THREE.WebGLRenderer: Context Lost.",
+  "THREE.WebGLRenderer: Context Lost.",
+  "THREE.WebGLRenderer: Context Lost.",
+  "THREE.WebGLRenderer: Context Lost.",
+  "THREE.WebGLRenderer: Context Lost.",
+  "THREE.WebGLRenderer: Context Lost.",
+  "THREE.WebGLRenderer: Context Lost.",
+  "THREE.WebGLRenderer: Context Lost.",
+  "THREE.WebGLRenderer: Context Lost.",
+  "THREE.WebGLRenderer: Context Lost.",
+  "THREE.WebGLRenderer: Context Lost.",
+  "THREE.WebGLRenderer: Context Lost.",
+  "THREE.WebGLRenderer: Context Lost.",
+  "THREE.WebGLRenderer: Context Lost.",
+  "THREE.WebGLRenderer: Context Lost.",
+  "THREE.WebGLRenderer: Context Lost.",
+  "THREE.WebGLRenderer: Context Lost.",
+  "THREE.WebGLRenderer: Context Lost."
+ ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "CKP-0036",
+  "mission": "M-F3.1A",
+  "agent": "Antigravity",
+  "at": "2026-12-17T12:23:56-03:00",
+  "kind": "MANUAL",
+  "step": "Ciclo 01 concluido e inspecionado (antes/depois clay + rosca); iniciando Ciclo 02",
+  "done": [
+    "Ciclo 01 renders 01 e rosca, antes/depois clay, model_gomas.py, model_frutas.py, mats_frutas.py, model_agua.py, run_ciclo2.py"
+  ],
+  "pending": [
+    "Executar run_ciclo2.py e inspecionar PNGs do Ciclo 02"
+  ],
+  "tests": [],
+  "resumePoint": "Inspecionar os 8 renders do Ciclo 02 (vidro, cromo, acetinado, gomas 4x3, rotulo e 1 morango isolado) e aplicar correcoes.",
+  "notes": "",
+  "activeWork": [
+    "WRK-0012"
+  ],
+  "memoryRevision": 230,
+  "dataHash": "d910bb44935e3f54",
+  "files": [
+    {
+      "path": "docs/missao-f3-1a-realismo-3d/renders/01-frasco-geometria-neutra.png",
+      "exists": true,
+      "kind": "file",
+      "bytes": 527942,
+      "sha256": "cfd1d1724d8a2490f30ec781bcaa6e1f3398c7793f47d8c7dcb478718e02d5c0"
+    },
+    {
+      "path": "docs/missao-f3-1a-realismo-3d/comparativos/ciclo01-depois-clay-corrigido.png",
+      "exists": true,
+      "kind": "file",
+      "bytes": 527942,
+      "sha256": "cfd1d1724d8a2490f30ec781bcaa6e1f3398c7793f47d8c7dcb478718e02d5c0"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T12:23:57-03:00",
+  "updatedBy": "Antigravity"
+}

@@ -1,0 +1,5 @@
+Asset: Metal009
+Platform: ambientCG
+License: CC0 1.0 Universal (Public Domain)
+License URL: https://ambientcg.com/license
+Source Page: https://ambientcg.com/view?id=Metal009

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "workspaceRoot": ".",
+  "tools": {
+    "blender": {
+      "version": "5.3.1",
+      "executable": "blender.exe",
+      "launcher": "blender-launcher.exe",
+      "internalPython": "5.3/python/bin/python.exe",
+      "installType": "msi-preserved-at-root",
+      "referenceFolder": "ferramentas/blender"
+    },
+    "freecad": {
+      "version": "26.3.0",
+      "guiExecutable": "FreeCAD 26.3/bin/freecad.exe",
+      "cmdExecutable": "FreeCAD 26.3/bin/freecadcmd.exe",
+      "internalPython": "FreeCAD 26.3/bin/python.exe",
+      "installType": "nsis-preserved-at-root",
+      "referenceFolder": "ferramentas/freecad"
+    },
+    "rea": {
+      "operationalRoot": "../Ferramentas/rea",
+      "mcpEntry": "../Ferramentas/rea/scripts/rea.mjs",
+      "referenceCopy": "ferramentas/rea-main"
+    }
+  },
+  "runtimes": {
+    "node": "node",
+    "npm": "npm",
+    "systemPython": "python"
+  },
+  "paths": {
+    "lab": "premium-web-lab",
+    "sharedEngine": "shared-engine",
+    "toolchain3d": "3d-toolchain",
+    "library3d": {
+      "root": "biblioteca-3d",
+      "materials": "biblioteca-3d/materiais",
+      "models": "biblioteca-3d/modelos",
+      "textures": "biblioteca-3d/texturas",
+      "shaders": "biblioteca-3d/shaders",
+      "lighting": "biblioteca-3d/iluminacao",
+      "animations": "biblioteca-3d/animacoes"
+    },
+    "skills": "skills",
+    "antigravitySkillsManifest": ".agents/skills.json",
+    "references": "referencias",
+    "projects": "projetos",
+    "templates": "templates",
+    "legacy": "legado/erp-qualitec",
+    "docs": "docs"
+  },
+  "references": {
+    "permanentQualityBenchmarks": [
+      {
+        "name": "Sola",
+        "url": "https://sola.lumette.ai/",
+        "focus": "Qualidade visual e interatividade comercial"
+      },
+      {
+        "name": "Calibre",
+        "url": "https://calibre.lumette.ai/",
+        "focus": "Precisão mecânica e detalhamento"
+      },
+      {
+        "name": "Copper & Main",
+        "url": "https://copper.lumette.ai/",
+        "focus": "Materiais industriais e arquitetura gráfica"
+      },
+      {
+        "name": "Nadir",
+        "url": "https://aevion.lumette.ai/",
+        "focus": "Direção cinematográfica"
+      }
+    ]
+  }
+}

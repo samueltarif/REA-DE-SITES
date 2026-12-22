@@ -1,0 +1,11 @@
+{
+  "id": "REF-0005",
+  "name": "Copper & Main",
+  "url": "https://copper.lumette.ai/",
+  "status": "PERMANENTE_DOCUMENTADA",
+  "focus": "Materiais industriais (AGENTS.md); aprovação explícita de Samuel não localizada",
+  "evidence": "AGENTS.md",
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:54-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

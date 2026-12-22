@@ -1,0 +1,32 @@
+{
+  "sourceStep": "biblioteca-3d/modelos/fabricantes/generant-crv-4/CRV-4.step",
+  "freecadVersion": "26.3.0",
+  "solidCount": 1,
+  "shellCount": 1,
+  "faceCount": 335,
+  "isValid": true,
+  "hasSeparateSolids": false,
+  "internalPartsNote": "Envelope único / subconjunto fundido (1 sólido no STEP; sem peças internas separadas)",
+  "globalBoundsMm": {
+    "width": 67.259,
+    "depth": 24.765,
+    "height": 24.765
+  },
+  "totalVolumeMm3": 18406.193,
+  "solids": [
+    {
+      "index": 1,
+      "volumeMm3": 18406.193,
+      "faces": 335,
+      "edges": 836,
+      "isValid": true,
+      "boundsMm": {
+        "width": 67.259,
+        "depth": 24.765,
+        "height": 24.765
+      },
+      "meshObj": "biblioteca-3d/modelos/experimentais/cad-crv-4/meshes/crv-4_solid_01.obj",
+      "facets": 42154
+    }
+  ]
+}

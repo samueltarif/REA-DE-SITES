@@ -1,0 +1,33 @@
+{
+  "id": "REG-0003",
+  "title": "Controle de qualidade",
+  "categories": [
+    "qualidade"
+  ],
+  "cares": [
+    "Persistência em localStorage",
+    "SSR/hidratação",
+    "Modos manuais fixos",
+    "Auto único dinâmico",
+    "DPR",
+    "MSAA efetivo",
+    "Telemetria fiel"
+  ],
+  "errors": [
+    "ERR-0002",
+    "ERR-0003",
+    "ERR-0004"
+  ],
+  "tests": [
+    "TST-0004",
+    "TST-0104"
+  ],
+  "files": [
+    "premium-web-lab/app/three/core/qualityController.ts",
+    "premium-web-lab/app/three/core/postPipeline.ts"
+  ],
+  "missions": [],
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:50-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

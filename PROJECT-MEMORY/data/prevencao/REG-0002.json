@@ -1,0 +1,28 @@
+{
+  "id": "REG-0002",
+  "title": "Câmera e enquadramento",
+  "categories": [
+    "camera"
+  ],
+  "cares": [
+    "Vetores normalizados",
+    "Bounding box recalculada para estados desmontados",
+    "Responsividade desktop/mobile",
+    "Produto legível no quadro"
+  ],
+  "errors": [
+    "ERR-0015",
+    "ERR-0016",
+    "ERR-0017"
+  ],
+  "tests": [
+    "TST-0106"
+  ],
+  "files": [
+    "premium-web-lab/app/three/core/commercialCameraDirector.ts"
+  ],
+  "missions": [],
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:50-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

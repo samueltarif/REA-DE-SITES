@@ -1,0 +1,95 @@
+{
+  "id": "REQ-GOV",
+  "title": "Governança, segurança e orçamento",
+  "category": "GOV",
+  "source": "Prompt Missão 00.1 (Samuel Tarif, 2026-12-16) §3, §18 e AGENTS.md",
+  "items": [
+    {
+      "id": "REQ-GOV-01",
+      "text": "Orçamento adicional máximo de R$ 0,00",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-GOV-02",
+      "text": "Não instalar programas pagos",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-GOV-03",
+      "text": "Não realizar compras ou assinaturas",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-GOV-04",
+      "text": "Não acessar .env, senhas, credenciais, cookies, chaves privadas ou tokens",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-GOV-05",
+      "text": "Não modificar nem executar o ERP legado (legado/erp-qualitec)",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-GOV-06",
+      "text": "Não modificar projetos fora de D:\\REA SITES",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-GOV-07",
+      "text": "Não realizar commits automaticamente nem comandos Git destrutivos",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-GOV-08",
+      "text": "Aprovação estética exige inspeção visual real e aprovação humana (testes e 60 FPS não bastam)",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-GOV-09",
+      "text": "Nenhum agente registra aprovação humana fictícia; silêncio não é aprovação",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-GOV-10",
+      "text": "Aprovação técnica de IA não equivale à aprovação de Samuel",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-GOV-11",
+      "text": "Missões futuras não estão autorizadas automaticamente",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-GOV-12",
+      "text": "Ao alcançar missão planejada, pedir autorização para revisar o plano antes de implementar",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-GOV-13",
+      "text": "Ao concluir tecnicamente, solicitar revisão humana e não iniciar a missão seguinte",
+      "mandatory": true,
+      "status": "PENDENTE"
+    },
+    {
+      "id": "REQ-GOV-14",
+      "text": "Não declarar resultados sem evidências",
+      "mandatory": true,
+      "status": "PENDENTE"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:48-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

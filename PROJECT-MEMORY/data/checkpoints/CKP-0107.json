@@ -1,0 +1,32 @@
+{
+  "id": "CKP-0107",
+  "mission": "M-F5",
+  "agent": "Claude Code",
+  "at": "2026-12-22T09:31:52-03:00",
+  "kind": "MANUAL",
+  "step": "M-F5 E1, E2 e E3 concluidas e entregues",
+  "done": [],
+  "pending": [],
+  "tests": [
+    "check:lines PASS, unitarios 42/42, requisitos PASS, Site 01 sem diferenca visivel"
+  ],
+  "resumePoint": "Aguardar revisao estetica de Samuel; servidor por scripts/servir.ps1",
+  "notes": "",
+  "activeWork": [
+    "WRK-0029"
+  ],
+  "memoryRevision": 566,
+  "dataHash": "4d311e6e0775c426",
+  "files": [
+    {
+      "path": "D:\\REA SITES\\docs\\missao-f5-site-02\\RELATORIO-M-F5.md",
+      "exists": true,
+      "kind": "file",
+      "bytes": 3615,
+      "sha256": "041143784399dd47e5fac1940c42da0629380caab8fab0b068fd9242ae2ad623"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-22T09:31:56-03:00",
+  "updatedBy": "Claude Code"
+}

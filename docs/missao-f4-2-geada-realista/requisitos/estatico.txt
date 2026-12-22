@@ -1,0 +1,5 @@
+﻿VERIFICAÇÃO ESTÁTICA DOS REQUISITOS UNIVERSAIS — D:\REA SITES\premium-react-engine
+Arquivos analisados: 159 · resultado geral: PASS
+[PASS] REQ-IDI-02: layout.tsx: lang="pt-BR"
+[PASS] REQ-ASS-01/02: assinatura no rodapé: page.tsx, page.tsx, Footer.tsx
+[PASS] REQ-IDI-01/11: nenhum texto de interface em inglês detectado pela heurística

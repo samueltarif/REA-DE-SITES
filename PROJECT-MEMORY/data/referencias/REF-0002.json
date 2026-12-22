@@ -1,0 +1,11 @@
+{
+  "id": "REF-0002",
+  "name": "Sola (kit)",
+  "url": "https://lumette.ai/kits/sola",
+  "status": "APROVADA_PELO_USUARIO",
+  "focus": "Qualidade visual e interatividade comercial; referência estética do Site 04 (Açaí) e da Missão 05.2",
+  "evidence": "APR-0009: Mensagem de Samuel Tarif no projeto REA SITES (cmsg_01VV156pVjM3DQV5Rg9qvr8hV2oLy7ezq3DvYGbgGQW7TH, 2026-12-17 08:55 BRT), texto integral em prompts/PRM-0012/texto-original.md, item 1",
+  "rev": 2,
+  "updatedAt": "2026-12-17T09:01:52-03:00",
+  "updatedBy": "Claude Code"
+}

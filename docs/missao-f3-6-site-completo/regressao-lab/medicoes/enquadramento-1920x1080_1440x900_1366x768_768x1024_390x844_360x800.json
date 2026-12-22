@@ -1,0 +1,3066 @@
+{
+ "base": "http://127.0.0.1:3143/lab/vitaminas",
+ "fails": [],
+ "R": {
+  "1920x1080": {
+   "baseInfo": {
+    "gummies": 76,
+    "alreadyPenetratingAtRest": 15
+   },
+   "rest": {
+    "ndc": {
+     "top": 0.814,
+     "bottom": -0.857,
+     "left": -0.592,
+     "right": 0.244,
+     "lidTop": 0.538
+    },
+    "cutTop": false,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidOverTitlePx": 0,
+    "productUnderPanelPx": 0,
+    "lidY": 1.044,
+    "gumTopY": 1.128,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0,
+    "rootTilt": 0,
+    "cam": [
+     -0.228,
+     1.027,
+     4.415
+    ],
+    "target": [
+     -0.003,
+     0.802,
+     0.094
+    ],
+    "camDist": 4.333,
+    "fov": 29.999999999999996
+   },
+   "demoFwd": {
+    "samples": 263,
+    "framesCutTop": 0,
+    "framesCutBottom": 0,
+    "framesCutSide": 0,
+    "maxNdc": {
+     "top": 0.851,
+     "side": 0.66,
+     "bottom": -0.887
+    },
+    "maxGummiesInsideLid": 0,
+    "maxGummyLidAabb": 0,
+    "maxWallCross": 0,
+    "maxWaterYRange": 0,
+    "maxRootTilt": 0,
+    "maxJarTilt": 0.09,
+    "maxGumTopY": 2.066,
+    "maxLidOverTitlePx": 0,
+    "maxProductUnderPanelPx": 0,
+    "stagesSeen": [
+     "",
+     "Pronta · 8 etapas",
+     "01/08 · Tampa desenrosca e se afasta"
+    ],
+    "firstLidHitPct": null,
+    "wallEvents": []
+   },
+   "keyframes": [
+    {
+     "target": [
+      0.185,
+      0.845,
+      0.076
+     ],
+     "at": 13,
+     "shot": "capturas/demo-1920x1080-010.png",
+     "ndc": {
+      "top": 0.797,
+      "bottom": -0.887,
+      "left": -0.496,
+      "right": 0.402,
+      "lidTop": 0.797
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.324,
+     "gumTopY": 1.128,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0,
+     "rootTilt": 0,
+     "cam": [
+      -0.045,
+      1.075,
+      4.481
+     ],
+     "camDist": 4.417,
+     "fov": 29.999999999999996
+    },
+    {
+     "target": [
+      0.152,
+      0.974,
+      0.084
+     ],
+     "at": 24,
+     "shot": "capturas/demo-1920x1080-022.png",
+     "ndc": {
+      "top": 0.644,
+      "bottom": -0.886,
+      "left": -0.425,
+      "right": 0.441,
+      "lidTop": 0.644
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.283,
+     "gumTopY": 1.132,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0.078,
+     "rootTilt": 0,
+     "cam": [
+      -0.106,
+      1.232,
+      5.019
+     ],
+     "camDist": 4.948,
+     "fov": 29.999999999999996
+    },
+    {
+     "target": [
+      0.072,
+      0.963,
+      -0.047
+     ],
+     "at": 36,
+     "shot": "capturas/demo-1920x1080-034.png",
+     "ndc": {
+      "top": 0.64,
+      "bottom": -0.857,
+      "left": -0.38,
+      "right": 0.457,
+      "lidTop": 0.64
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.283,
+     "gumTopY": 1.632,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0.09,
+     "rootTilt": 0,
+     "cam": [
+      -0.198,
+      1.233,
+      5.139
+     ],
+     "camDist": 5.199,
+     "fov": 29.999999999999996
+    },
+    {
+     "target": [
+      0.057,
+      0.967,
+      -0.048
+     ],
+     "at": 51,
+     "shot": "capturas/demo-1920x1080-048.png",
+     "ndc": {
+      "top": 0.836,
+      "bottom": -0.813,
+      "left": -0.43,
+      "right": 0.461,
+      "lidTop": 0.634
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.283,
+     "gumTopY": 2.024,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0.09,
+     "rootTilt": 0,
+     "cam": [
+      -0.214,
+      1.239,
+      5.159
+     ],
+     "camDist": 5.221,
+     "fov": 29.999999999999996
+    },
+    {
+     "target": [
+      0.057,
+      0.967,
+      -0.048
+     ],
+     "at": 57,
+     "shot": "capturas/demo-1920x1080-056.png",
+     "ndc": {
+      "top": 0.846,
+      "bottom": -0.813,
+      "left": -0.446,
+      "right": 0.461,
+      "lidTop": 0.634
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.283,
+     "gumTopY": 2.035,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0.09,
+     "rootTilt": 0,
+     "cam": [
+      -0.214,
+      1.239,
+      5.159
+     ],
+     "camDist": 5.221,
+     "fov": 29.999999999999996
+    },
+    {
+     "target": [
+      0.13,
+      0.978,
+      0.109
+     ],
+     "at": 72,
+     "shot": "capturas/demo-1920x1080-070.png",
+     "ndc": {
+      "top": 0.673,
+      "bottom": -0.827,
+      "left": -0.443,
+      "right": 0.435,
+      "lidTop": 0.64
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.283,
+     "gumTopY": 1.852,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0.09,
+     "rootTilt": 0,
+     "cam": [
+      -0.13,
+      1.238,
+      5.095
+     ],
+     "camDist": 4.999,
+     "fov": 29.999999999999996
+    },
+    {
+     "target": [
+      0.188,
+      0.826,
+      0.039
+     ],
+     "at": 88,
+     "shot": "capturas/demo-1920x1080-086.png",
+     "ndc": {
+      "top": 0.808,
+      "bottom": -0.887,
+      "left": -0.505,
+      "right": 0.547,
+      "lidTop": 0.808
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.283,
+     "gumTopY": 1.128,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0.0003,
+     "rootTilt": 0,
+     "cam": [
+      -0.04,
+      1.054,
+      4.411
+     ],
+     "camDist": 4.383,
+     "fov": 29.999999999999996
+    },
+    {
+     "target": [
+      -0.001,
+      0.799,
+      0.04
+     ],
+     "at": 95,
+     "shot": "capturas/demo-1920x1080-094.png",
+     "ndc": {
+      "top": 0.838,
+      "bottom": -0.886,
+      "left": -0.428,
+      "right": 0.434,
+      "lidTop": 0.678
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.155,
+     "gumTopY": 1.128,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0,
+     "rootTilt": 0,
+     "cam": [
+      -0.222,
+      1.021,
+      4.291
+     ],
+     "camDist": 4.263,
+     "fov": 29.999999999999996
+    }
+   ],
+   "presetOrder": {
+    "direct": "-0.23,1.03,4.42,-0.00,0.80,0.09",
+    "after": "-0.23,1.03,4.42,-0.00,0.80,0.09"
+   },
+   "macroTampa": {
+    "ndc": {
+     "top": 1.361,
+     "bottom": -4.308,
+     "left": -1.117,
+     "right": 1.111,
+     "lidTop": 0.485
+    },
+    "cutTop": true,
+    "cutBottom": true,
+    "cutSide": true,
+    "lidOverTitlePx": 0,
+    "productUnderPanelPx": 283920,
+    "lidY": 1.044,
+    "gumTopY": 1.128,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0,
+    "rootTilt": 0,
+    "cam": [
+     0.75,
+     1.52,
+     1.65
+    ],
+    "target": [
+     0,
+     1.2,
+     0
+    ],
+    "camDist": 1.841,
+    "fov": 28.000032565032623
+   },
+   "reload": {
+    "ndc": {
+     "top": 0.814,
+     "bottom": -0.857,
+     "left": -0.592,
+     "right": 0.244,
+     "lidTop": 0.538
+    },
+    "cutTop": false,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidOverTitlePx": 0,
+    "productUnderPanelPx": 0,
+    "lidY": 1.044,
+    "gumTopY": 1.128,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0,
+    "rootTilt": 0,
+    "cam": [
+     -0.228,
+     1.027,
+     4.415
+    ],
+    "target": [
+     -0.003,
+     0.802,
+     0.094
+    ],
+    "camDist": 4.333,
+    "fov": 29.999999999999996
+   },
+   "resized": {
+    "ndc": {
+     "top": 0.814,
+     "bottom": -0.857,
+     "left": -0.71,
+     "right": 0.224,
+     "lidTop": 0.538
+    },
+    "cutTop": false,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidOverTitlePx": 0,
+    "productUnderPanelPx": 0,
+    "lidY": 1.044,
+    "gumTopY": 1.128,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0,
+    "rootTilt": 0,
+    "cam": [
+     -0.228,
+     1.027,
+     4.415
+    ],
+    "target": [
+     -0.003,
+     0.802,
+     0.094
+    ],
+    "camDist": 4.333,
+    "fov": 29.999999999999996
+   },
+   "restored": {
+    "ndc": {
+     "top": 0.814,
+     "bottom": -0.857,
+     "left": -0.592,
+     "right": 0.244,
+     "lidTop": 0.538
+    },
+    "cutTop": false,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidOverTitlePx": 0,
+    "productUnderPanelPx": 0,
+    "lidY": 1.044,
+    "gumTopY": 1.128,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0,
+    "rootTilt": 0,
+    "cam": [
+     -0.228,
+     1.027,
+     4.415
+    ],
+    "target": [
+     -0.003,
+     0.802,
+     0.094
+    ],
+    "camDist": 4.333,
+    "fov": 29.999999999999996
+   },
+   "errors": []
+  },
+  "1440x900": {
+   "baseInfo": {
+    "gummies": 76,
+    "alreadyPenetratingAtRest": 15
+   },
+   "rest": {
+    "ndc": {
+     "top": 0.814,
+     "bottom": -0.857,
+     "left": -0.689,
+     "right": 0.223,
+     "lidTop": 0.538
+    },
+    "cutTop": false,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidOverTitlePx": 0,
+    "productUnderPanelPx": 0,
+    "lidY": 1.044,
+    "gumTopY": 1.128,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0,
+    "rootTilt": 0,
+    "cam": [
+     -0.228,
+     1.027,
+     4.415
+    ],
+    "target": [
+     -0.003,
+     0.802,
+     0.094
+    ],
+    "camDist": 4.333,
+    "fov": 29.999999999999996
+   },
+   "demoFwd": {
+    "samples": 367,
+    "framesCutTop": 0,
+    "framesCutBottom": 0,
+    "framesCutSide": 0,
+    "maxNdc": {
+     "top": 0.85,
+     "side": 0.767,
+     "bottom": -0.887
+    },
+    "maxGummiesInsideLid": 0,
+    "maxGummyLidAabb": 0,
+    "maxWallCross": 0,
+    "maxWaterYRange": 0,
+    "maxRootTilt": 0,
+    "maxJarTilt": 0.09,
+    "maxGumTopY": 2.067,
+    "maxLidOverTitlePx": 0,
+    "maxProductUnderPanelPx": 0,
+    "stagesSeen": [
+     "",
+     "Pronta · 8 etapas",
+     "01/08 · Tampa desenrosca e se afasta"
+    ],
+    "firstLidHitPct": null,
+    "wallEvents": []
+   },
+   "keyframes": [
+    {
+     "target": [
+      0.185,
+      0.845,
+      0.076
+     ],
+     "at": 14,
+     "shot": "capturas/demo-1440x900-010.png",
+     "ndc": {
+      "top": 0.795,
+      "bottom": -0.887,
+      "left": -0.541,
+      "right": 0.474,
+      "lidTop": 0.795
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.317,
+     "gumTopY": 1.128,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0,
+     "rootTilt": 0,
+     "cam": [
+      -0.045,
+      1.075,
+      4.481
+     ],
+     "camDist": 4.417,
+     "fov": 29.999999999999996
+    },
+    {
+     "target": [
+      0.173,
+      0.888,
+      0.079
+     ],
+     "at": 23,
+     "shot": "capturas/demo-1440x900-022.png",
+     "ndc": {
+      "top": 0.762,
+      "bottom": -0.886,
+      "left": -0.512,
+      "right": 0.523,
+      "lidTop": 0.762
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.283,
+     "gumTopY": 1.131,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0.0624,
+     "rootTilt": 0,
+     "cam": [
+      -0.066,
+      1.127,
+      4.659
+     ],
+     "camDist": 4.593,
+     "fov": 29.999999999999996
+    },
+    {
+     "target": [
+      0.072,
+      0.963,
+      -0.046
+     ],
+     "at": 35,
+     "shot": "capturas/demo-1440x900-034.png",
+     "ndc": {
+      "top": 0.64,
+      "bottom": -0.857,
+      "left": -0.415,
+      "right": 0.499,
+      "lidTop": 0.64
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.283,
+     "gumTopY": 1.623,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0.09,
+     "rootTilt": 0,
+     "cam": [
+      -0.198,
+      1.233,
+      5.139
+     ],
+     "camDist": 5.199,
+     "fov": 29.999999999999996
+    },
+    {
+     "target": [
+      0.057,
+      0.952,
+      -0.048
+     ],
+     "at": 51,
+     "shot": "capturas/demo-1440x900-048.png",
+     "ndc": {
+      "top": 0.858,
+      "bottom": -0.811,
+      "left": -0.472,
+      "right": 0.51,
+      "lidTop": 0.654
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.283,
+     "gumTopY": 2.021,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0.09,
+     "rootTilt": 0,
+     "cam": [
+      -0.211,
+      1.22,
+      5.098
+     ],
+     "camDist": 5.16,
+     "fov": 29.999999999999996
+    },
+    {
+     "target": [
+      0.057,
+      0.967,
+      -0.048
+     ],
+     "at": 57,
+     "shot": "capturas/demo-1440x900-056.png",
+     "ndc": {
+      "top": 0.846,
+      "bottom": -0.813,
+      "left": -0.487,
+      "right": 0.503,
+      "lidTop": 0.634
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.283,
+     "gumTopY": 2.035,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0.09,
+     "rootTilt": 0,
+     "cam": [
+      -0.214,
+      1.239,
+      5.159
+     ],
+     "camDist": 5.221,
+     "fov": 29.999999999999996
+    },
+    {
+     "target": [
+      0.121,
+      0.977,
+      0.14
+     ],
+     "at": 71,
+     "shot": "capturas/demo-1440x900-070.png",
+     "ndc": {
+      "top": 0.717,
+      "bottom": -0.814,
+      "left": -0.477,
+      "right": 0.472,
+      "lidTop": 0.634
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.283,
+     "gumTopY": 1.906,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0.09,
+     "rootTilt": 0,
+     "cam": [
+      -0.141,
+      1.238,
+      5.156
+     ],
+     "camDist": 5.03,
+     "fov": 29.999999999999996
+    },
+    {
+     "target": [
+      0.188,
+      0.826,
+      0.039
+     ],
+     "at": 87,
+     "shot": "capturas/demo-1440x900-086.png",
+     "ndc": {
+      "top": 0.811,
+      "bottom": -0.887,
+      "left": -0.551,
+      "right": 0.594,
+      "lidTop": 0.811
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.283,
+     "gumTopY": 1.128,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0.0033,
+     "rootTilt": 0,
+     "cam": [
+      -0.04,
+      1.054,
+      4.411
+     ],
+     "camDist": 4.383,
+     "fov": 29.999999999999996
+    },
+    {
+     "target": [
+      -0.001,
+      0.799,
+      0.04
+     ],
+     "at": 96,
+     "shot": "capturas/demo-1440x900-094.png",
+     "ndc": {
+      "top": 0.838,
+      "bottom": -0.886,
+      "left": -0.467,
+      "right": 0.473,
+      "lidTop": 0.59
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.063,
+     "gumTopY": 1.128,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0,
+     "rootTilt": 0,
+     "cam": [
+      -0.222,
+      1.021,
+      4.291
+     ],
+     "camDist": 4.263,
+     "fov": 29.999999999999996
+    }
+   ],
+   "presetOrder": {
+    "direct": "-0.23,1.03,4.42,-0.00,0.80,0.09",
+    "after": "-0.23,1.03,4.42,-0.00,0.80,0.09"
+   },
+   "macroTampa": {
+    "ndc": {
+     "top": 1.361,
+     "bottom": -4.309,
+     "left": -1.262,
+     "right": 1.169,
+     "lidTop": 0.485
+    },
+    "cutTop": true,
+    "cutBottom": true,
+    "cutSide": true,
+    "lidOverTitlePx": 0,
+    "productUnderPanelPx": 227760,
+    "lidY": 1.044,
+    "gumTopY": 1.128,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0,
+    "rootTilt": 0,
+    "cam": [
+     0.75,
+     1.52,
+     1.65
+    ],
+    "target": [
+     0,
+     1.2,
+     0
+    ],
+    "camDist": 1.841,
+    "fov": 28.000027172851862
+   },
+   "reload": {
+    "ndc": {
+     "top": 0.814,
+     "bottom": -0.857,
+     "left": -0.689,
+     "right": 0.223,
+     "lidTop": 0.538
+    },
+    "cutTop": false,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidOverTitlePx": 0,
+    "productUnderPanelPx": 0,
+    "lidY": 1.044,
+    "gumTopY": 1.128,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0,
+    "rootTilt": 0,
+    "cam": [
+     -0.228,
+     1.027,
+     4.415
+    ],
+    "target": [
+     -0.003,
+     0.802,
+     0.094
+    ],
+    "camDist": 4.333,
+    "fov": 29.999999999999996
+   },
+   "resized": {
+    "ndc": {
+     "top": 0.814,
+     "bottom": -0.857,
+     "left": -0.8,
+     "right": 0.151,
+     "lidTop": 0.538
+    },
+    "cutTop": false,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidOverTitlePx": 0,
+    "productUnderPanelPx": 0,
+    "lidY": 1.044,
+    "gumTopY": 1.128,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0,
+    "rootTilt": 0,
+    "cam": [
+     -0.228,
+     1.027,
+     4.415
+    ],
+    "target": [
+     -0.003,
+     0.802,
+     0.094
+    ],
+    "camDist": 4.333,
+    "fov": 29.999999999999996
+   },
+   "restored": {
+    "ndc": {
+     "top": 0.814,
+     "bottom": -0.857,
+     "left": -0.689,
+     "right": 0.223,
+     "lidTop": 0.538
+    },
+    "cutTop": false,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidOverTitlePx": 0,
+    "productUnderPanelPx": 0,
+    "lidY": 1.044,
+    "gumTopY": 1.128,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0,
+    "rootTilt": 0,
+    "cam": [
+     -0.228,
+     1.027,
+     4.415
+    ],
+    "target": [
+     -0.003,
+     0.802,
+     0.094
+    ],
+    "camDist": 4.333,
+    "fov": 29.999999999999996
+   },
+   "errors": []
+  },
+  "1366x768": {
+   "baseInfo": {
+    "gummies": 76,
+    "alreadyPenetratingAtRest": 15
+   },
+   "rest": {
+    "ndc": {
+     "top": 0.814,
+     "bottom": -0.857,
+     "left": -0.648,
+     "right": 0.156,
+     "lidTop": 0.538
+    },
+    "cutTop": false,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidOverTitlePx": 0,
+    "productUnderPanelPx": 0,
+    "lidY": 1.044,
+    "gumTopY": 1.128,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0,
+    "rootTilt": 0,
+    "cam": [
+     -0.228,
+     1.027,
+     4.415
+    ],
+    "target": [
+     -0.003,
+     0.802,
+     0.094
+    ],
+    "camDist": 4.333,
+    "fov": 29.999999999999996
+   },
+   "demoFwd": {
+    "samples": 444,
+    "framesCutTop": 0,
+    "framesCutBottom": 0,
+    "framesCutSide": 0,
+    "maxNdc": {
+     "top": 0.85,
+     "side": 0.694,
+     "bottom": -0.887
+    },
+    "maxGummiesInsideLid": 0,
+    "maxGummyLidAabb": 0,
+    "maxWallCross": 0,
+    "maxWaterYRange": 0,
+    "maxRootTilt": 0,
+    "maxJarTilt": 0.09,
+    "maxGumTopY": 2.067,
+    "maxLidOverTitlePx": 0,
+    "maxProductUnderPanelPx": 0,
+    "stagesSeen": [
+     "",
+     "Pronta · 8 etapas",
+     "01/08 · Tampa desenrosca e se afasta"
+    ],
+    "firstLidHitPct": null,
+    "wallEvents": []
+   },
+   "keyframes": [
+    {
+     "target": [
+      0.186,
+      0.844,
+      0.058
+     ],
+     "at": 11,
+     "shot": "capturas/demo-1366x768-010.png",
+     "ndc": {
+      "top": 0.762,
+      "bottom": -0.887,
+      "left": -0.478,
+      "right": 0.318,
+      "lidTop": 0.718
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.288,
+     "gumTopY": 1.128,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0,
+     "rootTilt": 0,
+     "cam": [
+      -0.045,
+      1.075,
+      4.481
+     ],
+     "camDist": 4.435,
+     "fov": 29.999999999999996
+    },
+    {
+     "target": [
+      0.152,
+      0.974,
+      0.084
+     ],
+     "at": 25,
+     "shot": "capturas/demo-1366x768-022.png",
+     "ndc": {
+      "top": 0.646,
+      "bottom": -0.886,
+      "left": -0.409,
+      "right": 0.422,
+      "lidTop": 0.646
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.283,
+     "gumTopY": 1.132,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0.0812,
+     "rootTilt": 0,
+     "cam": [
+      -0.106,
+      1.232,
+      5.018
+     ],
+     "camDist": 4.948,
+     "fov": 29.999999999999996
+    },
+    {
+     "target": [
+      0.072,
+      0.963,
+      -0.046
+     ],
+     "at": 35,
+     "shot": "capturas/demo-1366x768-034.png",
+     "ndc": {
+      "top": 0.64,
+      "bottom": -0.857,
+      "left": -0.366,
+      "right": 0.44,
+      "lidTop": 0.64
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.283,
+     "gumTopY": 1.601,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0.09,
+     "rootTilt": 0,
+     "cam": [
+      -0.198,
+      1.233,
+      5.139
+     ],
+     "camDist": 5.199,
+     "fov": 29.999999999999996
+    },
+    {
+     "target": [
+      0.057,
+      0.952,
+      -0.048
+     ],
+     "at": 49,
+     "shot": "capturas/demo-1366x768-048.png",
+     "ndc": {
+      "top": 0.855,
+      "bottom": -0.811,
+      "left": -0.412,
+      "right": 0.449,
+      "lidTop": 0.654
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.283,
+     "gumTopY": 2.017,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0.09,
+     "rootTilt": 0,
+     "cam": [
+      -0.211,
+      1.22,
+      5.098
+     ],
+     "camDist": 5.16,
+     "fov": 29.999999999999996
+    },
+    {
+     "target": [
+      0.057,
+      0.967,
+      -0.048
+     ],
+     "at": 57,
+     "shot": "capturas/demo-1366x768-056.png",
+     "ndc": {
+      "top": 0.846,
+      "bottom": -0.813,
+      "left": -0.43,
+      "right": 0.443,
+      "lidTop": 0.634
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.283,
+     "gumTopY": 2.035,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0.09,
+     "rootTilt": 0,
+     "cam": [
+      -0.214,
+      1.239,
+      5.159
+     ],
+     "camDist": 5.221,
+     "fov": 29.999999999999996
+    },
+    {
+     "target": [
+      0.121,
+      0.977,
+      0.14
+     ],
+     "at": 71,
+     "shot": "capturas/demo-1366x768-070.png",
+     "ndc": {
+      "top": 0.755,
+      "bottom": -0.814,
+      "left": -0.425,
+      "right": 0.416,
+      "lidTop": 0.634
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.283,
+     "gumTopY": 1.981,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0.09,
+     "rootTilt": 0,
+     "cam": [
+      -0.141,
+      1.238,
+      5.156
+     ],
+     "camDist": 5.03,
+     "fov": 29.999999999999996
+    },
+    {
+     "target": [
+      0.188,
+      0.826,
+      0.039
+     ],
+     "at": 87,
+     "shot": "capturas/demo-1366x768-086.png",
+     "ndc": {
+      "top": 0.815,
+      "bottom": -0.887,
+      "left": -0.486,
+      "right": 0.521,
+      "lidTop": 0.815
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.283,
+     "gumTopY": 1.127,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0.0077,
+     "rootTilt": 0,
+     "cam": [
+      -0.04,
+      1.054,
+      4.411
+     ],
+     "camDist": 4.383,
+     "fov": 29.999999999999996
+    },
+    {
+     "target": [
+      0,
+      0.799,
+      0.04
+     ],
+     "at": 97,
+     "shot": "capturas/demo-1366x768-094.png",
+     "ndc": {
+      "top": 0.838,
+      "bottom": -0.886,
+      "left": -0.412,
+      "right": 0.417,
+      "lidTop": 0.568
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.049,
+     "gumTopY": 1.128,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0,
+     "rootTilt": 0,
+     "cam": [
+      -0.222,
+      1.021,
+      4.291
+     ],
+     "camDist": 4.263,
+     "fov": 29.999999999999996
+    }
+   ],
+   "presetOrder": {
+    "direct": "-0.23,1.03,4.42,-0.00,0.80,0.09",
+    "after": "-0.23,1.03,4.42,-0.00,0.80,0.09"
+   },
+   "macroTampa": {
+    "ndc": {
+     "top": 1.361,
+     "bottom": -4.308,
+     "left": -1.154,
+     "right": 0.991,
+     "lidTop": 0.485
+    },
+    "cutTop": true,
+    "cutBottom": true,
+    "cutSide": true,
+    "lidOverTitlePx": 0,
+    "productUnderPanelPx": 186576,
+    "lidY": 1.044,
+    "gumTopY": 1.128,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0,
+    "rootTilt": 0,
+    "cam": [
+     0.75,
+     1.52,
+     1.65
+    ],
+    "target": [
+     0,
+     1.2,
+     0
+    ],
+    "camDist": 1.841,
+    "fov": 28.00003200904038
+   },
+   "reload": {
+    "ndc": {
+     "top": 0.814,
+     "bottom": -0.857,
+     "left": -0.648,
+     "right": 0.156,
+     "lidTop": 0.538
+    },
+    "cutTop": false,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidOverTitlePx": 0,
+    "productUnderPanelPx": 0,
+    "lidY": 1.044,
+    "gumTopY": 1.128,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0,
+    "rootTilt": 0,
+    "cam": [
+     -0.228,
+     1.027,
+     4.415
+    ],
+    "target": [
+     -0.003,
+     0.802,
+     0.094
+    ],
+    "camDist": 4.333,
+    "fov": 29.999999999999996
+   },
+   "resized": {
+    "ndc": {
+     "top": 0.943,
+     "bottom": 0.216,
+     "left": -0.19,
+     "right": 0.185,
+     "lidTop": 0.816
+    },
+    "cutTop": false,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidOverTitlePx": 0,
+    "productUnderPanelPx": 0,
+    "lidY": 1.044,
+    "gumTopY": 1.128,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0,
+    "rootTilt": 0,
+    "cam": [
+     -0.49,
+     1.29,
+     9.566
+    ],
+    "target": [
+     0.004,
+     0.795,
+     0.094
+    ],
+    "camDist": 9.497,
+    "fov": 45.86512995237055
+   },
+   "restored": {
+    "ndc": {
+     "top": 0.814,
+     "bottom": -0.857,
+     "left": -0.648,
+     "right": 0.156,
+     "lidTop": 0.538
+    },
+    "cutTop": false,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidOverTitlePx": 0,
+    "productUnderPanelPx": 0,
+    "lidY": 1.044,
+    "gumTopY": 1.128,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0,
+    "rootTilt": 0,
+    "cam": [
+     -0.228,
+     1.027,
+     4.415
+    ],
+    "target": [
+     -0.003,
+     0.802,
+     0.094
+    ],
+    "camDist": 4.333,
+    "fov": 30.00014336297023
+   },
+   "errors": []
+  },
+  "768x1024": {
+   "baseInfo": {
+    "gummies": 76,
+    "alreadyPenetratingAtRest": 15
+   },
+   "rest": {
+    "ndc": {
+     "top": 0.648,
+     "bottom": -0.734,
+     "left": -0.787,
+     "right": 0.793,
+     "lidTop": 0.416
+    },
+    "cutTop": false,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidOverTitlePx": 0,
+    "productUnderPanelPx": 0,
+    "lidY": 1.044,
+    "gumTopY": 1.128,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0,
+    "rootTilt": 0,
+    "cam": [
+     -0.269,
+     1.068,
+     5.241
+    ],
+    "target": [
+     -0.001,
+     0.8,
+     0.094
+    ],
+    "camDist": 5.162,
+    "fov": 30.87939767283252
+   },
+   "demoFwd": {
+    "samples": 479,
+    "framesCutTop": 0,
+    "framesCutBottom": 0,
+    "framesCutSide": 0,
+    "maxNdc": {
+     "top": 0.669,
+     "side": 0.878,
+     "bottom": -0.757
+    },
+    "maxGummiesInsideLid": 0,
+    "maxGummyLidAabb": 0,
+    "maxWallCross": 0,
+    "maxWaterYRange": 0,
+    "maxRootTilt": 0,
+    "maxJarTilt": 0.09,
+    "maxGumTopY": 2.067,
+    "maxLidOverTitlePx": 0,
+    "maxProductUnderPanelPx": 0,
+    "stagesSeen": [
+     ""
+    ],
+    "firstLidHitPct": null,
+    "wallEvents": []
+   },
+   "keyframes": [
+    {
+     "target": [
+      0.191,
+      0.841,
+      0.058
+     ],
+     "at": 11,
+     "shot": "capturas/demo-768x1024-010.png",
+     "ndc": {
+      "top": 0.53,
+      "bottom": -0.661,
+      "left": -0.822,
+      "right": 0.546,
+      "lidTop": 0.49
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.285,
+     "gumTopY": 1.128,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0,
+     "rootTilt": 0,
+     "cam": [
+      -0.12,
+      1.152,
+      6.024
+     ],
+     "camDist": 5.982,
+     "fov": 30.928667089009572
+    },
+    {
+     "target": [
+      0.177,
+      0.885,
+      0.079
+     ],
+     "at": 23,
+     "shot": "capturas/demo-768x1024-022.png",
+     "ndc": {
+      "top": 0.547,
+      "bottom": -0.689,
+      "left": -0.812,
+      "right": 0.82,
+      "lidTop": 0.547
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.283,
+     "gumTopY": 1.13,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0.0597,
+     "rootTilt": 0,
+     "cam": [
+      -0.134,
+      1.195,
+      6.032
+     ],
+     "camDist": 5.969,
+     "fov": 30.924634248660876
+    },
+    {
+     "target": [
+      0.076,
+      0.96,
+      -0.046
+     ],
+     "at": 34,
+     "shot": "capturas/demo-768x1024-034.png",
+     "ndc": {
+      "top": 0.491,
+      "bottom": -0.715,
+      "left": -0.707,
+      "right": 0.835,
+      "lidTop": 0.491
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.283,
+     "gumTopY": 1.573,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0.09,
+     "rootTilt": 0,
+     "cam": [
+      -0.253,
+      1.288,
+      6.254
+     ],
+     "camDist": 6.317,
+     "fov": 30.93162078318993
+    },
+    {
+     "target": [
+      0.061,
+      0.959,
+      -0.047
+     ],
+     "at": 48,
+     "shot": "capturas/demo-768x1024-048.png",
+     "ndc": {
+      "top": 0.635,
+      "bottom": -0.677,
+      "left": -0.767,
+      "right": 0.835,
+      "lidTop": 0.485
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.283,
+     "gumTopY": 2.012,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0.09,
+     "rootTilt": 0,
+     "cam": [
+      -0.272,
+      1.292,
+      6.325
+     ],
+     "camDist": 6.39,
+     "fov": 30.931315173295555
+    },
+    {
+     "target": [
+      0.061,
+      0.964,
+      -0.047
+     ],
+     "at": 57,
+     "shot": "capturas/demo-768x1024-056.png",
+     "ndc": {
+      "top": 0.647,
+      "bottom": -0.681,
+      "left": -0.821,
+      "right": 0.837,
+      "lidTop": 0.482
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.283,
+     "gumTopY": 2.035,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0.09,
+     "rootTilt": 0,
+     "cam": [
+      -0.271,
+      1.296,
+      6.316
+     ],
+     "camDist": 6.381,
+     "fov": 30.91559890652472
+    },
+    {
+     "target": [
+      0.125,
+      0.974,
+      0.14
+     ],
+     "at": 70,
+     "shot": "capturas/demo-768x1024-070.png",
+     "ndc": {
+      "top": 0.59,
+      "bottom": -0.663,
+      "left": -0.794,
+      "right": 0.761,
+      "lidTop": 0.468
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.283,
+     "gumTopY": 2.017,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0.09,
+     "rootTilt": 0,
+     "cam": [
+      -0.207,
+      1.305,
+      6.491
+     ],
+     "camDist": 6.368,
+     "fov": 30.916701414562993
+    },
+    {
+     "target": [
+      0.193,
+      0.837,
+      0.04
+     ],
+     "at": 86,
+     "shot": "capturas/demo-768x1024-086.png",
+     "ndc": {
+      "top": 0.545,
+      "bottom": -0.658,
+      "left": -0.822,
+      "right": 0.862,
+      "lidTop": 0.545
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.283,
+     "gumTopY": 1.127,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0.0116,
+     "rootTilt": 0,
+     "cam": [
+      -0.12,
+      1.15,
+      6.032
+     ],
+     "camDist": 6.008,
+     "fov": 30.927892720373926
+    },
+    {
+     "target": [
+      0.16,
+      0.795,
+      0.04
+     ],
+     "at": 94,
+     "shot": "capturas/demo-768x1024-094.png",
+     "ndc": {
+      "top": 0.575,
+      "bottom": -0.65,
+      "left": -0.821,
+      "right": 0.586,
+      "lidTop": 0.506
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.229,
+     "gumTopY": 1.128,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0,
+     "rootTilt": 0,
+     "cam": [
+      -0.144,
+      1.099,
+      5.864
+     ],
+     "camDist": 5.84,
+     "fov": 30.918179089786207
+    }
+   ],
+   "presetOrder": {
+    "direct": "-0.55,1.35,10.73,0.00,0.80,0.09",
+    "after": "-0.55,1.35,10.73,0.00,0.80,0.09"
+   },
+   "macroTampa": {
+    "ndc": {
+     "top": 1.777,
+     "bottom": -3.892,
+     "left": -2.122,
+     "right": 2.907,
+     "lidTop": 0.902
+    },
+    "cutTop": true,
+    "cutBottom": true,
+    "cutSide": true,
+    "lidOverTitlePx": 13988,
+    "productUnderPanelPx": 353892,
+    "lidY": 1.044,
+    "gumTopY": 1.128,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0,
+    "rootTilt": 0,
+    "cam": [
+     0.75,
+     1.52,
+     1.65
+    ],
+    "target": [
+     0,
+     1.2,
+     0
+    ],
+    "camDist": 1.841,
+    "fov": 38.90220551463258
+   },
+   "reload": {
+    "ndc": {
+     "top": 0.648,
+     "bottom": -0.734,
+     "left": -0.787,
+     "right": 0.793,
+     "lidTop": 0.416
+    },
+    "cutTop": false,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidOverTitlePx": 0,
+    "productUnderPanelPx": 0,
+    "lidY": 1.044,
+    "gumTopY": 1.128,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0,
+    "rootTilt": 0,
+    "cam": [
+     -0.269,
+     1.068,
+     5.241
+    ],
+    "target": [
+     -0.001,
+     0.8,
+     0.094
+    ],
+    "camDist": 5.162,
+    "fov": 30.87939767283252
+   },
+   "resized": {
+    "ndc": {
+     "top": 0.664,
+     "bottom": -0.638,
+     "left": -0.795,
+     "right": 0.797,
+     "lidTop": 0.444
+    },
+    "cutTop": false,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidOverTitlePx": 0,
+    "productUnderPanelPx": 0,
+    "lidY": 1.044,
+    "gumTopY": 1.128,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0,
+    "rootTilt": 0,
+    "cam": [
+     -0.284,
+     1.083,
+     5.535
+    ],
+    "target": [
+     0,
+     0.799,
+     0.094
+    ],
+    "camDist": 5.456,
+    "fov": 30.646782129126787
+   },
+   "restored": {
+    "ndc": {
+     "top": 0.648,
+     "bottom": -0.734,
+     "left": -0.787,
+     "right": 0.793,
+     "lidTop": 0.416
+    },
+    "cutTop": false,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidOverTitlePx": 0,
+    "productUnderPanelPx": 0,
+    "lidY": 1.044,
+    "gumTopY": 1.128,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0,
+    "rootTilt": 0,
+    "cam": [
+     -0.269,
+     1.068,
+     5.242
+    ],
+    "target": [
+     -0.001,
+     0.8,
+     0.094
+    ],
+    "camDist": 5.162,
+    "fov": 30.879395757167497
+   },
+   "errors": []
+  },
+  "390x844": {
+   "baseInfo": {
+    "gummies": 43,
+    "alreadyPenetratingAtRest": 8
+   },
+   "rest": {
+    "ndc": {
+     "top": 0.596,
+     "bottom": -0.403,
+     "left": -0.791,
+     "right": 0.831,
+     "lidTop": 0.43
+    },
+    "cutTop": false,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidOverTitlePx": 0,
+    "productUnderPanelPx": 0,
+    "lidY": 1.044,
+    "gumTopY": 1.149,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0,
+    "rootTilt": 0,
+    "cam": [
+     -0.018,
+     0.871,
+     6.388
+    ],
+    "target": [
+     -0.018,
+     0.817,
+     0.092
+    ],
+    "camDist": 6.296,
+    "fov": 36.316483719503296
+   },
+   "demoFwd": {
+    "samples": 490,
+    "framesCutTop": 0,
+    "framesCutBottom": 0,
+    "framesCutSide": 0,
+    "maxNdc": {
+     "top": 0.609,
+     "side": 0.891,
+     "bottom": -0.494
+    },
+    "maxGummiesInsideLid": 0,
+    "maxGummyLidAabb": 0,
+    "maxWallCross": 0,
+    "maxWaterYRange": 0,
+    "maxRootTilt": 0,
+    "maxJarTilt": 0.09,
+    "maxGumTopY": 2.086,
+    "maxLidOverTitlePx": 0,
+    "maxProductUnderPanelPx": 0,
+    "stagesSeen": [
+     ""
+    ],
+    "firstLidHitPct": null,
+    "wallEvents": []
+   },
+   "keyframes": [
+    {
+     "target": [
+      0.173,
+      0.82,
+      0.056
+     ],
+     "at": 1,
+     "shot": "capturas/demo-390x844-010.png",
+     "ndc": {
+      "top": 0.53,
+      "bottom": -0.328,
+      "left": -0.828,
+      "right": 0.569,
+      "lidTop": 0.386
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.044,
+     "gumTopY": 1.149,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0,
+     "rootTilt": 0,
+     "cam": [
+      0.173,
+      0.883,
+      7.372
+     ],
+     "camDist": 7.316,
+     "fov": 36.396235673798
+    },
+    {
+     "target": [
+      0.161,
+      0.913,
+      0.077
+     ],
+     "at": 22,
+     "shot": "capturas/demo-390x844-022.png",
+     "ndc": {
+      "top": 0.52,
+      "bottom": -0.373,
+      "left": -0.817,
+      "right": 0.84,
+      "lidTop": 0.52
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.283,
+     "gumTopY": 1.15,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0.0541,
+     "rootTilt": 0,
+     "cam": [
+      0.161,
+      0.976,
+      7.388
+     ],
+     "camDist": 7.311,
+     "fov": 36.40268056846864
+    },
+    {
+     "target": [
+      0.047,
+      0.999,
+      -0.053
+     ],
+     "at": 34,
+     "shot": "capturas/demo-390x844-034.png",
+     "ndc": {
+      "top": 0.481,
+      "bottom": -0.396,
+      "left": -0.706,
+      "right": 0.857,
+      "lidTop": 0.481
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.283,
+     "gumTopY": 1.604,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0.09,
+     "rootTilt": 0,
+     "cam": [
+      0.047,
+      1.065,
+      7.648
+     ],
+     "camDist": 7.702,
+     "fov": 36.40862632851068
+    },
+    {
+     "target": [
+      0.032,
+      0.997,
+      -0.055
+     ],
+     "at": 48,
+     "shot": "capturas/demo-390x844-048.png",
+     "ndc": {
+      "top": 0.594,
+      "bottom": -0.374,
+      "left": -0.767,
+      "right": 0.858,
+      "lidTop": 0.477
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.283,
+     "gumTopY": 2.032,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0.09,
+     "rootTilt": 0,
+     "cam": [
+      0.032,
+      1.064,
+      7.734
+     ],
+     "camDist": 7.79,
+     "fov": 36.40253849655194
+    },
+    {
+     "target": [
+      0.032,
+      1.001,
+      -0.055
+     ],
+     "at": 56,
+     "shot": "capturas/demo-390x844-056.png",
+     "ndc": {
+      "top": 0.602,
+      "bottom": -0.377,
+      "left": -0.82,
+      "right": 0.859,
+      "lidTop": 0.475
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.283,
+     "gumTopY": 2.055,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0.09,
+     "rootTilt": 0,
+     "cam": [
+      0.032,
+      1.068,
+      7.729
+     ],
+     "camDist": 7.784,
+     "fov": 36.39030690921225
+    },
+    {
+     "target": [
+      0.106,
+      1.003,
+      0.147
+     ],
+     "at": 71,
+     "shot": "capturas/demo-390x844-070.png",
+     "ndc": {
+      "top": 0.524,
+      "bottom": -0.363,
+      "left": -0.786,
+      "right": 0.781,
+      "lidTop": 0.464
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.283,
+     "gumTopY": 1.937,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0.09,
+     "rootTilt": 0,
+     "cam": [
+      0.106,
+      1.07,
+      7.945
+     ],
+     "camDist": 7.799,
+     "fov": 36.38166468721349
+    },
+    {
+     "target": [
+      0.175,
+      0.843,
+      0.038
+     ],
+     "at": 86,
+     "shot": "capturas/demo-390x844-086.png",
+     "ndc": {
+      "top": 0.531,
+      "bottom": -0.339,
+      "left": -0.828,
+      "right": 0.877,
+      "lidTop": 0.531
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.283,
+     "gumTopY": 1.149,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0.0091,
+     "rootTilt": 0,
+     "cam": [
+      0.175,
+      0.907,
+      7.387
+     ],
+     "camDist": 7.35,
+     "fov": 36.40316484447657
+    },
+    {
+     "target": [
+      0.142,
+      0.816,
+      0.038
+     ],
+     "at": 94,
+     "shot": "capturas/demo-390x844-094.png",
+     "ndc": {
+      "top": 0.543,
+      "bottom": -0.339,
+      "left": -0.826,
+      "right": 0.609,
+      "lidTop": 0.496
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.23,
+     "gumTopY": 1.149,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0,
+     "rootTilt": 0,
+     "cam": [
+      0.142,
+      0.878,
+      7.184
+     ],
+     "camDist": 7.147,
+     "fov": 36.40126612885978
+    }
+   ],
+   "presetOrder": {
+    "direct": "-0.02,0.92,11.75,-0.02,0.82,0.09",
+    "after": "-0.02,0.92,11.75,-0.02,0.82,0.09"
+   },
+   "macroTampa": {
+    "ndc": {
+     "top": 1.892,
+     "bottom": -3.78,
+     "left": -2.943,
+     "right": 4.031,
+     "lidTop": 1.016
+    },
+    "cutTop": true,
+    "cutBottom": true,
+    "cutSide": true,
+    "lidOverTitlePx": 7384,
+    "productUnderPanelPx": 148121,
+    "lidY": 1.044,
+    "gumTopY": 1.149,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0,
+    "rootTilt": 0,
+    "cam": [
+     0.75,
+     1.52,
+     1.65
+    ],
+    "target": [
+     0,
+     1.2,
+     0
+    ],
+    "camDist": 1.841,
+    "fov": 41.78722006978313
+   },
+   "reload": {
+    "ndc": {
+     "top": 0.596,
+     "bottom": -0.403,
+     "left": -0.791,
+     "right": 0.831,
+     "lidTop": 0.43
+    },
+    "cutTop": false,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidOverTitlePx": 0,
+    "productUnderPanelPx": 0,
+    "lidY": 1.044,
+    "gumTopY": 1.149,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0,
+    "rootTilt": 0,
+    "cam": [
+     -0.018,
+     0.871,
+     6.388
+    ],
+    "target": [
+     -0.018,
+     0.817,
+     0.092
+    ],
+    "camDist": 6.296,
+    "fov": 36.316483719503296
+   },
+   "resized": {
+    "ndc": {
+     "top": 0.686,
+     "bottom": -0.159,
+     "left": -0.657,
+     "right": 0.686,
+     "lidTop": 0.544
+    },
+    "cutTop": false,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidOverTitlePx": 0,
+    "productUnderPanelPx": 0,
+    "lidY": 1.044,
+    "gumTopY": 1.149,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0,
+    "rootTilt": 0,
+    "cam": [
+     -0.018,
+     0.88,
+     7.479
+    ],
+    "target": [
+     -0.018,
+     0.817,
+     0.092
+    ],
+    "camDist": 7.388,
+    "fov": 41.25142794132731
+   },
+   "restored": {
+    "ndc": {
+     "top": 0.596,
+     "bottom": -0.403,
+     "left": -0.791,
+     "right": 0.831,
+     "lidTop": 0.43
+    },
+    "cutTop": false,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidOverTitlePx": 0,
+    "productUnderPanelPx": 0,
+    "lidY": 1.044,
+    "gumTopY": 1.149,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0,
+    "rootTilt": 0,
+    "cam": [
+     -0.018,
+     0.871,
+     6.388
+    ],
+    "target": [
+     -0.018,
+     0.817,
+     0.092
+    ],
+    "camDist": 6.296,
+    "fov": 36.31652766301456
+   },
+   "errors": []
+  },
+  "360x800": {
+   "baseInfo": {
+    "gummies": 43,
+    "alreadyPenetratingAtRest": 8
+   },
+   "rest": {
+    "ndc": {
+     "top": 0.6,
+     "bottom": -0.392,
+     "left": -0.791,
+     "right": 0.831,
+     "lidTop": 0.436
+    },
+    "cutTop": false,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidOverTitlePx": 0,
+    "productUnderPanelPx": 0,
+    "lidY": 1.044,
+    "gumTopY": 1.149,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0,
+    "rootTilt": 0,
+    "cam": [
+     -0.018,
+     0.871,
+     6.431
+    ],
+    "target": [
+     -0.018,
+     0.817,
+     0.092
+    ],
+    "camDist": 6.34,
+    "fov": 36.56326561005627
+   },
+   "demoFwd": {
+    "samples": 482,
+    "framesCutTop": 0,
+    "framesCutBottom": 0,
+    "framesCutSide": 0,
+    "maxNdc": {
+     "top": 0.613,
+     "side": 0.891,
+     "bottom": -0.488
+    },
+    "maxGummiesInsideLid": 0,
+    "maxGummyLidAabb": 0,
+    "maxWallCross": 0,
+    "maxWaterYRange": 0,
+    "maxRootTilt": 0,
+    "maxJarTilt": 0.09,
+    "maxGumTopY": 2.086,
+    "maxLidOverTitlePx": 0,
+    "maxProductUnderPanelPx": 0,
+    "stagesSeen": [
+     ""
+    ],
+    "firstLidHitPct": null,
+    "wallEvents": []
+   },
+   "keyframes": [
+    {
+     "target": [
+      0.174,
+      0.861,
+      0.063
+     ],
+     "at": 12,
+     "shot": "capturas/demo-360x800-010.png",
+     "ndc": {
+      "top": 0.515,
+      "bottom": -0.337,
+      "left": -0.828,
+      "right": 0.568,
+      "lidTop": 0.504
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.306,
+     "gumTopY": 1.149,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0,
+     "rootTilt": 0,
+     "cam": [
+      0.174,
+      0.924,
+      7.43
+     ],
+     "camDist": 7.367,
+     "fov": 36.63814212925119
+    },
+    {
+     "target": [
+      0.161,
+      0.913,
+      0.077
+     ],
+     "at": 22,
+     "shot": "capturas/demo-360x800-022.png",
+     "ndc": {
+      "top": 0.525,
+      "bottom": -0.361,
+      "left": -0.816,
+      "right": 0.839,
+      "lidTop": 0.525
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.283,
+     "gumTopY": 1.15,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0.0541,
+     "rootTilt": 0,
+     "cam": [
+      0.161,
+      0.976,
+      7.446
+     ],
+     "camDist": 7.369,
+     "fov": 36.65452043534791
+    },
+    {
+     "target": [
+      0.047,
+      0.999,
+      -0.053
+     ],
+     "at": 34,
+     "shot": "capturas/demo-360x800-034.png",
+     "ndc": {
+      "top": 0.486,
+      "bottom": -0.384,
+      "left": -0.706,
+      "right": 0.857,
+      "lidTop": 0.486
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.283,
+     "gumTopY": 1.604,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0.09,
+     "rootTilt": 0,
+     "cam": [
+      0.047,
+      1.065,
+      7.706
+     ],
+     "camDist": 7.76,
+     "fov": 36.65497069505576
+    },
+    {
+     "target": [
+      0.032,
+      0.997,
+      -0.055
+     ],
+     "at": 48,
+     "shot": "capturas/demo-360x800-048.png",
+     "ndc": {
+      "top": 0.598,
+      "bottom": -0.362,
+      "left": -0.767,
+      "right": 0.858,
+      "lidTop": 0.482
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.283,
+     "gumTopY": 2.032,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0.09,
+     "rootTilt": 0,
+     "cam": [
+      0.032,
+      1.064,
+      7.796
+     ],
+     "camDist": 7.851,
+     "fov": 36.65501577751427
+    },
+    {
+     "target": [
+      0.032,
+      1.001,
+      -0.055
+     ],
+     "at": 56,
+     "shot": "capturas/demo-360x800-056.png",
+     "ndc": {
+      "top": 0.606,
+      "bottom": -0.364,
+      "left": -0.819,
+      "right": 0.858,
+      "lidTop": 0.48
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.283,
+     "gumTopY": 2.055,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0.09,
+     "rootTilt": 0,
+     "cam": [
+      0.032,
+      1.069,
+      7.795
+     ],
+     "camDist": 7.851,
+     "fov": 36.653689158693346
+    },
+    {
+     "target": [
+      0.106,
+      1.003,
+      0.146
+     ],
+     "at": 70,
+     "shot": "capturas/demo-360x800-070.png",
+     "ndc": {
+      "top": 0.568,
+      "bottom": -0.35,
+      "left": -0.793,
+      "right": 0.779,
+      "lidTop": 0.47
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.283,
+     "gumTopY": 2.044,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0.09,
+     "rootTilt": 0,
+     "cam": [
+      0.106,
+      1.071,
+      8.018
+     ],
+     "camDist": 7.872,
+     "fov": 36.654954116816825
+    },
+    {
+     "target": [
+      0.175,
+      0.843,
+      0.038
+     ],
+     "at": 86,
+     "shot": "capturas/demo-360x800-086.png",
+     "ndc": {
+      "top": 0.536,
+      "bottom": -0.329,
+      "left": -0.829,
+      "right": 0.878,
+      "lidTop": 0.536
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.283,
+     "gumTopY": 1.149,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0.009,
+     "rootTilt": 0,
+     "cam": [
+      0.175,
+      0.907,
+      7.432
+     ],
+     "camDist": 7.395,
+     "fov": 36.62361431496355
+    },
+    {
+     "target": [
+      -0.018,
+      0.817,
+      0.038
+     ],
+     "at": 95,
+     "shot": "capturas/demo-360x800-094.png",
+     "ndc": {
+      "top": 0.616,
+      "bottom": -0.404,
+      "left": -0.813,
+      "right": 0.854,
+      "lidTop": 0.523
+     },
+     "cutTop": false,
+     "cutBottom": false,
+     "cutSide": false,
+     "lidOverTitlePx": 0,
+     "productUnderPanelPx": 0,
+     "lidY": 1.16,
+     "gumTopY": 1.149,
+     "gummiesInsideLid": 0,
+     "gummyLidAabbOverlaps": 0,
+     "movingGummiesCrossingWall": 0,
+     "wallWho": [],
+     "waterYRange": 0,
+     "jarTilt": 0,
+     "rootTilt": 0,
+     "cam": [
+      -0.018,
+      0.87,
+      6.267
+     ],
+     "camDist": 6.229,
+     "fov": 36.61929879143388
+    }
+   ],
+   "presetOrder": {
+    "direct": "-0.02,0.92,12.47,-0.02,0.82,0.09",
+    "after": "-0.02,0.92,12.47,-0.02,0.82,0.09"
+   },
+   "macroTampa": {
+    "ndc": {
+     "top": 1.898,
+     "bottom": -3.774,
+     "left": -2.965,
+     "right": 4.062,
+     "lidTop": 1.022
+    },
+    "cutTop": true,
+    "cutBottom": true,
+    "cutSide": true,
+    "lidOverTitlePx": 7384,
+    "productUnderPanelPx": 129600,
+    "lidY": 1.044,
+    "gumTopY": 1.149,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0,
+    "rootTilt": 0,
+    "cam": [
+     0.75,
+     1.52,
+     1.65
+    ],
+    "target": [
+     0,
+     1.2,
+     0
+    ],
+    "camDist": 1.841,
+    "fov": 41.93915228953218
+   },
+   "reload": {
+    "ndc": {
+     "top": 0.6,
+     "bottom": -0.392,
+     "left": -0.791,
+     "right": 0.831,
+     "lidTop": 0.436
+    },
+    "cutTop": false,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidOverTitlePx": 0,
+    "productUnderPanelPx": 0,
+    "lidY": 1.044,
+    "gumTopY": 1.149,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0,
+    "rootTilt": 0,
+    "cam": [
+     -0.018,
+     0.871,
+     6.431
+    ],
+    "target": [
+     -0.018,
+     0.817,
+     0.092
+    ],
+    "camDist": 6.34,
+    "fov": 36.56326561005627
+   },
+   "resized": {
+    "ndc": {
+     "top": 0.654,
+     "bottom": 0.008,
+     "left": -0.447,
+     "right": 0.463,
+     "lidTop": 0.544
+    },
+    "cutTop": false,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidOverTitlePx": 0,
+    "productUnderPanelPx": 0,
+    "lidY": 1.044,
+    "gumTopY": 1.149,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0,
+    "rootTilt": 0,
+    "cam": [
+     -0.018,
+     0.899,
+     9.649
+    ],
+    "target": [
+     -0.018,
+     0.816,
+     0.092
+    ],
+    "camDist": 9.557,
+    "fov": 43.14410281048897
+   },
+   "restored": {
+    "ndc": {
+     "top": 0.6,
+     "bottom": -0.392,
+     "left": -0.791,
+     "right": 0.831,
+     "lidTop": 0.436
+    },
+    "cutTop": false,
+    "cutBottom": false,
+    "cutSide": false,
+    "lidOverTitlePx": 0,
+    "productUnderPanelPx": 0,
+    "lidY": 1.044,
+    "gumTopY": 1.149,
+    "gummiesInsideLid": 0,
+    "gummyLidAabbOverlaps": 0,
+    "movingGummiesCrossingWall": 0,
+    "wallWho": [],
+    "waterYRange": 0,
+    "jarTilt": 0,
+    "rootTilt": 0,
+    "cam": [
+     -0.018,
+     0.871,
+     6.432
+    ],
+    "target": [
+     -0.018,
+     0.817,
+     0.092
+    ],
+    "camDist": 6.34,
+    "fov": 36.563446444914
+   },
+   "errors": []
+  }
+ }
+}

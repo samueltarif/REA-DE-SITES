@@ -1,0 +1,20 @@
+{
+  "version": "1",
+  "author": "Samuel Tarif",
+  "textStatus": "ORIGINAL",
+  "id": "PRM-0033",
+  "mission": "M-CAT-09",
+  "date": "2026-12-22T15:54:50Z",
+  "agent": "Claude Code",
+  "textFile": "prompts/PRM-0033/texto-original.md",
+  "objective": "Aprovar o Generant, definir o padrao minimo do catalogo e registrar o metodo.",
+  "result": "Aprovacao, decisao e metodo registrados.",
+  "status": "EM_USO",
+  "changes": [],
+  "evidenceDocs": [
+    "D:/REA SITES/docs/catalogo-3d/METODO-PADRAO-DE-PRODUTO.md"
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-22T12:55:45-03:00",
+  "updatedBy": "Claude Code"
+}

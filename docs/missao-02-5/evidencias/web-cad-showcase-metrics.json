@@ -1,0 +1,17 @@
+{
+  "environment": "Playwright Headless Chromium (SwiftShader software WebGL2, não representa GPU real)",
+  "viewport": "1440x900",
+  "boundsText": "LARGURA (X)\n180 mm\nALTURA (Y)\n43 mm\nPROF. (Z)\n180 mm",
+  "fpsText": "7.3 FPS",
+  "frameText": "143.8 ms (p95 250.0)",
+  "callsText": "9 draws",
+  "high": {
+    "renderConfig": "Shadow 2048 · MSAA 4x",
+    "dpr": "DPR 1.00"
+  },
+  "ultra": {
+    "renderConfig": "Shadow 4096 · MSAA 4x",
+    "dpr": "DPR 1.50"
+  },
+  "consoleErrors": []
+}

@@ -1,0 +1,42 @@
+{
+  "id": "CKP-0006",
+  "mission": "M-00.1A",
+  "agent": "Claude Code",
+  "at": "2026-12-17T08:26:59-03:00",
+  "kind": "MANUAL",
+  "step": "validação: 55/55 testes, validate 0 FAIL, simulação de interrupção 9/9 (corrigido evento do próprio checkpoint)",
+  "done": [
+    "validação parcial"
+  ],
+  "pending": [
+    "backup",
+    "simulate-loss",
+    "dashboard",
+    "relatório",
+    "mission finish"
+  ],
+  "tests": [
+    "unittest 55/55 OK",
+    "validate FAIL 0 WARN 16",
+    "simulate-interruption 9/9"
+  ],
+  "resumePoint": "backup + simulate-loss com o ZIP novo; captura do dashboard; relatório 00",
+  "notes": "",
+  "activeWork": [
+    "WRK-0003"
+  ],
+  "memoryRevision": 51,
+  "dataHash": "f995a7ccbc730e43",
+  "files": [
+    {
+      "path": "PROJECT-MEMORY/scripts/memcli/checkpoints.py",
+      "exists": true,
+      "kind": "file",
+      "bytes": 8683,
+      "sha256": "6dd99dc421e555280d1ee8dbb51d22e41adadc7f159c39c890b2ba91fa42c348"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T08:26:59-03:00",
+  "updatedBy": "Claude Code"
+}

@@ -1,0 +1,69 @@
+{
+  "subcategory": null,
+  "tags": [
+    "engine",
+    "gpu",
+    "dispose"
+  ],
+  "discoveredAt": "2026-12-16",
+  "originMission": null,
+  "identifiedInMission": null,
+  "discoveredBy": null,
+  "files": [
+    "premium-web-lab/app/three/core/resourceRegistry.ts"
+  ],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": null,
+  "fixedAt": null,
+  "fixedBy": null,
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": "REG-0007",
+  "regressionTests": [
+    "TST-0103"
+  ],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [
+    "CR-14",
+    "F2"
+  ],
+  "occurrences": [
+    {
+      "at": "2026-12-16T18:30:00-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial a partir da documentação histórica"
+    }
+  ],
+  "fixEvidence": [],
+  "sourceLevel": "CODIGO",
+  "id": "ERR-0019",
+  "title": "Recursos de GPU não liberados e corrida na troca de modelos",
+  "category": "engine",
+  "classification": "DEFEITO",
+  "status": "ABERTO",
+  "severity": "P2",
+  "symptoms": "disposeSubtree não libera texturas; trocas rápidas podem sobrepor cargas.",
+  "evidence": [
+    "docs/auditoria-claude-03-1b/08-CAUSAS-RAIZ.md",
+    "docs/auditoria-claude-03-1b/06-AUDITORIA-ENGINE.md"
+  ],
+  "samuelItems": [
+    33,
+    34
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:44-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

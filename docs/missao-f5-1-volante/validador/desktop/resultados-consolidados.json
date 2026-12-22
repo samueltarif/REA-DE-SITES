@@ -1,0 +1,4760 @@
+{
+  "ferramenta": {
+    "nome": "rea-asset-validator",
+    "versao": "0.1.0"
+  },
+  "geradoEm": "2026-12-22T13:41:59.053Z",
+  "perfil": "COMMERCIAL_WEB",
+  "comando": "node cli/index.mjs validate D:\\REA SITES\\premium-react-engine\\public\\models\\s-tarif-industrial\\s-tarif-industrial-desktop.glb --profile COMMERCIAL_WEB --manifest D:\\REA SITES\\docs\\missao-f5-1-volante\\validador\\manifesto.json --out-dir D:\\REA SITES\\docs\\missao-f5-1-volante\\validador\\desktop",
+  "totalAssets": 1,
+  "vereditos": {
+    "Aprovado com ressalvas": 1
+  },
+  "achadosPorSeveridade": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 1,
+    "P3": 16
+  },
+  "aprovacaoVisual": "Nenhum modelo é aprovado visualmente por este validador: aprovação artística é humana.",
+  "assets": [
+    {
+      "ferramenta": {
+        "nome": "rea-asset-validator",
+        "versao": "0.1.0"
+      },
+      "geradoEm": "2026-12-22T13:41:59.049Z",
+      "arquivo": "D:\\REA SITES\\premium-react-engine\\public\\models\\s-tarif-industrial\\s-tarif-industrial-desktop.glb",
+      "nome": "D:\\REA SITES\\premium-react-engine\\public\\models\\s-tarif-industrial\\s-tarif-industrial-desktop.glb",
+      "sha256": "c9aaeb0bc1f845b2cc010c3cd4cf2c2a779775ba284cb9e0ba05c6102263023a",
+      "bytes": 3791760,
+      "perfil": "COMMERCIAL_WEB",
+      "manifestos": [
+        "D:\\REA SITES\\docs\\missao-f5-1-volante\\validador\\manifesto.json"
+      ],
+      "veredito": {
+        "codigo": "APROVADO_COM_RESSALVAS",
+        "rotulo": "Aprovado com ressalvas",
+        "bloqueioComercial": false,
+        "aprovacaoVisual": "PENDENTE — aprovação artística é humana"
+      },
+      "categorias": {
+        "estrutura": {
+          "status": "WARN",
+          "verificacoes": 19,
+          "falhas": 0,
+          "avisos": 2,
+          "naoVerificadas": 0,
+          "piorSeveridade": "P3"
+        },
+        "geometria": {
+          "status": "WARN",
+          "verificacoes": 18,
+          "falhas": 0,
+          "avisos": 1,
+          "naoVerificadas": 0,
+          "piorSeveridade": "P2"
+        },
+        "materiais": {
+          "status": "PASS",
+          "verificacoes": 44,
+          "falhas": 0,
+          "avisos": 0,
+          "naoVerificadas": 0,
+          "piorSeveridade": null
+        },
+        "texturas": {
+          "status": "WARN",
+          "verificacoes": 40,
+          "falhas": 0,
+          "avisos": 13,
+          "naoVerificadas": 0,
+          "piorSeveridade": "P3"
+        },
+        "animacoes": {
+          "status": "PASS",
+          "verificacoes": 3,
+          "falhas": 0,
+          "avisos": 0,
+          "naoVerificadas": 0,
+          "piorSeveridade": null
+        },
+        "performance": {
+          "status": "WARN",
+          "verificacoes": 7,
+          "falhas": 0,
+          "avisos": 1,
+          "naoVerificadas": 0,
+          "piorSeveridade": "P3"
+        },
+        "licenciamento": {
+          "status": "PASS",
+          "verificacoes": 1,
+          "falhas": 0,
+          "avisos": 0,
+          "naoVerificadas": 0,
+          "piorSeveridade": null
+        },
+        "metadados": {
+          "status": "SKIPPED",
+          "verificacoes": 0,
+          "falhas": 0,
+          "avisos": 0,
+          "naoVerificadas": 0,
+          "piorSeveridade": null
+        },
+        "compatibilidade": {
+          "status": "PASS",
+          "verificacoes": 1,
+          "falhas": 0,
+          "avisos": 0,
+          "naoVerificadas": 0,
+          "piorSeveridade": null
+        }
+      },
+      "porSeveridade": {
+        "P0": {
+          "FAIL": 0,
+          "WARN": 0
+        },
+        "P1": {
+          "FAIL": 0,
+          "WARN": 0
+        },
+        "P2": {
+          "FAIL": 0,
+          "WARN": 1
+        },
+        "P3": {
+          "FAIL": 0,
+          "WARN": 16
+        }
+      },
+      "exitCode": 0,
+      "obrigatoriasNaoExecutadas": [],
+      "verificacoes": [
+        {
+          "id": "GLB_MAGIC",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "Magic bytes \"glTF\" presentes."
+        },
+        {
+          "id": "GLB_VERSION",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "Contêiner GLB versão 2."
+        },
+        {
+          "id": "GLB_LENGTH",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "Comprimento declarado = real (3791760 bytes)."
+        },
+        {
+          "id": "GLB_ALIGNMENT",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "Chunks alinhados a 4 bytes (JSON, BIN)."
+        },
+        {
+          "id": "GLB_JSON_PARSE",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "Chunk JSON legível."
+        },
+        {
+          "id": "GLB_BIN",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "Chunk BIN compatível com buffers[0] (3768944 bytes)."
+        },
+        {
+          "id": "ASSET_VERSION",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "asset.version 2.0."
+        },
+        {
+          "id": "REFERENCES",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "348 referências entre objetos válidas."
+        },
+        {
+          "id": "NODE_HIERARCHY",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "Hierarquia de 16 nodes acíclica, um pai por node."
+        },
+        {
+          "id": "SCENES",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "1 cena(s); cena padrão 0."
+        },
+        {
+          "id": "BUFFERS",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "1 buffer(s) disponível(is) com o tamanho declarado."
+        },
+        {
+          "id": "BUFFER_VIEWS",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "75 bufferViews dentro dos limites."
+        },
+        {
+          "id": "ACCESSORS",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "61 accessors dentro dos limites."
+        },
+        {
+          "id": "ACCESSOR_ALIGNMENT",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "Offsets de accessors alinhados ao tamanho do componente."
+        },
+        {
+          "id": "EXT_SUPPORT",
+          "category": "compatibilidade",
+          "status": "PASS",
+          "message": "Extensões suportadas: KHR_texture_transform, EXT_texture_webp."
+        },
+        {
+          "id": "NAN_INF",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "Nenhum NaN ou infinito nos accessors de malha e animação lidos."
+        },
+        {
+          "id": "INDEX_RANGE",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "Todos os índices dentro do número de vértices."
+        },
+        {
+          "id": "POSITION_MINMAX",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "min/max de POSITION coerentes com os dados."
+        },
+        {
+          "id": "EMPTY_GEOMETRY",
+          "category": "geometria",
+          "status": "PASS",
+          "message": "15 primitiva(s), 117614 triângulo(s)."
+        },
+        {
+          "id": "KHRONOS_MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "category": "estrutura",
+          "status": "WARN",
+          "message": "Khronos MESH_PRIMITIVE_GENERATED_TANGENT_SPACE ×14: Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "nature": "ANOMALIA_PROVAVEL",
+          "evidence": {
+            "codigo": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+            "ocorrencias": 14,
+            "ponteiros": [
+              "/meshes/0/primitives/0/material",
+              "/meshes/1/primitives/0/material",
+              "/meshes/2/primitives/0/material",
+              "/meshes/3/primitives/0/material",
+              "/meshes/4/primitives/0/material"
+            ]
+          },
+          "severity": "P3"
+        },
+        {
+          "id": "KHRONOS_IMAGE_FEATURES_UNSUPPORTED",
+          "category": "estrutura",
+          "status": "WARN",
+          "message": "Khronos IMAGE_FEATURES_UNSUPPORTED ×5: Image contains unsupported features like non-default colorspace information, non-square pixels, or animation.",
+          "nature": "ANOMALIA_PROVAVEL",
+          "evidence": {
+            "codigo": "IMAGE_FEATURES_UNSUPPORTED",
+            "ocorrencias": 5,
+            "ponteiros": [
+              "/images/1",
+              "/images/4",
+              "/images/7",
+              "/images/10",
+              "/images/12"
+            ]
+          },
+          "severity": "P3"
+        },
+        {
+          "id": "NORMAL_MAP_VALID",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Normal map com vetores válidos (0% inválidos).",
+          "target": "imagem[0] bronze_castelo_normal → Mat_Bronze_Castelo, Mat_Bronze_Mola, Mat_Latao_Usinado",
+          "evidence": {
+            "mediaRGB": [
+              127.204,
+              127.068,
+              253.198
+            ],
+            "invalidosPct": 0,
+            "comprimentoMedio": 0.9869,
+            "vetorMedio": [
+              -0.0023,
+              -0.0034,
+              0.9859
+            ],
+            "pretosPct": 0
+          }
+        },
+        {
+          "id": "NORMAL_MAP_LOSSY",
+          "category": "texturas",
+          "status": "WARN",
+          "message": "Normal map em image/webp: compressão com perdas gera artefatos de bloco nas normais.",
+          "nature": "ANOMALIA_PROVAVEL",
+          "target": "imagem[0] bronze_castelo_normal → Mat_Bronze_Castelo, Mat_Bronze_Mola, Mat_Latao_Usinado",
+          "recommendation": "Usar PNG ou KTX2 UASTC para normal maps.",
+          "severity": "P3"
+        },
+        {
+          "id": "NORMAL_MAP_CONVENTION",
+          "category": "texturas",
+          "status": "NOT_VERIFIED",
+          "message": "Convenção do canal verde (OpenGL × DirectX) não é determinável apenas pelos pixels.",
+          "target": "imagem[0] bronze_castelo_normal → Mat_Bronze_Castelo, Mat_Bronze_Mola, Mat_Latao_Usinado",
+          "nature": "INFORMATIVO"
+        },
+        {
+          "id": "BASECOLOR_UNIFORM",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Base color uniforme (183, 137, 98): escolha válida.",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "imagem[1] bronze_castelo_albedo → Mat_Bronze_Castelo, Mat_Bronze_Mola, Mat_Latao_Usinado",
+          "recommendation": "Substituir por baseColorFactor economiza a textura."
+        },
+        {
+          "id": "TEXTURE_UNIFORM_OVERSIZED",
+          "category": "texturas",
+          "status": "WARN",
+          "message": "imagem[1] bronze_castelo_albedo é uniforme mas ocupa 512×512: resolução desnecessária.",
+          "nature": "ESCOLHA_VALIDA",
+          "recommendation": "Usar fator do material ou textura 1×1.",
+          "severity": "P3"
+        },
+        {
+          "id": "MR_ROUGHNESS",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Rugosidade efetiva média 0.3176 (faixa 0.3137–0.3255).",
+          "target": "imagem[2] bronze_castelo_orm → Mat_Bronze_Castelo",
+          "evidence": {
+            "rugosidadeEfetiva": {
+              "media": 0.3176,
+              "min": 0.3137,
+              "max": 0.3255
+            },
+            "metalicidadeEfetiva": {
+              "media": 0.9255,
+              "min": 0.9255,
+              "max": 0.9255
+            },
+            "fatores": {
+              "roughnessFactor": 1,
+              "metallicFactor": 1
+            },
+            "imagemTodaPreta": false
+          }
+        },
+        {
+          "id": "MR_ROUGHNESS",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Rugosidade efetiva média 0.3176 (faixa 0.3137–0.3255).",
+          "target": "imagem[2] bronze_castelo_orm → Mat_Bronze_Mola",
+          "evidence": {
+            "rugosidadeEfetiva": {
+              "media": 0.3176,
+              "min": 0.3137,
+              "max": 0.3255
+            },
+            "metalicidadeEfetiva": {
+              "media": 0.9255,
+              "min": 0.9255,
+              "max": 0.9255
+            },
+            "fatores": {
+              "roughnessFactor": 1,
+              "metallicFactor": 1
+            },
+            "imagemTodaPreta": false
+          }
+        },
+        {
+          "id": "MR_ROUGHNESS",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Rugosidade efetiva média 0.3176 (faixa 0.3137–0.3255).",
+          "target": "imagem[2] bronze_castelo_orm → Mat_Latao_Usinado",
+          "evidence": {
+            "rugosidadeEfetiva": {
+              "media": 0.3176,
+              "min": 0.3137,
+              "max": 0.3255
+            },
+            "metalicidadeEfetiva": {
+              "media": 0.9255,
+              "min": 0.9255,
+              "max": 0.9255
+            },
+            "fatores": {
+              "roughnessFactor": 1,
+              "metallicFactor": 1
+            },
+            "imagemTodaPreta": false
+          }
+        },
+        {
+          "id": "TEXTURE_UNIFORM_OVERSIZED",
+          "category": "texturas",
+          "status": "WARN",
+          "message": "imagem[2] bronze_castelo_orm é uniforme mas ocupa 512×512: resolução desnecessária.",
+          "nature": "ESCOLHA_VALIDA",
+          "recommendation": "Usar fator do material ou textura 1×1.",
+          "severity": "P3"
+        },
+        {
+          "id": "NORMAL_MAP_VALID",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Normal map com vetores válidos (0% inválidos).",
+          "target": "imagem[3] cf8_normal → Mat_Inox_CF8_Fundido, Mat_PTFE_Natural",
+          "evidence": {
+            "mediaRGB": [
+              127.17,
+              127.107,
+              252.548
+            ],
+            "invalidosPct": 0,
+            "comprimentoMedio": 0.9826,
+            "vetorMedio": [
+              -0.0026,
+              -0.0031,
+              0.9808
+            ],
+            "pretosPct": 0
+          }
+        },
+        {
+          "id": "NORMAL_MAP_LOSSY",
+          "category": "texturas",
+          "status": "WARN",
+          "message": "Normal map em image/webp: compressão com perdas gera artefatos de bloco nas normais.",
+          "nature": "ANOMALIA_PROVAVEL",
+          "target": "imagem[3] cf8_normal → Mat_Inox_CF8_Fundido, Mat_PTFE_Natural",
+          "recommendation": "Usar PNG ou KTX2 UASTC para normal maps.",
+          "severity": "P3"
+        },
+        {
+          "id": "NORMAL_MAP_CONVENTION",
+          "category": "texturas",
+          "status": "NOT_VERIFIED",
+          "message": "Convenção do canal verde (OpenGL × DirectX) não é determinável apenas pelos pixels.",
+          "target": "imagem[3] cf8_normal → Mat_Inox_CF8_Fundido, Mat_PTFE_Natural",
+          "nature": "INFORMATIVO"
+        },
+        {
+          "id": "BASECOLOR_UNIFORM",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Base color uniforme (189, 197, 206): escolha válida.",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "imagem[4] cf8_albedo → Mat_Inox_CF8_Fundido",
+          "recommendation": "Substituir por baseColorFactor economiza a textura."
+        },
+        {
+          "id": "TEXTURE_UNIFORM_OVERSIZED",
+          "category": "texturas",
+          "status": "WARN",
+          "message": "imagem[4] cf8_albedo é uniforme mas ocupa 512×512: resolução desnecessária.",
+          "nature": "ESCOLHA_VALIDA",
+          "recommendation": "Usar fator do material ou textura 1×1.",
+          "severity": "P3"
+        },
+        {
+          "id": "MR_ROUGHNESS",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Rugosidade efetiva média 0.3178 (faixa 0.2863–0.3569).",
+          "target": "imagem[5] cf8_orm → Mat_Inox_CF8_Fundido",
+          "evidence": {
+            "rugosidadeEfetiva": {
+              "media": 0.3178,
+              "min": 0.2863,
+              "max": 0.3569
+            },
+            "metalicidadeEfetiva": {
+              "media": 0.934,
+              "min": 0.898,
+              "max": 0.9686
+            },
+            "fatores": {
+              "roughnessFactor": 1,
+              "metallicFactor": 1
+            },
+            "imagemTodaPreta": false
+          }
+        },
+        {
+          "id": "NORMAL_MAP_VALID",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Normal map plano uniforme (128, 127, 255): válido (sem relevo; pode ser omitido).",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "imagem[6] ptfe_carbon_normal → Mat_Grafite_PTFE, Mat_PTFE_Carbono",
+          "evidence": {
+            "mediaRGB": [
+              127.877,
+              127.144,
+              254.821
+            ],
+            "invalidosPct": 0,
+            "comprimentoMedio": 0.9986,
+            "vetorMedio": [
+              0.003,
+              -0.0028,
+              0.9986
+            ],
+            "pretosPct": 0
+          }
+        },
+        {
+          "id": "NORMAL_MAP_LOSSY",
+          "category": "texturas",
+          "status": "WARN",
+          "message": "Normal map em image/webp: compressão com perdas gera artefatos de bloco nas normais.",
+          "nature": "ANOMALIA_PROVAVEL",
+          "target": "imagem[6] ptfe_carbon_normal → Mat_Grafite_PTFE, Mat_PTFE_Carbono",
+          "recommendation": "Usar PNG ou KTX2 UASTC para normal maps.",
+          "severity": "P3"
+        },
+        {
+          "id": "NORMAL_MAP_CONVENTION",
+          "category": "texturas",
+          "status": "NOT_VERIFIED",
+          "message": "Convenção do canal verde (OpenGL × DirectX) não é determinável apenas pelos pixels.",
+          "target": "imagem[6] ptfe_carbon_normal → Mat_Grafite_PTFE, Mat_PTFE_Carbono",
+          "nature": "INFORMATIVO"
+        },
+        {
+          "id": "TEXTURE_UNIFORM_OVERSIZED",
+          "category": "texturas",
+          "status": "WARN",
+          "message": "imagem[6] ptfe_carbon_normal é uniforme mas ocupa 512×512: resolução desnecessária.",
+          "nature": "ESCOLHA_VALIDA",
+          "recommendation": "Usar fator do material ou textura 1×1.",
+          "severity": "P3"
+        },
+        {
+          "id": "BASECOLOR_UNIFORM",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Base color uniforme (42, 46, 51): escolha válida.",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "imagem[7] ptfe_carbon_albedo → Mat_Grafite_PTFE, Mat_PTFE_Carbono",
+          "recommendation": "Substituir por baseColorFactor economiza a textura."
+        },
+        {
+          "id": "TEXTURE_UNIFORM_OVERSIZED",
+          "category": "texturas",
+          "status": "WARN",
+          "message": "imagem[7] ptfe_carbon_albedo é uniforme mas ocupa 512×512: resolução desnecessária.",
+          "nature": "ESCOLHA_VALIDA",
+          "recommendation": "Usar fator do material ou textura 1×1.",
+          "severity": "P3"
+        },
+        {
+          "id": "MR_ROUGHNESS",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Rugosidade efetiva média 0.5569 (faixa 0.5569–0.5569).",
+          "target": "imagem[8] ptfe_carbon_orm → Mat_Grafite_PTFE",
+          "evidence": {
+            "rugosidadeEfetiva": {
+              "media": 0.5569,
+              "min": 0.5569,
+              "max": 0.5569
+            },
+            "metalicidadeEfetiva": {
+              "media": 0,
+              "min": 0,
+              "max": 0
+            },
+            "fatores": {
+              "roughnessFactor": 1,
+              "metallicFactor": 1
+            },
+            "imagemTodaPreta": false
+          }
+        },
+        {
+          "id": "MR_METALLIC_UNIFORM",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Metalicidade uniforme 0 (dielétrico): escolha válida.",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "imagem[8] ptfe_carbon_orm → Mat_Grafite_PTFE"
+        },
+        {
+          "id": "MR_ROUGHNESS",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Rugosidade efetiva média 0.5569 (faixa 0.5569–0.5569).",
+          "target": "imagem[8] ptfe_carbon_orm → Mat_PTFE_Carbono",
+          "evidence": {
+            "rugosidadeEfetiva": {
+              "media": 0.5569,
+              "min": 0.5569,
+              "max": 0.5569
+            },
+            "metalicidadeEfetiva": {
+              "media": 0,
+              "min": 0,
+              "max": 0
+            },
+            "fatores": {
+              "roughnessFactor": 1,
+              "metallicFactor": 1
+            },
+            "imagemTodaPreta": false
+          }
+        },
+        {
+          "id": "MR_METALLIC_UNIFORM",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Metalicidade uniforme 0 (dielétrico): escolha válida.",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "imagem[8] ptfe_carbon_orm → Mat_PTFE_Carbono"
+        },
+        {
+          "id": "TEXTURE_UNIFORM_OVERSIZED",
+          "category": "texturas",
+          "status": "WARN",
+          "message": "imagem[8] ptfe_carbon_orm é uniforme mas ocupa 512×512: resolução desnecessária.",
+          "nature": "ESCOLHA_VALIDA",
+          "recommendation": "Usar fator do material ou textura 1×1.",
+          "severity": "P3"
+        },
+        {
+          "id": "NORMAL_MAP_VALID",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Normal map com vetores válidos (0% inválidos).",
+          "target": "imagem[9] inox_usinado_normal → Mat_Inox_Polido, Mat_Inox_Usinado, Mat_Inox_TP321",
+          "evidence": {
+            "mediaRGB": [
+              126.954,
+              127.16,
+              253.581
+            ],
+            "invalidosPct": 0,
+            "comprimentoMedio": 0.9913,
+            "vetorMedio": [
+              -0.0043,
+              -0.0027,
+              0.9889
+            ],
+            "pretosPct": 0
+          }
+        },
+        {
+          "id": "NORMAL_MAP_LOSSY",
+          "category": "texturas",
+          "status": "WARN",
+          "message": "Normal map em image/webp: compressão com perdas gera artefatos de bloco nas normais.",
+          "nature": "ANOMALIA_PROVAVEL",
+          "target": "imagem[9] inox_usinado_normal → Mat_Inox_Polido, Mat_Inox_Usinado, Mat_Inox_TP321",
+          "recommendation": "Usar PNG ou KTX2 UASTC para normal maps.",
+          "severity": "P3"
+        },
+        {
+          "id": "NORMAL_MAP_CONVENTION",
+          "category": "texturas",
+          "status": "NOT_VERIFIED",
+          "message": "Convenção do canal verde (OpenGL × DirectX) não é determinável apenas pelos pixels.",
+          "target": "imagem[9] inox_usinado_normal → Mat_Inox_Polido, Mat_Inox_Usinado, Mat_Inox_TP321",
+          "nature": "INFORMATIVO"
+        },
+        {
+          "id": "BASECOLOR_UNIFORM",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Base color uniforme (214, 219, 229): escolha válida.",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "imagem[10] inox_usinado_albedo → Mat_Inox_Polido, Mat_Inox_Usinado, Mat_Inox_TP321",
+          "recommendation": "Substituir por baseColorFactor economiza a textura."
+        },
+        {
+          "id": "TEXTURE_UNIFORM_OVERSIZED",
+          "category": "texturas",
+          "status": "WARN",
+          "message": "imagem[10] inox_usinado_albedo é uniforme mas ocupa 512×512: resolução desnecessária.",
+          "nature": "ESCOLHA_VALIDA",
+          "recommendation": "Usar fator do material ou textura 1×1.",
+          "severity": "P3"
+        },
+        {
+          "id": "MR_ROUGHNESS",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Rugosidade efetiva média 0.1821 (faixa 0.1608–0.2667).",
+          "target": "imagem[11] inox_usinado_orm → Mat_Inox_Polido",
+          "evidence": {
+            "rugosidadeEfetiva": {
+              "media": 0.1821,
+              "min": 0.1608,
+              "max": 0.2667
+            },
+            "metalicidadeEfetiva": {
+              "media": 0.9763,
+              "min": 0.949,
+              "max": 1
+            },
+            "fatores": {
+              "roughnessFactor": 1,
+              "metallicFactor": 1
+            },
+            "imagemTodaPreta": false
+          }
+        },
+        {
+          "id": "MR_ROUGHNESS",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Rugosidade efetiva média 0.1821 (faixa 0.1608–0.2667).",
+          "target": "imagem[11] inox_usinado_orm → Mat_Inox_Usinado",
+          "evidence": {
+            "rugosidadeEfetiva": {
+              "media": 0.1821,
+              "min": 0.1608,
+              "max": 0.2667
+            },
+            "metalicidadeEfetiva": {
+              "media": 0.9763,
+              "min": 0.949,
+              "max": 1
+            },
+            "fatores": {
+              "roughnessFactor": 1,
+              "metallicFactor": 1
+            },
+            "imagemTodaPreta": false
+          }
+        },
+        {
+          "id": "MR_ROUGHNESS",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Rugosidade efetiva média 0.1821 (faixa 0.1608–0.2667).",
+          "target": "imagem[11] inox_usinado_orm → Mat_Inox_TP321",
+          "evidence": {
+            "rugosidadeEfetiva": {
+              "media": 0.1821,
+              "min": 0.1608,
+              "max": 0.2667
+            },
+            "metalicidadeEfetiva": {
+              "media": 0.9763,
+              "min": 0.949,
+              "max": 1
+            },
+            "fatores": {
+              "roughnessFactor": 1,
+              "metallicFactor": 1
+            },
+            "imagemTodaPreta": false
+          }
+        },
+        {
+          "id": "BASECOLOR_UNIFORM",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Base color uniforme (232, 236, 241): escolha válida.",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "imagem[12] ptfe_natural_albedo → Mat_PTFE_Natural",
+          "recommendation": "Substituir por baseColorFactor economiza a textura."
+        },
+        {
+          "id": "TEXTURE_UNIFORM_OVERSIZED",
+          "category": "texturas",
+          "status": "WARN",
+          "message": "imagem[12] ptfe_natural_albedo é uniforme mas ocupa 512×512: resolução desnecessária.",
+          "nature": "ESCOLHA_VALIDA",
+          "recommendation": "Usar fator do material ou textura 1×1.",
+          "severity": "P3"
+        },
+        {
+          "id": "MR_ROUGHNESS",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Rugosidade efetiva média 0.4588 (faixa 0.4588–0.4667).",
+          "target": "imagem[13] ptfe_natural_orm → Mat_PTFE_Natural",
+          "evidence": {
+            "rugosidadeEfetiva": {
+              "media": 0.4588,
+              "min": 0.4588,
+              "max": 0.4667
+            },
+            "metalicidadeEfetiva": {
+              "media": 0.0039,
+              "min": 0,
+              "max": 0.0118
+            },
+            "fatores": {
+              "roughnessFactor": 1,
+              "metallicFactor": 1
+            },
+            "imagemTodaPreta": false
+          }
+        },
+        {
+          "id": "MR_METALLIC_UNIFORM",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Metalicidade uniforme 0.0039 (dielétrico): escolha válida.",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "imagem[13] ptfe_natural_orm → Mat_PTFE_Natural"
+        },
+        {
+          "id": "TEXTURE_UNIFORM_OVERSIZED",
+          "category": "texturas",
+          "status": "WARN",
+          "message": "imagem[13] ptfe_natural_orm é uniforme mas ocupa 512×512: resolução desnecessária.",
+          "nature": "ESCOLHA_VALIDA",
+          "recommendation": "Usar fator do material ou textura 1×1.",
+          "severity": "P3"
+        },
+        {
+          "id": "TEXTURE_DUPLICATE",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Nenhuma imagem com pixels duplicados."
+        },
+        {
+          "id": "MATERIAL_PARAMS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Bronze_Castelo: base #b78962, metallic 0.9255, roughness 0.3176 (efetivos).",
+          "target": "Mat_Bronze_Castelo",
+          "evidence": {
+            "baseColorLinear": [
+              0.47353,
+              0.25016,
+              0.12214
+            ],
+            "roughness": {
+              "media": 0.3176,
+              "min": 0.3137,
+              "max": 0.3255
+            },
+            "metallic": {
+              "media": 0.9255,
+              "min": 0.9255,
+              "max": 0.9255
+            }
+          }
+        },
+        {
+          "id": "MATERIAL_ROUGHNESS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Bronze_Castelo: roughness efetivo 0.3176 dentro de [0.25,0.5].",
+          "target": "Mat_Bronze_Castelo"
+        },
+        {
+          "id": "MATERIAL_METALLIC",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Bronze_Castelo: metallic efetivo 0.9255 dentro de [0.85,1].",
+          "target": "Mat_Bronze_Castelo"
+        },
+        {
+          "id": "MATERIAL_COLOR",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Bronze_Castelo: cor exportada #b78962 corresponde à esperada (ΔE 2.93).",
+          "target": "Mat_Bronze_Castelo",
+          "evidence": {
+            "exportado": "#b78962",
+            "esperado": "#c09068",
+            "deltaE76": 2.93,
+            "fonte": "build_cryo_textures.py + biblioteca-3d cast_bronze (CC0)"
+          }
+        },
+        {
+          "id": "MATERIAL_PARAMS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Inox_CF8_Fundido: base #bdc5ce, metallic 0.934, roughness 0.3178 (efetivos).",
+          "target": "Mat_Inox_CF8_Fundido",
+          "evidence": {
+            "baseColorLinear": [
+              0.50888,
+              0.55834,
+              0.61721
+            ],
+            "roughness": {
+              "media": 0.3178,
+              "min": 0.2863,
+              "max": 0.3569
+            },
+            "metallic": {
+              "media": 0.934,
+              "min": 0.898,
+              "max": 0.9686
+            }
+          }
+        },
+        {
+          "id": "MATERIAL_ROUGHNESS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Inox_CF8_Fundido: roughness efetivo 0.3178 dentro de [0.26,0.5].",
+          "target": "Mat_Inox_CF8_Fundido"
+        },
+        {
+          "id": "MATERIAL_METALLIC",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Inox_CF8_Fundido: metallic efetivo 0.934 dentro de [0.85,1].",
+          "target": "Mat_Inox_CF8_Fundido"
+        },
+        {
+          "id": "MATERIAL_COLOR",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Inox_CF8_Fundido: cor exportada #bdc5ce corresponde à esperada (ΔE 3.01).",
+          "target": "Mat_Inox_CF8_Fundido",
+          "evidence": {
+            "exportado": "#bdc5ce",
+            "esperado": "#c6cdd5",
+            "deltaE76": 3.01,
+            "fonte": "build_cryo_textures.py + biblioteca-3d cast_bronze roughness/normal (CC0)"
+          }
+        },
+        {
+          "id": "MATERIAL_PARAMS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Grafite_PTFE: base #2a2e33, metallic 0, roughness 0.5569 (efetivos).",
+          "target": "Mat_Grafite_PTFE",
+          "evidence": {
+            "baseColorLinear": [
+              0.02315,
+              0.02732,
+              0.0331
+            ],
+            "roughness": {
+              "media": 0.5569,
+              "min": 0.5569,
+              "max": 0.5569
+            },
+            "metallic": {
+              "media": 0,
+              "min": 0,
+              "max": 0
+            }
+          }
+        },
+        {
+          "id": "MATERIAL_ROUGHNESS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Grafite_PTFE: roughness efetivo 0.5569 dentro de [0.55,0.7].",
+          "target": "Mat_Grafite_PTFE"
+        },
+        {
+          "id": "MATERIAL_METALLIC",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Grafite_PTFE: metallic efetivo 0 dentro de [0,0.05].",
+          "target": "Mat_Grafite_PTFE"
+        },
+        {
+          "id": "MATERIAL_COLOR",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Grafite_PTFE: cor exportada #2a2e33 corresponde à esperada (ΔE 0.69).",
+          "target": "Mat_Grafite_PTFE",
+          "evidence": {
+            "exportado": "#2a2e33",
+            "esperado": "#2a2e34",
+            "deltaE76": 0.69,
+            "fonte": "build_cryo_textures.py (Gaxeta grafite/PTFE)"
+          }
+        },
+        {
+          "id": "MATERIAL_PARAMS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Inox_Polido: base #d6dbe5, metallic 0.9763, roughness 0.1821 (efetivos).",
+          "target": "Mat_Inox_Polido",
+          "evidence": {
+            "baseColorLinear": [
+              0.67245,
+              0.70868,
+              0.78294
+            ],
+            "roughness": {
+              "media": 0.1821,
+              "min": 0.1608,
+              "max": 0.2667
+            },
+            "metallic": {
+              "media": 0.9763,
+              "min": 0.949,
+              "max": 1
+            }
+          }
+        },
+        {
+          "id": "MATERIAL_ROUGHNESS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Inox_Polido: roughness efetivo 0.1821 dentro de [0.18,0.34].",
+          "target": "Mat_Inox_Polido"
+        },
+        {
+          "id": "MATERIAL_METALLIC",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Inox_Polido: metallic efetivo 0.9763 dentro de [0.85,1].",
+          "target": "Mat_Inox_Polido"
+        },
+        {
+          "id": "MATERIAL_COLOR",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Inox_Polido: cor exportada #d6dbe5 corresponde à esperada (ΔE 1.95).",
+          "target": "Mat_Inox_Polido",
+          "evidence": {
+            "exportado": "#d6dbe5",
+            "esperado": "#dae0e8",
+            "deltaE76": 1.95,
+            "fonte": "build_cryo_textures.py + biblioteca-3d Metal007 (CC0)"
+          }
+        },
+        {
+          "id": "MATERIAL_PARAMS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_PTFE_Natural: base #e8ecf1, metallic 0.0039, roughness 0.4588 (efetivos).",
+          "target": "Mat_PTFE_Natural",
+          "evidence": {
+            "baseColorLinear": [
+              0.80695,
+              0.8388,
+              0.87962
+            ],
+            "roughness": {
+              "media": 0.4588,
+              "min": 0.4588,
+              "max": 0.4667
+            },
+            "metallic": {
+              "media": 0.0039,
+              "min": 0,
+              "max": 0.0118
+            }
+          }
+        },
+        {
+          "id": "MATERIAL_ROUGHNESS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_PTFE_Natural: roughness efetivo 0.4588 dentro de [0.35,0.55].",
+          "target": "Mat_PTFE_Natural"
+        },
+        {
+          "id": "MATERIAL_METALLIC",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_PTFE_Natural: metallic efetivo 0.0039 dentro de [0,0.05].",
+          "target": "Mat_PTFE_Natural"
+        },
+        {
+          "id": "MATERIAL_COLOR",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_PTFE_Natural: cor exportada #e8ecf1 corresponde à esperada (ΔE 0.52).",
+          "target": "Mat_PTFE_Natural",
+          "evidence": {
+            "exportado": "#e8ecf1",
+            "esperado": "#e8ecf2",
+            "deltaE76": 0.52,
+            "fonte": "build_cryo_textures.py (PTFE natural)"
+          }
+        },
+        {
+          "id": "MATERIAL_PARAMS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Bronze_Mola: base #b78962, metallic 0.9255, roughness 0.3176 (efetivos).",
+          "target": "Mat_Bronze_Mola",
+          "evidence": {
+            "baseColorLinear": [
+              0.47353,
+              0.25016,
+              0.12214
+            ],
+            "roughness": {
+              "media": 0.3176,
+              "min": 0.3137,
+              "max": 0.3255
+            },
+            "metallic": {
+              "media": 0.9255,
+              "min": 0.9255,
+              "max": 0.9255
+            }
+          }
+        },
+        {
+          "id": "MATERIAL_ROUGHNESS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Bronze_Mola: roughness efetivo 0.3176 dentro de [0.25,0.48].",
+          "target": "Mat_Bronze_Mola"
+        },
+        {
+          "id": "MATERIAL_METALLIC",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Bronze_Mola: metallic efetivo 0.9255 dentro de [0.85,1].",
+          "target": "Mat_Bronze_Mola"
+        },
+        {
+          "id": "MATERIAL_COLOR",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Bronze_Mola: cor exportada #b78962 corresponde à esperada (ΔE 2.93).",
+          "target": "Mat_Bronze_Mola",
+          "evidence": {
+            "exportado": "#b78962",
+            "esperado": "#c09068",
+            "deltaE76": 2.93,
+            "fonte": "build_cryo_textures.py + biblioteca-3d cast_bronze (CC0)"
+          }
+        },
+        {
+          "id": "MATERIAL_PARAMS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Latao_Usinado: base #b78962, metallic 0.9255, roughness 0.3176 (efetivos).",
+          "target": "Mat_Latao_Usinado",
+          "evidence": {
+            "baseColorLinear": [
+              0.47353,
+              0.25016,
+              0.12214
+            ],
+            "roughness": {
+              "media": 0.3176,
+              "min": 0.3137,
+              "max": 0.3255
+            },
+            "metallic": {
+              "media": 0.9255,
+              "min": 0.9255,
+              "max": 0.9255
+            }
+          }
+        },
+        {
+          "id": "MATERIAL_ROUGHNESS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Latao_Usinado: roughness efetivo 0.3176 dentro de [0.25,0.45].",
+          "target": "Mat_Latao_Usinado"
+        },
+        {
+          "id": "MATERIAL_METALLIC",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Latao_Usinado: metallic efetivo 0.9255 dentro de [0.85,1].",
+          "target": "Mat_Latao_Usinado"
+        },
+        {
+          "id": "MATERIAL_COLOR",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Latao_Usinado: cor exportada #b78962 corresponde à esperada (ΔE 2.93).",
+          "target": "Mat_Latao_Usinado",
+          "evidence": {
+            "exportado": "#b78962",
+            "esperado": "#c09068",
+            "deltaE76": 2.93,
+            "fonte": "build_cryo_glbs_v2.py (latão CW614N usinado: obturador e porca da gaxeta, M-F4.1)"
+          }
+        },
+        {
+          "id": "MATERIAL_PARAMS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Inox_Usinado: base #d6dbe5, metallic 0.9763, roughness 0.1821 (efetivos).",
+          "target": "Mat_Inox_Usinado",
+          "evidence": {
+            "baseColorLinear": [
+              0.67245,
+              0.70868,
+              0.78294
+            ],
+            "roughness": {
+              "media": 0.1821,
+              "min": 0.1608,
+              "max": 0.2667
+            },
+            "metallic": {
+              "media": 0.9763,
+              "min": 0.949,
+              "max": 1
+            }
+          }
+        },
+        {
+          "id": "MATERIAL_ROUGHNESS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Inox_Usinado: roughness efetivo 0.1821 dentro de [0.18,0.34].",
+          "target": "Mat_Inox_Usinado"
+        },
+        {
+          "id": "MATERIAL_METALLIC",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Inox_Usinado: metallic efetivo 0.9763 dentro de [0.85,1].",
+          "target": "Mat_Inox_Usinado"
+        },
+        {
+          "id": "MATERIAL_COLOR",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Inox_Usinado: cor exportada #d6dbe5 corresponde à esperada (ΔE 1.95).",
+          "target": "Mat_Inox_Usinado",
+          "evidence": {
+            "exportado": "#d6dbe5",
+            "esperado": "#dae0e8",
+            "deltaE76": 1.95,
+            "fonte": "build_cryo_textures.py + biblioteca-3d Metal007 (CC0)"
+          }
+        },
+        {
+          "id": "MATERIAL_PARAMS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Inox_TP321: base #d6dbe5, metallic 0.9763, roughness 0.1821 (efetivos).",
+          "target": "Mat_Inox_TP321",
+          "evidence": {
+            "baseColorLinear": [
+              0.67245,
+              0.70868,
+              0.78294
+            ],
+            "roughness": {
+              "media": 0.1821,
+              "min": 0.1608,
+              "max": 0.2667
+            },
+            "metallic": {
+              "media": 0.9763,
+              "min": 0.949,
+              "max": 1
+            }
+          }
+        },
+        {
+          "id": "MATERIAL_ROUGHNESS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Inox_TP321: roughness efetivo 0.1821 dentro de [0.18,0.34].",
+          "target": "Mat_Inox_TP321"
+        },
+        {
+          "id": "MATERIAL_METALLIC",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Inox_TP321: metallic efetivo 0.9763 dentro de [0.85,1].",
+          "target": "Mat_Inox_TP321"
+        },
+        {
+          "id": "MATERIAL_COLOR",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_Inox_TP321: cor exportada #d6dbe5 corresponde à esperada (ΔE 1.95).",
+          "target": "Mat_Inox_TP321",
+          "evidence": {
+            "exportado": "#d6dbe5",
+            "esperado": "#dae0e8",
+            "deltaE76": 1.95,
+            "fonte": "build_cryo_textures.py + biblioteca-3d Metal007 (CC0)"
+          }
+        },
+        {
+          "id": "MATERIAL_PARAMS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_PTFE_Carbono: base #2a2e33, metallic 0, roughness 0.5569 (efetivos).",
+          "target": "Mat_PTFE_Carbono",
+          "evidence": {
+            "baseColorLinear": [
+              0.02315,
+              0.02732,
+              0.0331
+            ],
+            "roughness": {
+              "media": 0.5569,
+              "min": 0.5569,
+              "max": 0.5569
+            },
+            "metallic": {
+              "media": 0,
+              "min": 0,
+              "max": 0
+            }
+          }
+        },
+        {
+          "id": "MATERIAL_ROUGHNESS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_PTFE_Carbono: roughness efetivo 0.5569 dentro de [0.55,0.7].",
+          "target": "Mat_PTFE_Carbono"
+        },
+        {
+          "id": "MATERIAL_METALLIC",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_PTFE_Carbono: metallic efetivo 0 dentro de [0,0.05].",
+          "target": "Mat_PTFE_Carbono"
+        },
+        {
+          "id": "MATERIAL_COLOR",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Mat_PTFE_Carbono: cor exportada #2a2e33 corresponde à esperada (ΔE 0.69).",
+          "target": "Mat_PTFE_Carbono",
+          "evidence": {
+            "exportado": "#2a2e33",
+            "esperado": "#2a2e34",
+            "deltaE76": 0.69,
+            "fonte": "build_cryo_textures.py (PTFE + 25% carbono)"
+          }
+        },
+        {
+          "id": "MATERIAL_PARAMS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Aluminio acetinado: base #c2c7cd, metallic 0.69, roughness 0.38 (efetivos).",
+          "target": "Aluminio acetinado",
+          "evidence": {
+            "baseColorLinear": [
+              0.54,
+              0.57,
+              0.61
+            ],
+            "roughness": {
+              "media": 0.38,
+              "min": 0.38,
+              "max": 0.38
+            },
+            "metallic": {
+              "media": 0.69,
+              "min": 0.69,
+              "max": 0.69
+            }
+          }
+        },
+        {
+          "id": "MATERIAL_ROUGHNESS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Aluminio acetinado: roughness efetivo 0.38 dentro de [0.3,0.45].",
+          "target": "Aluminio acetinado"
+        },
+        {
+          "id": "MATERIAL_METALLIC",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Aluminio acetinado: metallic efetivo 0.69 dentro de [0.6,0.8].",
+          "target": "Aluminio acetinado"
+        },
+        {
+          "id": "MATERIAL_COLOR",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Aluminio acetinado: cor exportada #c2c7cd corresponde à esperada (ΔE 0.69).",
+          "target": "Aluminio acetinado",
+          "evidence": {
+            "exportado": "#c2c7cd",
+            "esperado": "#c1c6cb",
+            "deltaE76": 0.69,
+            "fonte": "Volante-HEROSE-Aluminio.glb (pacote de Samuel)"
+          }
+        },
+        {
+          "id": "HARD_EDGES",
+          "category": "geometria",
+          "status": "PASS",
+          "message": "Castelo_Bronze#0: 30.98% das posições com arestas duras, quase todas em ângulo ≥ 20° (intencionais).",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "Castelo_Bronze#0"
+        },
+        {
+          "id": "HARD_EDGES",
+          "category": "geometria",
+          "status": "PASS",
+          "message": "Corpo_Fundido_Nucleo#0: 17.64% das posições com arestas duras, quase todas em ângulo ≥ 20° (intencionais).",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "Corpo_Fundido_Nucleo#0"
+        },
+        {
+          "id": "HARD_EDGES",
+          "category": "geometria",
+          "status": "PASS",
+          "message": "Corpo_Tampa_Corte#0: 17.65% das posições com arestas duras, quase todas em ângulo ≥ 20° (intencionais).",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "Corpo_Tampa_Corte#0"
+        },
+        {
+          "id": "HARD_EDGES",
+          "category": "geometria",
+          "status": "PASS",
+          "message": "Gaxeta_Grafite_PTFE#0: 100% das posições com arestas duras, quase todas em ângulo ≥ 20° (intencionais).",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "Gaxeta_Grafite_PTFE#0"
+        },
+        {
+          "id": "HARD_EDGES",
+          "category": "geometria",
+          "status": "PASS",
+          "message": "Haste_Inox#0: 9.54% das posições com arestas duras, quase todas em ângulo ≥ 20° (intencionais).",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "Haste_Inox#0"
+        },
+        {
+          "id": "HARD_EDGES",
+          "category": "geometria",
+          "status": "PASS",
+          "message": "Junta_Castelo_PTFE#0: 100% das posições com arestas duras, quase todas em ângulo ≥ 20° (intencionais).",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "Junta_Castelo_PTFE#0"
+        },
+        {
+          "id": "HARD_EDGES",
+          "category": "geometria",
+          "status": "PASS",
+          "message": "Mola_Prensa_Gaxeta#0: 0.96% das posições com arestas duras, quase todas em ângulo ≥ 20° (intencionais).",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "Mola_Prensa_Gaxeta#0"
+        },
+        {
+          "id": "HARD_EDGES",
+          "category": "geometria",
+          "status": "PASS",
+          "message": "Obturador_Bronze#0: 97.46% das posições com arestas duras, quase todas em ângulo ≥ 20° (intencionais).",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "Obturador_Bronze#0"
+        },
+        {
+          "id": "HARD_EDGES",
+          "category": "geometria",
+          "status": "PASS",
+          "message": "Parafusos_Castelo#0: 50.38% das posições com arestas duras, quase todas em ângulo ≥ 20° (intencionais).",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "Parafusos_Castelo#0"
+        },
+        {
+          "id": "HARD_EDGES",
+          "category": "geometria",
+          "status": "PASS",
+          "message": "Porca_Prensa_Gaxeta#0: 70.67% das posições com arestas duras, quase todas em ângulo ≥ 20° (intencionais).",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "Porca_Prensa_Gaxeta#0"
+        },
+        {
+          "id": "HARD_EDGES",
+          "category": "geometria",
+          "status": "PASS",
+          "message": "Porca_Volante_Inox#0: 97.1% das posições com arestas duras, quase todas em ângulo ≥ 20° (intencionais).",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "Porca_Volante_Inox#0"
+        },
+        {
+          "id": "HARD_EDGES",
+          "category": "geometria",
+          "status": "PASS",
+          "message": "Sede_Inox#0: 93.33% das posições com arestas duras, quase todas em ângulo ≥ 20° (intencionais).",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "Sede_Inox#0"
+        },
+        {
+          "id": "HARD_EDGES",
+          "category": "geometria",
+          "status": "PASS",
+          "message": "Tubo_Extensao_Inox#0: 100% das posições com arestas duras, quase todas em ângulo ≥ 20° (intencionais).",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "Tubo_Extensao_Inox#0"
+        },
+        {
+          "id": "HARD_EDGES",
+          "category": "geometria",
+          "status": "PASS",
+          "message": "Vedacao_Obturador_PTFE#0: 100% das posições com arestas duras, quase todas em ângulo ≥ 20° (intencionais).",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "Vedacao_Obturador_PTFE#0"
+        },
+        {
+          "id": "UV_DEGENERATE",
+          "category": "geometria",
+          "status": "WARN",
+          "message": "Volante_Aluminio#0: 90.2556% dos triângulos com área UV nula (textura esticada).",
+          "nature": "ANOMALIA_PROVAVEL",
+          "target": "Volante_Aluminio#0",
+          "severity": "P2"
+        },
+        {
+          "id": "HARD_EDGES",
+          "category": "geometria",
+          "status": "PASS",
+          "message": "Volante_Aluminio#0: 17.89% das posições com arestas duras, quase todas em ângulo ≥ 20° (intencionais).",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "Volante_Aluminio#0"
+        },
+        {
+          "id": "SCENE_SCALE",
+          "category": "geometria",
+          "status": "PASS",
+          "message": "Dimensões da cena 0.517 × 1.834 × 0.386 m."
+        },
+        {
+          "id": "ANIMATIONS",
+          "category": "animacoes",
+          "status": "SKIPPED",
+          "message": "Modelo estático: nenhuma animação (não é falha)."
+        },
+        {
+          "id": "NODE_NAMES",
+          "category": "animacoes",
+          "status": "PASS",
+          "message": "16 nodes nomeados, sem duplicatas."
+        },
+        {
+          "id": "ASSEMBLY",
+          "category": "animacoes",
+          "status": "SKIPPED",
+          "message": "Sem manifesto de montagem: modelo tratado como estático (não exigido)."
+        },
+        {
+          "id": "BUDGET_maxFileBytes",
+          "category": "performance",
+          "status": "PASS",
+          "message": "Tamanho do arquivo: 3.79 MB dentro do orçamento COMMERCIAL_WEB."
+        },
+        {
+          "id": "BUDGET_maxTextureVramBytes",
+          "category": "performance",
+          "status": "PASS",
+          "message": "Memória estimada de texturas (com mipmaps): 19.57 MB dentro do orçamento COMMERCIAL_WEB."
+        },
+        {
+          "id": "BUDGET_maxTriangles",
+          "category": "performance",
+          "status": "PASS",
+          "message": "Triângulos: 117.6 kB dentro do orçamento COMMERCIAL_WEB."
+        },
+        {
+          "id": "BUDGET_maxDrawCalls",
+          "category": "performance",
+          "status": "PASS",
+          "message": "Draw calls mínimas: 15 dentro do orçamento COMMERCIAL_WEB."
+        },
+        {
+          "id": "BUDGET_TARGET",
+          "category": "performance",
+          "status": "PASS",
+          "message": "Tamanho 3.79 MB dentro/abaixo da meta (1.50 MB–8.00 MB)."
+        },
+        {
+          "id": "GEOMETRY_UNCOMPRESSED",
+          "category": "performance",
+          "status": "WARN",
+          "message": "Geometria sem compressão (3.70 MB); Meshopt é suportado pelo runtime.",
+          "nature": "INFORMATIVO",
+          "severity": "P3"
+        },
+        {
+          "id": "RUNTIME_METRICS",
+          "category": "performance",
+          "status": "NOT_VERIFIED",
+          "message": "Métricas somente de runtime não medidas: FPS, tempo de carregamento, memória de GPU real, tempo de decodificação, custo de shader.",
+          "nature": "INFORMATIVO"
+        },
+        {
+          "id": "LICENSE_COMMERCIAL",
+          "category": "licenciamento",
+          "status": "PASS",
+          "message": "Licença(s) CC0 sem restrição comercial catalogada.",
+          "evidence": {
+            "recursos": [
+              {
+                "id": "(manifesto)",
+                "via": "declarado no manifesto",
+                "classificacao": "CC0",
+                "origem": "Geometria FreeCAD/Blender autoral S. Tarif + texturas CC0 de biblioteca-3d (Metal007, cast_bronze, Ice002, Snow014) + studio_small_09 CC0.",
+                "observacao": "Sem marcas, logos ou CAD proprietarios da HEROSE; apenas referencias dimensionais publicas do tipo 01321."
+              }
+            ],
+            "aviso": "Verificação documental do catálogo; não substitui análise jurídica."
+          }
+        }
+      ],
+      "texturas": [
+        {
+          "index": 0,
+          "name": "bronze_castelo_normal",
+          "usages": [
+            {
+              "material": "Mat_Bronze_Castelo",
+              "slot": "normalTexture",
+              "role": "normal"
+            },
+            {
+              "material": "Mat_Bronze_Mola",
+              "slot": "normalTexture",
+              "role": "normal"
+            },
+            {
+              "material": "Mat_Latao_Usinado",
+              "slot": "normalTexture",
+              "role": "normal"
+            }
+          ],
+          "external": false,
+          "mimeDeclared": "image/webp",
+          "mime": "image/webp",
+          "bytes": 20930,
+          "sha256": "9f9501be3d8a8770da24338723c11cae244097c76c8f274d45094d536905b898",
+          "stats": {
+            "width": 512,
+            "height": 512,
+            "channels": 3,
+            "porCanal": [
+              {
+                "mean": 127.204,
+                "stdev": 4.034,
+                "min": 105,
+                "max": 148
+              },
+              {
+                "mean": 127.068,
+                "stdev": 3.98,
+                "min": 105,
+                "max": 148
+              },
+              {
+                "mean": 253.198,
+                "stdev": 2.639,
+                "min": 232,
+                "max": 255
+              }
+            ],
+            "linearMeanRGB": [
+              0.21326,
+              0.21276,
+              0.98416
+            ],
+            "blackPct": 0,
+            "whitePct": 0,
+            "maxStdev": 4.034,
+            "entropy": 3.9069,
+            "alpha": {
+              "present": false
+            },
+            "pixelHash": "344539fc9d1fe18f6e62b9eec4e73b371a36b12bf9babb25eacdb3746a2665be",
+            "normal": {
+              "invalidPct": 0,
+              "meanLength": 0.9869,
+              "meanVector": [
+                -0.0023,
+                -0.0034,
+                0.9859
+              ]
+            },
+            "thumbnail": "data:image/png;base64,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"
+          },
+          "decode": "sharp",
+          "header": {
+            "mime": "image/webp",
+            "width": 0,
+            "height": 0,
+            "bitDepth": 8,
+            "channels": null
+          },
+          "bitDepth": 8
+        },
+        {
+          "index": 1,
+          "name": "bronze_castelo_albedo",
+          "usages": [
+            {
+              "material": "Mat_Bronze_Castelo",
+              "slot": "baseColorTexture",
+              "role": "baseColor"
+            },
+            {
+              "material": "Mat_Bronze_Mola",
+              "slot": "baseColorTexture",
+              "role": "baseColor"
+            },
+            {
+              "material": "Mat_Latao_Usinado",
+              "slot": "baseColorTexture",
+              "role": "baseColor"
+            }
+          ],
+          "external": false,
+          "mimeDeclared": "image/webp",
+          "mime": "image/webp",
+          "bytes": 1050,
+          "sha256": "5568c5ac8032e765755367d016743b304cd84f34bf6edc89cca6815aeb186bff",
+          "stats": {
+            "width": 512,
+            "height": 512,
+            "channels": 3,
+            "porCanal": [
+              {
+                "mean": 183,
+                "stdev": 0,
+                "min": 183,
+                "max": 183
+              },
+              {
+                "mean": 137,
+                "stdev": 0.019,
+                "min": 137,
+                "max": 138
+              },
+              {
+                "mean": 98,
+                "stdev": 0.063,
+                "min": 94,
+                "max": 100
+              }
+            ],
+            "linearMeanRGB": [
+              0.47353,
+              0.25016,
+              0.12214
+            ],
+            "blackPct": 0,
+            "whitePct": 0,
+            "maxStdev": 0.063,
+            "entropy": 0.0045,
+            "alpha": {
+              "present": false
+            },
+            "pixelHash": "892f8e04e8f423fc12d5bbb4882505d268fcba28f352cd3551f50187c6153ff8"
+          },
+          "decode": "sharp",
+          "header": {
+            "mime": "image/webp",
+            "width": 0,
+            "height": 0,
+            "bitDepth": 8,
+            "channels": null
+          },
+          "bitDepth": 8
+        },
+        {
+          "index": 2,
+          "name": "bronze_castelo_orm",
+          "usages": [
+            {
+              "material": "Mat_Bronze_Castelo",
+              "slot": "metallicRoughnessTexture",
+              "role": "metallicRoughness"
+            },
+            {
+              "material": "Mat_Bronze_Mola",
+              "slot": "metallicRoughnessTexture",
+              "role": "metallicRoughness"
+            },
+            {
+              "material": "Mat_Latao_Usinado",
+              "slot": "metallicRoughnessTexture",
+              "role": "metallicRoughness"
+            }
+          ],
+          "external": false,
+          "mimeDeclared": "image/webp",
+          "mime": "image/webp",
+          "bytes": 550,
+          "sha256": "3783791e9fc438e4c4f28ac87f28d620ef14e9151cac45c7376db5ad2bf9d008",
+          "stats": {
+            "width": 512,
+            "height": 512,
+            "channels": 3,
+            "porCanal": [
+              {
+                "mean": 229.001,
+                "stdev": 0.054,
+                "min": 226,
+                "max": 231
+              },
+              {
+                "mean": 81,
+                "stdev": 0.032,
+                "min": 80,
+                "max": 83
+              },
+              {
+                "mean": 236,
+                "stdev": 0,
+                "min": 236,
+                "max": 236
+              }
+            ],
+            "linearMeanRGB": [
+              0.78354,
+              0.08228,
+              0.8388
+            ],
+            "blackPct": 0,
+            "whitePct": 0,
+            "maxStdev": 0.054,
+            "entropy": 0.0045,
+            "alpha": {
+              "present": false
+            },
+            "pixelHash": "d7a84d9ba8fdd4190a10ca0c6ee4e54ba88abfc85e47fb8709314d1c9af8630a"
+          },
+          "decode": "sharp",
+          "header": {
+            "mime": "image/webp",
+            "width": 0,
+            "height": 0,
+            "bitDepth": 8,
+            "channels": null
+          },
+          "bitDepth": 8
+        },
+        {
+          "index": 3,
+          "name": "cf8_normal",
+          "usages": [
+            {
+              "material": "Mat_Inox_CF8_Fundido",
+              "slot": "normalTexture",
+              "role": "normal"
+            },
+            {
+              "material": "Mat_PTFE_Natural",
+              "slot": "normalTexture",
+              "role": "normal"
+            }
+          ],
+          "external": false,
+          "mimeDeclared": "image/webp",
+          "mime": "image/webp",
+          "bytes": 31566,
+          "sha256": "e8dad9a73578d0d815f35e725c85b8336ac11985e49501ae7302dcf87a221792",
+          "stats": {
+            "width": 512,
+            "height": 512,
+            "channels": 3,
+            "porCanal": [
+              {
+                "mean": 127.17,
+                "stdev": 5.425,
+                "min": 98,
+                "max": 156
+              },
+              {
+                "mean": 127.107,
+                "stdev": 5.339,
+                "min": 99,
+                "max": 154
+              },
+              {
+                "mean": 252.548,
+                "stdev": 3.437,
+                "min": 227,
+                "max": 255
+              }
+            ],
+            "linearMeanRGB": [
+              0.21337,
+              0.21313,
+              0.97854
+            ],
+            "blackPct": 0,
+            "whitePct": 0,
+            "maxStdev": 5.425,
+            "entropy": 4.375,
+            "alpha": {
+              "present": false
+            },
+            "pixelHash": "cc0f67926890817eace3ddea4acc713683b18b403091fede4133fcbbbca8106f",
+            "normal": {
+              "invalidPct": 0,
+              "meanLength": 0.9826,
+              "meanVector": [
+                -0.0026,
+                -0.0031,
+                0.9808
+              ]
+            },
+            "thumbnail": "data:image/png;base64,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"
+          },
+          "decode": "sharp",
+          "header": {
+            "mime": "image/webp",
+            "width": 0,
+            "height": 0,
+            "bitDepth": 8,
+            "channels": null
+          },
+          "bitDepth": 8
+        },
+        {
+          "index": 4,
+          "name": "cf8_albedo",
+          "usages": [
+            {
+              "material": "Mat_Inox_CF8_Fundido",
+              "slot": "baseColorTexture",
+              "role": "baseColor"
+            }
+          ],
+          "external": false,
+          "mimeDeclared": "image/webp",
+          "mime": "image/webp",
+          "bytes": 1040,
+          "sha256": "de7a64a307e6ed943db3da90e8c9830874ad969501dd328c5070d8a28effa0b0",
+          "stats": {
+            "width": 512,
+            "height": 512,
+            "channels": 3,
+            "porCanal": [
+              {
+                "mean": 189,
+                "stdev": 0,
+                "min": 189,
+                "max": 189
+              },
+              {
+                "mean": 197,
+                "stdev": 0,
+                "min": 197,
+                "max": 197
+              },
+              {
+                "mean": 206,
+                "stdev": 0,
+                "min": 206,
+                "max": 206
+              }
+            ],
+            "linearMeanRGB": [
+              0.50888,
+              0.55834,
+              0.61721
+            ],
+            "blackPct": 0,
+            "whitePct": 0,
+            "maxStdev": 0,
+            "entropy": 0,
+            "alpha": {
+              "present": false
+            },
+            "pixelHash": "6dedd59587c1e198e07ea52b6a5bba4a8017cda60e6bc7b74d4074944cda2a7a"
+          },
+          "decode": "sharp",
+          "header": {
+            "mime": "image/webp",
+            "width": 0,
+            "height": 0,
+            "bitDepth": 8,
+            "channels": null
+          },
+          "bitDepth": 8
+        },
+        {
+          "index": 5,
+          "name": "cf8_orm",
+          "usages": [
+            {
+              "material": "Mat_Inox_CF8_Fundido",
+              "slot": "metallicRoughnessTexture",
+              "role": "metallicRoughness"
+            }
+          ],
+          "external": false,
+          "mimeDeclared": "image/webp",
+          "mime": "image/webp",
+          "bytes": 1978,
+          "sha256": "3f965c385bc7aa1bf33bbce0a71e510fa2ac0d95fe3ac377cae3f6a35daab5fa",
+          "stats": {
+            "width": 512,
+            "height": 512,
+            "channels": 3,
+            "porCanal": [
+              {
+                "mean": 233.467,
+                "stdev": 1.059,
+                "min": 224,
+                "max": 241
+              },
+              {
+                "mean": 81.038,
+                "stdev": 0.979,
+                "min": 73,
+                "max": 91
+              },
+              {
+                "mean": 238.179,
+                "stdev": 1.162,
+                "min": 229,
+                "max": 247
+              }
+            ],
+            "linearMeanRGB": [
+              0.81857,
+              0.08238,
+              0.85648
+            ],
+            "blackPct": 0,
+            "whitePct": 0,
+            "maxStdev": 1.162,
+            "entropy": 1.3309,
+            "alpha": {
+              "present": false
+            },
+            "pixelHash": "5b291438e1942af2eec800f806b7c2407eaa9e0bc3e00eccad024f0424fc3ac7"
+          },
+          "decode": "sharp",
+          "header": {
+            "mime": "image/webp",
+            "width": 0,
+            "height": 0,
+            "bitDepth": 8,
+            "channels": null
+          },
+          "bitDepth": 8
+        },
+        {
+          "index": 6,
+          "name": "ptfe_carbon_normal",
+          "usages": [
+            {
+              "material": "Mat_Grafite_PTFE",
+              "slot": "normalTexture",
+              "role": "normal"
+            },
+            {
+              "material": "Mat_PTFE_Carbono",
+              "slot": "normalTexture",
+              "role": "normal"
+            }
+          ],
+          "external": false,
+          "mimeDeclared": "image/webp",
+          "mime": "image/webp",
+          "bytes": 1014,
+          "sha256": "3089cd63dd811701cde2a3754c115b9395acbce04f2365a56b181ee508d06862",
+          "stats": {
+            "width": 512,
+            "height": 512,
+            "channels": 3,
+            "porCanal": [
+              {
+                "mean": 127.877,
+                "stdev": 0.506,
+                "min": 121,
+                "max": 134
+              },
+              {
+                "mean": 127.144,
+                "stdev": 0.406,
+                "min": 122,
+                "max": 134
+              },
+              {
+                "mean": 254.821,
+                "stdev": 0.584,
+                "min": 247,
+                "max": 255
+              }
+            ],
+            "linearMeanRGB": [
+              0.21542,
+              0.21275,
+              0.99841
+            ],
+            "blackPct": 0,
+            "whitePct": 0,
+            "maxStdev": 0.584,
+            "entropy": 0.6219,
+            "alpha": {
+              "present": false
+            },
+            "pixelHash": "d7bc065d00c29dbf7c9c3a214cf6d8fd10bcf82017361b749c2854431fb3a36b",
+            "normal": {
+              "invalidPct": 0,
+              "meanLength": 0.9986,
+              "meanVector": [
+                0.003,
+                -0.0028,
+                0.9986
+              ]
+            },
+            "thumbnail": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAIAAAAlC+aJAAACy0lEQVR4nNVa2XLCMAzMj+Mk5bcLtKVhcGxpdVkBZvRCsJ1dydblTPP8PZfbMn+qTHO5zeX692O5vByNh8DLEYwgsFyi6q+ml6V6mG/VaS7XbQtRUhYI6BCIIQIDgZa1Jd8+AXMXVn1TM+6p70FiXtOoLOkQg+Xuz2twO6CPfwF64i8j+t8VeAJ5+1uxst5uFIEk6HBNDLe1c4XQGwcgyYyzxL1XJvD11YFbCfQt6P2AbRZJtfNOtGqY5xMeZNAl3nhqWFbrtRaQJ5NQfMfmf5aRdoNwRC6UcejVaxoI0MZllJR1iFMscLx9/AT4A4e9UOQtWCkxCyh8C7Gd7v+Gthki0CzN5IxcNBAFgX7AEohZA1mqrKuZ/+GHeK85IVpLGVE/IOZGNR4m7IXKikofbzb60mTbboFDal9f3qUg4EbfTOz8266XsV4a9DQZczr9Bn0HjIFIpyMhhsv7k9DDmniQONWhrpu1BKwO9Hy2rIlTD6gXgUBKV6ffqIGTpvNCcdBAL4q5rYOqQtuBbRW7aGI/QYDbNiCks1WBtOYOmYtkfiSu5ybYVnUG+jCpF0H3pi4QVXznRGL1LI2Xw2MgAQkHHXfzWqtU/eD0Qsd0PzVvGZxKsK9MqzE+85YSdyV8C43VK5bazjEvFDkt1hsGVXtdXG5fYbGsMHSNYcW3mAhkS8SnWQhQ9Rp7S6nXsVv6e+J0CR/o/loeBbJm39uOYyQU8nM3AsO604N0jHtvWN7gEIucrW2VDBzOviq2G+hKaDN4UyAbtLVc7fXD7+VPp8v2hY7UaEvpjbL3mUb1a4alVGS+OsvQKdK60aaBzMfgBoeBbRVzts9QFNoRLODb0/ri/Yl1REIRqwcs5k4qQUf3RjWURqhDQUBaiPUSw9EbIvEoHBm6txGQqi23WBMK1GlNqQesWvTGGckC1qWZgI8/Gm2+ttDfzdTYfgD/cN+yBodBPAAAAABJRU5ErkJggg=="
+          },
+          "decode": "sharp",
+          "header": {
+            "mime": "image/webp",
+            "width": 0,
+            "height": 0,
+            "bitDepth": 8,
+            "channels": null
+          },
+          "bitDepth": 8
+        },
+        {
+          "index": 7,
+          "name": "ptfe_carbon_albedo",
+          "usages": [
+            {
+              "material": "Mat_Grafite_PTFE",
+              "slot": "baseColorTexture",
+              "role": "baseColor"
+            },
+            {
+              "material": "Mat_PTFE_Carbono",
+              "slot": "baseColorTexture",
+              "role": "baseColor"
+            }
+          ],
+          "external": false,
+          "mimeDeclared": "image/webp",
+          "mime": "image/webp",
+          "bytes": 1042,
+          "sha256": "73c9903410db008f652d588376f7dd05070c599eb50532166ac0bc46fa906ae2",
+          "stats": {
+            "width": 512,
+            "height": 512,
+            "channels": 3,
+            "porCanal": [
+              {
+                "mean": 42,
+                "stdev": 0.052,
+                "min": 41,
+                "max": 44
+              },
+              {
+                "mean": 46,
+                "stdev": 0.035,
+                "min": 45,
+                "max": 47
+              },
+              {
+                "mean": 51,
+                "stdev": 0,
+                "min": 51,
+                "max": 51
+              }
+            ],
+            "linearMeanRGB": [
+              0.02315,
+              0.02732,
+              0.0331
+            ],
+            "blackPct": 0,
+            "whitePct": 0,
+            "maxStdev": 0.052,
+            "entropy": 0.0087,
+            "alpha": {
+              "present": false
+            },
+            "pixelHash": "7f2551e8d154aefef0310623b7c5dbcbc7c4d116f91ec838c429589cb41745b5"
+          },
+          "decode": "sharp",
+          "header": {
+            "mime": "image/webp",
+            "width": 0,
+            "height": 0,
+            "bitDepth": 8,
+            "channels": null
+          },
+          "bitDepth": 8
+        },
+        {
+          "index": 8,
+          "name": "ptfe_carbon_orm",
+          "usages": [
+            {
+              "material": "Mat_Grafite_PTFE",
+              "slot": "metallicRoughnessTexture",
+              "role": "metallicRoughness"
+            },
+            {
+              "material": "Mat_PTFE_Carbono",
+              "slot": "metallicRoughnessTexture",
+              "role": "metallicRoughness"
+            }
+          ],
+          "external": false,
+          "mimeDeclared": "image/webp",
+          "mime": "image/webp",
+          "bytes": 552,
+          "sha256": "2bf4d87bcd8df2ef6e9c1d8aea9ee21360aec6eebcb3df190afa6073cc24a75e",
+          "stats": {
+            "width": 512,
+            "height": 512,
+            "channels": 3,
+            "porCanal": [
+              {
+                "mean": 239,
+                "stdev": 0,
+                "min": 239,
+                "max": 239
+              },
+              {
+                "mean": 142,
+                "stdev": 0,
+                "min": 142,
+                "max": 142
+              },
+              {
+                "mean": 0,
+                "stdev": 0,
+                "min": 0,
+                "max": 0
+              }
+            ],
+            "linearMeanRGB": [
+              0.86316,
+              0.2705,
+              0
+            ],
+            "blackPct": 0,
+            "whitePct": 0,
+            "maxStdev": 0,
+            "entropy": 0,
+            "alpha": {
+              "present": false
+            },
+            "pixelHash": "dfbad2559cbfee1d4d85a2deb1d18ab228ea0a216014abb7deaa58b13c72feeb"
+          },
+          "decode": "sharp",
+          "header": {
+            "mime": "image/webp",
+            "width": 0,
+            "height": 0,
+            "bitDepth": 8,
+            "channels": null
+          },
+          "bitDepth": 8
+        },
+        {
+          "index": 9,
+          "name": "inox_usinado_normal",
+          "usages": [
+            {
+              "material": "Mat_Inox_Polido",
+              "slot": "normalTexture",
+              "role": "normal"
+            },
+            {
+              "material": "Mat_Inox_Usinado",
+              "slot": "normalTexture",
+              "role": "normal"
+            },
+            {
+              "material": "Mat_Inox_TP321",
+              "slot": "normalTexture",
+              "role": "normal"
+            }
+          ],
+          "external": false,
+          "mimeDeclared": "image/webp",
+          "mime": "image/webp",
+          "bytes": 3970,
+          "sha256": "3479ce16446316b8cee4f976d7dd4824a8396d1c310e472d033a354882f25fce",
+          "stats": {
+            "width": 512,
+            "height": 512,
+            "channels": 3,
+            "porCanal": [
+              {
+                "mean": 126.954,
+                "stdev": 2.379,
+                "min": 117,
+                "max": 141
+              },
+              {
+                "mean": 127.16,
+                "stdev": 8.411,
+                "min": 107,
+                "max": 146
+              },
+              {
+                "mean": 253.581,
+                "stdev": 1.587,
+                "min": 245,
+                "max": 255
+              }
+            ],
+            "linearMeanRGB": [
+              0.21217,
+              0.21408,
+              0.98745
+            ],
+            "blackPct": 0,
+            "whitePct": 0,
+            "maxStdev": 8.411,
+            "entropy": 4.3762,
+            "alpha": {
+              "present": false
+            },
+            "pixelHash": "e5e53de381fe3efb7fa2bbbd2e1dc570e5c9aa215e4e6125af17805519a23acc",
+            "normal": {
+              "invalidPct": 0,
+              "meanLength": 0.9913,
+              "meanVector": [
+                -0.0043,
+                -0.0027,
+                0.9889
+              ]
+            },
+            "thumbnail": "data:image/png;base64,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"
+          },
+          "decode": "sharp",
+          "header": {
+            "mime": "image/webp",
+            "width": 0,
+            "height": 0,
+            "bitDepth": 8,
+            "channels": null
+          },
+          "bitDepth": 8
+        },
+        {
+          "index": 10,
+          "name": "inox_usinado_albedo",
+          "usages": [
+            {
+              "material": "Mat_Inox_Polido",
+              "slot": "baseColorTexture",
+              "role": "baseColor"
+            },
+            {
+              "material": "Mat_Inox_Usinado",
+              "slot": "baseColorTexture",
+              "role": "baseColor"
+            },
+            {
+              "material": "Mat_Inox_TP321",
+              "slot": "baseColorTexture",
+              "role": "baseColor"
+            }
+          ],
+          "external": false,
+          "mimeDeclared": "image/webp",
+          "mime": "image/webp",
+          "bytes": 1148,
+          "sha256": "1dbf684278c44cac181e5ba27abfe4df56b48843d86a7e62e7b992b68bfc76ba",
+          "stats": {
+            "width": 512,
+            "height": 512,
+            "channels": 3,
+            "porCanal": [
+              {
+                "mean": 214.001,
+                "stdev": 0.108,
+                "min": 213,
+                "max": 223
+              },
+              {
+                "mean": 219.041,
+                "stdev": 0.235,
+                "min": 218,
+                "max": 229
+              },
+              {
+                "mean": 228.922,
+                "stdev": 0.415,
+                "min": 225,
+                "max": 238
+              }
+            ],
+            "linearMeanRGB": [
+              0.67245,
+              0.70868,
+              0.78294
+            ],
+            "blackPct": 0,
+            "whitePct": 0,
+            "maxStdev": 0.415,
+            "entropy": 0.2776,
+            "alpha": {
+              "present": false
+            },
+            "pixelHash": "da895a2baa4148c62d92ae56e392c1ebfb1f995bc2e80233736c8f6e2308e565"
+          },
+          "decode": "sharp",
+          "header": {
+            "mime": "image/webp",
+            "width": 0,
+            "height": 0,
+            "bitDepth": 8,
+            "channels": null
+          },
+          "bitDepth": 8
+        },
+        {
+          "index": 11,
+          "name": "inox_usinado_orm",
+          "usages": [
+            {
+              "material": "Mat_Inox_Polido",
+              "slot": "metallicRoughnessTexture",
+              "role": "metallicRoughness"
+            },
+            {
+              "material": "Mat_Inox_Usinado",
+              "slot": "metallicRoughnessTexture",
+              "role": "metallicRoughness"
+            },
+            {
+              "material": "Mat_Inox_TP321",
+              "slot": "metallicRoughnessTexture",
+              "role": "metallicRoughness"
+            }
+          ],
+          "external": false,
+          "mimeDeclared": "image/webp",
+          "mime": "image/webp",
+          "bytes": 1776,
+          "sha256": "5650f91d8b23e5e83f9eb394b8f4f7a64623c13f4597e11d5e43ed6e55caa50f",
+          "stats": {
+            "width": 512,
+            "height": 512,
+            "channels": 3,
+            "porCanal": [
+              {
+                "mean": 247.343,
+                "stdev": 1.28,
+                "min": 239,
+                "max": 255
+              },
+              {
+                "mean": 46.432,
+                "stdev": 1.319,
+                "min": 41,
+                "max": 68
+              },
+              {
+                "mean": 248.947,
+                "stdev": 1.245,
+                "min": 242,
+                "max": 255
+              }
+            ],
+            "linearMeanRGB": [
+              0.93308,
+              0.02782,
+              0.94688
+            ],
+            "blackPct": 0,
+            "whitePct": 0,
+            "maxStdev": 1.319,
+            "entropy": 2.1026,
+            "alpha": {
+              "present": false
+            },
+            "pixelHash": "a39809dce603f38638170a8c395420afc6fff38af9409d5fd1762b2f5af33d46"
+          },
+          "decode": "sharp",
+          "header": {
+            "mime": "image/webp",
+            "width": 0,
+            "height": 0,
+            "bitDepth": 8,
+            "channels": null
+          },
+          "bitDepth": 8
+        },
+        {
+          "index": 12,
+          "name": "ptfe_natural_albedo",
+          "usages": [
+            {
+              "material": "Mat_PTFE_Natural",
+              "slot": "baseColorTexture",
+              "role": "baseColor"
+            }
+          ],
+          "external": false,
+          "mimeDeclared": "image/webp",
+          "mime": "image/webp",
+          "bytes": 1042,
+          "sha256": "36bf93925d77fa95652430a0ce8c54ef2e1f1125618a50d04d50951db20b0e93",
+          "stats": {
+            "width": 512,
+            "height": 512,
+            "channels": 3,
+            "porCanal": [
+              {
+                "mean": 232,
+                "stdev": 0.07,
+                "min": 230,
+                "max": 234
+              },
+              {
+                "mean": 236,
+                "stdev": 0.022,
+                "min": 235,
+                "max": 236
+              },
+              {
+                "mean": 241,
+                "stdev": 0,
+                "min": 241,
+                "max": 241
+              }
+            ],
+            "linearMeanRGB": [
+              0.80695,
+              0.8388,
+              0.87962
+            ],
+            "blackPct": 0,
+            "whitePct": 0,
+            "maxStdev": 0.07,
+            "entropy": 0,
+            "alpha": {
+              "present": false
+            },
+            "pixelHash": "855e627985948533cc2c2b1fb0b687cd98f96b4044e425093e59239b5d717236"
+          },
+          "decode": "sharp",
+          "header": {
+            "mime": "image/webp",
+            "width": 0,
+            "height": 0,
+            "bitDepth": 8,
+            "channels": null
+          },
+          "bitDepth": 8
+        },
+        {
+          "index": 13,
+          "name": "ptfe_natural_orm",
+          "usages": [
+            {
+              "material": "Mat_PTFE_Natural",
+              "slot": "metallicRoughnessTexture",
+              "role": "metallicRoughness"
+            }
+          ],
+          "external": false,
+          "mimeDeclared": "image/webp",
+          "mime": "image/webp",
+          "bytes": 554,
+          "sha256": "5d084b6f7696728e413712cbf69b05ca6ca56c1e4a3a29f3dc31c97ac4e0d8d3",
+          "stats": {
+            "width": 512,
+            "height": 512,
+            "channels": 3,
+            "porCanal": [
+              {
+                "mean": 243.999,
+                "stdev": 0.047,
+                "min": 243,
+                "max": 246
+              },
+              {
+                "mean": 117.002,
+                "stdev": 0.048,
+                "min": 117,
+                "max": 119
+              },
+              {
+                "mean": 1.001,
+                "stdev": 0.053,
+                "min": 0,
+                "max": 3
+              }
+            ],
+            "linearMeanRGB": [
+              0.90466,
+              0.17789,
+              0.0003
+            ],
+            "blackPct": 0,
+            "whitePct": 0,
+            "maxStdev": 0.053,
+            "entropy": 0.0045,
+            "alpha": {
+              "present": false
+            },
+            "pixelHash": "31b6fe8248c46ab6e3770b49c01e8b9692bd7df0689f24dbecbb5f68b6daab21"
+          },
+          "decode": "sharp",
+          "header": {
+            "mime": "image/webp",
+            "width": 0,
+            "height": 0,
+            "bitDepth": 8,
+            "channels": null
+          },
+          "bitDepth": 8
+        }
+      ],
+      "materiais": [
+        {
+          "name": "Mat_Bronze_Castelo",
+          "index": 0,
+          "verificavel": true,
+          "baseColorLinear": [
+            0.47353,
+            0.25016,
+            0.12214
+          ],
+          "baseColorHex": "#b78962",
+          "alpha": 1,
+          "roughness": {
+            "media": 0.3176,
+            "min": 0.3137,
+            "max": 0.3255
+          },
+          "metallic": {
+            "media": 0.9255,
+            "min": 0.9255,
+            "max": 0.9255
+          },
+          "transmission": 0,
+          "ior": 1.5,
+          "fatores": {
+            "baseColorFactor": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "metallicFactor": 1,
+            "roughnessFactor": 1,
+            "emissiveFactor": [
+              0,
+              0,
+              0
+            ]
+          },
+          "texturas": {
+            "baseColor": true,
+            "metallicRoughness": true,
+            "normal": true,
+            "normalScale": 0.3199999928474426,
+            "occlusion": false,
+            "emissive": false
+          },
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "extensoes": [],
+          "textureTransform": {
+            "baseColor": {
+              "offset": [
+                0,
+                -3.5
+              ],
+              "scale": [
+                4.5,
+                4.5
+              ]
+            },
+            "metallicRoughness": {
+              "offset": [
+                0,
+                -3.5
+              ],
+              "scale": [
+                4.5,
+                4.5
+              ]
+            },
+            "normal": {
+              "offset": [
+                0,
+                -3.5
+              ],
+              "scale": [
+                4.5,
+                4.5
+              ]
+            }
+          }
+        },
+        {
+          "name": "Mat_Inox_CF8_Fundido",
+          "index": 1,
+          "verificavel": true,
+          "baseColorLinear": [
+            0.50888,
+            0.55834,
+            0.61721
+          ],
+          "baseColorHex": "#bdc5ce",
+          "alpha": 1,
+          "roughness": {
+            "media": 0.3178,
+            "min": 0.2863,
+            "max": 0.3569
+          },
+          "metallic": {
+            "media": 0.934,
+            "min": 0.898,
+            "max": 0.9686
+          },
+          "transmission": 0,
+          "ior": 1.5,
+          "fatores": {
+            "baseColorFactor": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "metallicFactor": 1,
+            "roughnessFactor": 1,
+            "emissiveFactor": [
+              0,
+              0,
+              0
+            ]
+          },
+          "texturas": {
+            "baseColor": true,
+            "metallicRoughness": true,
+            "normal": true,
+            "normalScale": 0.3499999940395355,
+            "occlusion": false,
+            "emissive": false
+          },
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "extensoes": [],
+          "textureTransform": {
+            "baseColor": {
+              "offset": [
+                0,
+                -3.5
+              ],
+              "scale": [
+                4.5,
+                4.5
+              ]
+            },
+            "metallicRoughness": {
+              "offset": [
+                0,
+                -3.5
+              ],
+              "scale": [
+                4.5,
+                4.5
+              ]
+            },
+            "normal": {
+              "offset": [
+                0,
+                -3.5
+              ],
+              "scale": [
+                4.5,
+                4.5
+              ]
+            }
+          }
+        },
+        {
+          "name": "Mat_Grafite_PTFE",
+          "index": 2,
+          "verificavel": true,
+          "baseColorLinear": [
+            0.02315,
+            0.02732,
+            0.0331
+          ],
+          "baseColorHex": "#2a2e33",
+          "alpha": 1,
+          "roughness": {
+            "media": 0.5569,
+            "min": 0.5569,
+            "max": 0.5569
+          },
+          "metallic": {
+            "media": 0,
+            "min": 0,
+            "max": 0
+          },
+          "transmission": 0,
+          "ior": 1.5,
+          "fatores": {
+            "baseColorFactor": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "metallicFactor": 1,
+            "roughnessFactor": 1,
+            "emissiveFactor": [
+              0,
+              0,
+              0
+            ]
+          },
+          "texturas": {
+            "baseColor": true,
+            "metallicRoughness": true,
+            "normal": true,
+            "normalScale": 0.3499999940395355,
+            "occlusion": false,
+            "emissive": false
+          },
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "extensoes": [],
+          "textureTransform": {
+            "baseColor": {
+              "offset": [
+                0,
+                -3.0500001907348633
+              ],
+              "scale": [
+                4.050000190734863,
+                4.050000190734863
+              ]
+            },
+            "metallicRoughness": {
+              "offset": [
+                0,
+                -3.0500001907348633
+              ],
+              "scale": [
+                4.050000190734863,
+                4.050000190734863
+              ]
+            },
+            "normal": {
+              "offset": [
+                0,
+                -3.0500001907348633
+              ],
+              "scale": [
+                4.050000190734863,
+                4.050000190734863
+              ]
+            }
+          }
+        },
+        {
+          "name": "Mat_Inox_Polido",
+          "index": 3,
+          "verificavel": true,
+          "baseColorLinear": [
+            0.67245,
+            0.70868,
+            0.78294
+          ],
+          "baseColorHex": "#d6dbe5",
+          "alpha": 1,
+          "roughness": {
+            "media": 0.1821,
+            "min": 0.1608,
+            "max": 0.2667
+          },
+          "metallic": {
+            "media": 0.9763,
+            "min": 0.949,
+            "max": 1
+          },
+          "transmission": 0,
+          "ior": 1.5,
+          "fatores": {
+            "baseColorFactor": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "metallicFactor": 1,
+            "roughnessFactor": 1,
+            "emissiveFactor": [
+              0,
+              0,
+              0
+            ]
+          },
+          "texturas": {
+            "baseColor": true,
+            "metallicRoughness": true,
+            "normal": true,
+            "normalScale": 0.18000000715255737,
+            "occlusion": false,
+            "emissive": false
+          },
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "extensoes": [],
+          "textureTransform": {
+            "baseColor": {
+              "offset": [
+                0,
+                -2.825000047683716
+              ],
+              "scale": [
+                3.825000047683716,
+                3.825000047683716
+              ]
+            },
+            "metallicRoughness": {
+              "offset": [
+                0,
+                -2.825000047683716
+              ],
+              "scale": [
+                3.825000047683716,
+                3.825000047683716
+              ]
+            },
+            "normal": {
+              "offset": [
+                0,
+                -2.825000047683716
+              ],
+              "scale": [
+                3.825000047683716,
+                3.825000047683716
+              ]
+            }
+          }
+        },
+        {
+          "name": "Mat_PTFE_Natural",
+          "index": 4,
+          "verificavel": true,
+          "baseColorLinear": [
+            0.80695,
+            0.8388,
+            0.87962
+          ],
+          "baseColorHex": "#e8ecf1",
+          "alpha": 1,
+          "roughness": {
+            "media": 0.4588,
+            "min": 0.4588,
+            "max": 0.4667
+          },
+          "metallic": {
+            "media": 0.0039,
+            "min": 0,
+            "max": 0.0118
+          },
+          "transmission": 0,
+          "ior": 1.5,
+          "fatores": {
+            "baseColorFactor": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "metallicFactor": 1,
+            "roughnessFactor": 1,
+            "emissiveFactor": [
+              0,
+              0,
+              0
+            ]
+          },
+          "texturas": {
+            "baseColor": true,
+            "metallicRoughness": true,
+            "normal": true,
+            "normalScale": 0.05000000074505806,
+            "occlusion": false,
+            "emissive": false
+          },
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "extensoes": [],
+          "textureTransform": {
+            "baseColor": {
+              "offset": [
+                0,
+                -3.5
+              ],
+              "scale": [
+                4.5,
+                4.5
+              ]
+            },
+            "metallicRoughness": {
+              "offset": [
+                0,
+                -3.5
+              ],
+              "scale": [
+                4.5,
+                4.5
+              ]
+            },
+            "normal": {
+              "offset": [
+                0,
+                -3.5
+              ],
+              "scale": [
+                4.5,
+                4.5
+              ]
+            }
+          }
+        },
+        {
+          "name": "Mat_Bronze_Mola",
+          "index": 5,
+          "verificavel": true,
+          "baseColorLinear": [
+            0.47353,
+            0.25016,
+            0.12214
+          ],
+          "baseColorHex": "#b78962",
+          "alpha": 1,
+          "roughness": {
+            "media": 0.3176,
+            "min": 0.3137,
+            "max": 0.3255
+          },
+          "metallic": {
+            "media": 0.9255,
+            "min": 0.9255,
+            "max": 0.9255
+          },
+          "transmission": 0,
+          "ior": 1.5,
+          "fatores": {
+            "baseColorFactor": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "metallicFactor": 1,
+            "roughnessFactor": 1,
+            "emissiveFactor": [
+              0,
+              0,
+              0
+            ]
+          },
+          "texturas": {
+            "baseColor": true,
+            "metallicRoughness": true,
+            "normal": true,
+            "normalScale": 0.18000000715255737,
+            "occlusion": false,
+            "emissive": false
+          },
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "extensoes": [],
+          "textureTransform": {
+            "baseColor": {
+              "offset": [
+                0,
+                -2.9600000381469727
+              ],
+              "scale": [
+                3.9600000381469727,
+                3.9600000381469727
+              ]
+            },
+            "metallicRoughness": {
+              "offset": [
+                0,
+                -2.9600000381469727
+              ],
+              "scale": [
+                3.9600000381469727,
+                3.9600000381469727
+              ]
+            },
+            "normal": {
+              "offset": [
+                0,
+                -2.9600000381469727
+              ],
+              "scale": [
+                3.9600000381469727,
+                3.9600000381469727
+              ]
+            }
+          }
+        },
+        {
+          "name": "Mat_Latao_Usinado",
+          "index": 6,
+          "verificavel": true,
+          "baseColorLinear": [
+            0.47353,
+            0.25016,
+            0.12214
+          ],
+          "baseColorHex": "#b78962",
+          "alpha": 1,
+          "roughness": {
+            "media": 0.3176,
+            "min": 0.3137,
+            "max": 0.3255
+          },
+          "metallic": {
+            "media": 0.9255,
+            "min": 0.9255,
+            "max": 0.9255
+          },
+          "transmission": 0,
+          "ior": 1.5,
+          "fatores": {
+            "baseColorFactor": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "metallicFactor": 1,
+            "roughnessFactor": 1,
+            "emissiveFactor": [
+              0,
+              0,
+              0
+            ]
+          },
+          "texturas": {
+            "baseColor": true,
+            "metallicRoughness": true,
+            "normal": true,
+            "normalScale": 0.18000000715255737,
+            "occlusion": false,
+            "emissive": false
+          },
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "extensoes": [],
+          "textureTransform": {
+            "baseColor": {
+              "offset": [
+                0,
+                -4.849999904632568
+              ],
+              "scale": [
+                5.849999904632568,
+                5.849999904632568
+              ]
+            },
+            "metallicRoughness": {
+              "offset": [
+                0,
+                -4.849999904632568
+              ],
+              "scale": [
+                5.849999904632568,
+                5.849999904632568
+              ]
+            },
+            "normal": {
+              "offset": [
+                0,
+                -4.849999904632568
+              ],
+              "scale": [
+                5.849999904632568,
+                5.849999904632568
+              ]
+            }
+          }
+        },
+        {
+          "name": "Mat_Inox_Usinado",
+          "index": 7,
+          "verificavel": true,
+          "baseColorLinear": [
+            0.67245,
+            0.70868,
+            0.78294
+          ],
+          "baseColorHex": "#d6dbe5",
+          "alpha": 1,
+          "roughness": {
+            "media": 0.1821,
+            "min": 0.1608,
+            "max": 0.2667
+          },
+          "metallic": {
+            "media": 0.9763,
+            "min": 0.949,
+            "max": 1
+          },
+          "transmission": 0,
+          "ior": 1.5,
+          "fatores": {
+            "baseColorFactor": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "metallicFactor": 1,
+            "roughnessFactor": 1,
+            "emissiveFactor": [
+              0,
+              0,
+              0
+            ]
+          },
+          "texturas": {
+            "baseColor": true,
+            "metallicRoughness": true,
+            "normal": true,
+            "normalScale": 0.25,
+            "occlusion": false,
+            "emissive": false
+          },
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "extensoes": [],
+          "textureTransform": {
+            "baseColor": {
+              "offset": [
+                0,
+                -3.5
+              ],
+              "scale": [
+                4.5,
+                4.5
+              ]
+            },
+            "metallicRoughness": {
+              "offset": [
+                0,
+                -3.5
+              ],
+              "scale": [
+                4.5,
+                4.5
+              ]
+            },
+            "normal": {
+              "offset": [
+                0,
+                -3.5
+              ],
+              "scale": [
+                4.5,
+                4.5
+              ]
+            }
+          }
+        },
+        {
+          "name": "Mat_Inox_TP321",
+          "index": 8,
+          "verificavel": true,
+          "baseColorLinear": [
+            0.67245,
+            0.70868,
+            0.78294
+          ],
+          "baseColorHex": "#d6dbe5",
+          "alpha": 1,
+          "roughness": {
+            "media": 0.1821,
+            "min": 0.1608,
+            "max": 0.2667
+          },
+          "metallic": {
+            "media": 0.9763,
+            "min": 0.949,
+            "max": 1
+          },
+          "transmission": 0,
+          "ior": 1.5,
+          "fatores": {
+            "baseColorFactor": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "metallicFactor": 1,
+            "roughnessFactor": 1,
+            "emissiveFactor": [
+              0,
+              0,
+              0
+            ]
+          },
+          "texturas": {
+            "baseColor": true,
+            "metallicRoughness": true,
+            "normal": true,
+            "normalScale": 0.2800000011920929,
+            "occlusion": false,
+            "emissive": false
+          },
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "extensoes": [],
+          "textureTransform": {
+            "baseColor": {
+              "offset": [
+                0,
+                -3.1399998664855957
+              ],
+              "scale": [
+                4.139999866485596,
+                4.139999866485596
+              ]
+            },
+            "metallicRoughness": {
+              "offset": [
+                0,
+                -3.1399998664855957
+              ],
+              "scale": [
+                4.139999866485596,
+                4.139999866485596
+              ]
+            },
+            "normal": {
+              "offset": [
+                0,
+                -3.1399998664855957
+              ],
+              "scale": [
+                4.139999866485596,
+                4.139999866485596
+              ]
+            }
+          }
+        },
+        {
+          "name": "Mat_PTFE_Carbono",
+          "index": 9,
+          "verificavel": true,
+          "baseColorLinear": [
+            0.02315,
+            0.02732,
+            0.0331
+          ],
+          "baseColorHex": "#2a2e33",
+          "alpha": 1,
+          "roughness": {
+            "media": 0.5569,
+            "min": 0.5569,
+            "max": 0.5569
+          },
+          "metallic": {
+            "media": 0,
+            "min": 0,
+            "max": 0
+          },
+          "transmission": 0,
+          "ior": 1.5,
+          "fatores": {
+            "baseColorFactor": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "metallicFactor": 1,
+            "roughnessFactor": 1,
+            "emissiveFactor": [
+              0,
+              0,
+              0
+            ]
+          },
+          "texturas": {
+            "baseColor": true,
+            "metallicRoughness": true,
+            "normal": true,
+            "normalScale": 0.25,
+            "occlusion": false,
+            "emissive": false
+          },
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "extensoes": [],
+          "textureTransform": {
+            "baseColor": {
+              "offset": [
+                0,
+                -3.5
+              ],
+              "scale": [
+                4.5,
+                4.5
+              ]
+            },
+            "metallicRoughness": {
+              "offset": [
+                0,
+                -3.5
+              ],
+              "scale": [
+                4.5,
+                4.5
+              ]
+            },
+            "normal": {
+              "offset": [
+                0,
+                -3.5
+              ],
+              "scale": [
+                4.5,
+                4.5
+              ]
+            }
+          }
+        },
+        {
+          "name": "Aluminio acetinado",
+          "index": 10,
+          "verificavel": true,
+          "baseColorLinear": [
+            0.54,
+            0.57,
+            0.61
+          ],
+          "baseColorHex": "#c2c7cd",
+          "alpha": 1,
+          "roughness": {
+            "media": 0.38,
+            "min": 0.38,
+            "max": 0.38
+          },
+          "metallic": {
+            "media": 0.69,
+            "min": 0.69,
+            "max": 0.69
+          },
+          "transmission": 0,
+          "ior": 1.5,
+          "fatores": {
+            "baseColorFactor": [
+              0.5400000214576721,
+              0.5699999928474426,
+              0.6100000143051147,
+              1
+            ],
+            "metallicFactor": 0.6899999976158142,
+            "roughnessFactor": 0.3799999952316284,
+            "emissiveFactor": [
+              0,
+              0,
+              0
+            ]
+          },
+          "texturas": {
+            "baseColor": false,
+            "metallicRoughness": false,
+            "normal": false,
+            "occlusion": false,
+            "emissive": false
+          },
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "extensoes": []
+        }
+      ],
+      "geometria": {
+        "totais": {
+          "malhas": 15,
+          "primitivas": 15,
+          "materiais": 11,
+          "vertices": 88929,
+          "posicoesUnicas": 59073,
+          "triangulos": 117614,
+          "degenerados": 0,
+          "ilhas": 34,
+          "arestasBorda": 774,
+          "arestasNaoManifold": 0,
+          "tangentesNulas": 0,
+          "normaisNulas": 0,
+          "bboxMundo": {
+            "min": [
+              -0.25874999165534973,
+              0.003383949398994446,
+              -0.21151284873485565
+            ],
+            "max": [
+              0.25874999165534973,
+              1.8371249586343765,
+              0.17431943118572235
+            ],
+            "dimensoes": [
+              0.5175,
+              1.833741,
+              0.385832
+            ]
+          }
+        },
+        "primitivas": [
+          {
+            "label": "Castelo_Bronze#0",
+            "mesh": 0,
+            "primitive": 0,
+            "material": "Mat_Bronze_Castelo",
+            "needsUv": true,
+            "vertices": 8623,
+            "uniquePositions": 5927,
+            "duplicationRatio": 1.455,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 11858,
+            "bbox": {
+              "min": [
+                -0.14399610459804535,
+                0.148499995470047,
+                -0.14399610459804535
+              ],
+              "max": [
+                0.14399617910385132,
+                0.328499972820282,
+                0.1439957171678543
+              ]
+            },
+            "diagonal": 0.445285,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 17795,
+              "boundaryEdges": 16,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0.0009,
+              "islands": 1,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 8623,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 1836,
+              "posicoesDivididasPct": 30.98,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": null,
+            "uv": {
+              "degenerados": 0,
+              "degeneradosPct": 0,
+              "faixa": {
+                "u": [
+                  0.008991423062980175,
+                  0.9910085797309875
+                ],
+                "v": [
+                  0.02735161781311035,
+                  0.9910085797309875
+                ]
+              }
+            }
+          },
+          {
+            "label": "Corpo_Fundido_Nucleo#0",
+            "mesh": 1,
+            "primitive": 0,
+            "material": "Mat_Inox_CF8_Fundido",
+            "needsUv": true,
+            "vertices": 14351,
+            "uniquePositions": 11247,
+            "duplicationRatio": 1.276,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 22490,
+            "bbox": {
+              "min": [
+                -0.25874999165534973,
+                -0.16874104738235474,
+                -0.1484077125787735
+              ],
+              "max": [
+                0.25874999165534973,
+                0.1979999840259552,
+                0
+              ]
+            },
+            "diagonal": 0.651406,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 33735,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 1,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 14351,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 1984,
+              "posicoesDivididasPct": 17.64,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": null,
+            "uv": {
+              "degenerados": 0,
+              "degeneradosPct": 0,
+              "faixa": {
+                "u": [
+                  0.008931056596338749,
+                  0.990946888923645
+                ],
+                "v": [
+                  0.008930981159210205,
+                  0.9910690188407898
+                ]
+              }
+            }
+          },
+          {
+            "label": "Corpo_Tampa_Corte#0",
+            "mesh": 2,
+            "primitive": 0,
+            "material": "Mat_Inox_CF8_Fundido",
+            "needsUv": true,
+            "vertices": 14118,
+            "uniquePositions": 11275,
+            "duplicationRatio": 1.252,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 22546,
+            "bbox": {
+              "min": [
+                -0.25874999165534973,
+                -0.16874104738235474,
+                0
+              ],
+              "max": [
+                0.25874999165534973,
+                0.1979999840259552,
+                0.148499995470047
+              ]
+            },
+            "diagonal": 0.651427,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 33819,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 1,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 14118,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 1990,
+              "posicoesDivididasPct": 17.65,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": null,
+            "uv": {
+              "degenerados": 0,
+              "degeneradosPct": 0,
+              "faixa": {
+                "u": [
+                  0.008415352553129196,
+                  0.9915846586227417
+                ],
+                "v": [
+                  0.01705002784729004,
+                  0.9915846586227417
+                ]
+              }
+            }
+          },
+          {
+            "label": "Gaxeta_Grafite_PTFE#0",
+            "mesh": 3,
+            "primitive": 0,
+            "material": "Mat_Grafite_PTFE",
+            "needsUv": true,
+            "vertices": 2568,
+            "uniquePositions": 1260,
+            "duplicationRatio": 2.038,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 2520,
+            "bbox": {
+              "min": [
+                -0.03778307884931564,
+                1.4084999561309814,
+                -0.0377957709133625
+              ],
+              "max": [
+                0.03779999539256096,
+                1.4759999513626099,
+                0.0377957709133625
+              ]
+            },
+            "diagonal": 0.126424,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 3780,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 3,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 2568,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 1260,
+              "posicoesDivididasPct": 100,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": null,
+            "uv": {
+              "degenerados": 0,
+              "degeneradosPct": 0,
+              "faixa": {
+                "u": [
+                  0.0066388677805662155,
+                  0.9548351764678955
+                ],
+                "v": [
+                  0.00663912296295166,
+                  0.9933608770370483
+                ]
+              }
+            }
+          },
+          {
+            "label": "Haste_Inox#0",
+            "mesh": 4,
+            "primitive": 0,
+            "material": "Mat_Inox_Polido",
+            "needsUv": true,
+            "vertices": 9689,
+            "uniquePositions": 4991,
+            "duplicationRatio": 1.941,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 9539,
+            "bbox": {
+              "min": [
+                -0.035774532705545425,
+                0.06749999523162842,
+                -0.035773865878582
+              ],
+              "max": [
+                0.035814009606838226,
+                1.6649999618530273,
+                0.03577204793691635
+              ]
+            },
+            "diagonal": 1.600703,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 14647,
+              "boundaryEdges": 677,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0.0462,
+              "islands": 7,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 9689,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 476,
+              "posicoesDivididasPct": 9.54,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": null,
+            "uv": {
+              "degenerados": 0,
+              "degeneradosPct": 0,
+              "faixa": {
+                "u": [
+                  0.00648148637264967,
+                  0.5962077379226685
+                ],
+                "v": [
+                  0.006481468677520752,
+                  0.9935185313224792
+                ]
+              }
+            }
+          },
+          {
+            "label": "Junta_Castelo_PTFE#0",
+            "mesh": 5,
+            "primitive": 0,
+            "material": "Mat_PTFE_Natural",
+            "needsUv": true,
+            "vertices": 856,
+            "uniquePositions": 420,
+            "duplicationRatio": 2.038,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 840,
+            "bbox": {
+              "min": [
+                -0.10345367342233658,
+                0.18449999392032623,
+                -0.10348841547966003
+              ],
+              "max": [
+                0.10349999368190765,
+                0.20474998652935028,
+                0.10348841547966003
+              ]
+            },
+            "diagonal": 0.293393,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 1260,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 1,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 856,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 420,
+              "posicoesDivididasPct": 100,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": null,
+            "uv": {
+              "degenerados": 0,
+              "degeneradosPct": 0,
+              "faixa": {
+                "u": [
+                  0.0029706363566219807,
+                  0.9970293045043945
+                ],
+                "v": [
+                  0.1397910714149475,
+                  0.9970293641090393
+                ]
+              }
+            }
+          },
+          {
+            "label": "Mola_Prensa_Gaxeta#0",
+            "mesh": 6,
+            "primitive": 0,
+            "material": "Mat_Bronze_Mola",
+            "needsUv": true,
+            "vertices": 2576,
+            "uniquePositions": 1461,
+            "duplicationRatio": 1.763,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 2837,
+            "bbox": {
+              "min": [
+                -0.03666897118091583,
+                1.3706303834915161,
+                -0.036673493683338165
+              ],
+              "max": [
+                0.03671271353960037,
+                1.406692624092102,
+                0.0366646982729435
+              ]
+            },
+            "diagonal": 0.109836,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 4296,
+              "boundaryEdges": 81,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0.0189,
+              "islands": 3,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 2576,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 14,
+              "posicoesDivididasPct": 0.96,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": null,
+            "uv": {
+              "degenerados": 0,
+              "degeneradosPct": 0,
+              "faixa": {
+                "u": [
+                  0.008094076998531818,
+                  0.9917717576026917
+                ],
+                "v": [
+                  0.008337795734405518,
+                  0.9919052124023438
+                ]
+              }
+            }
+          },
+          {
+            "label": "Obturador_Bronze#0",
+            "mesh": 7,
+            "primitive": 0,
+            "material": "Mat_Latao_Usinado",
+            "needsUv": true,
+            "vertices": 3579,
+            "uniquePositions": 1772,
+            "duplicationRatio": 2.02,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 3548,
+            "bbox": {
+              "min": [
+                -0.0737999975681305,
+                -0.01889999769628048,
+                -0.07375503331422806
+              ],
+              "max": [
+                0.0737999975681305,
+                0.10934998840093613,
+                0.07375503331422806
+              ]
+            },
+            "diagonal": 0.244935,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 5322,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 1,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 3579,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 1727,
+              "posicoesDivididasPct": 97.46,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": null,
+            "uv": {
+              "degenerados": 0,
+              "degeneradosPct": 0,
+              "faixa": {
+                "u": [
+                  0.006942010950297117,
+                  0.9930579662322998
+                ],
+                "v": [
+                  0.014221549034118652,
+                  0.9930580258369446
+                ]
+              }
+            }
+          },
+          {
+            "label": "Parafusos_Castelo#0",
+            "mesh": 8,
+            "primitive": 0,
+            "material": "Mat_Inox_Polido",
+            "needsUv": true,
+            "vertices": 3856,
+            "uniquePositions": 2080,
+            "duplicationRatio": 1.854,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 4144,
+            "bbox": {
+              "min": [
+                -0.13294146955013275,
+                0.1565999835729599,
+                -0.13313531875610352
+              ],
+              "max": [
+                0.13319998979568481,
+                0.3163500130176544,
+                0.13313531875610352
+              ]
+            },
+            "diagonal": 0.408964,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 6216,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 8,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 3856,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 1048,
+              "posicoesDivididasPct": 50.38,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": null,
+            "uv": {
+              "degenerados": 0,
+              "degeneradosPct": 0,
+              "faixa": {
+                "u": [
+                  0.010766267776489258,
+                  0.9843205809593201
+                ],
+                "v": [
+                  0.010766386985778809,
+                  0.9892337322235107
+                ]
+              }
+            }
+          },
+          {
+            "label": "Porca_Prensa_Gaxeta#0",
+            "mesh": 9,
+            "primitive": 0,
+            "material": "Mat_Latao_Usinado",
+            "needsUv": true,
+            "vertices": 1448,
+            "uniquePositions": 832,
+            "duplicationRatio": 1.74,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 1664,
+            "bbox": {
+              "min": [
+                -0.07794228941202164,
+                1.428749918937683,
+                -0.06749999523162842
+              ],
+              "max": [
+                0.07794228941202164,
+                1.5029999017715454,
+                0.06749999523162842
+              ]
+            },
+            "diagonal": 0.219176,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 2496,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 1,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 1448,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 588,
+              "posicoesDivididasPct": 70.67,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": null,
+            "uv": {
+              "degenerados": 0,
+              "degeneradosPct": 0,
+              "faixa": {
+                "u": [
+                  0.004951328970491886,
+                  0.9900946021080017
+                ],
+                "v": [
+                  0.00495147705078125,
+                  0.9950486421585083
+                ]
+              }
+            }
+          },
+          {
+            "label": "Porca_Volante_Inox#0",
+            "mesh": 10,
+            "primitive": 0,
+            "material": "Mat_Inox_Polido",
+            "needsUv": true,
+            "vertices": 2360,
+            "uniquePositions": 1171,
+            "duplicationRatio": 2.015,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 2342,
+            "bbox": {
+              "min": [
+                -0.029686706140637398,
+                1.6422749757766724,
+                -0.029696673154830933
+              ],
+              "max": [
+                0.02969999797642231,
+                1.6620749235153198,
+                0.029696673154830933
+              ]
+            },
+            "diagonal": 0.086292,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 3513,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 2,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 2360,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 1137,
+              "posicoesDivididasPct": 97.1,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": null,
+            "uv": {
+              "degenerados": 0,
+              "degeneradosPct": 0,
+              "faixa": {
+                "u": [
+                  0.005870167165994644,
+                  0.9910502433776855
+                ],
+                "v": [
+                  0.005870223045349121,
+                  0.9941298365592957
+                ]
+              }
+            }
+          },
+          {
+            "label": "Sede_Inox#0",
+            "mesh": 11,
+            "primitive": 0,
+            "material": "Mat_Inox_Usinado",
+            "needsUv": true,
+            "vertices": 1429,
+            "uniquePositions": 675,
+            "duplicationRatio": 2.117,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 1350,
+            "bbox": {
+              "min": [
+                -0.07199999690055847,
+                -0.03374999761581421,
+                -0.07195613533258438
+              ],
+              "max": [
+                0.07199999690055847,
+                -0.0044999998062849045,
+                0.07195613533258438
+              ]
+            },
+            "diagonal": 0.205675,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 2025,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 1,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 1429,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 630,
+              "posicoesDivididasPct": 93.33,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": null,
+            "uv": {
+              "degenerados": 0,
+              "degeneradosPct": 0,
+              "faixa": {
+                "u": [
+                  0.005874841008335352,
+                  0.9843765497207642
+                ],
+                "v": [
+                  0.005874931812286377,
+                  0.9941251277923584
+                ]
+              }
+            }
+          },
+          {
+            "label": "Tubo_Extensao_Inox#0",
+            "mesh": 12,
+            "primitive": 0,
+            "material": "Mat_Inox_TP321",
+            "needsUv": true,
+            "vertices": 4078,
+            "uniquePositions": 1995,
+            "duplicationRatio": 2.044,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 3990,
+            "bbox": {
+              "min": [
+                -0.04767864942550659,
+                0.2789999842643738,
+                -0.04769466072320938
+              ],
+              "max": [
+                0.04769999906420708,
+                1.4849998950958252,
+                0.04769466072320938
+              ]
+            },
+            "diagonal": 1.21352,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 5985,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 1,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 4078,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 1995,
+              "posicoesDivididasPct": 100,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": null,
+            "uv": {
+              "degenerados": 0,
+              "degeneradosPct": 0,
+              "faixa": {
+                "u": [
+                  0.00583016499876976,
+                  0.8121342658996582
+                ],
+                "v": [
+                  0.005830168724060059,
+                  0.9941698908805847
+                ]
+              }
+            }
+          },
+          {
+            "label": "Vedacao_Obturador_PTFE#0",
+            "mesh": 13,
+            "primitive": 0,
+            "material": "Mat_PTFE_Carbono",
+            "needsUv": true,
+            "vertices": 736,
+            "uniquePositions": 360,
+            "duplicationRatio": 2.044,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 720,
+            "bbox": {
+              "min": [
+                -0.07019999623298645,
+                -0.0044999998062849045,
+                -0.07015722990036011
+              ],
+              "max": [
+                0.07019999623298645,
+                0.008999999612569809,
+                0.07015722990036011
+              ]
+            },
+            "diagonal": 0.198954,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 1080,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 1,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 736,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 360,
+              "posicoesDivididasPct": 100,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": null,
+            "uv": {
+              "degenerados": 0,
+              "degeneradosPct": 0,
+              "faixa": {
+                "u": [
+                  0.002911695744842291,
+                  0.9970882534980774
+                ],
+                "v": [
+                  0.1410895586013794,
+                  0.9970883727073669
+                ]
+              }
+            }
+          },
+          {
+            "label": "Volante_Aluminio#0",
+            "mesh": 14,
+            "primitive": 0,
+            "material": "Aluminio acetinado",
+            "needsUv": false,
+            "vertices": 18662,
+            "uniquePositions": 13607,
+            "duplicationRatio": 1.371,
+            "exactDuplicates": 50,
+            "exactDuplicatePct": 0.27,
+            "triangles": 27226,
+            "bbox": {
+              "min": [
+                -0.22183239459991455,
+                1.5524998903274536,
+                -0.21151284873485565
+              ],
+              "max": [
+                0.22183236479759216,
+                1.6647731065750122,
+                0.17431943118572235
+              ]
+            },
+            "diagonal": 0.59859,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 40839,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 2,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 18662,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 2434,
+              "posicoesDivididasPct": 17.89,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": null,
+            "uv": {
+              "degenerados": 24573,
+              "degeneradosPct": 90.2556,
+              "faixa": {
+                "u": [
+                  0,
+                  1.0000001192092896
+                ],
+                "v": [
+                  0.004075765609741211,
+                  1
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "animacoes": [],
+      "pivos": [
+        {
+          "node": "Castelo_Bronze",
+          "origemMundo": [
+            0,
+            0.17212,
+            0
+          ]
+        },
+        {
+          "node": "Corpo_Fundido_Nucleo",
+          "origemMundo": [
+            0,
+            0.17212,
+            0
+          ]
+        },
+        {
+          "node": "Corpo_Tampa_Corte",
+          "origemMundo": [
+            0,
+            0.17212,
+            0
+          ]
+        },
+        {
+          "node": "Gaxeta_Grafite_PTFE",
+          "origemMundo": [
+            0,
+            0.17212,
+            0
+          ]
+        },
+        {
+          "node": "Haste_Inox",
+          "origemMundo": [
+            0,
+            0.17212,
+            0
+          ]
+        },
+        {
+          "node": "Junta_Castelo_PTFE",
+          "origemMundo": [
+            0,
+            0.17212,
+            0
+          ]
+        },
+        {
+          "node": "Mola_Prensa_Gaxeta",
+          "origemMundo": [
+            0,
+            0.17212,
+            0
+          ]
+        },
+        {
+          "node": "Obturador_Bronze",
+          "origemMundo": [
+            0,
+            0.17212,
+            0
+          ]
+        },
+        {
+          "node": "Parafusos_Castelo",
+          "origemMundo": [
+            0,
+            0.17212,
+            0
+          ]
+        },
+        {
+          "node": "Porca_Prensa_Gaxeta",
+          "origemMundo": [
+            0,
+            0.17212,
+            0
+          ]
+        },
+        {
+          "node": "Porca_Volante_Inox",
+          "origemMundo": [
+            0,
+            0.17212,
+            0
+          ]
+        },
+        {
+          "node": "Sede_Inox",
+          "origemMundo": [
+            0,
+            0.17212,
+            0
+          ]
+        },
+        {
+          "node": "Tubo_Extensao_Inox",
+          "origemMundo": [
+            0,
+            0.17212,
+            0
+          ]
+        },
+        {
+          "node": "Vedacao_Obturador_PTFE",
+          "origemMundo": [
+            0,
+            0.17212,
+            0
+          ]
+        },
+        {
+          "node": "Volante_Aluminio",
+          "origemMundo": [
+            0,
+            0.17212,
+            0
+          ]
+        }
+      ],
+      "performance": {
+        "tipo": "CALCULADO",
+        "bytesTotal": 3791760,
+        "composicao": {
+          "texturas": 68212,
+          "geometria": 3700708,
+          "tangentes": 0,
+          "animacao": 0,
+          "auxiliares": 0,
+          "estruturaJsonEPadding": 22840
+        },
+        "percentual": {
+          "texturas": 1.8,
+          "geometria": 97.6,
+          "tangentes": 0,
+          "animacao": 0,
+          "auxiliares": 0,
+          "estruturaJsonEPadding": 0.6
+        },
+        "memoriaTexturasBytes": 14680064,
+        "memoriaTexturasComMipmapsBytes": 19573419,
+        "memoriaGeometriaBytes": 3700708,
+        "drawCallsMinimas": 15,
+        "triangulos": 117614,
+        "materiais": 11,
+        "texturasDuplicadasBytes": 0,
+        "compressao": {
+          "geometria": [],
+          "texturas": [
+            "image/webp"
+          ]
+        },
+        "compatibilidade": {
+          "meshopt": {
+            "formato": true,
+            "runtime": true,
+            "nota": "Aplicável a qualquer geometria; quantização exige validar precisão."
+          },
+          "draco": {
+            "formato": true,
+            "runtime": false,
+            "nota": "Primitivas triangulares."
+          },
+          "webp": {
+            "formato": true,
+            "runtime": true,
+            "nota": "4 normal map(s): usar WebP sem perdas ou KTX2 UASTC."
+          },
+          "ktx2": {
+            "formato": true,
+            "runtime": false,
+            "nota": "Dimensões múltiplas de 4."
+          }
+        },
+        "somenteRuntime": [
+          "FPS",
+          "tempo de carregamento",
+          "memória de GPU real",
+          "tempo de decodificação",
+          "custo de shader"
+        ]
+      },
+      "licenca": {
+        "correspondencias": [
+          {
+            "id": "(manifesto)",
+            "via": "declarado no manifesto",
+            "classificacao": "CC0",
+            "origem": "Geometria FreeCAD/Blender autoral S. Tarif + texturas CC0 de biblioteca-3d (Metal007, cast_bronze, Ice002, Snow014) + studio_small_09 CC0.",
+            "observacao": "Sem marcas, logos ou CAD proprietarios da HEROSE; apenas referencias dimensionais publicas do tipo 01321."
+          }
+        ],
+        "classificacao": [
+          "CC0"
+        ],
+        "bloqueioComercial": false,
+        "aviso": "Verificação documental do catálogo; não substitui análise jurídica."
+      },
+      "khronos": {
+        "versao": "2.0.0-dev.3.10",
+        "erros": 0,
+        "avisos": 19,
+        "infos": 1,
+        "dicas": 0,
+        "truncado": false,
+        "codigos": {
+          "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE": {
+            "severity": 1,
+            "count": 14,
+            "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+            "pointers": [
+              "/meshes/0/primitives/0/material",
+              "/meshes/1/primitives/0/material",
+              "/meshes/2/primitives/0/material",
+              "/meshes/3/primitives/0/material",
+              "/meshes/4/primitives/0/material"
+            ]
+          },
+          "UNUSED_OBJECT": {
+            "severity": 2,
+            "count": 1,
+            "message": "This object may be unused.",
+            "pointers": [
+              "/meshes/14/primitives/0/attributes/TEXCOORD_0"
+            ]
+          },
+          "IMAGE_FEATURES_UNSUPPORTED": {
+            "severity": 1,
+            "count": 5,
+            "message": "Image contains unsupported features like non-default colorspace information, non-square pixels, or animation.",
+            "pointers": [
+              "/images/1",
+              "/images/4",
+              "/images/7",
+              "/images/10",
+              "/images/12"
+            ]
+          }
+        },
+        "info": {
+          "drawCallCount": 15,
+          "totalVertexCount": 88929,
+          "totalTriangleCount": 117614
+        }
+      },
+      "duracaoMs": 1174,
+      "copiaDe": null
+    }
+  ]
+}

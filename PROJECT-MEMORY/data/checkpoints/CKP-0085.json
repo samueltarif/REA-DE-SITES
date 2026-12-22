@@ -1,0 +1,35 @@
+{
+  "id": "CKP-0085",
+  "mission": "M-F3.9",
+  "agent": "Antigravity",
+  "at": "2026-12-21T10:44:43-03:00",
+  "kind": "MANUAL",
+  "step": "encerramento oficial Site 01",
+  "done": [
+    "correcao morango (ERR-0080)",
+    "aprovacao com ressalvas M-F3.8/M-F3.9",
+    "commit local 1996313"
+  ],
+  "pending": [
+    "smartphone real (ERR-0042)",
+    "seguranca F8 (ERR-0039)"
+  ],
+  "tests": [
+    "npm run check:lines",
+    "npm run typecheck",
+    "npm run test:unit",
+    "npm run build",
+    "verify_fix_overlap.mjs",
+    "verificar_estatico.py",
+    "verificar_execucao.mjs"
+  ],
+  "resumePoint": "Site 01 aprovado com ressalvas (APR-0039, APR-0040); commit 1996313; aguardar autorizacao para proxima fase sem iniciar Site 02.",
+  "notes": "",
+  "activeWork": [],
+  "memoryRevision": 466,
+  "dataHash": "07a5e0a12c76cd18",
+  "files": [],
+  "rev": 1,
+  "updatedAt": "2026-12-21T10:44:45-03:00",
+  "updatedBy": "Antigravity"
+}

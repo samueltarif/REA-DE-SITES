@@ -1,0 +1,81 @@
+{
+  "id": "M-F1",
+  "title": "F1 — Estabilização local do motor Fizzi (premium-react-engine)",
+  "order": 3.31,
+  "state": "AGUARDANDO_REVISAO_HUMANA",
+  "objective": "Tornar a base R3F do premium-react-engine (M-03.1C) confiável para prototipar localmente: medir FPS em GPU física e celular real (ERR-0041, ERR-0042), verificar a hipótese de cor ao voltar ao topo (ERR-0040), inventariar licenças dos recursos do Fizzi (ERR-0044) e aplicar somente correções indispensáveis à execução local segura, sem atualização ampla de dependências e sem expor nada publicamente.",
+  "sourceLevel": "SAMUEL",
+  "agents": [
+    "Antigravity"
+  ],
+  "historical": false,
+  "dependencies": [
+    "M-03.1C"
+  ],
+  "evidence": [
+    "prompts/PRM-0013/texto-original.md",
+    "docs/missao-f1-estabilizacao-fizzi/00-RESUMO-EXECUTIVO.md",
+    "docs/missao-f1-estabilizacao-fizzi/02-INVENTARIO-LICENCAS-FIZZI.md",
+    "docs/missao-f1-estabilizacao-fizzi/03-EVIDENCIAS-TESTES-INDIVIDUAIS.md",
+    "docs/missao-f1-estabilizacao-fizzi/04-DESEMPENHO-GPU-E-MOBILE.md",
+    "docs/missao-f1-estabilizacao-fizzi/metricas/f1-validacao-pos-correcoes.json"
+  ],
+  "conflicts": [],
+  "notes": "Fase F1 do roadmap oficial (ADR-0024, reafirmado em PRM-0013). Executor: Antigravity. Auditoria independente: Claude Code. Base: M-03.1C e commit local 8c5fe5d (ADR-0027). Portão de saída: aprovação visual de Samuel da base R3F. Não autoriza a F3. Todo site/página: pt-BR e assinatura 'Design e desenvolvimento por S. Tarif'.",
+  "preflightCategories": [
+    "fizzi",
+    "governanca"
+  ],
+  "relatedErrors": [],
+  "approvalIds": [
+    "APR-0011",
+    "APR-0012"
+  ],
+  "humanReview": {
+    "status": "REGISTRADA",
+    "byScope": {
+      "VISUAL": "APROVADO_COM_RESSALVAS"
+    }
+  },
+  "authorization": {
+    "status": "APROVADO",
+    "approvalId": "APR-0011"
+  },
+  "technical": {
+    "completedAt": "2026-12-17T10:22:35-03:00",
+    "summary": "Estabilizacao local do motor Fizzi (premium-react-engine) concluida tecnicamente: GPU fisica 60.3 FPS, ERR-0040 reproduzido e corrigido (#FDE047 restaurado), cloud.png internalizado (0 reqs externas), inventario de licencas completo (Alpino-Variable ITF/Fontshare), pt-BR integral + assinatura verificados (11.1:1 contraste) e todos os testes individuais com PASS. Celular fisico real BLOCKED (ERR-0042)."
+  },
+  "rev": 8,
+  "updatedAt": "2026-12-17T11:04:16-03:00",
+  "updatedBy": "Antigravity",
+  "stateHistory": [
+    {
+      "from": "PLANEJADA",
+      "to": "AUTORIZADA",
+      "at": "2026-12-17T09:20:53-03:00",
+      "by": "Claude Code",
+      "note": "Autorização de início APR-0011 (Samuel, PRM-0013). Execução pelo Antigravity em nova sessão; Claude Code não executa a F1."
+    },
+    {
+      "from": "AUTORIZADA",
+      "to": "EM_EXECUCAO",
+      "at": "2026-12-17T09:33:16-03:00",
+      "by": "Antigravity",
+      "note": "início da execução"
+    },
+    {
+      "from": "EM_EXECUCAO",
+      "to": "CONCLUIDA_TECNICAMENTE",
+      "at": "2026-12-17T10:22:35-03:00",
+      "by": "Antigravity",
+      "note": "Estabilizacao local do motor Fizzi (premium-react-engine) concluida tecnicamente: GPU fisica 60.3 FPS, ERR-0040 reproduzido e corrigido (#FDE047 restaurado), cloud.png internalizado (0 reqs externas), inventario de licencas completo (Alpino-Variable ITF/Fontshare), pt-BR integral + assinatura verificados (11.1:1 contraste) e todos os testes individuais com PASS. Celular fisico real BLOCKED (ERR-0042)."
+    },
+    {
+      "from": "CONCLUIDA_TECNICAMENTE",
+      "to": "AGUARDANDO_REVISAO_HUMANA",
+      "at": "2026-12-17T10:22:35-03:00",
+      "by": "Antigravity",
+      "note": "aguardando revisão humana obrigatória"
+    }
+  ]
+}

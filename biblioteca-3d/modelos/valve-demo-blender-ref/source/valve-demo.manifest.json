@@ -1,0 +1,22 @@
+{
+  "modelId": "valve-demo",
+  "demonstrativeOnly": true,
+  "certifiedStandard": null,
+  "disclaimer": "Equipamento industrial conceitual demonstrativo desenvolvido exclusivamente para prova de conceito CAD-to-Web, montagem animada e VFX. Sem certificação dimensional, de pressão ou normativa.",
+  "partCount": 9,
+  "parts": [
+    "Valve_BodyCore",
+    "Valve_CutawayCap",
+    "Valve_InletFlange",
+    "Valve_OutletFlange",
+    "Valve_SeatSeal",
+    "Valve_ControlBall",
+    "Valve_BonnetGland",
+    "Valve_ControlStem",
+    "Valve_ActuatorWheel"
+  ],
+  "glbBytes": 960464,
+  "blendPath": "biblioteca-3d/modelos/valve-demo/source/valve-demo.blend",
+  "glbPath": "biblioteca-3d/modelos/valve-demo/web/valve-demo.glb",
+  "publicGlbPath": "premium-web-lab/public/models/valve-demo.glb"
+}

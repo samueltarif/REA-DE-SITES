@@ -1,0 +1,29 @@
+{
+  "id": "M-F5",
+  "title": "F5 - Site 02 S. Tarif Industrial completo",
+  "order": 5.01,
+  "state": "PLANEJADA",
+  "objective": "Site /industrial em E1 coreografia, E2 arte e conteúdo, E3 robustez, conforme planos-futuros/SITE-02-S-TARIF-INDUSTRIAL.md",
+  "sourceLevel": "PLANEJAMENTO",
+  "agents": [],
+  "historical": false,
+  "dependencies": [
+    "M-F2"
+  ],
+  "evidence": [],
+  "conflicts": [],
+  "notes": "",
+  "preflightCategories": [],
+  "relatedErrors": [],
+  "approvalIds": [],
+  "humanReview": {
+    "status": "NAO_APLICAVEL"
+  },
+  "authorization": {
+    "status": "NAO_AUTORIZADA"
+  },
+  "technical": {},
+  "rev": 1,
+  "updatedAt": "2026-12-22T07:54:58-03:00",
+  "updatedBy": "Claude Code"
+}

@@ -1,0 +1,55 @@
+{
+  "descricao": "Intenção de materiais extraída da cena Blender valve-demo.blend.",
+  "match": {},
+  "source": "D:\\REA SITES\\docs\\auditoria-claude-03-1b\\dados\\blender-valve-demo.json",
+  "materials": {
+    "Mat_Inox_Escovado": {
+      "source": "blender-valve-demo.json (Blender 5.3.1)",
+      "expectedBaseColor": "#ced3d8",
+      "metallicRange": [
+        0.95,
+        1
+      ]
+    },
+    "Mat_Inox_Polido": {
+      "source": "blender-valve-demo.json (Blender 5.3.1)",
+      "expectedBaseColor": "#e2e5ea",
+      "metallicRange": [
+        0.95,
+        1
+      ]
+    },
+    "Mat_Valve_CastBronze": {
+      "source": "blender-valve-demo.json (Blender 5.3.1)",
+      "expectedBaseColor": "#b8a07e",
+      "metallicRange": [
+        0.87,
+        0.97
+      ]
+    },
+    "Mat_Valve_Elastomer": {
+      "source": "blender-valve-demo.json (Blender 5.3.1)",
+      "expectedBaseColor": "#383c42",
+      "metallicRange": [
+        0,
+        0.05
+      ]
+    },
+    "Mat_Valve_GripRubber": {
+      "source": "blender-valve-demo.json (Blender 5.3.1)",
+      "expectedBaseColor": "#652b27",
+      "metallicRange": [
+        0,
+        0.05
+      ]
+    },
+    "Mat_Valve_MachinedBrass": {
+      "source": "blender-valve-demo.json (Blender 5.3.1)",
+      "expectedBaseColor": "#dfc58e",
+      "metallicRange": [
+        0.95,
+        1
+      ]
+    }
+  }
+}

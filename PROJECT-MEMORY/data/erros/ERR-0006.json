@@ -1,0 +1,65 @@
+{
+  "subcategory": null,
+  "tags": [
+    "pbr",
+    "roughness",
+    "materiais"
+  ],
+  "discoveredAt": "2026-12-16",
+  "originMission": null,
+  "identifiedInMission": "M-03",
+  "discoveredBy": null,
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": "No laboratório: override de material; nos GLBs: roughness 0 vindo de ERR-0001.",
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": "Fase A da M-03: Borracha Técnica R=0,88 no /lab/geometry. GLBs dependem de ERR-0001.",
+  "fixedAt": null,
+  "fixedBy": null,
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": "REG-0001",
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [
+    "ERR-0001"
+  ],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-16T18:30:00-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial a partir da documentação histórica"
+    }
+  ],
+  "fixEvidence": [
+    "docs/missao-03-assembly-vfx/00-RESUMO-EXECUTIVO.md"
+  ],
+  "sourceLevel": "RELATORIO",
+  "id": "ERR-0006",
+  "title": "Borracha com aparência metálica",
+  "category": "materiais",
+  "classification": "DEFEITO",
+  "status": "PARCIALMENTE_CORRIGIDO",
+  "severity": "P1",
+  "symptoms": "Borracha refletindo como metal.",
+  "evidence": [
+    "docs/missao-03-assembly-vfx/00-RESUMO-EXECUTIVO.md",
+    "docs/auditoria-claude-03-1b/08-CAUSAS-RAIZ.md"
+  ],
+  "samuelItems": [
+    8
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:44-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "CKP-0025",
+  "mission": "M-F1",
+  "agent": "Claude Code",
+  "at": "2026-12-17T10:48:11-03:00",
+  "kind": "MANUAL",
+  "step": "Memoria atualizada (PRM-0014, ERR-0054..0060, ADR-0030/0031 PROPOSTA, F3 vitaminas, Figma 3 niveis, relatorio)",
+  "done": [],
+  "pending": [],
+  "tests": [],
+  "resumePoint": "Rodar build, validate, testes da memoria, backup, captura do dashboard e entregar relatorio",
+  "notes": "",
+  "activeWork": [
+    "WRK-0008"
+  ],
+  "memoryRevision": 168,
+  "dataHash": "39547d8adb1e6197",
+  "files": [
+    {
+      "path": "docs/auditoria-f1-claude-code/",
+      "exists": true,
+      "kind": "dir",
+      "files": 6,
+      "sha256": "014e03b48ec205930340b723c50902d762e7077994c3b5521492302d54fb3558"
+    },
+    {
+      "path": "PROJECT-MEMORY/data/project.json",
+      "exists": true,
+      "kind": "file",
+      "bytes": 38865,
+      "sha256": "c65bbfb8b8495e521cd909856a9df67e916159219ae36a357e15fc8c27cb21e8"
+    },
+    {
+      "path": "PROJECT-MEMORY/planos-futuros/F3-VITAMINAS-EM-GOMAS.md",
+      "exists": true,
+      "kind": "file",
+      "bytes": 3789,
+      "sha256": "5d83a7bc4bd42e68fc064b1af75bf8fec3bebeedecdbdfc580bcfc674c0d40ff"
+    },
+    {
+      "path": "PROJECT-MEMORY/05-FERRAMENTAS-E-MCPS.md",
+      "exists": true,
+      "kind": "file",
+      "bytes": 3991,
+      "sha256": "421ae0934cd507ce7b0118227576a871f749414768bfb0abba0629291b445a15"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T10:48:11-03:00",
+  "updatedBy": "Claude Code"
+}

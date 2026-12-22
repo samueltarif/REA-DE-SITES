@@ -1,0 +1,23 @@
+{
+  "id": "WRK-0005",
+  "agent": "Claude Code",
+  "mission": "M-00.1B",
+  "startedAt": "2026-12-17T08:58:20-03:00",
+  "authorizedPaths": [
+    "PROJECT-MEMORY/",
+    "skills/project-continuity/",
+    "docs/missao-00-1b-aprovacoes-requisitos-universais/",
+    "AGENTS.md",
+    "CLAUDE.md",
+    "ferramentas/verificar-requisitos-site/",
+    "premium-react-engine/.gitignore",
+    "premium-react-engine/.git"
+  ],
+  "responsibilities": "Memória, requisitos universais, verificações preventivas e commit local inicial",
+  "dependencies": [],
+  "status": "ATIVO",
+  "source": "registrado pela CLI",
+  "rev": 1,
+  "updatedAt": "2026-12-17T08:58:20-03:00",
+  "updatedBy": "Claude Code"
+}

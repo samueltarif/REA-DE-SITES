@@ -1,0 +1,59 @@
+{
+  "url": "http://127.0.0.1:3135/lab/vitaminas",
+  "consoleErrors": [],
+  "pageErrors": [],
+  "viewports": {
+    "1440x900": {
+      "sample1": {
+        "fps": "48 FPS",
+        "draws": "193",
+        "tris": "152.924",
+        "renderer": "GPU: ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11) · 20.7 ms · DPR 1.00"
+      },
+      "sample2": {
+        "fps": "37 FPS",
+        "draws": "193",
+        "tris": "152.924",
+        "renderer": "GPU: ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11) · 27.1 ms · DPR 1.00"
+      }
+    },
+    "1920x1080": {
+      "fps": "58 FPS",
+      "draws": "193",
+      "tris": "152.924",
+      "renderer": "GPU: ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11) · 17.4 ms · DPR 1.00"
+    },
+    "1366x768": {
+      "fps": "54 FPS",
+      "draws": "193",
+      "tris": "152.924",
+      "renderer": "GPU: ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11) · 18.7 ms · DPR 1.00"
+    },
+    "768x1024": {
+      "fps": "58 FPS",
+      "draws": "193",
+      "tris": "152.924",
+      "renderer": "GPU: ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11) · 17.3 ms · DPR 1.00"
+    },
+    "390x844": {
+      "fps": "60 FPS",
+      "draws": "127",
+      "tris": "107.424",
+      "renderer": "GPU: ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11) · 16.6 ms · DPR 1.00"
+    },
+    "360x800": {
+      "fps": "60 FPS",
+      "draws": "127",
+      "tris": "107.424",
+      "renderer": "GPU: ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11) · 16.7 ms · DPR 1.00"
+    }
+  },
+  "demoStages": [
+    "24%",
+    "48%",
+    "89%",
+    "99%"
+  ],
+  "loadMs": 18209,
+  "adr0025": "{\n  \"url\": \"http://127.0.0.1:3135/lab/vitaminas\",\n  \"status\": \"PASS\",\n  \"resultados\": [\n    {\n      \"viewport\": \"computador\",\n      \"requisito\": \"REQ-IDI-02\",\n      \"status\": \"PASS\",\n      \"detalhe\": \"lang=\\\"pt-BR\\\"\"\n    },\n    {\n      \"viewport\": \"computador\",\n      \"requisito\": \"REQ-ASS-02\",\n      \"status\": \"PASS\",\n      \"detalhe\": \"dentro do rodapé\"\n    },\n    {\n      \"viewport\": \"computador\",\n      \"requisito\": \"REQ-ASS-03\",\n      \"status\": \"PASS\",\n      \"detalhe\": \"visível=true, na tela após rolar=true\"\n    },\n    {\n      \"viewport\": \"computador\",\n      \"requisito\": \"REQ-ASS-04\",\n      \"status\": \"PASS\",\n      \"detalhe\": \"fonte 12px, opacidade 1\"\n    },\n    {\n      \"viewport\": \"computador\",\n      \"requisito\": \"REQ-ASS-04\",\n      \"status\": \"PASS\",\n      \"detalhe\": \"contraste 15.49:1 (mínimo 4.5:1)\"\n    },\n    {\n      \"viewport\": \"celular\",\n      \"requisito\": \"REQ-IDI-02\",\n      \"status\": \"PASS\",\n      \"detalhe\": \"lang=\\\"pt-BR\\\"\"\n    },\n    {\n      \"viewport\": \"celular\",\n      \"requisito\": \"REQ-ASS-02\",\n      \"status\": \"PASS\",\n      \"detalhe\": \"dentro do rodapé\"\n    },\n    {\n      \"viewport\": \"celular\",\n      \"requisito\": \"REQ-ASS-03\",\n      \"status\": \"PASS\",\n      \"detalhe\": \"visível=true, na tela após rolar=true\"\n    },\n    {\n      \"viewport\": \"celular\",\n      \"requisito\": \"REQ-ASS-04\",\n      \"status\": \"PASS\",\n      \"detalhe\": \"fonte 11px, opacidade 1\"\n    },\n    {\n      \"viewport\": \"celular\",\n      \"requisito\": \"REQ-ASS-04\",\n      \"status\": \"PASS\",\n      \"detalhe\": \"contraste 15.49:1 (mínimo 4.5:1)\"\n    }\n  ]\n}\n"
+}

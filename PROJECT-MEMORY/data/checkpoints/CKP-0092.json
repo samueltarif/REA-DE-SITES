@@ -1,0 +1,30 @@
+{
+  "id": "CKP-0092",
+  "mission": "M-F4.1",
+  "agent": "Claude Code",
+  "at": "2026-12-21T12:59:18-03:00",
+  "kind": "MANUAL",
+  "step": "0/7 registro, APR-0042 e backup pre-M-F4.1 (SHA256 verificado)",
+  "done": [],
+  "pending": [],
+  "tests": [],
+  "resumePoint": "iniciar auditoria inicial do /lab/criogenico",
+  "notes": "",
+  "activeWork": [
+    "WRK-0025"
+  ],
+  "memoryRevision": 491,
+  "dataHash": "aa84b3d4a3137c45",
+  "files": [
+    {
+      "path": "backups-codigo/pre-M-F4.1-20261221/SHA256SUMS.txt",
+      "exists": true,
+      "kind": "file",
+      "bytes": 197,
+      "sha256": "e75e893d25f436036338194d37c4a30e287234832fe8e42ee4f3d9dfd4540130"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-21T12:59:18-03:00",
+  "updatedBy": "Claude Code"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "CKP-0096",
+  "mission": "M-F4.2",
+  "agent": "Claude Code",
+  "at": "2026-12-21T15:39:38-03:00",
+  "kind": "MANUAL",
+  "step": "0/8 registro APR-0043, WRK-0026, backup pre-M-F4.2 (91 arquivos, SHA256 ok), referência salva",
+  "done": [],
+  "pending": [],
+  "tests": [],
+  "resumePoint": "ler código do gelo (frostGlsl, cryogenicShader, frostShell, frostCrystals) e planejar nova geada",
+  "notes": "",
+  "activeWork": [
+    "WRK-0026"
+  ],
+  "memoryRevision": 515,
+  "dataHash": "946c6ac2fc3d3c68",
+  "files": [],
+  "rev": 1,
+  "updatedAt": "2026-12-21T15:39:38-03:00",
+  "updatedBy": "Claude Code"
+}

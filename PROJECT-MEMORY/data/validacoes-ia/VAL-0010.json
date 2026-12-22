@@ -1,0 +1,16 @@
+{
+  "id": "VAL-0010",
+  "mission": "M-F3.4A",
+  "agent": "Claude Code",
+  "date": "2026-12-18T11:15:12-03:00",
+  "result": "PARCIAL",
+  "evidence": [
+    "docs/missao-f3-4a-correcoes/00-RELATORIO-M-F3.4A.md",
+    "docs/missao-f3-4a-correcoes/medicoes/regressao-resumo.json"
+  ],
+  "summary": "Autovalidacao (nao independente): P0 ERR-0066/0067 e P1 0068/0069/0070/0071/0076 corrigidos com regressao PASS em 6 resolucoes; 0072/0073/0075 parciais; 0074 aberto (sem commit autorizado). Aguarda revisao de Samuel.",
+  "isHumanApproval": false,
+  "rev": 1,
+  "updatedAt": "2026-12-18T11:15:12-03:00",
+  "updatedBy": "Claude Code"
+}

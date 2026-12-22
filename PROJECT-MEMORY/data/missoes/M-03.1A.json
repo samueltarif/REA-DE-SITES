@@ -1,0 +1,45 @@
+{
+  "id": "M-03.1A",
+  "title": "Pesquisa autônoma de recursos gratuitos, biblioteca PBR, HDRIs e experimentos",
+  "order": 3.1,
+  "state": "AGUARDANDO_REVISAO_HUMANA",
+  "objective": "Pesquisar, adquirir (R$ 0,00) e catalogar recursos 3D e testar Cycles vs WebGL2.",
+  "agents": [
+    "Antigravity"
+  ],
+  "sourceLevel": "RELATORIO",
+  "historical": true,
+  "dependencies": [],
+  "evidence": [
+    "docs/missao-03-1a-asset-research/00-RESUMO-EXECUTIVO.md"
+  ],
+  "technical": {
+    "completedAt": "2026-12-16",
+    "summary": "45 ativos SHA-256 (33 CC0 comercial, 12 somente estudo); 3 experimentos; skill 3d-asset-research.",
+    "source": "declarado em relatório técnico (não é aprovação humana)"
+  },
+  "humanReview": {
+    "status": "NAO_REGISTRADA",
+    "note": "Nenhum registro de aprovação explícita de Samuel foi localizado."
+  },
+  "authorization": {
+    "status": "NAO_REGISTRADA",
+    "note": "Missão anterior à memória; texto do prompt original indisponível."
+  },
+  "conflicts": [],
+  "notes": "",
+  "preflightCategories": [
+    "licenciamento",
+    "pbr",
+    "materiais",
+    "cad"
+  ],
+  "relatedErrors": [
+    "ERR-0007",
+    "ERR-0031"
+  ],
+  "approvalIds": [],
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:43-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

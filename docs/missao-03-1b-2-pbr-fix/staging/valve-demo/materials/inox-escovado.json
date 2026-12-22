@@ -1,0 +1,27 @@
+{
+  "id": "Mat_Inox_Escovado",
+  "label": "Aço Inox Escovado",
+  "baseColorLinear": [
+    0.56,
+    0.59,
+    0.64
+  ],
+  "metallic": 1.0,
+  "roughnessRange": [
+    0.2,
+    0.42
+  ],
+  "anisotropicBlender": 0.65,
+  "normalStrength": 0.42,
+  "gltfDirectProperties": [
+    "baseColorFactor",
+    "metallicFactor",
+    "roughnessTexture",
+    "normalTexture"
+  ],
+  "webReproduction": [
+    "anisotropy",
+    "envMapIntensity",
+    "PMREM"
+  ]
+}

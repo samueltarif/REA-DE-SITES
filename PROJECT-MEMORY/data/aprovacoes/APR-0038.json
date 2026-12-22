@@ -1,0 +1,18 @@
+{
+  "id": "APR-0038",
+  "mission": "M-F3.9",
+  "scope": "INICIO",
+  "decision": "APROVADO",
+  "planVersion": null,
+  "date": "2026-12-21T09:11:09-03:00",
+  "approver": "Samuel Tarif",
+  "approvedScope": "",
+  "evidence": "Samuel Tarif (2026-12-21): execucao conjunta das etapas F3.8 e F3.9 autorizada.",
+  "caveats": "",
+  "pendingRequirements": "",
+  "recordedBy": "Antigravity",
+  "trustNote": "Registro local sem autenticação: válido somente com evidência rastreável da manifestação explícita de Samuel Tarif. Silêncio não é aprovação.",
+  "rev": 1,
+  "updatedAt": "2026-12-21T09:11:09-03:00",
+  "updatedBy": "Antigravity"
+}

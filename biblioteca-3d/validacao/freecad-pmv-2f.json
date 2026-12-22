@@ -1,0 +1,32 @@
+{
+  "sourceStep": "biblioteca-3d/modelos/fabricantes/generant-pmv-2f/PMV-2F.step",
+  "freecadVersion": "26.3.0",
+  "solidCount": 1,
+  "shellCount": 1,
+  "faceCount": 543,
+  "isValid": true,
+  "hasSeparateSolids": false,
+  "internalPartsNote": "Envelope único / subconjunto fundido (1 sólido no STEP; sem peças internas separadas)",
+  "globalBoundsMm": {
+    "width": 41.275,
+    "depth": 54.535,
+    "height": 19.431
+  },
+  "totalVolumeMm3": 13953.869,
+  "solids": [
+    {
+      "index": 1,
+      "volumeMm3": 13953.869,
+      "faces": 543,
+      "edges": 1311,
+      "isValid": true,
+      "boundsMm": {
+        "width": 41.275,
+        "depth": 54.535,
+        "height": 19.431
+      },
+      "meshObj": "biblioteca-3d/modelos/experimentais/cad-pmv-2f/meshes/pmv-2f_solid_01.obj",
+      "facets": 114344
+    }
+  ]
+}

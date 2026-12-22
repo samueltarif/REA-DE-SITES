@@ -1,0 +1,46 @@
+{
+  "id": "CKP-0045",
+  "mission": "M-F3.2",
+  "agent": "Antigravity",
+  "at": "2026-12-17T14:40:15-03:00",
+  "kind": "MANUAL",
+  "step": "M-F3.2 encerrada tecnicamente (8 renders, galeria HTML embutida, ZIP portatil, pivos 3D, memoria validada e backup)",
+  "done": [
+    "Ajustes prioritarios 4.1-4.5, identidades A e B SVG/PNG, rig_hierarquia.py, f3_2_identidade_A/B_mestre.blend, renders 01..08, galeria.html embutida, ZIP portatil, VAL-0006, ERR-0063, ADR-0035"
+  ],
+  "pending": [
+    "Revisao visual humana de Samuel (M-F3.2), escolha A ou B, eventual autorizacao da F3.3 e backlog dos 9 refinamentos apos 1a versao funcional"
+  ],
+  "tests": [],
+  "resumePoint": "Aguardar revisao visual de Samuel em docs/missao-f3-2-identidade-embalagem/galeria.html para escolher Identidade A ou B e decidir autorizacao da F3.3 (modelagem tridimensional do frasco para WebGL).",
+  "notes": "",
+  "activeWork": [],
+  "memoryRevision": 268,
+  "dataHash": "c2fb68131cbfb683",
+  "files": [
+    {
+      "path": "docs/missao-f3-2-identidade-embalagem/galeria.html",
+      "exists": true,
+      "kind": "file",
+      "bytes": 16108958,
+      "sha256": "cdf1b2eeef76b3da2d042a1a68edf9f582c1c4afd518d214fd09aa9641742d77"
+    },
+    {
+      "path": "docs/missao-f3-2-identidade-embalagem/00-RESUMO-EXECUTIVO.md",
+      "exists": true,
+      "kind": "file",
+      "bytes": 3839,
+      "sha256": "9b9955bb50bc1ecff3c4de08d11603b565504beba422cb51dd3774898c56d55a"
+    },
+    {
+      "path": "experimentos-3d/f3-1a-realismo/blend/f3_2_identidade_A_mestre.blend",
+      "exists": true,
+      "kind": "file",
+      "bytes": 789909,
+      "sha256": "db7bf78016cc41e4f4b3387bf9bc5a03d74d4e50c39d420fff1f62ca6ecc9b47"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T14:40:15-03:00",
+  "updatedBy": "Antigravity"
+}

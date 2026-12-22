@@ -1,0 +1,228 @@
+{
+  "url": "http://127.0.0.1:3148/vitaminas",
+  "viewports": [
+    {
+      "name": "1920x1080",
+      "w": 1920,
+      "h": 1080,
+      "mob": false,
+      "errors": [],
+      "domAudit": {
+        "lang": "pt-BR",
+        "horizontalOverflow": false,
+        "scrollWidth": 1920,
+        "clientWidth": 1920,
+        "signatureText": "Design e desenvolvimento por S. Tarif",
+        "signatureHeight": 21,
+        "footerBgCssVar": "#baa8d7",
+        "probe": {
+          "s": 8.285974243459751,
+          "target": 8.286111111111111,
+          "t": 1,
+          "dist": 5.9,
+          "shiftX": 0,
+          "frames": 372,
+          "intro": 1,
+          "kick": 0
+        }
+      },
+      "stats": {}
+    },
+    {
+      "name": "1440x900",
+      "w": 1440,
+      "h": 900,
+      "mob": false,
+      "errors": [],
+      "domAudit": {
+        "lang": "pt-BR",
+        "horizontalOverflow": false,
+        "scrollWidth": 1440,
+        "clientWidth": 1440,
+        "signatureText": "Design e desenvolvimento por S. Tarif",
+        "signatureHeight": 21,
+        "footerBgCssVar": "#a590c9",
+        "probe": {
+          "s": 8.343035666966383,
+          "target": 8.343333333333334,
+          "t": 1,
+          "dist": 5.9,
+          "shiftX": 0,
+          "frames": 747,
+          "intro": 1,
+          "kick": 0
+        }
+      },
+      "stats": {
+        "slowDown": {
+          "frames": 184,
+          "medianMs": 33.4,
+          "p99Ms": 83.2,
+          "fpsMedian": 29.9,
+          "over33": 66,
+          "over50": 20
+        },
+        "fastUp": {
+          "frames": 46,
+          "medianMs": 33.4,
+          "p99Ms": 50.1,
+          "fpsMedian": 29.9,
+          "over33": 25,
+          "over50": 3
+        },
+        "scrollYAtTop": 0,
+        "navSaborS": 2.55,
+        "navKitsS": 4.87
+      }
+    },
+    {
+      "name": "1366x768",
+      "w": 1366,
+      "h": 768,
+      "mob": false,
+      "errors": [],
+      "domAudit": {
+        "lang": "pt-BR",
+        "horizontalOverflow": false,
+        "scrollWidth": 1366,
+        "clientWidth": 1366,
+        "signatureText": "Design e desenvolvimento por S. Tarif",
+        "signatureHeight": 21,
+        "footerBgCssVar": "#977fc0",
+        "probe": {
+          "s": 8.39992442980707,
+          "target": 8.400838216145834,
+          "t": 1,
+          "dist": 5.9,
+          "shiftX": 0,
+          "frames": 316,
+          "intro": 1,
+          "kick": 0
+        }
+      },
+      "stats": {}
+    },
+    {
+      "name": "768x1024",
+      "w": 768,
+      "h": 1024,
+      "mob": true,
+      "errors": [],
+      "domAudit": {
+        "lang": "pt-BR",
+        "horizontalOverflow": false,
+        "scrollWidth": 768,
+        "clientWidth": 768,
+        "signatureText": "Design e desenvolvimento por S. Tarif",
+        "signatureHeight": 21,
+        "footerBgCssVar": "#947abd",
+        "probe": {
+          "s": 8.423670238594601,
+          "target": 8.426223754882812,
+          "t": 1,
+          "dist": 8.732000000000001,
+          "shiftX": 0,
+          "frames": 300,
+          "intro": 1,
+          "kick": 0
+        }
+      },
+      "stats": {}
+    },
+    {
+      "name": "390x844",
+      "w": 390,
+      "h": 844,
+      "mob": true,
+      "errors": [],
+      "domAudit": {
+        "lang": "pt-BR",
+        "horizontalOverflow": false,
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "signatureText": "Design e desenvolvimento por S. Tarif",
+        "signatureHeight": 21,
+        "footerBgCssVar": "#9177bc",
+        "probe": {
+          "s": 8.446594513857377,
+          "target": 8.45547615521327,
+          "t": 1,
+          "dist": 8.732000000000001,
+          "shiftX": 0,
+          "frames": 903,
+          "intro": 1,
+          "kick": 0
+        }
+      },
+      "stats": {
+        "slowDown": {
+          "frames": 391,
+          "medianMs": 16.7,
+          "p99Ms": 33.4,
+          "fpsMedian": 59.9,
+          "over33": 6,
+          "over50": 1
+        },
+        "fastUp": {
+          "frames": 89,
+          "medianMs": 16.7,
+          "p99Ms": 33.4,
+          "fpsMedian": 59.9,
+          "over33": 0,
+          "over50": 0
+        },
+        "scrollYAtTop": 0
+      }
+    },
+    {
+      "name": "360x800",
+      "w": 360,
+      "h": 800,
+      "mob": true,
+      "errors": [],
+      "domAudit": {
+        "lang": "pt-BR",
+        "horizontalOverflow": false,
+        "scrollWidth": 360,
+        "clientWidth": 360,
+        "signatureText": "Design e desenvolvimento por S. Tarif",
+        "signatureHeight": 21,
+        "footerBgCssVar": "#947bbe",
+        "probe": {
+          "s": 8.418240132057333,
+          "target": 8.4251171875,
+          "t": 1,
+          "dist": 8.732000000000001,
+          "shiftX": 0,
+          "frames": 332,
+          "intro": 1,
+          "kick": 0
+        }
+      },
+      "stats": {}
+    }
+  ],
+  "videos": {
+    "desktop": {
+      "file": "D:\\REA SITES\\docs\\missao-f3-7a-transicoes-auditoria\\videos\\navegacao-desktop-f3-7a.webm",
+      "sizeKB": 8530.9
+    },
+    "mobile": {
+      "file": "D:\\REA SITES\\docs\\missao-f3-7a-transicoes-auditoria\\videos\\navegacao-mobile-f3-7a.webm",
+      "sizeKB": 2695
+    }
+  },
+  "reducedMotion": {
+    "prefersReduced": true,
+    "probe": {
+      "s": 0,
+      "target": 0,
+      "t": 0,
+      "dist": 4.45,
+      "shiftX": 0.17,
+      "frames": 119,
+      "intro": 1,
+      "kick": 0
+    }
+  }
+}

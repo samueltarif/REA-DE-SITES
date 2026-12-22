@@ -1,0 +1,37 @@
+{
+  "file": "biblioteca-3d/modelos/fabricantes/generant-crv-500b/CRV-500B.glb",
+  "blenderVersion": "5.3.1",
+  "meshCount": 1,
+  "materialCount": 1,
+  "imageCount": 0,
+  "missingImages": [],
+  "totalVertices": 6384,
+  "totalTriangles": 6154,
+  "nonManifoldEdges": 6022,
+  "allMeshesHaveUv": false,
+  "boundsM": {
+    "width": 0.0635,
+    "depth": 0.0247,
+    "height": 0.0222
+  },
+  "webglCostEstimate": "BAIXO",
+  "suitableForCutaway": false,
+  "parts": [
+    {
+      "name": "CRV-500",
+      "parent": null,
+      "locationM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 6384,
+      "triangles": 6154,
+      "hasUv": false,
+      "nonManifoldEdges": 6022,
+      "materials": [
+        "mat_0"
+      ]
+    }
+  ]
+}

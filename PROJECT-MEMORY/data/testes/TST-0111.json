@@ -1,0 +1,12 @@
+{
+  "id": "TST-0111",
+  "title": "Verificador em execução: lang, assinatura no rodapé visível e legível em desktop e celular",
+  "status": "EXISTENTE",
+  "command": "node \"D:\\REA SITES\\ferramentas\\verificar-requisitos-site\\verificar_execucao.mjs\" <url-local>",
+  "errors": [],
+  "evidence": "docs/missao-00-1b-aprovacoes-requisitos-universais/",
+  "notes": "M-00.1B (PRM-0012 §3)",
+  "rev": 1,
+  "updatedAt": "2026-12-17T09:02:32-03:00",
+  "updatedBy": "Claude Code"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "CKP-0034",
+  "mission": "M-F3.1A",
+  "agent": "Antigravity",
+  "at": "2026-12-17T12:16:04-03:00",
+  "kind": "AUTO_WORK_START",
+  "step": "escopo WRK-0012 declarado",
+  "done": [],
+  "pending": [],
+  "tests": [],
+  "resumePoint": "seguir o plano da missão; registrar checkpoint a cada etapa concluída",
+  "notes": "",
+  "activeWork": [
+    "WRK-0012"
+  ],
+  "memoryRevision": 225,
+  "dataHash": "457803670c1304e5",
+  "files": [],
+  "rev": 1,
+  "updatedAt": "2026-12-17T12:16:04-03:00",
+  "updatedBy": "Antigravity"
+}

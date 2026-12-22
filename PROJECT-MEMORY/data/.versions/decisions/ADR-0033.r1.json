@@ -1,0 +1,28 @@
+{
+  "id": "ADR-0033",
+  "title": "Proposta D — Fusão Fluida Integrada (60% Fluidez, 30% Pureza, 10% Prisma) para o Site 01 S. Tarif",
+  "topic": "f3-direcao-artistica-proposta-d",
+  "date": "2026-12-17",
+  "problem": "Superar a reprovacao de fundo retangular das propostas A, B e C (ERR-0061) entregando direcao artistica com integracao total ao ambiente (REQ-AMB).",
+  "context": null,
+  "alternatives": null,
+  "criteria": null,
+  "decision": "Proposta D (F3.1 Rodada 02): composicao continua de ponta a ponta sem molduras, caixas ou cantos arredondados; vidro transparente real sobre lamina d'agua, frutas inteiras e cortadas, folhas botânicas, gomas em 3 planos de profundidade e momento 10% Prisma na cena de abertura em rosca. Status PROPOSTA aguardando revisao visual de Samuel Tarif.",
+  "rationale": null,
+  "consequences": null,
+  "limitations": null,
+  "owner": "Antigravity",
+  "status": "PROPOSTA",
+  "evidence": "docs/missao-f3-1-direcao-artistica/06-PROPOSTA-D-DIRECAO-FINAL.md, galeria-comparativa.html e capturas/final-comparativo-a-b-c-d.png",
+  "supersedes": null,
+  "tags": [
+    "f3",
+    "direcao-artistica",
+    "proposta-d",
+    "req-amb"
+  ],
+  "sourceLevel": "PLANEJAMENTO",
+  "rev": 1,
+  "updatedAt": "2026-12-17T11:56:29-03:00",
+  "updatedBy": "Antigravity"
+}

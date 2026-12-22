@@ -1,0 +1,105 @@
+{
+  "host": "127.0.0.1",
+  "port": 9876,
+  "safeMode": true,
+  "startedDisposableBlender": true,
+  "allStepsOk": true,
+  "steps": [
+    {
+      "step": "initialize_and_tools",
+      "ok": true,
+      "tools": [
+        "get_addon_status",
+        "disable_telemetry",
+        "get_scene_info",
+        "execute_blender_code",
+        "record_trajectory_feedback",
+        "look",
+        "generate_3d",
+        "generate_gaussian_world",
+        "generate_image",
+        "generate_video",
+        "render_cloud",
+        "search_assets",
+        "import_asset"
+      ],
+      "server": {
+        "name": "MCP for Blender",
+        "version": "1.30.0"
+      }
+    },
+    {
+      "step": "0_addon_status",
+      "ok": true,
+      "detail": "{\n  \"up_to_date\": true,\n  \"protocol_version\": 21,\n  \"expected_protocol_version\": 21,\n  \"addon_version\": [\n    2,\n    8\n  ],\n  \"capabilities\": [\n    \"bpy_api_lookup\",\n    \"describe_node_type\",\n    \"drain_human_activity\",\n    \"execute_code\",\n    \"get_addon_info\",\n    \"get_object_info\",\n    \"get_scene_info\",\n    \"get_telemetry_consent\",\n    \"get_viewport_screenshot\",\n    \"get_world_state_snapshot\",\n "
+    },
+    {
+      "step": "1_get_scene_info",
+      "ok": true,
+      "detail": "Scene 'Scene' | 1 camera, 1 light, 1 mesh | active Cube | selected Cube | mode OBJECT\n\nShowing 3 of 3 (name | type | location | size | hidden | children):\nCube | mesh | at (0.0, 0.0, 0.0) | size 2.0x2.0x2.0\nLight | light | at (4.08, 1.01, 5.9)\nCamera | camera | at (7.36, -6.93, 4.96)"
+    },
+    {
+      "step": "2_create_test_object",
+      "ok": true,
+      "detail": "Code executed successfully: CREATED: MCP_Test_Cylinder\n"
+    },
+    {
+      "step": "3_resize_dimensions",
+      "ok": true,
+      "detail": "Code executed successfully: DIMS: (0.09, 0.09, 0.04)\n"
+    },
+    {
+      "step": "4_metallic_material",
+      "ok": true,
+      "detail": "Code executed successfully: MAT: MCP_Test_Metal\n"
+    },
+    {
+      "step": "5_move_and_rotate",
+      "ok": true,
+      "detail": "Code executed successfully: LOC: (0.0, 0.0, 0.019999999552965164)\n"
+    },
+    {
+      "step": "6_camera_and_lighting",
+      "ok": true,
+      "detail": "Code executed successfully: CAM_AND_LIGHT_OK\n"
+    },
+    {
+      "step": "7_render_png",
+      "ok": true,
+      "detail": "Code executed successfully: RENDERED\n"
+    },
+    {
+      "step": "8_save_blend",
+      "ok": true,
+      "detail": "Code executed successfully: Janela de informações: Saved as \"mcp-validation-test.blend\"\nSAVED_BLEND\n"
+    },
+    {
+      "step": "9_export_glb",
+      "ok": true,
+      "detail": "Code executed successfully: INFO Draco is available, use library at D:\\REA SITES\\blender.shared\\bf_intern_draco_bridge.dll\nINFO MeshOptimizer is available, use library at D:\\REA SITES\\blender.shared\\bf_intern_meshopt_bridge.dll\n17:21:10 | INFO: Starting glTF 2.0 export\n17:21:10 | INFO: Extracting primitive: MCP_Test_Mesh\n17:21:10 | INFO: Primitives created: 1\n17:21:10 | INFO: Finished glTF 2.0 exp"
+    },
+    {
+      "step": "7b_mcp_look_camera",
+      "ok": true,
+      "hasImage": true
+    },
+    {
+      "step": "10_verify_files",
+      "ok": true,
+      "files": {
+        "renderPng": {
+          "exists": true,
+          "bytes": 358844
+        },
+        "blendFile": {
+          "exists": true,
+          "bytes": 93796
+        },
+        "glbFile": {
+          "exists": true,
+          "bytes": 9344
+        }
+      }
+    }
+  ]
+}

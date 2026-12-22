@@ -1,0 +1,104 @@
+{
+  "$schema": "../schemas/manifest.schema.json",
+  "descricao": "Válvula de produção (página /experience/valvula-pro). Classes físicas declaradas pela especificação do pipeline.",
+  "match": {
+    "paths": [
+      "biblioteca-3d/modelos/valve-demo/web/valve-demo.glb",
+      "premium-web-lab/public/models/valve-demo.glb"
+    ]
+  },
+  "materials": {
+    "Mat_Valve_GripRubber": {
+      "profile": "borracha",
+      "expectedBaseColor": "#652b27",
+      "roughnessRange": [
+        0.64,
+        0.76
+      ],
+      "metallicRange": [
+        0,
+        0.05
+      ],
+      "source": "biblioteca-3d/materiais/metais/valve-materials.json (gerado por valve_materials.py) + inspeção Blender"
+    },
+    "Mat_Valve_Elastomer": {
+      "profile": "borracha",
+      "expectedBaseColor": "#383c42",
+      "roughnessRange": [
+        0.83,
+        0.93
+      ],
+      "metallicRange": [
+        0,
+        0.05
+      ],
+      "source": "biblioteca-3d/materiais/metais/valve-materials.json (gerado por valve_materials.py) + inspeção Blender"
+    },
+    "Mat_Valve_CastBronze": {
+      "profile": "bronze",
+      "expectedBaseColor": "#b8a07e",
+      "roughnessRange": [
+        0.35,
+        0.47
+      ],
+      "metallicRange": [
+        0.87,
+        0.97
+      ],
+      "source": "biblioteca-3d/materiais/metais/valve-materials.json (gerado por valve_materials.py) + inspeção Blender"
+    },
+    "Mat_Valve_MachinedBrass": {
+      "profile": "latao",
+      "expectedBaseColor": "#dfc58e",
+      "roughnessRange": [
+        0.23,
+        0.34
+      ],
+      "metallicRange": [
+        0.95,
+        1
+      ],
+      "source": "biblioteca-3d/materiais/metais/valve-materials.json (gerado por valve_materials.py) + inspeção Blender"
+    },
+    "Mat_Inox_Polido": {
+      "profile": "aco_inox_polido",
+      "expectedBaseColor": "#e2e5ea",
+      "roughnessRange": [
+        0.14,
+        0.22
+      ],
+      "metallicRange": [
+        0.95,
+        1
+      ],
+      "source": "biblioteca-3d/materiais/metais/valve-materials.json (gerado por valve_materials.py) + inspeção Blender"
+    },
+    "Mat_Inox_Escovado": {
+      "profile": "aco_inox_escovado",
+      "expectedBaseColor": "#ced3d8",
+      "roughnessRange": [
+        0.2,
+        0.42
+      ],
+      "metallicRange": [
+        0.95,
+        1
+      ],
+      "source": "biblioteca-3d/materiais/metais/inox-escovado.json + inspeção Blender"
+    }
+  },
+  "budget": {
+    "targetBytes": [
+      6000000,
+      10000000
+    ],
+    "source": "Meta de investigação \"Válvula 6–10 MB\" (missão 03.1B)."
+  },
+  "license": {
+    "declared": {
+      "classificacao": "INTERNO",
+      "origem": "Geometria gerada pelos scripts do workspace (3d-toolchain/scripts/blender/valve_parts_builder.py, valve_materials.py).",
+      "observacao": "Declaração de procedência do manifesto do validador; não catalogado em biblioteca-3d/catalogos. Confirmar com o responsável."
+    }
+  }
+}

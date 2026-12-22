@@ -1,0 +1,45 @@
+{
+  "id": "M-03.1B.6",
+  "title": "Compressão e otimização de modelos",
+  "order": 3.26,
+  "state": "PLANEJADA",
+  "objective": "KTX2/WebP, Meshopt/Draco com decoder, orçamento de tamanho.",
+  "agents": [
+    "Claude Code",
+    "Antigravity"
+  ],
+  "sourceLevel": "PLANEJAMENTO",
+  "dependencies": [
+    "M-03.1B.5"
+  ],
+  "evidence": [],
+  "technical": {},
+  "humanReview": {
+    "status": "NAO_APLICAVEL"
+  },
+  "authorization": {
+    "status": "NAO_AUTORIZADA",
+    "note": "Planejada. Exige revisão do plano com Samuel antes de executar."
+  },
+  "conflicts": [],
+  "notes": "Etapa 4 do plano 03.1B (doc 14 da auditoria).",
+  "preflightCategories": [
+    "otimizacao",
+    "gltf"
+  ],
+  "relatedErrors": [
+    "ERR-0020",
+    "ERR-0021",
+    "ERR-0038"
+  ],
+  "approvalIds": [],
+  "requirementGroups": [],
+  "plan": {
+    "doc": "docs/auditoria-claude-03-1b/14-PLANO-MISSAO-03-1B.md",
+    "version": "1",
+    "versions": []
+  },
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:43-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

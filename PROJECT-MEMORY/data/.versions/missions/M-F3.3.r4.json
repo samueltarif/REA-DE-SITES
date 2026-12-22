@@ -1,0 +1,52 @@
+{
+  "id": "M-F3.3",
+  "title": "F3.3 — Modelagem tridimensional do frasco",
+  "order": 3.43,
+  "state": "EM_EXECUCAO",
+  "objective": "Modelar no Blender o frasco transparente autoral e a tampa com rosca animada (abertura e fechamento), com evidências visuais para revisão de Samuel antes da F3.4.",
+  "sourceLevel": "PLANEJAMENTO",
+  "agents": [],
+  "historical": false,
+  "dependencies": [
+    "M-F3.2"
+  ],
+  "evidence": [
+    "PRM-0019"
+  ],
+  "conflicts": [],
+  "notes": "NÃO autorizada. Exige revisão visual de Samuel após a etapa anterior.",
+  "preflightCategories": [
+    "qualidade"
+  ],
+  "relatedErrors": [],
+  "approvalIds": [
+    "APR-0022"
+  ],
+  "humanReview": {
+    "status": "NAO_APLICAVEL"
+  },
+  "authorization": {
+    "status": "APROVADO",
+    "approvalId": "APR-0022"
+  },
+  "technical": {},
+  "rev": 4,
+  "updatedAt": "2026-12-17T14:49:11-03:00",
+  "updatedBy": "Antigravity",
+  "stateHistory": [
+    {
+      "from": "PLANEJADA",
+      "to": "AUTORIZADA",
+      "at": "2026-12-17T14:49:10-03:00",
+      "by": "Antigravity",
+      "note": "Autorizada por Samuel Tarif (APR-0022 / PRM-0019)."
+    },
+    {
+      "from": "AUTORIZADA",
+      "to": "EM_EXECUCAO",
+      "at": "2026-12-17T14:49:11-03:00",
+      "by": "Antigravity",
+      "note": "início da execução"
+    }
+  ]
+}

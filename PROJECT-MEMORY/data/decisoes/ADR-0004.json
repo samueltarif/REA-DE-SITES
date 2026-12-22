@@ -1,0 +1,26 @@
+{
+  "id": "ADR-0004",
+  "title": "FreeCAD para CAD paramétrico",
+  "topic": "cad",
+  "date": "2026-12-15",
+  "problem": "Como gerar peças industriais com dimensões reais?",
+  "context": null,
+  "alternatives": null,
+  "criteria": null,
+  "decision": "FreeCAD 26.3.0 (freecadcmd) para B-Rep/STEP e tesselação.",
+  "rationale": "Gratuito e paramétrico.",
+  "consequences": null,
+  "limitations": null,
+  "owner": "Samuel Tarif",
+  "status": "ACEITA",
+  "evidence": "docs/missao-02-5/02-AUTOMACAO-FREECAD.md",
+  "supersedes": null,
+  "tags": [
+    "cad",
+    "geometria"
+  ],
+  "sourceLevel": "RELATORIO",
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:50-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

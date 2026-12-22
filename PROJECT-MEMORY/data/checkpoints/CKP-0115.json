@@ -1,0 +1,30 @@
+{
+  "id": "CKP-0115",
+  "mission": "M-CAT-02",
+  "agent": "Claude Code",
+  "at": "2026-12-22T11:46:03-03:00",
+  "kind": "MANUAL",
+  "step": "Encerrada: aprovada visualmente com ressalvas, sem commit",
+  "done": [],
+  "pending": [
+    "ERR-0095 a ERR-0098: otimizacao conjunta futura do catalogo"
+  ],
+  "tests": [],
+  "resumePoint": "Nada a retomar; aguardar instrucao de Samuel",
+  "notes": "",
+  "activeWork": [],
+  "memoryRevision": 626,
+  "dataHash": "feea906e59350594",
+  "files": [
+    {
+      "path": "experimentos-3d/cat-02-herose-01331/LEIA-ME.md",
+      "exists": true,
+      "kind": "file",
+      "bytes": 4360,
+      "sha256": "b1581e72bfba70ebfbecec63ee7230b4840a6961d48cdb8551c99d21ca360f01"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-22T11:46:03-03:00",
+  "updatedBy": "Claude Code"
+}

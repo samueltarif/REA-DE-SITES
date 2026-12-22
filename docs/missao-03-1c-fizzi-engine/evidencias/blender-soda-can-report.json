@@ -1,0 +1,79 @@
+{
+  "source": "D:\\REA SITES\\premium-react-engine\\public\\Soda-can.gltf",
+  "blender_version": "5.3.1",
+  "objects": [
+    {
+      "name": "can",
+      "type": "MESH",
+      "parent": null,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "vertices": 24089,
+      "polygons": 46000,
+      "triangles": 46000,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "polygon_material_indices": [
+        0
+      ]
+    },
+    {
+      "name": "Tab",
+      "type": "MESH",
+      "parent": "can",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "vertices": 582,
+      "polygons": 1168,
+      "triangles": 1168,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "polygon_material_indices": [
+        0
+      ]
+    }
+  ],
+  "world_bbox_min": [
+    -0.19893,
+    -0.1989,
+    -0.34927
+  ],
+  "world_bbox_max": [
+    0.19888,
+    0.1989,
+    0.35007
+  ],
+  "world_dimensions_m": [
+    0.3978,
+    0.3978,
+    0.69934
+  ]
+}

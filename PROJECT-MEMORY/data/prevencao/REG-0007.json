@@ -1,0 +1,28 @@
+{
+  "id": "REG-0007",
+  "title": "Engine e recursos de GPU",
+  "categories": [
+    "engine"
+  ],
+  "cares": [
+    "dispose de geometrias, materiais e texturas",
+    "Cancelar cargas concorrentes na troca de modelo",
+    "Evitar RAF contínuo parado"
+  ],
+  "errors": [
+    "ERR-0019",
+    "ERR-0037"
+  ],
+  "tests": [
+    "TST-0003",
+    "TST-0103"
+  ],
+  "files": [
+    "premium-web-lab/app/three/core/resourceRegistry.ts",
+    "premium-web-lab/app/three/core/studioEngine.ts"
+  ],
+  "missions": [],
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:50-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

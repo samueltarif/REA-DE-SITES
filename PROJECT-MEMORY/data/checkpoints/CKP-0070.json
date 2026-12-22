@@ -1,0 +1,50 @@
+{
+  "id": "CKP-0070",
+  "mission": "M-F3.6",
+  "agent": "Claude Code",
+  "at": "2026-12-18T14:09:33-03:00",
+  "kind": "MANUAL",
+  "step": "4/6 site implementado e testado",
+  "done": [
+    "rota /vitaminas",
+    "src/engine/site + src/components/site-vitaminas",
+    "unit 30/30",
+    "qualidade.mjs 20/20 PASS",
+    "verificadores pt-BR/assinatura PASS"
+  ],
+  "pending": [],
+  "tests": [],
+  "resumePoint": "Aguardar regressao do laboratorio (logs/regressao-lab.log), gravar video (scripts/video.mjs), relatorio, mission finish, build, validate, backup",
+  "notes": "",
+  "activeWork": [
+    "WRK-0019"
+  ],
+  "memoryRevision": 381,
+  "dataHash": "a9dd02c048a9aaad",
+  "files": [
+    {
+      "path": "premium-react-engine/src/engine/site",
+      "exists": true,
+      "kind": "dir",
+      "files": 8,
+      "sha256": "420a0a6f7eabbe439bbb777756afefd44800ac78df1656847ffe304d56a37e7e"
+    },
+    {
+      "path": "premium-react-engine/src/components/site-vitaminas",
+      "exists": true,
+      "kind": "dir",
+      "files": 9,
+      "sha256": "29ab725b25413f467300784f858853440665872ff885a58d8e8efd06eaa0d532"
+    },
+    {
+      "path": "premium-react-engine/src/app/vitaminas",
+      "exists": true,
+      "kind": "dir",
+      "files": 3,
+      "sha256": "85449d1499514a63f5e6e42d0daa48c9d0876758134bd735bd82fddde93f8053"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-18T14:09:36-03:00",
+  "updatedBy": "Claude Code"
+}

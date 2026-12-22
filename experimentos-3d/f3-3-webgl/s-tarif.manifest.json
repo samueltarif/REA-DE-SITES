@@ -1,0 +1,54 @@
+{
+  "$schema": "../../3d-toolchain/asset-validator/schemas/manifest.schema.json",
+  "descricao": "Produto experimental S. Tarif — Vitaminas em Gomas (M-F3.3). Identidade A+B e geometrias autorais com textura Metal032 CC0.",
+  "match": {
+    "paths": [
+      "experimentos-3d/f3-3-webgl/glb/s-tarif-master-web.glb",
+      "experimentos-3d/f3-3-webgl/glb/s-tarif-desktop.glb",
+      "experimentos-3d/f3-3-webgl/glb/s-tarif-mobile.glb",
+      "premium-react-engine/public/models/s-tarif/s-tarif-master-web.glb",
+      "premium-react-engine/public/models/s-tarif/s-tarif-desktop.glb",
+      "premium-react-engine/public/models/s-tarif/s-tarif-mobile.glb"
+    ]
+  },
+  "materials": {
+    "Vidro_Frasco_Crystal": {
+      "profile": "vidro",
+      "roughnessRange": [0.0, 0.08],
+      "metallicRange": [0.0, 0.05],
+      "transmissionRange": [0.85, 1.0],
+      "source": "model_frasco.py + export_variants.py"
+    },
+    "Tampa_Cromo_Espelhado": {
+      "profile": "aco_inox_polido",
+      "roughnessRange": [0.01, 0.12],
+      "metallicRange": [0.95, 1.0],
+      "source": "model_tampa.py + export_variants.py"
+    },
+    "Rotulo_Lavanda_Metalico_A": {
+      "profile": "artistico_generico",
+      "roughnessRange": [0.10, 0.40],
+      "metallicRange": [0.0, 0.92],
+      "source": "bake_and_prepare.py + AmbientCG Metal032 CC0"
+    },
+    "Agua_Cristalina_3D": {
+      "profile": "vidro",
+      "roughnessRange": [0.0, 0.08],
+      "metallicRange": [0.0, 0.05],
+      "transmissionRange": [0.85, 1.0],
+      "source": "model_agua.py"
+    }
+  },
+  "budget": {
+    "targetBytes": [500000, 8000000],
+    "source": "Metas M-F3.3: Desktop <= 8 MB, Mobile <= 4 MB."
+  },
+  "license": {
+    "declared": {
+      "classificacao": "INTERNO_COM_CC0",
+      "origem": "Geometria e rotulo S. Tarif autorais; mapas PBR escovados AmbientCG Metal032 (CC0 1.0).",
+      "licenca": "Autoral S. Tarif + CC0 1.0",
+      "usoComercialPermitido": true
+    }
+  }
+}

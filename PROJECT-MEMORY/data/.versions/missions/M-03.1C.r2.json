@@ -1,0 +1,57 @@
+{
+  "id": "M-03.1C",
+  "title": "Base gráfica R3F baseada no Fizzi (premium-react-engine)",
+  "order": 3.3,
+  "state": "AGUARDANDO_REVISAO_HUMANA",
+  "objective": "Motor comercial 3D em Next.js + React + R3F + Drei + GSAP + Zustand + Tailwind a partir do Fizzi (Apache-2.0), com laboratórios /lab/product e /lab/rendering.",
+  "sourceLevel": "RELATORIO",
+  "agents": [
+    "Antigravity"
+  ],
+  "historical": true,
+  "dependencies": [],
+  "evidence": [
+    "docs/missao-03-1c-fizzi-engine/00-RESUMO-EXECUTIVO.md",
+    "docs/missao-03-1c-fizzi-engine/11-TESTES-E-EVIDENCIAS.md",
+    "docs/missao-03-1c-fizzi-engine/16-INTEGRACAO-COM-MEMORIA-PERMANENTE.md",
+    "docs/missao-03-1c-fizzi-engine/resultados-testes.json",
+    "docs/missao-03-1c-fizzi-engine/relatorio-visual.html",
+    "premium-react-engine/package.json",
+    "docs/missao-00-1a-sincronizacao-memoria/evidencias/premium-react-engine-checks.txt"
+  ],
+  "conflicts": [
+    "Numeração: '03.1C' não existia no roadmap da M-00.1 (sequência planejada 03.1B.3–03.1B.8); executada antes da 03.1B.3. ID histórico preservado.",
+    "Executada em 2026-12-16 16:16–17:31 BRT, enquanto a M-00.1 estava em execução; a reconciliação da M-00.1 (2026-12-17 07:51) não a incorporou.",
+    "O relatório 16 chama a mudança de arquitetura de 'Aprovada', mas não há registro de aprovação de Samuel para a M-03.1C; a decisão de Samuel de 2026-12-17 (ADR-0019) adota o Fizzi como referência tecnológica sem aprovar visualmente a M-03.1C.",
+    "Autorização de início e prompt original não localizados na memória."
+  ],
+  "notes": "Antigravity não alterou PROJECT-MEMORY e pediu consolidação pelo Claude Code (doc 16).",
+  "preflightCategories": [
+    "ui-comercial",
+    "pbr",
+    "qualidade",
+    "validacao",
+    "licenciamento"
+  ],
+  "relatedErrors": [],
+  "approvalIds": [],
+  "humanReview": {
+    "status": "PENDENTE"
+  },
+  "authorization": {
+    "status": "NAO_REGISTRADA"
+  },
+  "technical": {
+    "completedAt": "2026-12-16T17:31:06-03:00",
+    "summary": "29 PASS / 1 BLOCKED / 0 FAIL declarados; 60 FPS em GPU nos labs; 7/7 unitários.",
+    "source": "declarado em relatório técnico (não é aprovação humana)"
+  },
+  "rev": 2,
+  "updatedAt": "2026-12-17T08:20:15-03:00",
+  "updatedBy": "Claude Code",
+  "results": {
+    "declarado": "29 PASS/1 BLOCKED/0 FAIL; check:lines 59/59; typecheck 0 erros; build 11/11; unitários 7/7; E2E 6 viewports sem overflow e 0 erros de console; 60 FPS em GPU Intel UHD nos /lab; 53 vulnerabilidades no npm audit.",
+    "verificado": "2026-12-17 (Claude Code, somente leitura): check:lines 59/59 PASS e test:unit 7/7 PASS reexecutados sem alterar arquivos; servidor 3100 escuta só 127.0.0.1; repositório Git SEM commits; comparativo Blender×R3F e capturas mobile inspecionados. NÃO reexecutados: typecheck (grava tsbuildinfo), build, E2E, FPS.",
+    "aprovado por Samuel": "NÃO REGISTRADO — nenhuma manifestação explícita de Samuel localizada (visual, comercial e publicação pendentes)."
+  }
+}

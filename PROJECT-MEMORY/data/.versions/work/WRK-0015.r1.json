@@ -1,0 +1,19 @@
+{
+  "id": "WRK-0015",
+  "agent": "Antigravity",
+  "mission": "M-F3.4",
+  "startedAt": "2026-12-17T16:26:35-03:00",
+  "authorizedPaths": [
+    "premium-react-engine/",
+    "experimentos-3d/f3-4-organicos/",
+    "docs/missao-f3-4-organicos/",
+    "PROJECT-MEMORY/"
+  ],
+  "responsibilities": "",
+  "dependencies": [],
+  "status": "ATIVO",
+  "source": "registrado pela CLI",
+  "rev": 1,
+  "updatedAt": "2026-12-17T16:26:35-03:00",
+  "updatedBy": "Antigravity"
+}

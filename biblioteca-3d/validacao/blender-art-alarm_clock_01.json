@@ -1,0 +1,205 @@
+{
+  "file": "biblioteca-3d/modelos/artisticos/alarm_clock_01/alarm_clock_01_2k.blend",
+  "blenderVersion": "5.3.1",
+  "meshCount": 12,
+  "materialCount": 2,
+  "imageCount": 5,
+  "missingImages": [
+    "//..\\..\\..\\Poly Haven Assets\\HDRIs\\exr\\4k\\teufelsberg_inner_4k.exr"
+  ],
+  "totalVertices": 9481,
+  "totalTriangles": 13006,
+  "nonManifoldEdges": 5240,
+  "allMeshesHaveUv": false,
+  "boundsM": {
+    "width": 0.9227,
+    "depth": 1.4217,
+    "height": 0.2966
+  },
+  "webglCostEstimate": "BAIXO",
+  "suitableForCutaway": true,
+  "parts": [
+    {
+      "name": "alarm_clock_01",
+      "parent": "rig_alarm_clock_01",
+      "locationM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 4284,
+      "triangles": 7840,
+      "hasUv": true,
+      "nonManifoldEdges": 680,
+      "materials": [
+        "alarm_clock_01",
+        "alarm_clock_01_glass"
+      ]
+    },
+    {
+      "name": "alarm_clock_01_glass",
+      "parent": "rig_alarm_clock_01",
+      "locationM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 385,
+      "triangles": 720,
+      "hasUv": true,
+      "nonManifoldEdges": 48,
+      "materials": [
+        "alarm_clock_01_glass"
+      ]
+    },
+    {
+      "name": "alarm_clock_01_hour_hand",
+      "parent": "rig_alarm_clock_01",
+      "locationM": [
+        -0.0,
+        0.0,
+        0.0649
+      ],
+      "vertices": 133,
+      "triangles": 200,
+      "hasUv": true,
+      "nonManifoldEdges": 66,
+      "materials": [
+        "alarm_clock_01"
+      ]
+    },
+    {
+      "name": "alarm_clock_01_minute_hand",
+      "parent": "rig_alarm_clock_01",
+      "locationM": [
+        0.0,
+        0.0,
+        0.0649
+      ],
+      "vertices": 103,
+      "triangles": 152,
+      "hasUv": true,
+      "nonManifoldEdges": 54,
+      "materials": [
+        "alarm_clock_01"
+      ]
+    },
+    {
+      "name": "alarm_clock_01_second_hand",
+      "parent": "rig_alarm_clock_01",
+      "locationM": [
+        -0.0,
+        0.0,
+        0.0649
+      ],
+      "vertices": 54,
+      "triangles": 73,
+      "hasUv": true,
+      "nonManifoldEdges": 35,
+      "materials": [
+        "alarm_clock_01"
+      ]
+    },
+    {
+      "name": "wdg_arrow_double_bended",
+      "parent": null,
+      "locationM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 172,
+      "triangles": 0,
+      "hasUv": true,
+      "nonManifoldEdges": 172,
+      "materials": []
+    },
+    {
+      "name": "wdg_arrow_simple",
+      "parent": null,
+      "locationM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 36,
+      "triangles": 0,
+      "hasUv": true,
+      "nonManifoldEdges": 36,
+      "materials": []
+    },
+    {
+      "name": "wdg_auto_free",
+      "parent": null,
+      "locationM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 3765,
+      "triangles": 3645,
+      "hasUv": true,
+      "nonManifoldEdges": 3765,
+      "materials": []
+    },
+    {
+      "name": "wdg_auto_free_button",
+      "parent": null,
+      "locationM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 213,
+      "triangles": 376,
+      "hasUv": false,
+      "nonManifoldEdges": 48,
+      "materials": []
+    },
+    {
+      "name": "wdg_bell",
+      "parent": null,
+      "locationM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 60,
+      "triangles": 0,
+      "hasUv": false,
+      "nonManifoldEdges": 60,
+      "materials": []
+    },
+    {
+      "name": "wdg_dble_arrow_circular-quarter",
+      "parent": null,
+      "locationM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 112,
+      "triangles": 0,
+      "hasUv": true,
+      "nonManifoldEdges": 112,
+      "materials": []
+    },
+    {
+      "name": "wdg_root",
+      "parent": null,
+      "locationM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 164,
+      "triangles": 0,
+      "hasUv": false,
+      "nonManifoldEdges": 164,
+      "materials": [
+        "alarm_clock_01",
+        "alarm_clock_01_glass"
+      ]
+    }
+  ]
+}

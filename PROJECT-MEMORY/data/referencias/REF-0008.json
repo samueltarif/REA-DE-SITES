@@ -1,0 +1,11 @@
+{
+  "id": "REF-0008",
+  "name": "Shoyu",
+  "url": "https://shoyu-c9048102.base44.app/",
+  "status": "EXPERIMENTAL",
+  "focus": "Analisada na auditoria M-01",
+  "evidence": "docs/auditoria-3d/00-RESUMO-EXECUTIVO.md",
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:54-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

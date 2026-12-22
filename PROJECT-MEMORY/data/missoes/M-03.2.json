@@ -1,0 +1,49 @@
+{
+  "id": "M-03.2",
+  "title": "Reconstrução 3D assistida por fotografias, desenhos e documentação",
+  "order": 3.6,
+  "state": "PLANEJADA",
+  "objective": "Reconstruir produtos do cliente a partir de fotos, desenhos técnicos e catálogos.",
+  "agents": [
+    "Antigravity",
+    "Claude Code"
+  ],
+  "sourceLevel": "PLANEJAMENTO",
+  "dependencies": [
+    "M-PILOTO"
+  ],
+  "evidence": [],
+  "technical": {},
+  "humanReview": {
+    "status": "NAO_APLICAVEL"
+  },
+  "authorization": {
+    "status": "NAO_AUTORIZADA",
+    "note": "Planejada. Exige revisão do plano com Samuel antes de executar."
+  },
+  "conflicts": [],
+  "notes": "",
+  "preflightCategories": [
+    "geometria",
+    "cad",
+    "licenciamento"
+  ],
+  "relatedErrors": [],
+  "approvalIds": [],
+  "requirementGroups": [],
+  "plan": {
+    "doc": null,
+    "version": "1",
+    "versions": [
+      {
+        "version": "1",
+        "date": "2026-12-16",
+        "source": "Prompt Missão 00.1 §12 (Samuel)",
+        "summary": "título e objetivo informados por Samuel"
+      }
+    ]
+  },
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:43-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

@@ -1,0 +1,14 @@
+const RAIZ = process.env.REA_WORKSPACE_ROOT ?? decodeURIComponent(new URL("../../../", import.meta.url).pathname).replace(/^\/(?=[A-Za-z]:)/, "").replace(/\/$/, "");
+import { createRequire } from "node:module";
+const { chromium } = createRequire(RAIZ + "/premium-web-lab/node_modules/x.js")("playwright");
+const D = RAIZ + "/experimentos-3d/cat-09-generant-4gdr-500b-refinado/comparacao/";
+const b = await chromium.launch({ args: ["--ignore-gpu-blocklist", "--use-gl=angle", "--use-angle=d3d11"] });
+const pg = await (await b.newContext({ viewport: { width: 1536, height: 868 }, deviceScaleFactor: 1.5 })).newPage(); pg.on("pageerror", e => console.log("ERRO", e.message));
+await pg.goto("http://127.0.0.1:3160/catalogo/generant-gdr"); while (!(await pg.evaluate("!!window.laboratorio?.pronto"))) await pg.waitForTimeout(100);
+const foto = async (nome, js, ms = 1500, alvo = "#palco") => { await pg.evaluate(`(async()=>{const L=laboratorio;const c=(s)=>document.querySelector(s).click();${js}})()`); await pg.waitForTimeout(ms); await (alvo ? pg.locator(alvo) : pg).screenshot({ path: D + nome + ".jpg", type: "jpeg", quality: 90 }); };
+await foto("00-visualizador", "", 800, null);
+await foto("03-cad-oficial-x-refinado", "await L.comparar(L.p.referencias[0])");
+await foto("04-corte-interno", "await L.comparar(null);await L.cortar(true);c('[data-vista=frontal]')", 1800);
+await foto("05-pecas-separadas", "await L.cortar(false);c('[data-vista=perspectiva]');c('#bSeparar')", 2600);
+await foto("06-simulacao", "await L.simular(true);L.tocar(false);for(let i=0;i<60;i++){L.tempo(.3+i*.002,true);await new Promise(r=>setTimeout(r,16))}", 1200, null);
+await b.close();

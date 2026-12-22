@@ -1,0 +1,58 @@
+{
+  "subcategory": null,
+  "tags": [
+    "ui-comercial",
+    "fizzi",
+    "idioma",
+    "assinatura"
+  ],
+  "discoveredAt": "2026-12-17",
+  "originMission": null,
+  "identifiedInMission": "M-00.1B",
+  "discoveredBy": "Claude Code",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": null,
+  "fixedAt": null,
+  "fixedBy": null,
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": null,
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-17T09:08:47-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial"
+    }
+  ],
+  "fixEvidence": [],
+  "sourceLevel": null,
+  "id": "ERR-0052",
+  "title": "premium-react-engine (base Fizzi) não cumpre os requisitos universais: lang=\"en\" e sem assinatura",
+  "category": "ui-comercial",
+  "classification": "REQUISITO_PENDENTE",
+  "status": "ABERTO",
+  "severity": "P2",
+  "symptoms": "Verificador estático (M-00.1B): src/app/layout.tsx com <html lang=\"en\"> (REQ-IDI-02) e texto exato \"Design e desenvolvimento por S. Tarif\" ausente (REQ-ASS-01). Base de referência em inglês com conteúdo do Fizzi; não corrigido na M-00.1B porque Samuel proibiu alterar o código gráfico. Deve ser cumprido quando a base virar o Site 01 autoral (F3) e antes de qualquer aprovação de site.",
+  "evidence": [
+    "docs/missao-00-1b-aprovacoes-requisitos-universais/evidencias/premium-react-engine-requisitos-universais.txt"
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T09:08:47-03:00",
+  "updatedBy": "Claude Code"
+}

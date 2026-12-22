@@ -1,0 +1,14 @@
+{
+  "id": "TST-0113",
+  "title": "premium-react-engine com checkpoint Git local recuperável (sem remoto)",
+  "status": "EXISTENTE",
+  "command": "git -C \"D:\\REA SITES\\premium-react-engine\" log -1 --oneline ; git -C ... remote (deve ser vazio) ; git -C ... fsck",
+  "errors": [
+    "ERR-0046"
+  ],
+  "evidence": "docs/missao-00-1b-aprovacoes-requisitos-universais/evidencias/commit-premium-react-engine.txt",
+  "notes": "M-00.1B",
+  "rev": 1,
+  "updatedAt": "2026-12-17T09:10:28-03:00",
+  "updatedBy": "Claude Code"
+}

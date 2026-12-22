@@ -1,0 +1,22 @@
+{
+  "id": "PRM-0022",
+  "mission": "M-F3.5",
+  "version": "1",
+  "date": "2026-12-18T11:25:28-03:00",
+  "agent": "Claude Code",
+  "author": "Samuel Tarif",
+  "objective": "Aprovar com ressalvas F3.4 e F3.4A; autorizar commit local de checkpoint do premium-react-engine (sem push/deploy); autorizar e executar a M-F3.5 (liquidos, particulas e VFX em /lab/vitaminas) pelo Claude Code. F3.6 NAO autorizada; aprovacao da F3.5 nao pode ser registrada pela IA.",
+  "textStatus": "ORIGINAL",
+  "textFile": "prompts/PRM-0022/texto-original.md",
+  "result": "Executado pelo Claude Code: commit 36c2d31; APR-0026/0027/0028; VFX implementados; unit 23/23 e test:regressao 7/7 PASS; VAL-0011. Aguardando revisao de Samuel.",
+  "status": "EM_USO",
+  "changes": [],
+  "evidenceDocs": [
+    "docs/missao-f3-5-vfx/00-RELATORIO-M-F3.5.md",
+    "docs/missao-f3-5-vfx/galeria.html",
+    "docs/missao-f3-5-vfx/M-F3.5-evidencias.zip"
+  ],
+  "rev": 2,
+  "updatedAt": "2026-12-18T13:30:00-03:00",
+  "updatedBy": "Claude Code"
+}

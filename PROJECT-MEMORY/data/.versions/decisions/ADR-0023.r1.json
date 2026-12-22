@@ -1,0 +1,25 @@
+{
+  "id": "ADR-0023",
+  "title": "Portfólio demonstrativo de 4 sites e sua ordem",
+  "topic": "portfolio-demonstrativo",
+  "date": "2026-12-17",
+  "problem": "Quais sites demonstrativos produzir e em que ordem?",
+  "context": null,
+  "alternatives": null,
+  "criteria": null,
+  "decision": "Site 01 Bebida (qualidade do Fizzi); Site 02 Produto industrial (montagem, desmontagem, metais, líquidos e gases); Site 03 Cosméticos ou perfumes (vidro, transparência, refração, iluminação cinematográfica); Site 04 Açaí (qualidade estética do Sola, REQ-ACAI integral). Identidade visual original em todos.",
+  "rationale": null,
+  "consequences": null,
+  "limitations": "Não substitui a M-09 nem vision.demos até aprovação de Samuel.",
+  "owner": "Samuel Tarif",
+  "status": "PROPOSTA",
+  "evidence": "Mensagem de Samuel Tarif, 2026-12-17 08:06 BRT, texto integral em prompts/PRM-0011 §2 ('proposta sujeita à aprovação humana').",
+  "supersedes": null,
+  "tags": [
+    "ui-comercial"
+  ],
+  "sourceLevel": "SAMUEL",
+  "rev": 1,
+  "updatedAt": "2026-12-17T08:22:36-03:00",
+  "updatedBy": "Claude Code"
+}

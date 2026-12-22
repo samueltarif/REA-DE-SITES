@@ -1,0 +1,33 @@
+{
+  "id": "M-F3.8",
+  "title": "F3.8 — Auditoria independente",
+  "order": 3.48,
+  "state": "PLANEJADA",
+  "objective": "Executar auditoria técnica, estética, linguística (inclusive SVG/texturas/3D, ERR-0057) e de licenças/requisitos universais antes da F3.9.",
+  "sourceLevel": "PLANEJAMENTO",
+  "agents": [],
+  "historical": false,
+  "dependencies": [
+    "M-F3.7"
+  ],
+  "evidence": [],
+  "conflicts": [],
+  "notes": "NÃO autorizada. Exige evidências verificáveis e revisão antes da F3.9.",
+  "preflightCategories": [
+    "governanca",
+    "fizzi",
+    "qualidade"
+  ],
+  "relatedErrors": [],
+  "approvalIds": [],
+  "humanReview": {
+    "status": "NAO_APLICAVEL"
+  },
+  "authorization": {
+    "status": "NAO_AUTORIZADA"
+  },
+  "technical": {},
+  "rev": 1,
+  "updatedAt": "2026-12-17T11:03:52-03:00",
+  "updatedBy": "Antigravity"
+}

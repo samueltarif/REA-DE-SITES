@@ -1,0 +1,18 @@
+{
+  "id": "APR-0021",
+  "mission": "M-F3.2",
+  "scope": "VISUAL",
+  "decision": "APROVADO_COM_RESSALVAS",
+  "planVersion": null,
+  "date": "2026-12-17T14:49:09-03:00",
+  "approver": "Samuel Tarif",
+  "approvedScope": "",
+  "evidence": "PRM-0019 (Samuel Tarif, 2026-12-17): 'Aprovo a M-F3.2 com ressalvas. Escolho a Identidade A — Elegancia Editorial, incorporando o contraste e a legibilidade da categoria Vitaminas em Gomas da proposta B.'",
+  "caveats": "Identidade A combinada com a pilula/contraste de categoria da proposta B aplicada na M-F3.3; 9 refinamentos artisticos avancados seguem no backlog.",
+  "pendingRequirements": "Refinamentos avancados pos-1a versao funcional.",
+  "recordedBy": "Antigravity",
+  "trustNote": "Registro local sem autenticação: válido somente com evidência rastreável da manifestação explícita de Samuel Tarif. Silêncio não é aprovação.",
+  "rev": 1,
+  "updatedAt": "2026-12-17T14:49:09-03:00",
+  "updatedBy": "Antigravity"
+}

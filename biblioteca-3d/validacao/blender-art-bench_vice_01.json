@@ -1,0 +1,127 @@
+{
+  "file": "biblioteca-3d/modelos/artisticos/bench_vice_01/bench_vice_01_2k.blend",
+  "blenderVersion": "5.3.1",
+  "meshCount": 7,
+  "materialCount": 1,
+  "imageCount": 4,
+  "missingImages": [],
+  "totalVertices": 1528,
+  "totalTriangles": 2864,
+  "nonManifoldEdges": 78,
+  "allMeshesHaveUv": false,
+  "boundsM": {
+    "width": 0.2005,
+    "depth": 0.3958,
+    "height": 0.2717
+  },
+  "webglCostEstimate": "BAIXO",
+  "suitableForCutaway": true,
+  "parts": [
+    {
+      "name": "bench_vice_bar",
+      "parent": null,
+      "locationM": [
+        -0.002,
+        -0.2003,
+        0.0771
+      ],
+      "vertices": 146,
+      "triangles": 288,
+      "hasUv": true,
+      "nonManifoldEdges": 0,
+      "materials": [
+        "bench_vice_01"
+      ]
+    },
+    {
+      "name": "bench_vice_clamp",
+      "parent": null,
+      "locationM": [
+        -0.0,
+        0.0,
+        -0.0
+      ],
+      "vertices": 423,
+      "triangles": 842,
+      "hasUv": true,
+      "nonManifoldEdges": 0,
+      "materials": [
+        "bench_vice_01"
+      ]
+    },
+    {
+      "name": "bench_vice_dial",
+      "parent": null,
+      "locationM": [
+        -0.002,
+        -0.2003,
+        0.0771
+      ],
+      "vertices": 101,
+      "triangles": 198,
+      "hasUv": true,
+      "nonManifoldEdges": 0,
+      "materials": [
+        "bench_vice_01"
+      ]
+    },
+    {
+      "name": "bench_vice_frame",
+      "parent": null,
+      "locationM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 776,
+      "triangles": 1536,
+      "hasUv": true,
+      "nonManifoldEdges": 0,
+      "materials": [
+        "bench_vice_01"
+      ]
+    },
+    {
+      "name": "wdg_bar",
+      "parent": null,
+      "locationM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 6,
+      "triangles": 0,
+      "hasUv": true,
+      "nonManifoldEdges": 5,
+      "materials": []
+    },
+    {
+      "name": "wdg_dial",
+      "parent": null,
+      "locationM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 44,
+      "triangles": 0,
+      "hasUv": false,
+      "nonManifoldEdges": 41,
+      "materials": []
+    },
+    {
+      "name": "wdg_frame",
+      "parent": null,
+      "locationM": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 32,
+      "triangles": 0,
+      "hasUv": true,
+      "nonManifoldEdges": 32,
+      "materials": []
+    }
+  ]
+}

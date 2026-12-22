@@ -1,0 +1,25 @@
+{
+  "id": "ADR-0015",
+  "title": "Controle de qualidade: Auto único dinâmico; manuais fixos e persistidos",
+  "topic": "qualidade",
+  "date": "2026-12-16",
+  "problem": "Regressões de qualidade.",
+  "context": null,
+  "alternatives": null,
+  "criteria": null,
+  "decision": "Somente Auto altera qualidade; Econômico/Alto/Ultra persistidos em localStorage.",
+  "rationale": "Evitar reversões indesejadas.",
+  "consequences": null,
+  "limitations": null,
+  "owner": "Samuel Tarif",
+  "status": "ACEITA",
+  "evidence": "AGENTS.md",
+  "supersedes": null,
+  "tags": [
+    "qualidade"
+  ],
+  "sourceLevel": "RELATORIO",
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:50-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

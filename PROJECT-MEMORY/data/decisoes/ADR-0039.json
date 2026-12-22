@@ -1,0 +1,35 @@
+{
+  "id": "ADR-0039",
+  "title": "Repositorio unico publico, com pacote privado para o que nao pode ser publicado",
+  "topic": "Portabilidade",
+  "date": "2026-12-22",
+  "problem": "Como continuar o projeto em outro computador sem publicar ativos restritos, credenciais ou dados pessoais?",
+  "context": null,
+  "alternatives": null,
+  "criteria": null,
+  "decision": "A raiz virou um repositorio Git unico, publico, em https://github.com/samueltarif/REA-DE-SITES (branch main, Git LFS para binarios). O que tem licenca restrita (CAD Generant e derivados, fotos e PDFs de fabricantes, fonte Alpino, copias de terceiros), as evidencias pesadas e os backups ficam fora do Git e vao no pacote privado gerado por ferramentas/portabilidade/pacote_privado.py, com SHA-256 de cada arquivo. Scripts calculam a raiz do projeto pela propria localizacao (REA_WORKSPACE_ROOT opcional).",
+  "rationale": "Os dois sites tinham repositorios locais separados com o e-mail pessoal nos commits; o historico foi preservado em bundles verificados (backups-codigo/git-historico) e nao foi publicado.",
+  "consequences": null,
+  "limitations": "Nao autoriza deploy. A uniao dos dois repositorios locais em um so foi escolha tecnica do Claude Code, reversivel pelos bundles. Arquivo privado novo exige gerar outro pacote. Cota gratuita do Git LFS: 10 GB de armazenamento e 10 GB de trafego por mes.",
+  "owner": "Samuel Tarif",
+  "status": "ACEITA",
+  "evidence": "Samuel Tarif (2026-12-22, PRM-0035): 'Faça commit e push para o repositório privado do projeto', 'Preserve separadamente os ativos que não possam ser enviados ao repositório' e, depois, 'pode ser repositorio publico'.",
+  "supersedes": null,
+  "tags": [
+    "portabilidade",
+    "git",
+    "licencas"
+  ],
+  "sourceLevel": "SAMUEL",
+  "rev": 2,
+  "updatedAt": "2026-12-22T14:44:16-03:00",
+  "updatedBy": "Claude Code",
+  "approvalId": "APR-0059",
+  "acceptedAt": "2026-12-22T14:44:16-03:00",
+  "previous": {
+    "status": "PROPOSTA",
+    "decision": "A raiz virou um repositorio Git unico, publico, em https://github.com/samueltarif/REA-DE-SITES (branch main, Git LFS para binarios). O que tem licenca restrita (CAD Generant e derivados, fotos e PDFs de fabricantes, fonte Alpino, copias de terceiros), as evidencias pesadas e os backups ficam fora do Git e vao no pacote privado gerado por ferramentas/portabilidade/pacote_privado.py, com SHA-256 de cada arquivo. Scripts calculam a raiz do projeto pela propria localizacao (REA_WORKSPACE_ROOT opcional).",
+    "title": "Repositorio unico publico, com pacote privado para o que nao pode ser publicado",
+    "owner": "Samuel Tarif"
+  }
+}

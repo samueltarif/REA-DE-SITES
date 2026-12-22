@@ -1,0 +1,60 @@
+{
+  "subcategory": null,
+  "tags": [
+    "conteudo",
+    "alegacoes",
+    "saude",
+    "f3"
+  ],
+  "discoveredAt": "2026-12-17",
+  "originMission": null,
+  "identifiedInMission": "M-F1",
+  "discoveredBy": "Claude Code",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": null,
+  "fixedAt": null,
+  "fixedBy": null,
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": null,
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-17T10:45:32-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial"
+    }
+  ],
+  "fixEvidence": [],
+  "sourceLevel": null,
+  "id": "ERR-0059",
+  "title": "Textos herdados do Fizzi com alegacoes de saude e nutricao",
+  "category": "conteudo",
+  "classification": "RISCO",
+  "status": "ABERTO",
+  "severity": "P2",
+  "symptoms": "A traducao manteve alegacoes do original: 'Mergulhe em mais saude', '1 bilhao de probioticos', 'Diga adeus ao desconforto', '20 kcal por lata', '9 g de fibras'. Aceitavel so como base demonstrativa da F1 com marca ficticia Fizzi. No Site 01 (vitaminas em gomas) e proibido inventar resultados clinicos, eficacia, composicao nutricional certificada, registros sanitarios ou depoimentos (PRM-0014 item 6); nenhum texto do Fizzi pode ser reaproveitado.",
+  "evidence": [
+    "premium-react-engine/src/data/fizziLocalContent.ts",
+    "premium-react-engine/src/engine/materialRegistry.ts",
+    "docs/auditoria-f1-claude-code/00-RELATORIO-AUDITORIA-F1.md"
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-17T10:45:32-03:00",
+  "updatedBy": "Claude Code"
+}

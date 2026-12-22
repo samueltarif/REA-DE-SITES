@@ -1,0 +1,74 @@
+{
+  "id": "M-F4.1",
+  "title": "F4.1 — Refinamento artístico e realismo industrial da válvula criogênica",
+  "order": 4.1,
+  "state": "AGUARDANDO_REVISAO_HUMANA",
+  "objective": "Auditar, corrigir e elevar geometria HEROSE 01321 DN25, materiais, congelamento, névoa, fluxo interno, mecânica, iluminação e desempenho do /lab/criogenico",
+  "sourceLevel": "PLANEJAMENTO",
+  "agents": [],
+  "historical": false,
+  "dependencies": [
+    "M-F4"
+  ],
+  "evidence": [
+    "docs/missao-f4-1-refinamento-criogenico/RELATORIO-M-F4.1.md",
+    "docs/missao-f4-1-refinamento-criogenico/comparativos",
+    "docs/missao-f4-1-refinamento-criogenico/metricas-depois.json",
+    "backups-codigo/pos-M-F4.1-20261221/SHA256SUMS.txt"
+  ],
+  "conflicts": [],
+  "notes": "",
+  "preflightCategories": [],
+  "relatedErrors": [],
+  "approvalIds": [
+    "APR-0042",
+    "APR-0046"
+  ],
+  "humanReview": {
+    "status": "REGISTRADA",
+    "byScope": {
+      "VISUAL": "APROVADO_COM_RESSALVAS"
+    }
+  },
+  "authorization": {
+    "status": "APROVADO",
+    "approvalId": "APR-0042"
+  },
+  "technical": {
+    "completedAt": "2026-12-21T15:08:20-03:00",
+    "summary": "Válvula v2 (HEROSE 01321 .001), gelo translúcido com volume e dendritos, névoa GPU, linhas de corrente, explodida sequencial enquadrada, 3 iluminações; close congelado 40,7->51,4 FPS. Aguarda revisão estética de Samuel."
+  },
+  "rev": 8,
+  "updatedAt": "2026-12-22T07:54:57-03:00",
+  "updatedBy": "Claude Code",
+  "stateHistory": [
+    {
+      "from": "PLANEJADA",
+      "to": "AUTORIZADA",
+      "at": "2026-12-21T12:58:50-03:00",
+      "by": "Claude Code",
+      "note": "autorização registrada"
+    },
+    {
+      "from": "AUTORIZADA",
+      "to": "EM_EXECUCAO",
+      "at": "2026-12-21T12:58:50-03:00",
+      "by": "Claude Code",
+      "note": "início da execução"
+    },
+    {
+      "from": "EM_EXECUCAO",
+      "to": "CONCLUIDA_TECNICAMENTE",
+      "at": "2026-12-21T15:08:19-03:00",
+      "by": "Claude Code",
+      "note": "Válvula v2 (HEROSE 01321 .001), gelo translúcido com volume e dendritos, névoa GPU, linhas de corrente, explodida sequencial enquadrada, 3 iluminações; close congelado 40,7->51,4 FPS. Aguarda revisão estética de Samuel."
+    },
+    {
+      "from": "CONCLUIDA_TECNICAMENTE",
+      "to": "AGUARDANDO_REVISAO_HUMANA",
+      "at": "2026-12-21T15:08:20-03:00",
+      "by": "Claude Code",
+      "note": "aguardando revisão humana obrigatória"
+    }
+  ]
+}

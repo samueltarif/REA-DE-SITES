@@ -1,0 +1,4880 @@
+{
+  "ferramenta": {
+    "nome": "rea-asset-validator",
+    "versao": "0.1.0"
+  },
+  "geradoEm": "2026-12-17T17:59:41.896Z",
+  "perfil": "COMMERCIAL_WEB",
+  "comando": "node cli/index.mjs validate D:\\REA SITES\\experimentos-3d\\f3-3-webgl\\glb\\s-tarif-desktop.glb --manifest D:\\REA SITES\\experimentos-3d\\f3-3-webgl\\s-tarif.manifest.json --profile COMMERCIAL_WEB --json D:\\REA SITES\\docs\\missao-f3-3-webgl\\relatorios-validator\\desktop-commercial.json --html D:\\REA SITES\\docs\\missao-f3-3-webgl\\relatorios-validator\\desktop-commercial.html",
+  "totalAssets": 1,
+  "vereditos": {
+    "Aprovado com ressalvas": 1
+  },
+  "achadosPorSeveridade": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 5,
+    "P3": 6
+  },
+  "aprovacaoVisual": "Nenhum modelo é aprovado visualmente por este validador: aprovação artística é humana.",
+  "assets": [
+    {
+      "ferramenta": {
+        "nome": "rea-asset-validator",
+        "versao": "0.1.0"
+      },
+      "geradoEm": "2026-12-17T17:59:41.891Z",
+      "arquivo": "D:\\REA SITES\\experimentos-3d\\f3-3-webgl\\glb\\s-tarif-desktop.glb",
+      "nome": "D:\\REA SITES\\experimentos-3d\\f3-3-webgl\\glb\\s-tarif-desktop.glb",
+      "sha256": "a1caa757a047ebb024faf5b8ad6c61962d05206455a59d02990fb749894b71f3",
+      "bytes": 1503468,
+      "perfil": "COMMERCIAL_WEB",
+      "manifestos": [
+        "D:\\REA SITES\\experimentos-3d\\f3-3-webgl\\s-tarif.manifest.json"
+      ],
+      "veredito": {
+        "codigo": "APROVADO_COM_RESSALVAS",
+        "rotulo": "Aprovado com ressalvas",
+        "bloqueioComercial": false,
+        "aprovacaoVisual": "PENDENTE — aprovação artística é humana"
+      },
+      "categorias": {
+        "estrutura": {
+          "status": "PASS",
+          "verificacoes": 18,
+          "falhas": 0,
+          "avisos": 0,
+          "naoVerificadas": 0,
+          "piorSeveridade": null
+        },
+        "geometria": {
+          "status": "WARN",
+          "verificacoes": 11,
+          "falhas": 0,
+          "avisos": 6,
+          "naoVerificadas": 0,
+          "piorSeveridade": "P2"
+        },
+        "materiais": {
+          "status": "PASS",
+          "verificacoes": 31,
+          "falhas": 0,
+          "avisos": 0,
+          "naoVerificadas": 0,
+          "piorSeveridade": null
+        },
+        "texturas": {
+          "status": "WARN",
+          "verificacoes": 10,
+          "falhas": 0,
+          "avisos": 4,
+          "naoVerificadas": 0,
+          "piorSeveridade": "P3"
+        },
+        "animacoes": {
+          "status": "PASS",
+          "verificacoes": 3,
+          "falhas": 0,
+          "avisos": 0,
+          "naoVerificadas": 0,
+          "piorSeveridade": null
+        },
+        "performance": {
+          "status": "WARN",
+          "verificacoes": 7,
+          "falhas": 0,
+          "avisos": 1,
+          "naoVerificadas": 0,
+          "piorSeveridade": "P3"
+        },
+        "licenciamento": {
+          "status": "PASS",
+          "verificacoes": 1,
+          "falhas": 0,
+          "avisos": 0,
+          "naoVerificadas": 0,
+          "piorSeveridade": null
+        },
+        "metadados": {
+          "status": "SKIPPED",
+          "verificacoes": 0,
+          "falhas": 0,
+          "avisos": 0,
+          "naoVerificadas": 0,
+          "piorSeveridade": null
+        },
+        "compatibilidade": {
+          "status": "PASS",
+          "verificacoes": 1,
+          "falhas": 0,
+          "avisos": 0,
+          "naoVerificadas": 0,
+          "piorSeveridade": null
+        }
+      },
+      "porSeveridade": {
+        "P0": {
+          "FAIL": 0,
+          "WARN": 0
+        },
+        "P1": {
+          "FAIL": 0,
+          "WARN": 0
+        },
+        "P2": {
+          "FAIL": 0,
+          "WARN": 5
+        },
+        "P3": {
+          "FAIL": 0,
+          "WARN": 6
+        }
+      },
+      "exitCode": 0,
+      "obrigatoriasNaoExecutadas": [],
+      "verificacoes": [
+        {
+          "id": "GLB_MAGIC",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "Magic bytes \"glTF\" presentes."
+        },
+        {
+          "id": "GLB_VERSION",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "Contêiner GLB versão 2."
+        },
+        {
+          "id": "GLB_LENGTH",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "Comprimento declarado = real (1503468 bytes)."
+        },
+        {
+          "id": "GLB_ALIGNMENT",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "Chunks alinhados a 4 bytes (JSON, BIN)."
+        },
+        {
+          "id": "GLB_JSON_PARSE",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "Chunk JSON legível."
+        },
+        {
+          "id": "GLB_BIN",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "Chunk BIN compatível com buffers[0] (1456720 bytes)."
+        },
+        {
+          "id": "ASSET_VERSION",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "asset.version 2.0."
+        },
+        {
+          "id": "REFERENCES",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "478 referências entre objetos válidas."
+        },
+        {
+          "id": "NODE_HIERARCHY",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "Hierarquia de 106 nodes acíclica, um pai por node."
+        },
+        {
+          "id": "SCENES",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "1 cena(s); cena padrão 0."
+        },
+        {
+          "id": "BUFFERS",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "1 buffer(s) disponível(is) com o tamanho declarado."
+        },
+        {
+          "id": "BUFFER_VIEWS",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "31 bufferViews dentro dos limites."
+        },
+        {
+          "id": "ACCESSORS",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "90 accessors dentro dos limites."
+        },
+        {
+          "id": "ACCESSOR_ALIGNMENT",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "Offsets de accessors alinhados ao tamanho do componente."
+        },
+        {
+          "id": "EXT_SUPPORT",
+          "category": "compatibilidade",
+          "status": "PASS",
+          "message": "Extensões suportadas: EXT_texture_webp, KHR_materials_clearcoat, KHR_materials_ior, KHR_materials_transmission."
+        },
+        {
+          "id": "NAN_INF",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "Nenhum NaN ou infinito nos accessors de malha e animação lidos."
+        },
+        {
+          "id": "INDEX_RANGE",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "Todos os índices dentro do número de vértices."
+        },
+        {
+          "id": "POSITION_MINMAX",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "min/max de POSITION coerentes com os dados."
+        },
+        {
+          "id": "EMPTY_GEOMETRY",
+          "category": "geometria",
+          "status": "PASS",
+          "message": "31 primitiva(s), 71355 triângulo(s)."
+        },
+        {
+          "id": "KHRONOS",
+          "category": "estrutura",
+          "status": "PASS",
+          "message": "Khronos glTF Validator 2.0.0-dev.3.10: 0 erros, 0 avisos (2 infos)."
+        },
+        {
+          "id": "NORMAL_MAP_VALID",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Normal map plano uniforme (128, 127, 255): válido (sem relevo; pode ser omitido).",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "imagem[0] rotulo_AB_normal → Rotulo_Lavanda_Metalico_A",
+          "evidence": {
+            "mediaRGB": [
+              128,
+              127,
+              255
+            ],
+            "invalidosPct": 0,
+            "comprimentoMedio": 1,
+            "vetorMedio": [
+              0.0039,
+              -0.0039,
+              1
+            ],
+            "pretosPct": 0
+          }
+        },
+        {
+          "id": "NORMAL_MAP_LOSSY",
+          "category": "texturas",
+          "status": "WARN",
+          "message": "Normal map em image/webp: compressão com perdas gera artefatos de bloco nas normais.",
+          "nature": "ANOMALIA_PROVAVEL",
+          "target": "imagem[0] rotulo_AB_normal → Rotulo_Lavanda_Metalico_A",
+          "recommendation": "Usar PNG ou KTX2 UASTC para normal maps.",
+          "severity": "P3"
+        },
+        {
+          "id": "NORMAL_MAP_CONVENTION",
+          "category": "texturas",
+          "status": "NOT_VERIFIED",
+          "message": "Convenção do canal verde (OpenGL × DirectX) não é determinável apenas pelos pixels.",
+          "target": "imagem[0] rotulo_AB_normal → Rotulo_Lavanda_Metalico_A",
+          "nature": "INFORMATIVO"
+        },
+        {
+          "id": "TEXTURE_UNIFORM_OVERSIZED",
+          "category": "texturas",
+          "status": "WARN",
+          "message": "imagem[0] rotulo_AB_normal é uniforme mas ocupa 1024×1024: resolução desnecessária.",
+          "nature": "ESCOLHA_VALIDA",
+          "recommendation": "Usar fator do material ou textura 1×1.",
+          "severity": "P3"
+        },
+        {
+          "id": "BASECOLOR_CONTENT",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Base color com variação (entropia 5.9931).",
+          "target": "imagem[1] rotulo_AB_basecolor → Rotulo_Lavanda_Metalico_A"
+        },
+        {
+          "id": "ALPHA_IGNORED",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Canal alpha com 0.2948% transparente é ignorado (alphaMode OPAQUE).",
+          "nature": "INFORMATIVO",
+          "target": "imagem[1] rotulo_AB_basecolor → Rotulo_Lavanda_Metalico_A"
+        },
+        {
+          "id": "TEXTURE_NPOT",
+          "category": "texturas",
+          "status": "WARN",
+          "message": "imagem[1] rotulo_AB_basecolor 2048×406 não é potência de dois (mipmaps/KTX2).",
+          "nature": "ANOMALIA_PROVAVEL",
+          "severity": "P3"
+        },
+        {
+          "id": "MR_ROUGHNESS",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Rugosidade efetiva média 0.2039 (faixa 0.1725–0.3059).",
+          "target": "imagem[2] rotulo_AB_orm → Rotulo_Lavanda_Metalico_A",
+          "evidence": {
+            "rugosidadeEfetiva": {
+              "media": 0.2039,
+              "min": 0.1725,
+              "max": 0.3059
+            },
+            "metalicidadeEfetiva": {
+              "media": 0.8227,
+              "min": 0,
+              "max": 0.9333
+            },
+            "fatores": {
+              "roughnessFactor": 1,
+              "metallicFactor": 1
+            },
+            "imagemTodaPreta": false
+          }
+        },
+        {
+          "id": "TEXTURE_NPOT",
+          "category": "texturas",
+          "status": "WARN",
+          "message": "imagem[2] rotulo_AB_orm 2048×406 não é potência de dois (mipmaps/KTX2).",
+          "nature": "ANOMALIA_PROVAVEL",
+          "severity": "P3"
+        },
+        {
+          "id": "TEXTURE_DUPLICATE",
+          "category": "texturas",
+          "status": "PASS",
+          "message": "Nenhuma imagem com pixels duplicados."
+        },
+        {
+          "id": "MATERIAL_PARAMS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Agua_Cristalina_3D: base #fdfeff, metallic 0, roughness 0.008 (efetivos).",
+          "target": "Agua_Cristalina_3D",
+          "evidence": {
+            "baseColorLinear": [
+              0.985,
+              0.992,
+              1
+            ],
+            "roughness": {
+              "media": 0.008,
+              "min": 0.008,
+              "max": 0.008
+            },
+            "metallic": {
+              "media": 0,
+              "min": 0,
+              "max": 0
+            }
+          }
+        },
+        {
+          "id": "MATERIAL_ROUGHNESS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Agua_Cristalina_3D: roughness efetivo 0.008 dentro de [0,0.08].",
+          "target": "Agua_Cristalina_3D"
+        },
+        {
+          "id": "MATERIAL_METALLIC",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Agua_Cristalina_3D: metallic efetivo 0 dentro de [0,0.05].",
+          "target": "Agua_Cristalina_3D"
+        },
+        {
+          "id": "MATERIAL_TRANSMISSION",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Agua_Cristalina_3D: transmission efetivo 1 dentro de [0.85,1].",
+          "target": "Agua_Cristalina_3D"
+        },
+        {
+          "id": "MATERIAL_PARAMS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Folha_Botanica_SSS.006: base #ffffff, metallic 0, roughness 0.4 (efetivos).",
+          "target": "Folha_Botanica_SSS.006",
+          "evidence": {
+            "baseColorLinear": [
+              1,
+              1,
+              1
+            ],
+            "roughness": {
+              "media": 0.4,
+              "min": 0.4,
+              "max": 0.4
+            },
+            "metallic": {
+              "media": 0,
+              "min": 0,
+              "max": 0
+            }
+          }
+        },
+        {
+          "id": "MATERIAL_PARAMS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Folha_Botanica_SSS.005: base #ffffff, metallic 0, roughness 0.4 (efetivos).",
+          "target": "Folha_Botanica_SSS.005",
+          "evidence": {
+            "baseColorLinear": [
+              1,
+              1,
+              1
+            ],
+            "roughness": {
+              "media": 0.4,
+              "min": 0.4,
+              "max": 0.4
+            },
+            "metallic": {
+              "media": 0,
+              "min": 0,
+              "max": 0
+            }
+          }
+        },
+        {
+          "id": "MATERIAL_PARAMS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Framboesa_Rubi_SSS.004: base #ffffff, metallic 0, roughness 0.2 (efetivos).",
+          "target": "Framboesa_Rubi_SSS.004",
+          "evidence": {
+            "baseColorLinear": [
+              1,
+              1,
+              1
+            ],
+            "roughness": {
+              "media": 0.2,
+              "min": 0.2,
+              "max": 0.2
+            },
+            "metallic": {
+              "media": 0,
+              "min": 0,
+              "max": 0
+            }
+          }
+        },
+        {
+          "id": "MATERIAL_PARAMS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Framboesa_Rubi_SSS.003: base #ffffff, metallic 0, roughness 0.2 (efetivos).",
+          "target": "Framboesa_Rubi_SSS.003",
+          "evidence": {
+            "baseColorLinear": [
+              1,
+              1,
+              1
+            ],
+            "roughness": {
+              "media": 0.2,
+              "min": 0.2,
+              "max": 0.2
+            },
+            "metallic": {
+              "media": 0,
+              "min": 0,
+              "max": 0
+            }
+          }
+        },
+        {
+          "id": "MATERIAL_PARAMS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Folha_Botanica_SSS.001: base #ffffff, metallic 0, roughness 0.4 (efetivos).",
+          "target": "Folha_Botanica_SSS.001",
+          "evidence": {
+            "baseColorLinear": [
+              1,
+              1,
+              1
+            ],
+            "roughness": {
+              "media": 0.4,
+              "min": 0.4,
+              "max": 0.4
+            },
+            "metallic": {
+              "media": 0,
+              "min": 0,
+              "max": 0
+            }
+          }
+        },
+        {
+          "id": "MATERIAL_PARAMS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Morango_Semente_Dourada.001: base #ffffff, metallic 0, roughness 0.2 (efetivos).",
+          "target": "Morango_Semente_Dourada.001",
+          "evidence": {
+            "baseColorLinear": [
+              1,
+              1,
+              1
+            ],
+            "roughness": {
+              "media": 0.2,
+              "min": 0.2,
+              "max": 0.2
+            },
+            "metallic": {
+              "media": 0,
+              "min": 0,
+              "max": 0
+            }
+          }
+        },
+        {
+          "id": "MATERIAL_PARAMS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Morango_Polpa_Cortada.001: base #ffffff, metallic 0, roughness 0.2 (efetivos).",
+          "target": "Morango_Polpa_Cortada.001",
+          "evidence": {
+            "baseColorLinear": [
+              1,
+              1,
+              1
+            ],
+            "roughness": {
+              "media": 0.2,
+              "min": 0.2,
+              "max": 0.2
+            },
+            "metallic": {
+              "media": 0,
+              "min": 0,
+              "max": 0
+            }
+          }
+        },
+        {
+          "id": "MATERIAL_PARAMS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Folha_Botanica_SSS: base #ffffff, metallic 0, roughness 0.4 (efetivos).",
+          "target": "Folha_Botanica_SSS",
+          "evidence": {
+            "baseColorLinear": [
+              1,
+              1,
+              1
+            ],
+            "roughness": {
+              "media": 0.4,
+              "min": 0.4,
+              "max": 0.4
+            },
+            "metallic": {
+              "media": 0,
+              "min": 0,
+              "max": 0
+            }
+          }
+        },
+        {
+          "id": "MATERIAL_PARAMS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Morango_Semente_Dourada: base #ffffff, metallic 0, roughness 0.2 (efetivos).",
+          "target": "Morango_Semente_Dourada",
+          "evidence": {
+            "baseColorLinear": [
+              1,
+              1,
+              1
+            ],
+            "roughness": {
+              "media": 0.2,
+              "min": 0.2,
+              "max": 0.2
+            },
+            "metallic": {
+              "media": 0,
+              "min": 0,
+              "max": 0
+            }
+          }
+        },
+        {
+          "id": "MATERIAL_PARAMS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Morango_Pele_SSS: base #ffffff, metallic 0, roughness 0.2 (efetivos).",
+          "target": "Morango_Pele_SSS",
+          "evidence": {
+            "baseColorLinear": [
+              1,
+              1,
+              1
+            ],
+            "roughness": {
+              "media": 0.2,
+              "min": 0.2,
+              "max": 0.2
+            },
+            "metallic": {
+              "media": 0,
+              "min": 0,
+              "max": 0
+            }
+          }
+        },
+        {
+          "id": "MATERIAL_PARAMS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Folha_Botanica_SSS.002: base #ffffff, metallic 0, roughness 0.4 (efetivos).",
+          "target": "Folha_Botanica_SSS.002",
+          "evidence": {
+            "baseColorLinear": [
+              1,
+              1,
+              1
+            ],
+            "roughness": {
+              "media": 0.4,
+              "min": 0.4,
+              "max": 0.4
+            },
+            "metallic": {
+              "media": 0,
+              "min": 0,
+              "max": 0
+            }
+          }
+        },
+        {
+          "id": "MATERIAL_PARAMS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Morango_Semente_Dourada.002: base #ffffff, metallic 0, roughness 0.2 (efetivos).",
+          "target": "Morango_Semente_Dourada.002",
+          "evidence": {
+            "baseColorLinear": [
+              1,
+              1,
+              1
+            ],
+            "roughness": {
+              "media": 0.2,
+              "min": 0.2,
+              "max": 0.2
+            },
+            "metallic": {
+              "media": 0,
+              "min": 0,
+              "max": 0
+            }
+          }
+        },
+        {
+          "id": "MATERIAL_PARAMS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Morango_Pele_SSS.002: base #ffffff, metallic 0, roughness 0.2 (efetivos).",
+          "target": "Morango_Pele_SSS.002",
+          "evidence": {
+            "baseColorLinear": [
+              1,
+              1,
+              1
+            ],
+            "roughness": {
+              "media": 0.2,
+              "min": 0.2,
+              "max": 0.2
+            },
+            "metallic": {
+              "media": 0,
+              "min": 0,
+              "max": 0
+            }
+          }
+        },
+        {
+          "id": "MATERIAL_PARAMS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Vidro_Frasco_Crystal: base #fdfeff, metallic 0, roughness 0.015 (efetivos).",
+          "target": "Vidro_Frasco_Crystal",
+          "evidence": {
+            "baseColorLinear": [
+              0.985,
+              0.988,
+              0.996
+            ],
+            "roughness": {
+              "media": 0.015,
+              "min": 0.015,
+              "max": 0.015
+            },
+            "metallic": {
+              "media": 0,
+              "min": 0,
+              "max": 0
+            }
+          }
+        },
+        {
+          "id": "MATERIAL_ROUGHNESS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Vidro_Frasco_Crystal: roughness efetivo 0.015 dentro de [0,0.08].",
+          "target": "Vidro_Frasco_Crystal"
+        },
+        {
+          "id": "MATERIAL_METALLIC",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Vidro_Frasco_Crystal: metallic efetivo 0 dentro de [0,0.05].",
+          "target": "Vidro_Frasco_Crystal"
+        },
+        {
+          "id": "MATERIAL_TRANSMISSION",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Vidro_Frasco_Crystal: transmission efetivo 1 dentro de [0.85,1].",
+          "target": "Vidro_Frasco_Crystal"
+        },
+        {
+          "id": "MATERIAL_PARAMS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Goma_Mat1_Acucar_Rubi: base #ef243c, metallic 0, roughness 0.14 (efetivos).",
+          "target": "Goma_Mat1_Acucar_Rubi",
+          "evidence": {
+            "baseColorLinear": [
+              0.86,
+              0.018,
+              0.045
+            ],
+            "roughness": {
+              "media": 0.14,
+              "min": 0.14,
+              "max": 0.14
+            },
+            "metallic": {
+              "media": 0,
+              "min": 0,
+              "max": 0
+            }
+          }
+        },
+        {
+          "id": "MATERIAL_PARAMS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Goma_Mat2_Gel_Umido: base #ef243c, metallic 0, roughness 0.06 (efetivos).",
+          "target": "Goma_Mat2_Gel_Umido",
+          "evidence": {
+            "baseColorLinear": [
+              0.86,
+              0.018,
+              0.045
+            ],
+            "roughness": {
+              "media": 0.06,
+              "min": 0.06,
+              "max": 0.06
+            },
+            "metallic": {
+              "media": 0,
+              "min": 0,
+              "max": 0
+            }
+          }
+        },
+        {
+          "id": "MATERIAL_PARAMS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Goma_Mat3_Aveludada: base #ef243c, metallic 0, roughness 0.14 (efetivos).",
+          "target": "Goma_Mat3_Aveludada",
+          "evidence": {
+            "baseColorLinear": [
+              0.86,
+              0.018,
+              0.045
+            ],
+            "roughness": {
+              "media": 0.14,
+              "min": 0.14,
+              "max": 0.14
+            },
+            "metallic": {
+              "media": 0,
+              "min": 0,
+              "max": 0
+            }
+          }
+        },
+        {
+          "id": "MATERIAL_PARAMS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Rotulo_Lavanda_Metalico_A: base #cbb8e6, metallic 0.8227, roughness 0.2039 (efetivos).",
+          "target": "Rotulo_Lavanda_Metalico_A",
+          "evidence": {
+            "baseColorLinear": [
+              0.59722,
+              0.47927,
+              0.79318
+            ],
+            "roughness": {
+              "media": 0.2039,
+              "min": 0.1725,
+              "max": 0.3059
+            },
+            "metallic": {
+              "media": 0.8227,
+              "min": 0,
+              "max": 0.9333
+            }
+          }
+        },
+        {
+          "id": "MATERIAL_ROUGHNESS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Rotulo_Lavanda_Metalico_A: roughness efetivo 0.2039 dentro de [0.1,0.4].",
+          "target": "Rotulo_Lavanda_Metalico_A"
+        },
+        {
+          "id": "MATERIAL_METALLIC",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Rotulo_Lavanda_Metalico_A: metallic efetivo 0.8227 dentro de [0,0.92].",
+          "target": "Rotulo_Lavanda_Metalico_A"
+        },
+        {
+          "id": "MATERIAL_PARAMS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Tampa_Cromo_Espelhado: base #e2e3e7, metallic 1, roughness 0.032 (efetivos).",
+          "target": "Tampa_Cromo_Espelhado",
+          "evidence": {
+            "baseColorLinear": [
+              0.76,
+              0.77,
+              0.8
+            ],
+            "roughness": {
+              "media": 0.032,
+              "min": 0.032,
+              "max": 0.032
+            },
+            "metallic": {
+              "media": 1,
+              "min": 1,
+              "max": 1
+            }
+          }
+        },
+        {
+          "id": "MATERIAL_ROUGHNESS",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Tampa_Cromo_Espelhado: roughness efetivo 0.032 dentro de [0.01,0.12].",
+          "target": "Tampa_Cromo_Espelhado"
+        },
+        {
+          "id": "MATERIAL_METALLIC",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Tampa_Cromo_Espelhado: metallic efetivo 1 dentro de [0.95,1].",
+          "target": "Tampa_Cromo_Espelhado"
+        },
+        {
+          "id": "MATERIAL_LUMINANCE",
+          "category": "materiais",
+          "status": "PASS",
+          "message": "Tampa_Cromo_Espelhado: luminância da base efetivo 0.77 dentro de [0.35,0.8].",
+          "target": "Tampa_Cromo_Espelhado"
+        },
+        {
+          "id": "HARD_EDGES",
+          "category": "geometria",
+          "status": "PASS",
+          "message": "Folha_Hero_Dir_Mesh#0: 2.11% das posições com arestas duras, quase todas em ângulo ≥ 20° (intencionais).",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "Folha_Hero_Dir_Mesh#0"
+        },
+        {
+          "id": "HARD_EDGES",
+          "category": "geometria",
+          "status": "PASS",
+          "message": "Folha_Hero_Esq_Mesh#0: 2.11% das posições com arestas duras, quase todas em ângulo ≥ 20° (intencionais).",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "Folha_Hero_Esq_Mesh#0"
+        },
+        {
+          "id": "DEGENERATE_TRIANGLES",
+          "category": "geometria",
+          "status": "WARN",
+          "message": "Morango_Hero_D1_Mesh#0: 56 triângulo(s) degenerado(s) (2.174%).",
+          "nature": "ERRO_COMPROVADO",
+          "target": "Morango_Hero_D1_Mesh#0",
+          "severity": "P2"
+        },
+        {
+          "id": "DEGENERATE_TRIANGLES",
+          "category": "geometria",
+          "status": "WARN",
+          "message": "Morango_Hero_Fundo_Mesh#0: 56 triângulo(s) degenerado(s) (2.174%).",
+          "nature": "ERRO_COMPROVADO",
+          "target": "Morango_Hero_Fundo_Mesh#0",
+          "severity": "P2"
+        },
+        {
+          "id": "DEGENERATE_TRIANGLES",
+          "category": "geometria",
+          "status": "WARN",
+          "message": "Frasco_Rosca_Mesh#0: 8 triângulo(s) degenerado(s) (0.957%).",
+          "nature": "ERRO_COMPROVADO",
+          "target": "Frasco_Rosca_Mesh#0",
+          "severity": "P2"
+        },
+        {
+          "id": "UV_DEGENERATE",
+          "category": "geometria",
+          "status": "WARN",
+          "message": "Rotulo_Lavanda_Mesh#0: 6.9673% dos triângulos com área UV nula (textura esticada).",
+          "nature": "ANOMALIA_PROVAVEL",
+          "target": "Rotulo_Lavanda_Mesh#0",
+          "severity": "P2"
+        },
+        {
+          "id": "HARD_EDGES",
+          "category": "geometria",
+          "status": "PASS",
+          "message": "Rotulo_Lavanda_Mesh#0: 0.32% das posições com arestas duras, quase todas em ângulo ≥ 20° (intencionais).",
+          "nature": "ESCOLHA_VALIDA",
+          "target": "Rotulo_Lavanda_Mesh#0"
+        },
+        {
+          "id": "DEGENERATE_TRIANGLES",
+          "category": "geometria",
+          "status": "WARN",
+          "message": "Tampa_Rosca_Interna_Mesh#0: 4 triângulo(s) degenerado(s) (0.905%).",
+          "nature": "ERRO_COMPROVADO",
+          "target": "Tampa_Rosca_Interna_Mesh#0",
+          "severity": "P2"
+        },
+        {
+          "id": "NON_MANIFOLD",
+          "category": "geometria",
+          "status": "WARN",
+          "message": "7 primitivas: 20 arestas não-manifold (comum em CAD; relevante para booleanos/impressão, não para renderização). (e similares).",
+          "nature": "ANOMALIA_PROVAVEL",
+          "target": "7 primitivas",
+          "evidence": {
+            "primitivas": [
+              "Folha_Hero_Dir_Mesh#0: 20 arestas não-manifold (comum em CAD; relevante para booleanos/impressão, não para renderização).",
+              "Folha_Hero_Esq_Mesh#0: 20 arestas não-manifold (comum em CAD; relevante para booleanos/impressão, não para renderização).",
+              "Morango_Hero_Cortado_Calice_Mesh#0: 18 arestas não-manifold (comum em CAD; relevante para booleanos/impressão, não para renderização).",
+              "Morango_Hero_Cortado_Mesh#0: 53 arestas não-manifold (comum em CAD; relevante para booleanos/impressão, não para renderização).",
+              "Morango_Hero_D1_Mesh#0: 56 arestas não-manifold (comum em CAD; relevante para booleanos/impressão, não para renderização).",
+              "Morango_Hero_Fundo_Mesh#0: 56 arestas não-manifold (comum em CAD; relevante para booleanos/impressão, não para renderização).",
+              "Rotulo_Lavanda_Mesh#0: 6 arestas não-manifold (comum em CAD; relevante para booleanos/impressão, não para renderização)."
+            ]
+          },
+          "severity": "P3"
+        },
+        {
+          "id": "SCENE_SCALE",
+          "category": "geometria",
+          "status": "PASS",
+          "message": "Dimensões da cena 12.400 × 1.780 × 12.400 m."
+        },
+        {
+          "id": "ANIMATIONS",
+          "category": "animacoes",
+          "status": "SKIPPED",
+          "message": "Modelo estático: nenhuma animação (não é falha)."
+        },
+        {
+          "id": "NODE_NAMES",
+          "category": "animacoes",
+          "status": "PASS",
+          "message": "106 nodes nomeados, sem duplicatas."
+        },
+        {
+          "id": "ASSEMBLY",
+          "category": "animacoes",
+          "status": "SKIPPED",
+          "message": "Sem manifesto de montagem: modelo tratado como estático (não exigido)."
+        },
+        {
+          "id": "BUDGET_maxFileBytes",
+          "category": "performance",
+          "status": "PASS",
+          "message": "Tamanho do arquivo: 1.50 MB dentro do orçamento COMMERCIAL_WEB."
+        },
+        {
+          "id": "BUDGET_maxTextureVramBytes",
+          "category": "performance",
+          "status": "PASS",
+          "message": "Memória estimada de texturas (com mipmaps): 14.46 MB dentro do orçamento COMMERCIAL_WEB."
+        },
+        {
+          "id": "BUDGET_maxTriangles",
+          "category": "performance",
+          "status": "PASS",
+          "message": "Triângulos: 71.4 kB dentro do orçamento COMMERCIAL_WEB."
+        },
+        {
+          "id": "BUDGET_maxDrawCalls",
+          "category": "performance",
+          "status": "PASS",
+          "message": "Draw calls mínimas: 99 dentro do orçamento COMMERCIAL_WEB."
+        },
+        {
+          "id": "BUDGET_TARGET",
+          "category": "performance",
+          "status": "PASS",
+          "message": "Tamanho 1.50 MB dentro/abaixo da meta (500.0 kB–8.00 MB)."
+        },
+        {
+          "id": "GEOMETRY_UNCOMPRESSED",
+          "category": "performance",
+          "status": "WARN",
+          "message": "Geometria sem compressão (1.43 MB); Meshopt é suportado pelo runtime.",
+          "nature": "INFORMATIVO",
+          "severity": "P3"
+        },
+        {
+          "id": "RUNTIME_METRICS",
+          "category": "performance",
+          "status": "NOT_VERIFIED",
+          "message": "Métricas somente de runtime não medidas: FPS, tempo de carregamento, memória de GPU real, tempo de decodificação, custo de shader.",
+          "nature": "INFORMATIVO"
+        },
+        {
+          "id": "LICENSE_COMMERCIAL",
+          "category": "licenciamento",
+          "status": "PASS",
+          "message": "Licença(s) INTERNO_COM_CC0 sem restrição comercial catalogada.",
+          "evidence": {
+            "recursos": [
+              {
+                "id": "(manifesto)",
+                "via": "declarado no manifesto",
+                "classificacao": "INTERNO_COM_CC0",
+                "origem": "Geometria e rotulo S. Tarif autorais; mapas PBR escovados AmbientCG Metal032 (CC0 1.0).",
+                "licenca": "Autoral S. Tarif + CC0 1.0",
+                "usoComercialPermitido": true
+              }
+            ],
+            "aviso": "Verificação documental do catálogo; não substitui análise jurídica."
+          }
+        }
+      ],
+      "texturas": [
+        {
+          "index": 0,
+          "name": "rotulo_AB_normal",
+          "usages": [
+            {
+              "material": "Rotulo_Lavanda_Metalico_A",
+              "slot": "normalTexture",
+              "role": "normal"
+            }
+          ],
+          "external": false,
+          "mimeDeclared": "image/webp",
+          "mime": "image/webp",
+          "bytes": 1946,
+          "sha256": "42dc43aeea07f222d0830c8b9b50509a0451dca567102a40ba666cd69af37dda",
+          "stats": {
+            "width": 1024,
+            "height": 1024,
+            "channels": 3,
+            "porCanal": [
+              {
+                "mean": 128,
+                "stdev": 0,
+                "min": 128,
+                "max": 128
+              },
+              {
+                "mean": 127,
+                "stdev": 0.01,
+                "min": 127,
+                "max": 128
+              },
+              {
+                "mean": 255,
+                "stdev": 0.02,
+                "min": 253,
+                "max": 255
+              }
+            ],
+            "linearMeanRGB": [
+              0.21586,
+              0.21223,
+              1
+            ],
+            "blackPct": 0,
+            "whitePct": 0,
+            "maxStdev": 0.02,
+            "entropy": 0.0015,
+            "alpha": {
+              "present": false
+            },
+            "pixelHash": "471ba85a24318c69b658d7a3d3b60aba953300049bc55507a3980858c6c84f81",
+            "normal": {
+              "invalidPct": 0,
+              "meanLength": 1,
+              "meanVector": [
+                0.0039,
+                -0.0039,
+                1
+              ]
+            },
+            "thumbnail": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAIAAAAlC+aJAAAAe0lEQVR4nO3PwQnAMAzAQG9eLx7SIfo4CgINcJrds8/9b8MFDWhBA1rQgBY0oAUNaEEDWtCAFjSgBQ1oQQNa0IAWNKAFDWhBA1rQgBY0oAUNaEEDWtCAFjSgBQ1oQQNa0IAWNKAFDWhBA1rQgBY0oAUNaEEDWtCAFnzsBSDz4dHspfuwAAAAAElFTkSuQmCC"
+          },
+          "decode": "sharp",
+          "header": {
+            "mime": "image/webp",
+            "width": 0,
+            "height": 0,
+            "bitDepth": 8,
+            "channels": null
+          },
+          "bitDepth": 8
+        },
+        {
+          "index": 1,
+          "name": "rotulo_AB_basecolor",
+          "usages": [
+            {
+              "material": "Rotulo_Lavanda_Metalico_A",
+              "slot": "baseColorTexture",
+              "role": "baseColor"
+            }
+          ],
+          "external": false,
+          "mimeDeclared": "image/webp",
+          "mime": "image/webp",
+          "bytes": 17650,
+          "sha256": "42e067a1beea3f16fed5a2e30357f11a2e4d83fe91e02283da3a49ea2491cb86",
+          "stats": {
+            "width": 2048,
+            "height": 406,
+            "channels": 4,
+            "porCanal": [
+              {
+                "mean": 198.421,
+                "stdev": 39.435,
+                "min": 11,
+                "max": 255
+              },
+              {
+                "mean": 178.403,
+                "stdev": 41.635,
+                "min": 0,
+                "max": 255
+              },
+              {
+                "mean": 227.218,
+                "stdev": 33.785,
+                "min": 42,
+                "max": 255
+              },
+              {
+                "mean": 254.722,
+                "stdev": 5.131,
+                "min": 100,
+                "max": 255
+              }
+            ],
+            "linearMeanRGB": [
+              0.59722,
+              0.47927,
+              0.79318
+            ],
+            "blackPct": 0,
+            "whitePct": 0.1016,
+            "maxStdev": 41.635,
+            "entropy": 5.9931,
+            "alpha": {
+              "present": true,
+              "min": 100,
+              "transparentPct": 0.2948
+            },
+            "pixelHash": "5a683dce7617d6c7096c63acfc1f6a25c6df1cf8b59d1a4d284917bd069885ab"
+          },
+          "decode": "sharp",
+          "header": {
+            "mime": "image/webp",
+            "width": 0,
+            "height": 0,
+            "bitDepth": 8,
+            "channels": null
+          },
+          "bitDepth": 8
+        },
+        {
+          "index": 2,
+          "name": "rotulo_AB_orm",
+          "usages": [
+            {
+              "material": "Rotulo_Lavanda_Metalico_A",
+              "slot": "metallicRoughnessTexture",
+              "role": "metallicRoughness"
+            }
+          ],
+          "external": false,
+          "mimeDeclared": "image/webp",
+          "mime": "image/webp",
+          "bytes": 5254,
+          "sha256": "78fb36ba616e062244b57d58b66e5522979b51ef171cd79b047b2ddfea47533d",
+          "stats": {
+            "width": 2048,
+            "height": 406,
+            "channels": 3,
+            "porCanal": [
+              {
+                "mean": 254.926,
+                "stdev": 0.422,
+                "min": 245,
+                "max": 255
+              },
+              {
+                "mean": 51.986,
+                "stdev": 4.3,
+                "min": 44,
+                "max": 78
+              },
+              {
+                "mean": 209.782,
+                "stdev": 43.9,
+                "min": 0,
+                "max": 238
+              }
+            ],
+            "linearMeanRGB": [
+              0.99935,
+              0.03458,
+              0.67907
+            ],
+            "blackPct": 0,
+            "whitePct": 0,
+            "maxStdev": 43.9,
+            "entropy": 0.4467,
+            "alpha": {
+              "present": false
+            },
+            "pixelHash": "aa188f4e380c787c412900bd81f78f830aeb340747e35267ef0fe474e2496679"
+          },
+          "decode": "sharp",
+          "header": {
+            "mime": "image/webp",
+            "width": 0,
+            "height": 0,
+            "bitDepth": 8,
+            "channels": null
+          },
+          "bitDepth": 8
+        }
+      ],
+      "materiais": [
+        {
+          "name": "Agua_Cristalina_3D",
+          "index": 0,
+          "verificavel": true,
+          "baseColorLinear": [
+            0.985,
+            0.992,
+            1
+          ],
+          "baseColorHex": "#fdfeff",
+          "alpha": 1,
+          "roughness": {
+            "media": 0.008,
+            "min": 0.008,
+            "max": 0.008
+          },
+          "metallic": {
+            "media": 0,
+            "min": 0,
+            "max": 0
+          },
+          "transmission": 1,
+          "ior": 1.3329999446868896,
+          "fatores": {
+            "baseColorFactor": [
+              0.9850000143051147,
+              0.9919999837875366,
+              1,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.00800000037997961,
+            "emissiveFactor": [
+              0,
+              0,
+              0
+            ]
+          },
+          "texturas": {
+            "baseColor": false,
+            "metallicRoughness": false,
+            "normal": false,
+            "occlusion": false,
+            "emissive": false
+          },
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "extensoes": [
+            "KHR_materials_clearcoat",
+            "KHR_materials_ior",
+            "KHR_materials_transmission"
+          ],
+          "clearcoat": 0.14000000059604645
+        },
+        {
+          "name": "Folha_Botanica_SSS.006",
+          "index": 1,
+          "verificavel": true,
+          "baseColorLinear": [
+            1,
+            1,
+            1
+          ],
+          "baseColorHex": "#ffffff",
+          "alpha": 1,
+          "roughness": {
+            "media": 0.4,
+            "min": 0.4,
+            "max": 0.4
+          },
+          "metallic": {
+            "media": 0,
+            "min": 0,
+            "max": 0
+          },
+          "transmission": 0,
+          "ior": 1.5,
+          "fatores": {
+            "baseColorFactor": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.4000000059604645,
+            "emissiveFactor": [
+              0,
+              0,
+              0
+            ]
+          },
+          "texturas": {
+            "baseColor": false,
+            "metallicRoughness": false,
+            "normal": false,
+            "occlusion": false,
+            "emissive": false
+          },
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "extensoes": []
+        },
+        {
+          "name": "Folha_Botanica_SSS.005",
+          "index": 2,
+          "verificavel": true,
+          "baseColorLinear": [
+            1,
+            1,
+            1
+          ],
+          "baseColorHex": "#ffffff",
+          "alpha": 1,
+          "roughness": {
+            "media": 0.4,
+            "min": 0.4,
+            "max": 0.4
+          },
+          "metallic": {
+            "media": 0,
+            "min": 0,
+            "max": 0
+          },
+          "transmission": 0,
+          "ior": 1.5,
+          "fatores": {
+            "baseColorFactor": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.4000000059604645,
+            "emissiveFactor": [
+              0,
+              0,
+              0
+            ]
+          },
+          "texturas": {
+            "baseColor": false,
+            "metallicRoughness": false,
+            "normal": false,
+            "occlusion": false,
+            "emissive": false
+          },
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "extensoes": []
+        },
+        {
+          "name": "Framboesa_Rubi_SSS.004",
+          "index": 3,
+          "verificavel": true,
+          "baseColorLinear": [
+            1,
+            1,
+            1
+          ],
+          "baseColorHex": "#ffffff",
+          "alpha": 1,
+          "roughness": {
+            "media": 0.2,
+            "min": 0.2,
+            "max": 0.2
+          },
+          "metallic": {
+            "media": 0,
+            "min": 0,
+            "max": 0
+          },
+          "transmission": 0,
+          "ior": 1.5,
+          "fatores": {
+            "baseColorFactor": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.20000000298023224,
+            "emissiveFactor": [
+              0,
+              0,
+              0
+            ]
+          },
+          "texturas": {
+            "baseColor": false,
+            "metallicRoughness": false,
+            "normal": false,
+            "occlusion": false,
+            "emissive": false
+          },
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "extensoes": []
+        },
+        {
+          "name": "Framboesa_Rubi_SSS.003",
+          "index": 4,
+          "verificavel": true,
+          "baseColorLinear": [
+            1,
+            1,
+            1
+          ],
+          "baseColorHex": "#ffffff",
+          "alpha": 1,
+          "roughness": {
+            "media": 0.2,
+            "min": 0.2,
+            "max": 0.2
+          },
+          "metallic": {
+            "media": 0,
+            "min": 0,
+            "max": 0
+          },
+          "transmission": 0,
+          "ior": 1.5,
+          "fatores": {
+            "baseColorFactor": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.20000000298023224,
+            "emissiveFactor": [
+              0,
+              0,
+              0
+            ]
+          },
+          "texturas": {
+            "baseColor": false,
+            "metallicRoughness": false,
+            "normal": false,
+            "occlusion": false,
+            "emissive": false
+          },
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "extensoes": []
+        },
+        {
+          "name": "Folha_Botanica_SSS.001",
+          "index": 5,
+          "verificavel": true,
+          "baseColorLinear": [
+            1,
+            1,
+            1
+          ],
+          "baseColorHex": "#ffffff",
+          "alpha": 1,
+          "roughness": {
+            "media": 0.4,
+            "min": 0.4,
+            "max": 0.4
+          },
+          "metallic": {
+            "media": 0,
+            "min": 0,
+            "max": 0
+          },
+          "transmission": 0,
+          "ior": 1.5,
+          "fatores": {
+            "baseColorFactor": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.4000000059604645,
+            "emissiveFactor": [
+              0,
+              0,
+              0
+            ]
+          },
+          "texturas": {
+            "baseColor": false,
+            "metallicRoughness": false,
+            "normal": false,
+            "occlusion": false,
+            "emissive": false
+          },
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "extensoes": []
+        },
+        {
+          "name": "Morango_Semente_Dourada.001",
+          "index": 6,
+          "verificavel": true,
+          "baseColorLinear": [
+            1,
+            1,
+            1
+          ],
+          "baseColorHex": "#ffffff",
+          "alpha": 1,
+          "roughness": {
+            "media": 0.2,
+            "min": 0.2,
+            "max": 0.2
+          },
+          "metallic": {
+            "media": 0,
+            "min": 0,
+            "max": 0
+          },
+          "transmission": 0,
+          "ior": 1.5,
+          "fatores": {
+            "baseColorFactor": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.20000000298023224,
+            "emissiveFactor": [
+              0,
+              0,
+              0
+            ]
+          },
+          "texturas": {
+            "baseColor": false,
+            "metallicRoughness": false,
+            "normal": false,
+            "occlusion": false,
+            "emissive": false
+          },
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "extensoes": []
+        },
+        {
+          "name": "Morango_Polpa_Cortada.001",
+          "index": 7,
+          "verificavel": true,
+          "baseColorLinear": [
+            1,
+            1,
+            1
+          ],
+          "baseColorHex": "#ffffff",
+          "alpha": 1,
+          "roughness": {
+            "media": 0.2,
+            "min": 0.2,
+            "max": 0.2
+          },
+          "metallic": {
+            "media": 0,
+            "min": 0,
+            "max": 0
+          },
+          "transmission": 0,
+          "ior": 1.5,
+          "fatores": {
+            "baseColorFactor": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.20000000298023224,
+            "emissiveFactor": [
+              0,
+              0,
+              0
+            ]
+          },
+          "texturas": {
+            "baseColor": false,
+            "metallicRoughness": false,
+            "normal": false,
+            "occlusion": false,
+            "emissive": false
+          },
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "extensoes": []
+        },
+        {
+          "name": "Folha_Botanica_SSS",
+          "index": 8,
+          "verificavel": true,
+          "baseColorLinear": [
+            1,
+            1,
+            1
+          ],
+          "baseColorHex": "#ffffff",
+          "alpha": 1,
+          "roughness": {
+            "media": 0.4,
+            "min": 0.4,
+            "max": 0.4
+          },
+          "metallic": {
+            "media": 0,
+            "min": 0,
+            "max": 0
+          },
+          "transmission": 0,
+          "ior": 1.5,
+          "fatores": {
+            "baseColorFactor": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.4000000059604645,
+            "emissiveFactor": [
+              0,
+              0,
+              0
+            ]
+          },
+          "texturas": {
+            "baseColor": false,
+            "metallicRoughness": false,
+            "normal": false,
+            "occlusion": false,
+            "emissive": false
+          },
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "extensoes": []
+        },
+        {
+          "name": "Morango_Semente_Dourada",
+          "index": 9,
+          "verificavel": true,
+          "baseColorLinear": [
+            1,
+            1,
+            1
+          ],
+          "baseColorHex": "#ffffff",
+          "alpha": 1,
+          "roughness": {
+            "media": 0.2,
+            "min": 0.2,
+            "max": 0.2
+          },
+          "metallic": {
+            "media": 0,
+            "min": 0,
+            "max": 0
+          },
+          "transmission": 0,
+          "ior": 1.5,
+          "fatores": {
+            "baseColorFactor": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.20000000298023224,
+            "emissiveFactor": [
+              0,
+              0,
+              0
+            ]
+          },
+          "texturas": {
+            "baseColor": false,
+            "metallicRoughness": false,
+            "normal": false,
+            "occlusion": false,
+            "emissive": false
+          },
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "extensoes": []
+        },
+        {
+          "name": "Morango_Pele_SSS",
+          "index": 10,
+          "verificavel": true,
+          "baseColorLinear": [
+            1,
+            1,
+            1
+          ],
+          "baseColorHex": "#ffffff",
+          "alpha": 1,
+          "roughness": {
+            "media": 0.2,
+            "min": 0.2,
+            "max": 0.2
+          },
+          "metallic": {
+            "media": 0,
+            "min": 0,
+            "max": 0
+          },
+          "transmission": 0,
+          "ior": 1.5,
+          "fatores": {
+            "baseColorFactor": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.20000000298023224,
+            "emissiveFactor": [
+              0,
+              0,
+              0
+            ]
+          },
+          "texturas": {
+            "baseColor": false,
+            "metallicRoughness": false,
+            "normal": false,
+            "occlusion": false,
+            "emissive": false
+          },
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "extensoes": []
+        },
+        {
+          "name": "Folha_Botanica_SSS.002",
+          "index": 11,
+          "verificavel": true,
+          "baseColorLinear": [
+            1,
+            1,
+            1
+          ],
+          "baseColorHex": "#ffffff",
+          "alpha": 1,
+          "roughness": {
+            "media": 0.4,
+            "min": 0.4,
+            "max": 0.4
+          },
+          "metallic": {
+            "media": 0,
+            "min": 0,
+            "max": 0
+          },
+          "transmission": 0,
+          "ior": 1.5,
+          "fatores": {
+            "baseColorFactor": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.4000000059604645,
+            "emissiveFactor": [
+              0,
+              0,
+              0
+            ]
+          },
+          "texturas": {
+            "baseColor": false,
+            "metallicRoughness": false,
+            "normal": false,
+            "occlusion": false,
+            "emissive": false
+          },
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "extensoes": []
+        },
+        {
+          "name": "Morango_Semente_Dourada.002",
+          "index": 12,
+          "verificavel": true,
+          "baseColorLinear": [
+            1,
+            1,
+            1
+          ],
+          "baseColorHex": "#ffffff",
+          "alpha": 1,
+          "roughness": {
+            "media": 0.2,
+            "min": 0.2,
+            "max": 0.2
+          },
+          "metallic": {
+            "media": 0,
+            "min": 0,
+            "max": 0
+          },
+          "transmission": 0,
+          "ior": 1.5,
+          "fatores": {
+            "baseColorFactor": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.20000000298023224,
+            "emissiveFactor": [
+              0,
+              0,
+              0
+            ]
+          },
+          "texturas": {
+            "baseColor": false,
+            "metallicRoughness": false,
+            "normal": false,
+            "occlusion": false,
+            "emissive": false
+          },
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "extensoes": []
+        },
+        {
+          "name": "Morango_Pele_SSS.002",
+          "index": 13,
+          "verificavel": true,
+          "baseColorLinear": [
+            1,
+            1,
+            1
+          ],
+          "baseColorHex": "#ffffff",
+          "alpha": 1,
+          "roughness": {
+            "media": 0.2,
+            "min": 0.2,
+            "max": 0.2
+          },
+          "metallic": {
+            "media": 0,
+            "min": 0,
+            "max": 0
+          },
+          "transmission": 0,
+          "ior": 1.5,
+          "fatores": {
+            "baseColorFactor": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.20000000298023224,
+            "emissiveFactor": [
+              0,
+              0,
+              0
+            ]
+          },
+          "texturas": {
+            "baseColor": false,
+            "metallicRoughness": false,
+            "normal": false,
+            "occlusion": false,
+            "emissive": false
+          },
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "extensoes": []
+        },
+        {
+          "name": "Vidro_Frasco_Crystal",
+          "index": 14,
+          "verificavel": true,
+          "baseColorLinear": [
+            0.985,
+            0.988,
+            0.996
+          ],
+          "baseColorHex": "#fdfeff",
+          "alpha": 1,
+          "roughness": {
+            "media": 0.015,
+            "min": 0.015,
+            "max": 0.015
+          },
+          "metallic": {
+            "media": 0,
+            "min": 0,
+            "max": 0
+          },
+          "transmission": 1,
+          "ior": 1.4800000190734863,
+          "fatores": {
+            "baseColorFactor": [
+              0.9850000143051147,
+              0.9879999756813049,
+              0.9959999918937683,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.014999999664723873,
+            "emissiveFactor": [
+              0,
+              0,
+              0
+            ]
+          },
+          "texturas": {
+            "baseColor": false,
+            "metallicRoughness": false,
+            "normal": false,
+            "occlusion": false,
+            "emissive": false
+          },
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "extensoes": [
+            "KHR_materials_ior",
+            "KHR_materials_transmission"
+          ]
+        },
+        {
+          "name": "Goma_Mat1_Acucar_Rubi",
+          "index": 15,
+          "verificavel": true,
+          "baseColorLinear": [
+            0.86,
+            0.018,
+            0.045
+          ],
+          "baseColorHex": "#ef243c",
+          "alpha": 1,
+          "roughness": {
+            "media": 0.14,
+            "min": 0.14,
+            "max": 0.14
+          },
+          "metallic": {
+            "media": 0,
+            "min": 0,
+            "max": 0
+          },
+          "transmission": 0.85,
+          "ior": 1.440000057220459,
+          "fatores": {
+            "baseColorFactor": [
+              0.8600000143051147,
+              0.017999999225139618,
+              0.04500000178813934,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.14000000059604645,
+            "emissiveFactor": [
+              0,
+              0,
+              0
+            ]
+          },
+          "texturas": {
+            "baseColor": false,
+            "metallicRoughness": false,
+            "normal": false,
+            "occlusion": false,
+            "emissive": false
+          },
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "extensoes": [
+            "KHR_materials_ior",
+            "KHR_materials_transmission"
+          ]
+        },
+        {
+          "name": "Goma_Mat2_Gel_Umido",
+          "index": 16,
+          "verificavel": true,
+          "baseColorLinear": [
+            0.86,
+            0.018,
+            0.045
+          ],
+          "baseColorHex": "#ef243c",
+          "alpha": 1,
+          "roughness": {
+            "media": 0.06,
+            "min": 0.06,
+            "max": 0.06
+          },
+          "metallic": {
+            "media": 0,
+            "min": 0,
+            "max": 0
+          },
+          "transmission": 0.85,
+          "ior": 1.440000057220459,
+          "fatores": {
+            "baseColorFactor": [
+              0.8600000143051147,
+              0.017999999225139618,
+              0.04500000178813934,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.05999999865889549,
+            "emissiveFactor": [
+              0,
+              0,
+              0
+            ]
+          },
+          "texturas": {
+            "baseColor": false,
+            "metallicRoughness": false,
+            "normal": false,
+            "occlusion": false,
+            "emissive": false
+          },
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "extensoes": [
+            "KHR_materials_ior",
+            "KHR_materials_transmission"
+          ]
+        },
+        {
+          "name": "Goma_Mat3_Aveludada",
+          "index": 17,
+          "verificavel": true,
+          "baseColorLinear": [
+            0.86,
+            0.018,
+            0.045
+          ],
+          "baseColorHex": "#ef243c",
+          "alpha": 1,
+          "roughness": {
+            "media": 0.14,
+            "min": 0.14,
+            "max": 0.14
+          },
+          "metallic": {
+            "media": 0,
+            "min": 0,
+            "max": 0
+          },
+          "transmission": 0.85,
+          "ior": 1.440000057220459,
+          "fatores": {
+            "baseColorFactor": [
+              0.8600000143051147,
+              0.017999999225139618,
+              0.04500000178813934,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.14000000059604645,
+            "emissiveFactor": [
+              0,
+              0,
+              0
+            ]
+          },
+          "texturas": {
+            "baseColor": false,
+            "metallicRoughness": false,
+            "normal": false,
+            "occlusion": false,
+            "emissive": false
+          },
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "extensoes": [
+            "KHR_materials_ior",
+            "KHR_materials_transmission"
+          ]
+        },
+        {
+          "name": "Rotulo_Lavanda_Metalico_A",
+          "index": 18,
+          "verificavel": true,
+          "baseColorLinear": [
+            0.59722,
+            0.47927,
+            0.79318
+          ],
+          "baseColorHex": "#cbb8e6",
+          "alpha": 1,
+          "roughness": {
+            "media": 0.2039,
+            "min": 0.1725,
+            "max": 0.3059
+          },
+          "metallic": {
+            "media": 0.8227,
+            "min": 0,
+            "max": 0.9333
+          },
+          "transmission": 0,
+          "ior": 1.5,
+          "fatores": {
+            "baseColorFactor": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "metallicFactor": 1,
+            "roughnessFactor": 1,
+            "emissiveFactor": [
+              0,
+              0,
+              0
+            ]
+          },
+          "texturas": {
+            "baseColor": true,
+            "metallicRoughness": true,
+            "normal": true,
+            "normalScale": 0.2199999988079071,
+            "occlusion": false,
+            "emissive": false
+          },
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "extensoes": []
+        },
+        {
+          "name": "Tampa_Cromo_Espelhado",
+          "index": 19,
+          "verificavel": true,
+          "baseColorLinear": [
+            0.76,
+            0.77,
+            0.8
+          ],
+          "baseColorHex": "#e2e3e7",
+          "alpha": 1,
+          "roughness": {
+            "media": 0.032,
+            "min": 0.032,
+            "max": 0.032
+          },
+          "metallic": {
+            "media": 1,
+            "min": 1,
+            "max": 1
+          },
+          "transmission": 0,
+          "ior": 1.5,
+          "fatores": {
+            "baseColorFactor": [
+              0.7599999904632568,
+              0.7699999809265137,
+              0.800000011920929,
+              1
+            ],
+            "metallicFactor": 1,
+            "roughnessFactor": 0.03200000151991844,
+            "emissiveFactor": [
+              0,
+              0,
+              0
+            ]
+          },
+          "texturas": {
+            "baseColor": false,
+            "metallicRoughness": false,
+            "normal": false,
+            "occlusion": false,
+            "emissive": false
+          },
+          "alphaMode": "OPAQUE",
+          "doubleSided": true,
+          "extensoes": []
+        }
+      ],
+      "geometria": {
+        "totais": {
+          "malhas": 31,
+          "primitivas": 31,
+          "materiais": 20,
+          "vertices": 37311,
+          "posicoesUnicas": 36910,
+          "triangulos": 71355,
+          "degenerados": 124,
+          "ilhas": 622,
+          "arestasBorda": 264,
+          "arestasNaoManifold": 229,
+          "tangentesNulas": 0,
+          "normaisNulas": 0,
+          "bboxMundo": {
+            "min": [
+              -6.199999809265137,
+              -0.06964262679958003,
+              -6.1999993324279785
+            ],
+            "max": [
+              6.199999809265137,
+              1.7102162837982178,
+              6.1999993324279785
+            ],
+            "dimensoes": [
+              12.4,
+              1.779859,
+              12.399999
+            ]
+          }
+        },
+        "primitivas": [
+          {
+            "label": "Agua_Gotas_Suspensas_Mesh#0",
+            "mesh": 0,
+            "primitive": 0,
+            "material": "Agua_Cristalina_3D",
+            "needsUv": false,
+            "vertices": 1848,
+            "uniquePositions": 1848,
+            "duplicationRatio": 1,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 3520,
+            "bbox": {
+              "min": [
+                -0.7739509344100952,
+                0.1709003746509552,
+                -0.2477228343486786
+              ],
+              "max": [
+                0.9102635979652405,
+                1.7102162837982178,
+                0.21589815616607666
+              ]
+            },
+            "diagonal": 2.328308,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 5280,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 44,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 1848,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 0,
+              "posicoesDivididasPct": 0,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": null,
+            "uv": null
+          },
+          {
+            "label": "Agua_Ondas_Piso_Mesh#0",
+            "mesh": 1,
+            "primitive": 0,
+            "material": "Agua_Cristalina_3D",
+            "needsUv": false,
+            "vertices": 2304,
+            "uniquePositions": 2304,
+            "duplicationRatio": 1,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 4416,
+            "bbox": {
+              "min": [
+                -6.199999809265137,
+                -0.004028780851513147,
+                -6.1999993324279785
+              ],
+              "max": [
+                6.199999809265137,
+                0.008366446010768414,
+                6.1999993324279785
+              ]
+            },
+            "diagonal": 17.536251,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 6720,
+              "boundaryEdges": 192,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0.0286,
+              "islands": 1,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 2304,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 0,
+              "posicoesDivididasPct": 0,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": null,
+            "uv": null
+          },
+          {
+            "label": "Arco_Respingo_Direito_Mesh#0",
+            "mesh": 2,
+            "primitive": 0,
+            "material": "Agua_Cristalina_3D",
+            "needsUv": false,
+            "vertices": 3054,
+            "uniquePositions": 3054,
+            "duplicationRatio": 1,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 6104,
+            "bbox": {
+              "min": [
+                -0.25465646386146545,
+                -0.010378937236964703,
+                -0.24354447424411774
+              ],
+              "max": [
+                0.7572160363197327,
+                1.604252576828003,
+                0.07993464916944504
+              ]
+            },
+            "diagonal": 1.93276,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 9156,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 1,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 3054,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 0,
+              "posicoesDivididasPct": 0,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": null,
+            "uv": null
+          },
+          {
+            "label": "Arco_Respingo_Esquerdo_Mesh#0",
+            "mesh": 3,
+            "primitive": 0,
+            "material": "Agua_Cristalina_3D",
+            "needsUv": false,
+            "vertices": 3054,
+            "uniquePositions": 3054,
+            "duplicationRatio": 1,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 6104,
+            "bbox": {
+              "min": [
+                -0.5942700505256653,
+                -0.01070219837129116,
+                -0.033548250794410706
+              ],
+              "max": [
+                -0.1720307618379593,
+                0.8387475609779358,
+                0.10444394499063492
+              ]
+            },
+            "diagonal": 0.958589,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 9156,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 1,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 3054,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 0,
+              "posicoesDivididasPct": 0,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": null,
+            "uv": null
+          },
+          {
+            "label": "Folha_Hero_Dir_Mesh#0",
+            "mesh": 4,
+            "primitive": 0,
+            "material": "Folha_Botanica_SSS.006",
+            "needsUv": false,
+            "vertices": 966,
+            "uniquePositions": 946,
+            "duplicationRatio": 1.021,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 1928,
+            "bbox": {
+              "min": [
+                -0.12824012339115143,
+                -0.0035000001080334187,
+                -0.09301137924194336
+              ],
+              "max": [
+                0.12722823023796082,
+                0.020484162494540215,
+                0.09301137924194336
+              ]
+            },
+            "diagonal": 0.316929,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 2872,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 20,
+              "boundaryEdgeRatio": 0,
+              "islands": 1,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 966,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 20,
+              "posicoesDivididasPct": 2.11,
+              "divisoesRasas": 3,
+              "divisoesRasasPct": 0.32
+            },
+            "tangents": null,
+            "uv": null
+          },
+          {
+            "label": "Folha_Hero_Esq_Mesh#0",
+            "mesh": 5,
+            "primitive": 0,
+            "material": "Folha_Botanica_SSS.005",
+            "needsUv": false,
+            "vertices": 966,
+            "uniquePositions": 946,
+            "duplicationRatio": 1.021,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 1928,
+            "bbox": {
+              "min": [
+                -0.12824012339115143,
+                -0.0035000001080334187,
+                -0.09301137924194336
+              ],
+              "max": [
+                0.12722823023796082,
+                0.020484162494540215,
+                0.09301137924194336
+              ]
+            },
+            "diagonal": 0.316929,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 2872,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 20,
+              "boundaryEdgeRatio": 0,
+              "islands": 1,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 966,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 20,
+              "posicoesDivididasPct": 2.11,
+              "divisoesRasas": 3,
+              "divisoesRasasPct": 0.32
+            },
+            "tangents": null,
+            "uv": null
+          },
+          {
+            "label": "Framboesa_Hero_D2_Mesh#0",
+            "mesh": 6,
+            "primitive": 0,
+            "material": "Framboesa_Rubi_SSS.004",
+            "needsUv": false,
+            "vertices": 1012,
+            "uniquePositions": 1012,
+            "duplicationRatio": 1,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 1840,
+            "bbox": {
+              "min": [
+                -0.09791981428861618,
+                -0.10147427767515182,
+                -0.09638570994138718
+              ],
+              "max": [
+                0.09438297897577286,
+                0.10995391756296158,
+                0.09341076761484146
+              ]
+            },
+            "diagonal": 0.343082,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 2760,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 46,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 1012,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 0,
+              "posicoesDivididasPct": 0,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": null,
+            "uv": null
+          },
+          {
+            "label": "Framboesa_Hero_E1_Mesh#0",
+            "mesh": 7,
+            "primitive": 0,
+            "material": "Framboesa_Rubi_SSS.003",
+            "needsUv": false,
+            "vertices": 1012,
+            "uniquePositions": 1012,
+            "duplicationRatio": 1,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 1840,
+            "bbox": {
+              "min": [
+                -0.09791981428861618,
+                -0.10147427767515182,
+                -0.09638570994138718
+              ],
+              "max": [
+                0.09438297897577286,
+                0.10995391756296158,
+                0.09341076761484146
+              ]
+            },
+            "diagonal": 0.343082,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 2760,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 46,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 1012,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 0,
+              "posicoesDivididasPct": 0,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": null,
+            "uv": null
+          },
+          {
+            "label": "Morango_Hero_Cortado_Calice_Mesh#0",
+            "mesh": 8,
+            "primitive": 0,
+            "material": "Folha_Botanica_SSS.001",
+            "needsUv": false,
+            "vertices": 150,
+            "uniquePositions": 150,
+            "duplicationRatio": 1,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 266,
+            "bbox": {
+              "min": [
+                -0.11504276096820831,
+                0.11653777211904526,
+                -0.12014234811067581
+              ],
+              "max": [
+                0.03749112784862518,
+                0.195533886551857,
+                0.11702103912830353
+              ]
+            },
+            "diagonal": 0.292837,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 402,
+              "boundaryEdges": 24,
+              "nonManifoldEdges": 18,
+              "boundaryEdgeRatio": 0.0597,
+              "islands": 6,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 150,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 0,
+              "posicoesDivididasPct": 0,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": null,
+            "uv": null
+          },
+          {
+            "label": "Morango_Hero_Cortado_Sementes_Mesh#0",
+            "mesh": 9,
+            "primitive": 0,
+            "material": "Morango_Semente_Dourada.001",
+            "needsUv": false,
+            "vertices": 732,
+            "uniquePositions": 732,
+            "duplicationRatio": 1,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 1220,
+            "bbox": {
+              "min": [
+                -0.09583728015422821,
+                -0.13779884576797485,
+                -0.09019716829061508
+              ],
+              "max": [
+                -0.001460848841816187,
+                0.13733798265457153,
+                0.09101875126361847
+              ]
+            },
+            "diagonal": 0.342705,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 1830,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 61,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 732,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 0,
+              "posicoesDivididasPct": 0,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": null,
+            "uv": null
+          },
+          {
+            "label": "Morango_Hero_Cortado_Mesh#0",
+            "mesh": 10,
+            "primitive": 0,
+            "material": "Morango_Polpa_Cortada.001",
+            "needsUv": false,
+            "vertices": 1202,
+            "uniquePositions": 1183,
+            "duplicationRatio": 1.016,
+            "exactDuplicates": 19,
+            "exactDuplicatePct": 1.58,
+            "triangles": 2383,
+            "bbox": {
+              "min": [
+                -0.09937734156847,
+                -0.1555204838514328,
+                -0.10347992926836014
+              ],
+              "max": [
+                0.000058342284319223836,
+                0.14499999582767487,
+                0.102385014295578
+              ]
+            },
+            "diagonal": 0.377598,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 3562,
+              "boundaryEdges": 32,
+              "nonManifoldEdges": 53,
+              "boundaryEdgeRatio": 0.009,
+              "islands": 1,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 1202,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 0,
+              "posicoesDivididasPct": 0,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": null,
+            "uv": null
+          },
+          {
+            "label": "Morango_Hero_D1_Calice_Mesh#0",
+            "mesh": 11,
+            "primitive": 0,
+            "material": "Folha_Botanica_SSS",
+            "needsUv": false,
+            "vertices": 220,
+            "uniquePositions": 220,
+            "duplicationRatio": 1,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 396,
+            "bbox": {
+              "min": [
+                -0.1139962449669838,
+                0.11891208589076996,
+                -0.11949191987514496
+              ],
+              "max": [
+                0.12135689705610275,
+                0.19551275670528412,
+                0.1161666065454483
+              ]
+            },
+            "diagonal": 0.341751,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 594,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 11,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 220,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 0,
+              "posicoesDivididasPct": 0,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": null,
+            "uv": null
+          },
+          {
+            "label": "Morango_Hero_D1_Sementes_Mesh#0",
+            "mesh": 12,
+            "primitive": 0,
+            "material": "Morango_Semente_Dourada",
+            "needsUv": false,
+            "vertices": 1500,
+            "uniquePositions": 1500,
+            "duplicationRatio": 1,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 2500,
+            "bbox": {
+              "min": [
+                -0.09583728015422821,
+                -0.13953503966331482,
+                -0.09955447167158127
+              ],
+              "max": [
+                0.10344856977462769,
+                0.13733798265457153,
+                0.09840552508831024
+              ]
+            },
+            "diagonal": 0.394413,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 3750,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 125,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 1500,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 0,
+              "posicoesDivididasPct": 0,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": null,
+            "uv": null
+          },
+          {
+            "label": "Morango_Hero_D1_Mesh#0",
+            "mesh": 13,
+            "primitive": 0,
+            "material": "Morango_Pele_SSS",
+            "needsUv": false,
+            "vertices": 1320,
+            "uniquePositions": 1265,
+            "duplicationRatio": 1.043,
+            "exactDuplicates": 1,
+            "exactDuplicatePct": 0.08,
+            "triangles": 2576,
+            "bbox": {
+              "min": [
+                -0.09937734156847,
+                -0.15508237481117249,
+                -0.10264591127634048
+              ],
+              "max": [
+                0.1067630723118782,
+                0.14499999582767487,
+                0.10095109790563583
+              ]
+            },
+            "diagonal": 0.417127,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 56,
+              "edges": 3784,
+              "boundaryEdges": 8,
+              "nonManifoldEdges": 56,
+              "boundaryEdgeRatio": 0.0021,
+              "islands": 1,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 1320,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 0,
+              "posicoesDivididasPct": 0,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": null,
+            "uv": null
+          },
+          {
+            "label": "Morango_Hero_Fundo_Calice_Mesh#0",
+            "mesh": 14,
+            "primitive": 0,
+            "material": "Folha_Botanica_SSS.002",
+            "needsUv": false,
+            "vertices": 220,
+            "uniquePositions": 220,
+            "duplicationRatio": 1,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 396,
+            "bbox": {
+              "min": [
+                -0.1139962449669838,
+                0.11891208589076996,
+                -0.11949191987514496
+              ],
+              "max": [
+                0.12135689705610275,
+                0.19551275670528412,
+                0.1161666065454483
+              ]
+            },
+            "diagonal": 0.341751,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 594,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 11,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 220,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 0,
+              "posicoesDivididasPct": 0,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": null,
+            "uv": null
+          },
+          {
+            "label": "Morango_Hero_Fundo_Sementes_Mesh#0",
+            "mesh": 15,
+            "primitive": 0,
+            "material": "Morango_Semente_Dourada.002",
+            "needsUv": false,
+            "vertices": 1500,
+            "uniquePositions": 1500,
+            "duplicationRatio": 1,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 2500,
+            "bbox": {
+              "min": [
+                -0.09583728015422821,
+                -0.13953503966331482,
+                -0.09955447167158127
+              ],
+              "max": [
+                0.10344856977462769,
+                0.13733798265457153,
+                0.09840552508831024
+              ]
+            },
+            "diagonal": 0.394413,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 3750,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 125,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 1500,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 0,
+              "posicoesDivididasPct": 0,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": null,
+            "uv": null
+          },
+          {
+            "label": "Morango_Hero_Fundo_Mesh#0",
+            "mesh": 16,
+            "primitive": 0,
+            "material": "Morango_Pele_SSS.002",
+            "needsUv": false,
+            "vertices": 1320,
+            "uniquePositions": 1265,
+            "duplicationRatio": 1.043,
+            "exactDuplicates": 1,
+            "exactDuplicatePct": 0.08,
+            "triangles": 2576,
+            "bbox": {
+              "min": [
+                -0.09937734156847,
+                -0.15508237481117249,
+                -0.10264591127634048
+              ],
+              "max": [
+                0.1067630723118782,
+                0.14499999582767487,
+                0.10095109790563583
+              ]
+            },
+            "diagonal": 0.417127,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 56,
+              "edges": 3784,
+              "boundaryEdges": 8,
+              "nonManifoldEdges": 56,
+              "boundaryEdgeRatio": 0.0021,
+              "islands": 1,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 1320,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 0,
+              "posicoesDivididasPct": 0,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": null,
+            "uv": null
+          },
+          {
+            "label": "Agua_Gotas_Condensacao_Mesh#0",
+            "mesh": 17,
+            "primitive": 0,
+            "material": "Agua_Cristalina_3D",
+            "needsUv": false,
+            "vertices": 840,
+            "uniquePositions": 840,
+            "duplicationRatio": 1,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 1400,
+            "bbox": {
+              "min": [
+                -0.36238375306129456,
+                0.11764471977949142,
+                0.1844077706336975
+              ],
+              "max": [
+                0.33225637674331665,
+                0.9919490814208984,
+                0.41910022497177124
+              ]
+            },
+            "diagonal": 1.141058,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 2100,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 70,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 840,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 0,
+              "posicoesDivididasPct": 0,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": null,
+            "uv": null
+          },
+          {
+            "label": "Frasco_Rosca_Mesh#0",
+            "mesh": 18,
+            "primitive": 0,
+            "material": "Vidro_Frasco_Crystal",
+            "needsUv": false,
+            "vertices": 420,
+            "uniquePositions": 420,
+            "duplicationRatio": 1,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 836,
+            "bbox": {
+              "min": [
+                -0.32405683398246765,
+                1.0827499628067017,
+                -0.3240000009536743
+              ],
+              "max": [
+                0.3240000009536743,
+                1.1922500133514404,
+                0.32405683398246765
+              ]
+            },
+            "diagonal": 0.923009,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 8,
+              "edges": 1254,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 1,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 420,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 0,
+              "posicoesDivididasPct": 0,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": null,
+            "uv": null
+          },
+          {
+            "label": "Frasco_Ampulheta_Mesh#0",
+            "mesh": 19,
+            "primitive": 0,
+            "material": "Vidro_Frasco_Crystal",
+            "needsUv": false,
+            "vertices": 6100,
+            "uniquePositions": 6100,
+            "duplicationRatio": 1,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 12196,
+            "bbox": {
+              "min": [
+                -0.41403669118881226,
+                0.0034562977962195873,
+                -0.41403669118881226
+              ],
+              "max": [
+                0.41403669118881226,
+                1.2234580516815186,
+                0.41403669118881226
+              ]
+            },
+            "diagonal": 1.691099,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 18294,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 1,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 6100,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 0,
+              "posicoesDivididasPct": 0,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": null,
+            "uv": null
+          },
+          {
+            "label": "Goma_A_Domo_Mesh.002#0",
+            "mesh": 20,
+            "primitive": 0,
+            "material": "Goma_Mat1_Acucar_Rubi",
+            "needsUv": false,
+            "vertices": 177,
+            "uniquePositions": 177,
+            "duplicationRatio": 1,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 322,
+            "bbox": {
+              "min": [
+                -0.08768017590045929,
+                -0.0666295737028122,
+                -0.09404695779085159
+              ],
+              "max": [
+                0.09797418117523193,
+                0.11121388524770737,
+                0.09404697269201279
+              ]
+            },
+            "diagonal": 0.318552,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 483,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 8,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 177,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 0,
+              "posicoesDivididasPct": 0,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": null,
+            "uv": null
+          },
+          {
+            "label": "Goma_B_Organica_Mesh.002#0",
+            "mesh": 21,
+            "primitive": 0,
+            "material": "Goma_Mat2_Gel_Umido",
+            "needsUv": false,
+            "vertices": 177,
+            "uniquePositions": 177,
+            "duplicationRatio": 1,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 322,
+            "bbox": {
+              "min": [
+                -0.09333488345146179,
+                -0.05643650144338608,
+                -0.0792791098356247
+              ],
+              "max": [
+                0.10009677708148956,
+                0.10237691551446915,
+                0.0900130495429039
+              ]
+            },
+            "diagonal": 0.302155,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 483,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 8,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 177,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 0,
+              "posicoesDivididasPct": 0,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": null,
+            "uv": null
+          },
+          {
+            "label": "Goma_C_Autoral_Mesh.002#0",
+            "mesh": 22,
+            "primitive": 0,
+            "material": "Goma_Mat1_Acucar_Rubi",
+            "needsUv": false,
+            "vertices": 177,
+            "uniquePositions": 177,
+            "duplicationRatio": 1,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 322,
+            "bbox": {
+              "min": [
+                -0.08540483564138412,
+                -0.04075728356838226,
+                -0.07787363231182098
+              ],
+              "max": [
+                0.08543776720762253,
+                0.07358856499195099,
+                0.07787363976240158
+              ]
+            },
+            "diagonal": 0.257914,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 483,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 8,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 177,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 0,
+              "posicoesDivididasPct": 0,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": null,
+            "uv": null
+          },
+          {
+            "label": "Goma_D_Contato_Mesh.002#0",
+            "mesh": 23,
+            "primitive": 0,
+            "material": "Goma_Mat2_Gel_Umido",
+            "needsUv": false,
+            "vertices": 177,
+            "uniquePositions": 177,
+            "duplicationRatio": 1,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 322,
+            "bbox": {
+              "min": [
+                -0.10342833399772644,
+                -0.056695591658353806,
+                -0.10551895201206207
+              ],
+              "max": [
+                0.10304241627454758,
+                0.0858745276927948,
+                0.10549953579902649
+              ]
+            },
+            "diagonal": 0.327849,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 483,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 8,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 177,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 0,
+              "posicoesDivididasPct": 0,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": null,
+            "uv": null
+          },
+          {
+            "label": "Goma_A_Domo_Mesh.002#0",
+            "mesh": 24,
+            "primitive": 0,
+            "material": "Goma_Mat3_Aveludada",
+            "needsUv": false,
+            "vertices": 177,
+            "uniquePositions": 177,
+            "duplicationRatio": 1,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 322,
+            "bbox": {
+              "min": [
+                -0.08768017590045929,
+                -0.0666295737028122,
+                -0.09404695779085159
+              ],
+              "max": [
+                0.09797418117523193,
+                0.11121388524770737,
+                0.09404697269201279
+              ]
+            },
+            "diagonal": 0.318552,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 483,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 8,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 177,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 0,
+              "posicoesDivididasPct": 0,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": null,
+            "uv": null
+          },
+          {
+            "label": "Goma_B_Organica_Mesh.002#0",
+            "mesh": 25,
+            "primitive": 0,
+            "material": "Goma_Mat3_Aveludada",
+            "needsUv": false,
+            "vertices": 177,
+            "uniquePositions": 177,
+            "duplicationRatio": 1,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 322,
+            "bbox": {
+              "min": [
+                -0.09333488345146179,
+                -0.05643650144338608,
+                -0.0792791098356247
+              ],
+              "max": [
+                0.10009677708148956,
+                0.10237691551446915,
+                0.0900130495429039
+              ]
+            },
+            "diagonal": 0.302155,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 483,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 8,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 177,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 0,
+              "posicoesDivididasPct": 0,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": null,
+            "uv": null
+          },
+          {
+            "label": "Goma_C_Autoral_Mesh.002#0",
+            "mesh": 26,
+            "primitive": 0,
+            "material": "Goma_Mat3_Aveludada",
+            "needsUv": false,
+            "vertices": 177,
+            "uniquePositions": 177,
+            "duplicationRatio": 1,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 322,
+            "bbox": {
+              "min": [
+                -0.08540483564138412,
+                -0.04075728356838226,
+                -0.07787363231182098
+              ],
+              "max": [
+                0.08543776720762253,
+                0.07358856499195099,
+                0.07787363976240158
+              ]
+            },
+            "diagonal": 0.257914,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 483,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 8,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 177,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 0,
+              "posicoesDivididasPct": 0,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": null,
+            "uv": null
+          },
+          {
+            "label": "Goma_D_Contato_Mesh.002#0",
+            "mesh": 27,
+            "primitive": 0,
+            "material": "Goma_Mat3_Aveludada",
+            "needsUv": false,
+            "vertices": 177,
+            "uniquePositions": 177,
+            "duplicationRatio": 1,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 322,
+            "bbox": {
+              "min": [
+                -0.10342833399772644,
+                -0.056695591658353806,
+                -0.10551895201206207
+              ],
+              "max": [
+                0.10304241627454758,
+                0.0858745276927948,
+                0.10549953579902649
+              ]
+            },
+            "diagonal": 0.327849,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 483,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 8,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 177,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 0,
+              "posicoesDivididasPct": 0,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": null,
+            "uv": null
+          },
+          {
+            "label": "Rotulo_Lavanda_Mesh#0",
+            "mesh": 28,
+            "primitive": 0,
+            "material": "Rotulo_Lavanda_Metalico_A",
+            "needsUv": true,
+            "vertices": 3317,
+            "uniquePositions": 3085,
+            "duplicationRatio": 1.075,
+            "exactDuplicates": 222,
+            "exactDuplicatePct": 6.69,
+            "triangles": 6186,
+            "bbox": {
+              "min": [
+                -0.3440319001674652,
+                0.3720000088214874,
+                -0.3440301716327667
+              ],
+              "max": [
+                0.3440319001674652,
+                0.7179999947547913,
+                0.3440319001674652
+              ]
+            },
+            "diagonal": 1.032752,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 9273,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 6,
+              "boundaryEdgeRatio": 0,
+              "islands": 1,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 3317,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 10,
+              "posicoesDivididasPct": 0.32,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": {
+              "count": 3317,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0,
+              "wInvalido": 0
+            },
+            "uv": {
+              "degenerados": 431,
+              "degeneradosPct": 6.9673,
+              "faixa": {
+                "u": [
+                  0,
+                  1
+                ],
+                "v": [
+                  0,
+                  1
+                ]
+              }
+            }
+          },
+          {
+            "label": "Tampa_Rosca_Interna_Mesh#0",
+            "mesh": 29,
+            "primitive": 0,
+            "material": "Tampa_Cromo_Espelhado",
+            "needsUv": false,
+            "vertices": 223,
+            "uniquePositions": 223,
+            "duplicationRatio": 1,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 442,
+            "bbox": {
+              "min": [
+                -0.3305095434188843,
+                1.089400053024292,
+                -0.33061134815216064
+              ],
+              "max": [
+                0.33064693212509155,
+                1.1929999589920044,
+                0.33060431480407715
+              ]
+            },
+            "diagonal": 0.94078,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 4,
+              "edges": 663,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 1,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 223,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 0,
+              "posicoesDivididasPct": 0,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": null,
+            "uv": null
+          },
+          {
+            "label": "Tampa_Metal_Mesh#0",
+            "mesh": 30,
+            "primitive": 0,
+            "material": "Tampa_Cromo_Espelhado",
+            "needsUv": false,
+            "vertices": 2615,
+            "uniquePositions": 2615,
+            "duplicationRatio": 1,
+            "exactDuplicates": 0,
+            "exactDuplicatePct": 0,
+            "triangles": 5226,
+            "bbox": {
+              "min": [
+                -0.384407639503479,
+                1.0445373058319092,
+                -0.384407639503479
+              ],
+              "max": [
+                0.384407639503479,
+                1.3936340808868408,
+                0.384407639503479
+              ]
+            },
+            "diagonal": 1.141938,
+            "mode": 4,
+            "topology": {
+              "degenerateTriangles": 0,
+              "edges": 7839,
+              "boundaryEdges": 0,
+              "nonManifoldEdges": 0,
+              "boundaryEdgeRatio": 0,
+              "islands": 1,
+              "smallIslands": 0,
+              "smallIslandPct": 0
+            },
+            "normals": {
+              "count": 2615,
+              "nulos": 0,
+              "nulosPct": 0,
+              "naoUnitarios": 0,
+              "naoUnitariosPct": 0
+            },
+            "shading": {
+              "posicoesDivididas": 0,
+              "posicoesDivididasPct": 0,
+              "divisoesRasas": 0,
+              "divisoesRasasPct": 0
+            },
+            "tangents": null,
+            "uv": null
+          }
+        ]
+      },
+      "animacoes": [],
+      "pivos": [
+        {
+          "node": "Agua_Gotas_Suspensas",
+          "origemMundo": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "Agua_Superficie_Ondas",
+          "origemMundo": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "Arco_Respingo_Direito",
+          "origemMundo": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "Arco_Respingo_Esquerdo",
+          "origemMundo": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "Folha_Hero_Dir",
+          "origemMundo": [
+            0.76,
+            0.032,
+            0.14
+          ]
+        },
+        {
+          "node": "Folha_Hero_Esq",
+          "origemMundo": [
+            -0.74,
+            0.028,
+            0.18
+          ]
+        },
+        {
+          "node": "Framboesa_Hero_D2",
+          "origemMundo": [
+            0.45,
+            0.088,
+            0.46
+          ]
+        },
+        {
+          "node": "Framboesa_Hero_E1",
+          "origemMundo": [
+            -0.43,
+            0.088,
+            0.46
+          ]
+        },
+        {
+          "node": "Morango_Hero_Cortado",
+          "origemMundo": [
+            -0.64,
+            0.135,
+            0.32
+          ]
+        },
+        {
+          "node": "Morango_Hero_Cortado_Calice",
+          "origemMundo": [
+            -0.64,
+            0.135,
+            0.32
+          ]
+        },
+        {
+          "node": "Morango_Hero_Cortado_Sementes",
+          "origemMundo": [
+            -0.64,
+            0.135,
+            0.32
+          ]
+        },
+        {
+          "node": "Morango_Hero_D1",
+          "origemMundo": [
+            0.64,
+            0.165,
+            0.26
+          ]
+        },
+        {
+          "node": "Morango_Hero_D1_Calice",
+          "origemMundo": [
+            0.64,
+            0.165,
+            0.26
+          ]
+        },
+        {
+          "node": "Morango_Hero_D1_Sementes",
+          "origemMundo": [
+            0.64,
+            0.165,
+            0.26
+          ]
+        },
+        {
+          "node": "Morango_Hero_Fundo",
+          "origemMundo": [
+            -0.78,
+            0.18,
+            -0.22
+          ]
+        },
+        {
+          "node": "Morango_Hero_Fundo_Calice",
+          "origemMundo": [
+            -0.78,
+            0.18,
+            -0.22
+          ]
+        },
+        {
+          "node": "Morango_Hero_Fundo_Sementes",
+          "origemMundo": [
+            -0.78,
+            0.18,
+            -0.22
+          ]
+        },
+        {
+          "node": "Agua_Gotas_Condensacao",
+          "origemMundo": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "Frasco_Vidro",
+          "origemMundo": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "Frasco_Rosca",
+          "origemMundo": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "Goma_000_Goma_A_Domo",
+          "origemMundo": [
+            0.12531,
+            0.142,
+            -0.14391
+          ]
+        },
+        {
+          "node": "Goma_001_Goma_B_Organica",
+          "origemMundo": [
+            0.06156,
+            0.142,
+            0.07241
+          ]
+        },
+        {
+          "node": "Goma_002_Goma_C_Autoral",
+          "origemMundo": [
+            -0.16066,
+            0.142,
+            0.12863
+          ]
+        },
+        {
+          "node": "Goma_003_Goma_D_Contato",
+          "origemMundo": [
+            0.0141,
+            0.142,
+            0.22543
+          ]
+        },
+        {
+          "node": "Goma_004_Goma_A_Domo",
+          "origemMundo": [
+            -0.23921,
+            0.142,
+            -0.07749
+          ]
+        },
+        {
+          "node": "Goma_005_Goma_B_Organica",
+          "origemMundo": [
+            0.26446,
+            0.142,
+            0.04795
+          ]
+        },
+        {
+          "node": "Goma_006_Goma_C_Autoral",
+          "origemMundo": [
+            -0.12748,
+            0.142,
+            -0.1971
+          ]
+        },
+        {
+          "node": "Goma_007_Goma_D_Contato",
+          "origemMundo": [
+            -0.05387,
+            0.142,
+            0.02482
+          ]
+        },
+        {
+          "node": "Goma_008_Goma_A_Domo",
+          "origemMundo": [
+            0.16827,
+            0.142,
+            0.13626
+          ]
+        },
+        {
+          "node": "Goma_009_Goma_B_Organica",
+          "origemMundo": [
+            -0.11114,
+            0.17754,
+            -0.07936
+          ]
+        },
+        {
+          "node": "Goma_010_Goma_C_Autoral",
+          "origemMundo": [
+            0.21125,
+            0.17238,
+            -0.05991
+          ]
+        },
+        {
+          "node": "Goma_011_Goma_D_Contato",
+          "origemMundo": [
+            -0.25132,
+            0.15698,
+            0.04509
+          ]
+        },
+        {
+          "node": "Goma_012_Goma_A_Domo",
+          "origemMundo": [
+            -0.00539,
+            0.16305,
+            -0.2047
+          ]
+        },
+        {
+          "node": "Goma_013_Goma_B_Organica",
+          "origemMundo": [
+            -0.10777,
+            0.16019,
+            0.24183
+          ]
+        },
+        {
+          "node": "Goma_014_Goma_C_Autoral",
+          "origemMundo": [
+            -0.00282,
+            0.25427,
+            0.02482
+          ]
+        },
+        {
+          "node": "Goma_015_Goma_D_Contato",
+          "origemMundo": [
+            0.15995,
+            0.24702,
+            0.20081
+          ]
+        },
+        {
+          "node": "Goma_016_Goma_A_Domo",
+          "origemMundo": [
+            -0.20084,
+            0.23185,
+            -0.15362
+          ]
+        },
+        {
+          "node": "Goma_017_Goma_B_Organica",
+          "origemMundo": [
+            0.1405,
+            0.24432,
+            -0.21172
+          ]
+        },
+        {
+          "node": "Goma_018_Goma_C_Autoral",
+          "origemMundo": [
+            0.17609,
+            0.22815,
+            0.04823
+          ]
+        },
+        {
+          "node": "Goma_019_Goma_D_Contato",
+          "origemMundo": [
+            -0.02714,
+            0.22541,
+            0.14359
+          ]
+        },
+        {
+          "node": "Goma_020_Goma_A_Domo",
+          "origemMundo": [
+            0.02344,
+            0.21991,
+            -0.09797
+          ]
+        },
+        {
+          "node": "Goma_021_Goma_B_Organica",
+          "origemMundo": [
+            -0.12535,
+            0.29126,
+            -0.03127
+          ]
+        },
+        {
+          "node": "Goma_022_Goma_C_Autoral",
+          "origemMundo": [
+            0.16965,
+            0.28416,
+            -0.09495
+          ]
+        },
+        {
+          "node": "Goma_023_Goma_D_Contato",
+          "origemMundo": [
+            -0.00738,
+            0.28637,
+            -0.22026
+          ]
+        },
+        {
+          "node": "Goma_024_Goma_A_Domo",
+          "origemMundo": [
+            0.07491,
+            0.2905,
+            0.1152
+          ]
+        },
+        {
+          "node": "Goma_025_Goma_B_Organica",
+          "origemMundo": [
+            -0.16891,
+            0.28452,
+            0.10135
+          ]
+        },
+        {
+          "node": "Goma_026_Goma_C_Autoral",
+          "origemMundo": [
+            0.04458,
+            0.33942,
+            -0.07091
+          ]
+        },
+        {
+          "node": "Goma_027_Goma_D_Contato",
+          "origemMundo": [
+            0.13964,
+            0.34431,
+            0.02333
+          ]
+        },
+        {
+          "node": "Goma_028_Goma_A_Domo",
+          "origemMundo": [
+            -0.06069,
+            0.36163,
+            0.04812
+          ]
+        },
+        {
+          "node": "Goma_029_Goma_B_Organica",
+          "origemMundo": [
+            0.1247,
+            0.41174,
+            -0.13259
+          ]
+        },
+        {
+          "node": "Goma_030_Goma_C_Autoral",
+          "origemMundo": [
+            0.03057,
+            0.40038,
+            0.16616
+          ]
+        },
+        {
+          "node": "Goma_031_Goma_D_Contato",
+          "origemMundo": [
+            -0.13295,
+            0.40095,
+            -0.12557
+          ]
+        },
+        {
+          "node": "Goma_032_Goma_A_Domo",
+          "origemMundo": [
+            -0.17997,
+            0.39722,
+            0.0358
+          ]
+        },
+        {
+          "node": "Goma_033_Goma_B_Organica",
+          "origemMundo": [
+            -0.04002,
+            0.46118,
+            -0.05629
+          ]
+        },
+        {
+          "node": "Goma_034_Goma_C_Autoral",
+          "origemMundo": [
+            0.03564,
+            0.47495,
+            0.04605
+          ]
+        },
+        {
+          "node": "Goma_035_Goma_D_Contato",
+          "origemMundo": [
+            -0.0906,
+            0.46918,
+            0.10262
+          ]
+        },
+        {
+          "node": "Goma_036_Goma_A_Domo",
+          "origemMundo": [
+            0.15743,
+            0.52595,
+            0.06796
+          ]
+        },
+        {
+          "node": "Goma_037_Goma_B_Organica",
+          "origemMundo": [
+            0.11355,
+            0.52631,
+            -0.08564
+          ]
+        },
+        {
+          "node": "Goma_038_Goma_C_Autoral",
+          "origemMundo": [
+            -0.16022,
+            0.5204,
+            -0.0612
+          ]
+        },
+        {
+          "node": "Goma_039_Goma_D_Contato",
+          "origemMundo": [
+            -0.0374,
+            0.53312,
+            -0.15765
+          ]
+        },
+        {
+          "node": "Goma_040_Goma_A_Domo",
+          "origemMundo": [
+            0.01083,
+            0.52437,
+            0.17113
+          ]
+        },
+        {
+          "node": "Goma_041_Goma_B_Organica",
+          "origemMundo": [
+            -0.02675,
+            0.59264,
+            0.06604
+          ]
+        },
+        {
+          "node": "Goma_042_Goma_C_Autoral",
+          "origemMundo": [
+            -0.06458,
+            0.59931,
+            -0.05219
+          ]
+        },
+        {
+          "node": "Goma_043_Goma_D_Contato",
+          "origemMundo": [
+            -0.15031,
+            0.57803,
+            0.09706
+          ]
+        },
+        {
+          "node": "Goma_044_Goma_A_Domo",
+          "origemMundo": [
+            0.14196,
+            0.63661,
+            -0.00209
+          ]
+        },
+        {
+          "node": "Goma_045_Goma_B_Organica",
+          "origemMundo": [
+            -0.05395,
+            0.65563,
+            0.18325
+          ]
+        },
+        {
+          "node": "Goma_046_Goma_C_Autoral",
+          "origemMundo": [
+            0.09201,
+            0.63305,
+            0.11162
+          ]
+        },
+        {
+          "node": "Goma_047_Goma_D_Contato",
+          "origemMundo": [
+            0.05599,
+            0.65405,
+            -0.14077
+          ]
+        },
+        {
+          "node": "Goma_048_Goma_A_Domo",
+          "origemMundo": [
+            -0.18547,
+            0.65215,
+            -0.05091
+          ]
+        },
+        {
+          "node": "Goma_049_Goma_B_Organica",
+          "origemMundo": [
+            -0.04022,
+            0.72007,
+            -0.03549
+          ]
+        },
+        {
+          "node": "Goma_050_Goma_C_Autoral",
+          "origemMundo": [
+            -0.13663,
+            0.70227,
+            -0.15363
+          ]
+        },
+        {
+          "node": "Goma_051_Goma_D_Contato",
+          "origemMundo": [
+            0.0926,
+            0.72012,
+            0.2001
+          ]
+        },
+        {
+          "node": "Goma_052_Goma_A_Domo",
+          "origemMundo": [
+            0.18426,
+            0.71522,
+            -0.08861
+          ]
+        },
+        {
+          "node": "Goma_053_Goma_B_Organica",
+          "origemMundo": [
+            -0.17333,
+            0.70007,
+            0.12239
+          ]
+        },
+        {
+          "node": "Goma_054_Goma_C_Autoral",
+          "origemMundo": [
+            0.04438,
+            0.77549,
+            -0.16475
+          ]
+        },
+        {
+          "node": "Goma_055_Goma_D_Contato",
+          "origemMundo": [
+            -0.21386,
+            0.78448,
+            -0.08147
+          ]
+        },
+        {
+          "node": "Goma_056_Goma_A_Domo",
+          "origemMundo": [
+            -0.03957,
+            0.76883,
+            0.1154
+          ]
+        },
+        {
+          "node": "Goma_057_Goma_B_Organica",
+          "origemMundo": [
+            0.10221,
+            0.76118,
+            0.08082
+          ]
+        },
+        {
+          "node": "Goma_058_Goma_C_Autoral",
+          "origemMundo": [
+            0.22574,
+            0.77445,
+            0.07646
+          ]
+        },
+        {
+          "node": "Goma_059_Goma_D_Contato",
+          "origemMundo": [
+            -0.10407,
+            0.82482,
+            -0.21028
+          ]
+        },
+        {
+          "node": "Goma_060_Goma_A_Domo",
+          "origemMundo": [
+            -0.25486,
+            0.83992,
+            0.03349
+          ]
+        },
+        {
+          "node": "Goma_061_Goma_B_Organica",
+          "origemMundo": [
+            -0.12777,
+            0.83598,
+            0.17252
+          ]
+        },
+        {
+          "node": "Goma_062_Goma_C_Autoral",
+          "origemMundo": [
+            0.18958,
+            0.84485,
+            -0.09559
+          ]
+        },
+        {
+          "node": "Goma_063_Goma_D_Contato",
+          "origemMundo": [
+            0.10324,
+            0.84364,
+            0.19115
+          ]
+        },
+        {
+          "node": "Goma_064_Goma_A_Domo",
+          "origemMundo": [
+            -0.03293,
+            0.8314,
+            0.25362
+          ]
+        },
+        {
+          "node": "Goma_065_Goma_B_Organica",
+          "origemMundo": [
+            -0.08606,
+            0.83563,
+            -0.03674
+          ]
+        },
+        {
+          "node": "Goma_066_Goma_C_Autoral",
+          "origemMundo": [
+            0.07451,
+            0.84281,
+            -0.04717
+          ]
+        },
+        {
+          "node": "Goma_067_Goma_D_Contato",
+          "origemMundo": [
+            0.00422,
+            0.90981,
+            0.15548
+          ]
+        },
+        {
+          "node": "Goma_068_Goma_A_Domo",
+          "origemMundo": [
+            0.22547,
+            0.90635,
+            0.08669
+          ]
+        },
+        {
+          "node": "Goma_069_Goma_B_Organica",
+          "origemMundo": [
+            0.06366,
+            0.90615,
+            -0.18353
+          ]
+        },
+        {
+          "node": "Goma_070_Goma_C_Autoral",
+          "origemMundo": [
+            -0.15008,
+            0.90871,
+            0.04083
+          ]
+        },
+        {
+          "node": "Goma_071_Goma_D_Contato",
+          "origemMundo": [
+            -0.04049,
+            0.94753,
+            -0.00746
+          ]
+        },
+        {
+          "node": "Goma_072_Goma_A_Domo",
+          "origemMundo": [
+            0.13059,
+            0.95353,
+            -0.03997
+          ]
+        },
+        {
+          "node": "Goma_073_Goma_B_Organica",
+          "origemMundo": [
+            0.10841,
+            0.96251,
+            0.08431
+          ]
+        },
+        {
+          "node": "Goma_074_Goma_C_Autoral",
+          "origemMundo": [
+            -0.10392,
+            0.97039,
+            0.165
+          ]
+        },
+        {
+          "node": "Goma_075_Goma_D_Contato",
+          "origemMundo": [
+            -0.07128,
+            0.95704,
+            -0.16781
+          ]
+        },
+        {
+          "node": "Rotulo_S_Tarif",
+          "origemMundo": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "Tampa_Frasco",
+          "origemMundo": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "Tampa_Rosca_Interna",
+          "origemMundo": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "performance": {
+        "tipo": "CALCULADO",
+        "bytesTotal": 1503468,
+        "composicao": {
+          "texturas": 24850,
+          "geometria": 1431860,
+          "tangentes": 159216,
+          "animacao": 0,
+          "auxiliares": 0,
+          "estruturaJsonEPadding": 46758
+        },
+        "percentual": {
+          "texturas": 1.65,
+          "geometria": 95.24,
+          "tangentes": 10.59,
+          "animacao": 0,
+          "auxiliares": 0,
+          "estruturaJsonEPadding": 3.11
+        },
+        "memoriaTexturasBytes": 10846208,
+        "memoriaTexturasComMipmapsBytes": 14461611,
+        "memoriaGeometriaBytes": 1431858,
+        "drawCallsMinimas": 99,
+        "triangulos": 71355,
+        "materiais": 20,
+        "texturasDuplicadasBytes": 0,
+        "compressao": {
+          "geometria": [],
+          "texturas": [
+            "image/webp"
+          ]
+        },
+        "compatibilidade": {
+          "meshopt": {
+            "formato": true,
+            "runtime": true,
+            "nota": "Aplicável a qualquer geometria; quantização exige validar precisão."
+          },
+          "draco": {
+            "formato": true,
+            "runtime": false,
+            "nota": "Primitivas triangulares."
+          },
+          "webp": {
+            "formato": true,
+            "runtime": true,
+            "nota": "1 normal map(s): usar WebP sem perdas ou KTX2 UASTC."
+          },
+          "ktx2": {
+            "formato": false,
+            "runtime": false,
+            "nota": "Há dimensões não múltiplas de 4."
+          }
+        },
+        "somenteRuntime": [
+          "FPS",
+          "tempo de carregamento",
+          "memória de GPU real",
+          "tempo de decodificação",
+          "custo de shader"
+        ]
+      },
+      "licenca": {
+        "correspondencias": [
+          {
+            "id": "(manifesto)",
+            "via": "declarado no manifesto",
+            "classificacao": "INTERNO_COM_CC0",
+            "origem": "Geometria e rotulo S. Tarif autorais; mapas PBR escovados AmbientCG Metal032 (CC0 1.0).",
+            "licenca": "Autoral S. Tarif + CC0 1.0",
+            "usoComercialPermitido": true
+          }
+        ],
+        "classificacao": [
+          "INTERNO_COM_CC0"
+        ],
+        "bloqueioComercial": false,
+        "aviso": "Verificação documental do catálogo; não substitui análise jurídica."
+      },
+      "khronos": {
+        "versao": "2.0.0-dev.3.10",
+        "erros": 0,
+        "avisos": 0,
+        "infos": 2,
+        "dicas": 0,
+        "truncado": false,
+        "codigos": {
+          "IMAGE_NPOT_DIMENSIONS": {
+            "severity": 2,
+            "count": 2,
+            "message": "Image has non-power-of-two dimensions: 2048x406.",
+            "pointers": [
+              "/images/1",
+              "/images/2"
+            ]
+          }
+        },
+        "info": {
+          "drawCallCount": 31,
+          "totalVertexCount": 37311,
+          "totalTriangleCount": 71355
+        }
+      },
+      "duracaoMs": 611,
+      "copiaDe": null
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "subcategory": null,
+  "tags": [
+    "animacao",
+    "hierarquia",
+    "f3"
+  ],
+  "discoveredAt": "2026-12-18",
+  "originMission": null,
+  "identifiedInMission": "M-F3.4",
+  "discoveredBy": "Claude Code",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": "Inclinacao aplicada so ao Pivot_Frasco_Vidro; raiz, agua e ambiente parados",
+  "fixedAt": "2026-12-18T11:15:01-03:00",
+  "fixedBy": "Claude Code",
+  "testsRun": [
+    "framing.mjs: maxWaterYRange 0.0124 constante, maxRootTilt 0"
+  ],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": null,
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-18T08:32:11-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial"
+    }
+  ],
+  "fixEvidence": [
+    "docs/missao-f3-4a-correcoes/00-RELATORIO-M-F3.4A.md"
+  ],
+  "sourceLevel": null,
+  "id": "ERR-0069",
+  "title": "Inclinacao da demo aplicada a Produto_S_Tarif_Root inclina o piso de agua de 12,4 m e as frutas",
+  "category": "montagem",
+  "classification": "DEFEITO",
+  "status": "CORRIGIDO",
+  "severity": "P1",
+  "symptoms": "Amplitude vertical de Agua_Superficie_Ondas vai de 0,012 para 2,606; comentario do codigo afirma o contrario",
+  "evidence": [
+    "D:\\REA SITES\\docs\\auditoria-f3-claude-code\\00-RELATORIO-AUDITORIA-F3.md"
+  ],
+  "rev": 2,
+  "updatedAt": "2026-12-18T11:15:01-03:00",
+  "updatedBy": "Claude Code"
+}

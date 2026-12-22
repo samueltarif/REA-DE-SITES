@@ -1,0 +1,69 @@
+{
+  "label": "depois",
+  "base": "http://127.0.0.1:3150",
+  "at": "2026-12-21T17:06:06.614Z",
+  "desktop": {
+    "loadMs": 2627,
+    "repouso": {
+      "frames": 145,
+      "fpsMedian": 60,
+      "fpsMean": 57.9,
+      "p95Ms": 16.8,
+      "gt33ms": 1,
+      "gt50ms": 1
+    },
+    "congelada": {
+      "frames": 152,
+      "fpsMedian": 60,
+      "fpsMean": 60.4,
+      "p95Ms": 16.8,
+      "gt33ms": 0,
+      "gt50ms": 0
+    },
+    "macroCongelada": {
+      "frames": 129,
+      "fpsMedian": 60,
+      "fpsMean": 51.4,
+      "p95Ms": 33.4,
+      "gt33ms": 5,
+      "gt50ms": 1
+    },
+    "fluxo": {
+      "frames": 151,
+      "fpsMedian": 60,
+      "fpsMean": 60.4,
+      "p95Ms": 16.7,
+      "gt33ms": 0,
+      "gt50ms": 0
+    },
+    "demo": {
+      "frames": 361,
+      "fpsMedian": 60,
+      "fpsMean": 60.2,
+      "p95Ms": 16.7,
+      "gt33ms": 0,
+      "gt50ms": 0
+    }
+  },
+  "mobile": {
+    "loadMs": 2403,
+    "repouso": {
+      "frames": 151,
+      "fpsMedian": 60,
+      "fpsMean": 60.4,
+      "p95Ms": 16.8,
+      "gt33ms": 0,
+      "gt50ms": 0
+    },
+    "congelada": {
+      "frames": 151,
+      "fpsMedian": 60,
+      "fpsMean": 60.2,
+      "p95Ms": 16.7,
+      "gt33ms": 0,
+      "gt50ms": 0
+    }
+  },
+  "errors": [],
+  "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00008A56) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+}

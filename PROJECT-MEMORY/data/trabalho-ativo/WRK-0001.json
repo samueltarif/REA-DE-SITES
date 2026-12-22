@@ -1,0 +1,22 @@
+{
+  "id": "WRK-0001",
+  "agent": "Claude Code",
+  "mission": "M-00.1",
+  "startedAt": "2026-12-16T15:12:05-03:00",
+  "authorizedPaths": [
+    "PROJECT-MEMORY/",
+    "skills/project-continuity/",
+    "docs/missao-00-1-project-memory/",
+    "AGENTS.md",
+    "CLAUDE.md",
+    ".agents/skills.json"
+  ],
+  "responsibilities": "Implementar a Missão 00.1",
+  "dependencies": [],
+  "status": "CONCLUIDO",
+  "source": "registrado pelo próprio agente",
+  "rev": 2,
+  "updatedAt": "2026-12-17T07:53:07-03:00",
+  "updatedBy": "Claude Code",
+  "finishedAt": "2026-12-17T07:53:07-03:00"
+}

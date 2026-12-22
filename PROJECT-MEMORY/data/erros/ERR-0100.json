@@ -1,0 +1,53 @@
+{
+  "subcategory": null,
+  "tags": [],
+  "discoveredAt": "2026-12-22",
+  "originMission": null,
+  "identifiedInMission": "M-CAT-09",
+  "discoveredBy": "Claude Code",
+  "files": [],
+  "functions": [],
+  "toolVersions": null,
+  "rootCause": null,
+  "confidence": null,
+  "reproduction": null,
+  "proposedFix": null,
+  "appliedFix": null,
+  "fixedAt": null,
+  "fixedBy": null,
+  "testsRun": [],
+  "resultBefore": null,
+  "resultAfter": null,
+  "recurrenceRisk": null,
+  "prevention": null,
+  "regressionTests": [],
+  "checkpoint": null,
+  "rollback": null,
+  "recurrenceCount": 0,
+  "reopenHistory": [],
+  "relatedErrors": [],
+  "dependencies": [],
+  "historicalIds": [],
+  "occurrences": [
+    {
+      "at": "2026-12-22T12:40:54-03:00",
+      "by": "Claude Code",
+      "note": "registro inicial"
+    }
+  ],
+  "fixEvidence": [],
+  "sourceLevel": null,
+  "id": "ERR-0100",
+  "title": "Geometria da 4GDR-500B derivada de CAD SOMENTE_ESTUDO",
+  "category": "licenciamento",
+  "classification": "DEFEITO",
+  "status": "ABERTO",
+  "severity": "P1",
+  "symptoms": "O validador bloqueia o uso comercial dos GLBs porque o exterior deriva do STEP da Generant. Publicar exige autorizacao do fabricante ou remodelagem autoral.",
+  "evidence": [
+    "experimentos-3d/cat-09-generant-4gdr-500b/validador/computador/resultados-consolidados.json"
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-22T12:40:54-03:00",
+  "updatedBy": "Claude Code"
+}

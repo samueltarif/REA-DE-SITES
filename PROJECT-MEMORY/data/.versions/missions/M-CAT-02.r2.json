@@ -1,0 +1,34 @@
+{
+  "id": "M-CAT-02",
+  "title": "Catalogo industrial, item 02: estudo 3D da HEROSE 01331.2533.000",
+  "order": 5.2,
+  "state": "PLANEJADA",
+  "objective": "Estudo 3D local e isolado da valvula globo DN25 de haste curta, sem integracao aos sites",
+  "sourceLevel": "PLANEJAMENTO",
+  "agents": [],
+  "historical": false,
+  "dependencies": [
+    "M-F5.1"
+  ],
+  "evidence": [
+    "experimentos-3d/cat-02-herose-01331/LEIA-ME.md"
+  ],
+  "conflicts": [],
+  "notes": "",
+  "preflightCategories": [],
+  "relatedErrors": [],
+  "approvalIds": [
+    "APR-0053"
+  ],
+  "humanReview": {
+    "status": "NAO_APLICAVEL"
+  },
+  "authorization": {
+    "status": "APROVADO",
+    "approvalId": "APR-0053"
+  },
+  "technical": {},
+  "rev": 2,
+  "updatedAt": "2026-12-22T11:45:46-03:00",
+  "updatedBy": "Claude Code"
+}

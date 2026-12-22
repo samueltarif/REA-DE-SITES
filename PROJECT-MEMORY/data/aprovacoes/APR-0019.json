@@ -1,0 +1,18 @@
+{
+  "id": "APR-0019",
+  "mission": "M-F3.1A",
+  "scope": "VISUAL",
+  "decision": "APROVADO_COM_RESSALVAS",
+  "planVersion": null,
+  "date": "2026-12-17T13:50:20-03:00",
+  "approver": "Samuel Tarif",
+  "approvedScope": "",
+  "evidence": "PRM-0018 (Samuel Tarif, 2026-12-17): 'Aprovo com ressalvas a prova de conceito tridimensional da M-F3.1A como base para continuidade do desenvolvimento. A agua e os respingos estao satisfatorios para esta etapa. Autorizo: Encerramento da M-F3.1A com ressalvas.'",
+  "caveats": "Ajustes prioritarios executados na M-F3.2 (gomas rubi luminosas/gelatinosas com maior preenchimento, visibilidade do vidro, suavizacao de reflexos pretos na tampa e fundo lavanda perolado mais claro); 9 refinamentos avancados adiados para backlog apos primeira versao funcional.",
+  "pendingRequirements": "Refinamentos avancados apos primeira versao funcional no navegador.",
+  "recordedBy": "Antigravity",
+  "trustNote": "Registro local sem autenticação: válido somente com evidência rastreável da manifestação explícita de Samuel Tarif. Silêncio não é aprovação.",
+  "rev": 1,
+  "updatedAt": "2026-12-17T13:50:20-03:00",
+  "updatedBy": "Antigravity"
+}

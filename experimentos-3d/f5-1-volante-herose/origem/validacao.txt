@@ -1,0 +1,11 @@
+09:56:03 | INFO: Data are loaded, start creating Blender stuff
+09:56:03 | INFO: Blender create Mesh node Aro | três janelas e cubo
+09:56:03 | INFO: glTF import finished in 0.04s
+PASS Volante-HEROSE-Aluminio.glb 807476 bytes 26334 triangulos 100.00001 mm [3.5, 3.5, 3.5, 3.5] Aluminio acetinado
+09:56:03 | INFO: Data are loaded, start creating Blender stuff
+09:56:03 | INFO: Blender create Mesh node Aro | três janelas e cubo
+09:56:03 | INFO: glTF import finished in 0.03s
+PASS Volante-HEROSE-Inox.glb 807476 bytes 26334 triangulos 100.00001 mm [3.5, 3.5, 3.5, 3.5] Inox acetinado
+Blender 4.3.2
+
+Blender quit

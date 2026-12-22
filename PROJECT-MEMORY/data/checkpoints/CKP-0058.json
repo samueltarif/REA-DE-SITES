@@ -1,0 +1,39 @@
+{
+  "id": "CKP-0058",
+  "mission": "M-F3.4A",
+  "agent": "Claude Code",
+  "at": "2026-12-18T08:42:36-03:00",
+  "kind": "MANUAL",
+  "step": "Grupo 0: autorizacao registrada (PRM-0021, APR-0025, WRK-0017) e backup independente do codigo verificado",
+  "done": [
+    "PRM-0021 e APR-0025 registrados",
+    "backup premium-react-engine-pre-F3.4A-20261218-0842.zip (143 arquivos, restauracao com 0 diferencas, git bundle ok)",
+    "backup experimentos-3d-f3-pre-F3.4A (91 arquivos)"
+  ],
+  "pending": [
+    "P0 camera",
+    "P1 gomas/tampa, agua, controles",
+    "mobile, iluminacao, carga",
+    "testes e auditoria pos"
+  ],
+  "tests": [],
+  "resumePoint": "Ler os 11 arquivos de src/components/lab-vitaminas e corrigir P0 camera (VitaminasCameraRig) primeiro; backups em D:\\REA SITES\\backups-codigo (SHA256SUMS.txt)",
+  "notes": "",
+  "activeWork": [
+    "WRK-0017"
+  ],
+  "memoryRevision": 333,
+  "dataHash": "39eb0a3a271d80e2",
+  "files": [
+    {
+      "path": "D:\\REA SITES\\backups-codigo",
+      "exists": true,
+      "kind": "dir",
+      "files": 3,
+      "sha256": "ea6d15ad4492b172ff09dc6419b804d44f6cde28b2e3116d86b689c12906cff7"
+    }
+  ],
+  "rev": 1,
+  "updatedAt": "2026-12-18T08:42:37-03:00",
+  "updatedBy": "Claude Code"
+}

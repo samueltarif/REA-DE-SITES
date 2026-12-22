@@ -1,0 +1,18 @@
+{
+  "id": "APR-0008",
+  "mission": "M-00.1A",
+  "scope": "PLANEJAMENTO",
+  "decision": "APROVADO",
+  "planVersion": "1",
+  "date": "2026-12-17T08:55:09-03:00",
+  "approver": "Samuel Tarif",
+  "approvedScope": "ADR-0024: roadmap v1 (fases F0–F9) na ordem de execução F0 → F1 → F3 → F4 → F2 → F5 → F6 → F7 → F8 → F9.",
+  "evidence": "Mensagem de Samuel Tarif no projeto REA SITES (cmsg_01VV156pVjM3DQV5Rg9qvr8hV2oLy7ezq3DvYGbgGQW7TH, 2026-12-17 08:55 BRT), texto integral em prompts/PRM-0012/texto-original.md, item 2: \"Aprovo o planejamento proposto com a seguinte ordem de execução das fases: F0, F1, F3, F4, F2, F5, F6, F7, F8, F9.\" \"Preservar os identificadores históricos.\" \"A aprovação do planejamento não representa autorização automática para iniciar as fases.\"",
+  "caveats": "Não autoriza iniciar nenhuma fase; cada fase exige approval record INICIO. IDs históricos de missão preservados.",
+  "pendingRequirements": "",
+  "recordedBy": "Claude Code",
+  "trustNote": "Registro local sem autenticação: válido somente com evidência rastreável da manifestação explícita de Samuel Tarif. Silêncio não é aprovação.",
+  "rev": 1,
+  "updatedAt": "2026-12-17T09:01:52-03:00",
+  "updatedBy": "Claude Code"
+}

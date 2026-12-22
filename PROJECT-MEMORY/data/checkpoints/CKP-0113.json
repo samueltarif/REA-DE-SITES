@@ -1,0 +1,20 @@
+{
+  "id": "CKP-0113",
+  "mission": "M-F5.1",
+  "agent": "Claude Code",
+  "at": "2026-12-22T11:02:21-03:00",
+  "kind": "MANUAL",
+  "step": "Encerrada: aprovada com ressalvas, commit 5bef055",
+  "done": [],
+  "pending": [],
+  "tests": [],
+  "resumePoint": "Nada a retomar; aguardar instrucao de Samuel",
+  "notes": "",
+  "activeWork": [],
+  "memoryRevision": 607,
+  "dataHash": "bf51ccc4ac3e9f0e",
+  "files": [],
+  "rev": 1,
+  "updatedAt": "2026-12-22T11:02:21-03:00",
+  "updatedBy": "Claude Code"
+}

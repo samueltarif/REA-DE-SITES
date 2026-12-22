@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Registro de requisito",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "category",
+    "items"
+  ],
+  "properties": {
+    "id": {},
+    "title": {},
+    "category": {},
+    "items": {}
+  },
+  "additionalProperties": true
+}

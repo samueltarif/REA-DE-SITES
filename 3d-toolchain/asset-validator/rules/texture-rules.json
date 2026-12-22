@@ -1,0 +1,35 @@
+{
+  "_descricao": "Limiares das regras de textura. Alterar aqui, não no código. Valores em escala 0-255 salvo indicação.",
+  "uniformStdev": 1,
+  "blackPixelMax": 2,
+  "whitePixelMin": 253,
+  "normal": {
+    "_nota": "Decodificação n = 2c/255 - 1. Pixel inválido: z <= 0 (aponta para dentro) ou |n| fora de [minLength, maxLength]. O shader renormaliza, por isso comprimentos moderadamente curtos (filtragem/JPEG) não são inválidos.",
+    "minLength": 0.5,
+    "maxLength": 1.5,
+    "invalidFailPct": 50,
+    "invalidWarnPct": 5,
+    "flatTolerance": 6
+  },
+  "metallicRoughness": {
+    "roughnessZeroMax": 0.02,
+    "roughnessZeroPctWarn": 99
+  },
+  "occlusion": {
+    "blackPctWarn": 95
+  },
+  "baseColor": {
+    "blackPctWarn": 99,
+    "whitePctWarn": 99
+  },
+  "alpha": {
+    "opaqueMin": 250
+  },
+  "resolution": {
+    "uniformMaxUsefulDim": 16
+  },
+  "lossyNormalMime": [
+    "image/jpeg",
+    "image/webp"
+  ]
+}

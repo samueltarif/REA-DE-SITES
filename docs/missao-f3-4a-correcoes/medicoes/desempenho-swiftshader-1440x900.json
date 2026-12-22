@@ -1,0 +1,203 @@
+{
+ "mode": "swiftshader",
+ "note": "390/360 = emulação de viewport móvel sobre a GPU do notebook; não representa aparelho físico.",
+ "runs": {
+  "1440x900": {
+   "net": {
+    "total": 8513746,
+    "byType": {
+     "html": 10920,
+     "css": 6572,
+     "js": 562998,
+     "woff2": 44844,
+     "svg": 1724,
+     "gltf": 1206,
+     "glb": 1278756,
+     "hdr": 6313247,
+     "bin": 91629,
+     "wasm": 63855,
+     "png": 137995
+    },
+    "files": [
+     [
+      "/_next/static/chunks/b536a0f1-7376c893d88ce946.js",
+      169468
+     ],
+     [
+      "/models/s-tarif/s-tarif-desktop.glb",
+      1278756
+     ],
+     [
+      "/hdr/studio_small_09_2k.hdr",
+      6313247
+     ],
+     [
+      "/models/s-tarif/textures/goma_micro_normal.png",
+      102210
+     ]
+    ],
+    "totalMB": 8.12
+   },
+   "frioCarregamentoMs": 2687,
+   "frioModeloVisivelMs": 8073,
+   "frio-primeiros-4s": {
+    "frames": 1,
+    "seconds": 6.12,
+    "fpsAvg": 0.2,
+    "fpsMin1s": null,
+    "p50": 6117.2,
+    "p95": 6117.2,
+    "p99": 6117.2,
+    "max": 6117.2,
+    "over50": 1,
+    "over100": 1,
+    "worstWindowFps": 0
+   },
+   "ocioso": null,
+   "demonstracao1": {
+    "frames": 3,
+    "seconds": 8.47,
+    "fpsAvg": 0.4,
+    "fpsMin1s": null,
+    "p50": 2766.9,
+    "p95": 2933.5,
+    "p99": 2933.5,
+    "max": 2933.5,
+    "over50": 3,
+    "over100": 3,
+    "worstWindowFps": 0
+   },
+   "demonstracao2": {
+    "frames": 3,
+    "seconds": 8.52,
+    "fpsAvg": 0.4,
+    "fpsMin1s": null,
+    "p50": 2866.9,
+    "p95": 2900.3,
+    "p99": 2900.3,
+    "max": 2900.3,
+    "over50": 3,
+    "over100": 3,
+    "worstWindowFps": 0
+   },
+   "trocaVioleta": {
+    "frames": 1,
+    "seconds": 2.77,
+    "fpsAvg": 0.4,
+    "fpsMin1s": null,
+    "p50": 2767,
+    "p95": 2767,
+    "p99": 2767,
+    "max": 2767,
+    "over50": 1,
+    "over100": 1,
+    "worstWindowFps": 0
+   },
+   "trocaPorcelana": {
+    "frames": 5,
+    "seconds": 11,
+    "fpsAvg": 0.5,
+    "fpsMin1s": null,
+    "p50": 2700.3,
+    "p95": 2750.3,
+    "p99": 2750.3,
+    "max": 2750.3,
+    "over50": 5,
+    "over100": 5,
+    "worstWindowFps": 0
+   },
+   "voltaLavanda": {
+    "frames": 4,
+    "seconds": 8.12,
+    "fpsAvg": 0.5,
+    "fpsMin1s": null,
+    "p50": 2717.2,
+    "p95": 2750.1,
+    "p99": 2750.1,
+    "max": 2750.1,
+    "over50": 3,
+    "over100": 3,
+    "worstWindowFps": 0
+   },
+   "trocaVioleta2": {
+    "frames": 4,
+    "seconds": 11.1,
+    "fpsAvg": 0.4,
+    "fpsMin1s": null,
+    "p50": 2850.3,
+    "p95": 2850.3,
+    "p99": 2850.3,
+    "max": 2850.3,
+    "over50": 4,
+    "over100": 4,
+    "worstWindowFps": 0
+   },
+   "trocaPorcelana2": {
+    "frames": 4,
+    "seconds": 11.17,
+    "fpsAvg": 0.4,
+    "fpsMin1s": null,
+    "p50": 2849.8,
+    "p95": 3017.4,
+    "p99": 3017.4,
+    "max": 3017.4,
+    "over50": 4,
+    "over100": 4,
+    "worstWindowFps": 0
+   },
+   "voltaLavanda2": {
+    "frames": 4,
+    "seconds": 12.2,
+    "fpsAvg": 0.3,
+    "fpsMin1s": null,
+    "p50": 3017,
+    "p95": 3400.3,
+    "p99": 3400.3,
+    "max": 3400.3,
+    "over50": 4,
+    "over100": 4,
+    "worstWindowFps": 0
+   },
+   "renderer": {
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "calls": 193,
+    "triangles": 152924,
+    "geometries": 41,
+    "textures": 20,
+    "programs": 28,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": true,
+    "heapMB": 54.7
+   },
+   "trocaMaster": {
+    "frames": 4,
+    "seconds": 3.72,
+    "fpsAvg": 1.1,
+    "fpsMin1s": null,
+    "p50": 200.3,
+    "p95": 3133.6,
+    "p99": 3133.6,
+    "max": 3133.6,
+    "over50": 4,
+    "over100": 4,
+    "worstWindowFps": 0
+   },
+   "rendererMaster": {
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "calls": 193,
+    "triangles": 237156,
+    "geometries": 68,
+    "textures": 28,
+    "programs": 28,
+    "antialias": true,
+    "exposure": 1.04,
+    "pixelRatio": 1,
+    "shadows": true,
+    "heapMB": 64.2
+   },
+   "errors": []
+  }
+ }
+}

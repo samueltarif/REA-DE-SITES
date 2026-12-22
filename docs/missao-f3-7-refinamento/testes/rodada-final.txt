@@ -1,0 +1,15 @@
+QUAL=0
+  mov ingredientes 0.75 { frac: 1, vis: 1, txt: 'Uma experiÃªncia a cada mordida.' }
+../final/z1440x900: 90 posições · colisão visual > 12%: 16
+  desce experiencia 0.25 { frac: 1, vis: 1, txt: 'Uma experiÃªncia a cada mordida.' }
+../final/z390x844: 90 posições · colisão visual > 12%: 9
+..\videos-finais\navegacao-desktop.webm
+..\videos-finais\navegacao-mobile.webm
+total 66332
+drwxr-xr-x 1 <usuario> 1049089        0 Dec 18 19:34 .
+drwxr-xr-x 1 <usuario> 1049089        0 Dec 18 19:21 ..
+-rw-r--r-- 1 <usuario> 1049089 20222861 Dec 18 19:35 navegacao-desktop.mp4
+-rw-r--r-- 1 <usuario> 1049089 31033529 Dec 18 19:33 navegacao-desktop.webm
+-rw-r--r-- 1 <usuario> 1049089  7592584 Dec 18 19:35 navegacao-mobile.mp4
+-rw-r--r-- 1 <usuario> 1049089  9056548 Dec 18 19:34 navegacao-mobile.webm
+drwxr-xr-x 1 <usuario> 1049089        0 Dec 18 19:18 quadros

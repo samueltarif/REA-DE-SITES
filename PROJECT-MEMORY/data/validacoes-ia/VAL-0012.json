@@ -1,0 +1,18 @@
+{
+  "id": "VAL-0012",
+  "mission": "M-F3.6",
+  "agent": "Claude Code",
+  "date": "2026-12-18T14:57:13-03:00",
+  "result": "PASS",
+  "evidence": [
+    "docs/missao-f3-6-site-completo/00-RELATORIO-M-F3.6.md",
+    "docs/missao-f3-6-site-completo/logs/qualidade.log",
+    "docs/missao-f3-6-site-completo/logs/regressao-enquadramento-isolado.log",
+    "docs/missao-f3-6-site-completo/M-F3.6-evidencias.zip"
+  ],
+  "summary": "Build, typecheck, check:lines, unit 30/30, qualidade do site 20/20 (programas 34->34, reversivel, sem WebGL, reduced motion, mobile), requisitos pt-BR/assinatura PASS, regressao do laboratorio 7/7 PASS. Autoverificacao do executor, nao e aprovacao.",
+  "isHumanApproval": false,
+  "rev": 1,
+  "updatedAt": "2026-12-18T14:57:13-03:00",
+  "updatedBy": "Claude Code"
+}

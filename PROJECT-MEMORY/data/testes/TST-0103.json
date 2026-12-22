@@ -1,0 +1,14 @@
+{
+  "id": "TST-0103",
+  "title": "Troca de modelos libera texturas (renderer.info.memory volta à base)",
+  "status": "BACKLOG",
+  "command": null,
+  "errors": [
+    "ERR-0019"
+  ],
+  "evidence": null,
+  "notes": "Backlog preventivo: não implementado nesta missão.",
+  "rev": 1,
+  "updatedAt": "2026-12-16T15:38:54-03:00",
+  "updatedBy": "Claude Code (carga inicial M-00.1)"
+}

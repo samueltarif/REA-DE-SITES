@@ -1,49 +1,45 @@
 # 05 — Ferramentas e MCPs
 
-> Documento editável. Caminhos oficiais em `workspace.config.json` (não depender do PATH).
+> Documento editável. Caminhos oficiais em `workspace.config.json` e variáveis `REA_*` (não depender do PATH). Atualizado em 2026-12-22 na consolidação do ambiente.
 
-## Ferramentas locais
+## Ferramentas locais (este computador: Ryzen 5 5500 · RX 7600 8 GB · 16 GB RAM)
 
-| Ferramenta | Versão | Caminho | Fonte |
+| Ferramenta | Versão | Caminho / Notas | Estado |
 |---|---|---|---|
-| Blender | 5.3.1 | `blender.exe` (Python interno `5.3\python\bin\python.exe`) | workspace.config.json |
-| FreeCAD | 26.3.0 | `FreeCAD 26.3\bin\freecadcmd.exe` e `freecad.exe` | workspace.config.json |
-| Node.js | v24.20.0 | `C:\Program Files\nodejs\node.exe` | verificado em 2026-12-16 |
-| Python (sistema) | 3.14.7 | `C:\Python314\python.exe` | verificado em 2026-12-16 |
-| Three.js | 0.186.0 | dependência do premium-web-lab | relatório M-03 |
-| Git | — | repositório único na raiz desde 2026-12-22 (`main`, GitHub `samueltarif/REA-DE-SITES`), com Git LFS 3.7.0 | M-PORT-01 |
-| REA MCP | 6.9.0 | `..\Ferramentas\rea\scripts\rea.mjs` (não alterar) | AGENTS.md / auditoria M-01 |
+| Blender | 5.3.1 | `C:\Program Files\Blender Foundation\Blender 5.3\blender.exe` (`REA_BLENDER`); Python interno `5.3\python\bin\python.exe` (`REA_BLENDER_PYTHON`); Cycles **AMD HIP ativo** na RX 7600 (render 512² 32 spp em 3,01 s) | PASS |
+| FreeCAD | 26.3.0 | `D:\REA SITE\FreeCAD 26.3\bin\freecadcmd.exe` (`REA_FREECADCMD`) e `freecad.exe` (`REA_FREECAD`); modelagem paramétrica e export STEP/OBJ validados | PASS |
+| CloudCompare | 2.14.0 (Zaporijia) | `C:\Program Files\CloudCompare\CloudCompare.exe`; `-SILENT`, `-C2M_DIST`, `MeshIO` (Assimp 6.0), `QSTEP_IO_PLUGIN`, `QM3C2_PLUGIN.dll` (C++ nativo) | PASS |
+| CloudCompare Python | 3.13.14 embutido | `plugins\Python\python.exe` (`PythonRuntime.dll`); `pycc` e `cccorelib` validados. Nota: `pym3c2.cp312-win_amd64.pyd` é ABI Py 3.12 (aviso não-fatal; `QM3C2_PLUGIN.dll` nativo carrega normalmente) | PASS (aviso `pym3c2`) |
+| Python (sistema) | 3.12.10 | `C:\Users\samue\AppData\Local\Programs\Python\Python312\python.exe` | PASS |
+| Python `.venv-3d` | 3.12.10 isolado | `.venv-3d\Scripts\python.exe` (`REA_PYTHON_3D`); `requirements-3d.txt` / `requirements-3d.lock.txt`: `numpy 2.5.5`, `scipy 1.18.1`, `opencv-python 5.1.0.95`, `pillow 13.0.0`, `trimesh 5.2.6`, `pygltflib 1.16.5`, `open3d 0.20.0`, `rtree` | PASS |
+| Node.js (fnm) | v24.24.0 LTS (`.node-version`) | Gerenciado via `fnm 1.39.0` (sem avisos `EBADENGINE` em Nuxt/Vitest); Node 25.0.0 permanece instalado globalmente sem conflito | PASS |
+| npm | 11.21.3 (Node 24) | `package-lock.json` preservados | PASS |
+| `@gltf-transform/cli` / `gltf-validator` / `sharp` | globais npm | `C:\Users\samue\AppData\Roaming\npm\node_modules`; fallbacks registrados em `3d-toolchain/asset-validator/config/validator.config.json` (58/58 testes PASS) | PASS |
+| Git / Git LFS | 2.56.0 / 3.8.0 | 367/367 arquivos LFS baixados | PASS |
+| GitHub CLI (`gh`) | 2.108.0 | `%LOCALAPPDATA%\Programs\GitHub CLI\bin\gh.exe` (instalação portátil sem UAC) | WARN (pendente `gh auth login`) |
+| `uv` / `uvx` | 0.14.0 | WinGet (`astral-sh.uv`) | PASS |
+| FFmpeg | 9.0.2-full_build | Aceleração AMD AMF validada (`h264_amf`, `hevc_amf`, `av1_amf`) | PASS |
+| Playwright Chromium | v1259 (Chrome 160) | `%LOCALAPPDATA%\ms-playwright\chromium-1259`; WebGL2 acelerado por hardware na RX 7600 | PASS |
 
-Versões de referência do pipeline: Blender 5.3.1 (o bug de colorspace do ERR-0001 foi reproduzido nessa versão, M-03.1B.2) e FreeCAD 26.3.0.
+## MCPs (Antigravity `mcp_config.json` e Claude Code `.claude.json`)
 
-## MCPs
+| MCP | Configuração | Teste real | Estado |
+|---|---|---|---|
+| **REA** | Ativo em ambos | `list_documents` respondeu ao vivo | PASS |
+| **Context7** | Ativo em ambos | `resolve-library-id` ao vivo + handshake JSON-RPC | PASS |
+| **Playwright** | Ativo em ambos | Navegação, WebGL2 e handshake JSON-RPC | PASS |
+| **Fetch** | `uvx mcp-server-fetch` em ambos | Handshake JSON-RPC OK (`mcp-fetch 2026.12.18`) | PASS |
+| **shadcn/ui** | `npx -y shadcn@latest mcp` em ambos | Handshake JSON-RPC OK (`shadcn 1.0.0`) | PASS |
+| **Blender** | `uvx mcp-for-blender==2.6.6` em ambos + add-on `blender_mcp.py` instalado/ativado no Blender 5.3.1 | Handshake JSON-RPC OK (`MCP for Blender 1.30.0`); `get_scene_info`, `execute_code` e export GLB OK no Blender 5.3.1; socket TCP porta `9876` requer Blender aberto com interface gráfica | PASS (GUI p/ porta 9876) |
+| **FreeCAD** | Não cadastrado como MCP | CLI `freecadcmd.exe` validado (modelagem paramétrica + export STEP/OBJ); `freecad-mcp` requer add-on em sessão GUI | CLI_OPERACIONAL |
+| **GitHub** | Não autenticado | `gh auth status` sem sessão ativa | BLOQUEADO (auth humana) |
+| **Supabase** | `disabled: true` (Antigravity) | Desabilitado até haver projeto com banco | NÃO VERIFICADO |
+| **StitchMCP** | `disabled: true` (Antigravity) | Desabilitado | NÃO VERIFICADO |
+| **Figma** | Conector de conta (ADR-0029) | Não retestado nesta missão | NÃO VERIFICADO |
 
-| MCP | Situação registrada | Fonte |
-|---|---|---|
-| Blender MCP (`mcp-for-blender` 2.6.6) | Configurado no `mcp_config.json` do Antigravity (127.0.0.1:9876, modo seguro); **não conectado nesta sessão** do Antigravity e porta 9876 fechada no momento | M-02.5 / PRM-0015 (teste de porta) |
-| REA | Ativo (255 ferramentas na auditoria M-01) | relatório M-01 |
-| Playwright | Usado nas validações E2E e capturas | relatórios M-02 a M-03.1A |
-| Context7 | Usado; falhas temporárias registradas (ERR-0035) | relatório M-01 / Samuel |
-| Fetch, StitchMCP, shadcn/ui | Citados na auditoria M-01 | relatório M-01 |
-| TestSprite | Indisponível: credencial inválida (ERR-0034) | relatório M-02.5 |
-| Supabase MCP | Disponível; não necessário para a memória | Samuel / M-01 |
-| Figma (MCP oficial) | **Ferramenta de direção artística e planejamento visual** (`M-F3.1`). Integração validada em uso real na criação do arquivo `4iWekFTPd975IFQIJSBRrj` (`create_new_file`, `use_figma`, `upload_assets`, `get_screenshot`, `save_file_version` funcionando no plano Starter). Limites reais observados no Starter (`R$ 0,00`): máximo de **3 páginas** por arquivo, **1 modo** por coleção de variáveis e **cota de chamadas MCP do plano Starter** atingida ao final da M-F3.1 (`upgrade=mcp_rate_limit_paywall`), suprida com pranchas locais editáveis gratuitas. | Samuel / Antigravity M-F3.1 (`docs/missao-f3-1-direcao-artistica/01-BRIEFING-E-REFERENCIA.md`) |
+## Ferramentas de governança e memória
 
-**Auditoria da F1 (2026-12-17, Claude Code):** Figma (`whoami`, só leitura), Playwright (pacote local do
-`premium-web-lab`, Chromium com janela em GPU física) e busca web (licença GSAP). Blender, Context7, Fetch,
-shadcn/ui e Supabase não se aplicavam (auditoria sem modelagem, sem código de interface novo e sem banco).
-
-**Missão 00.1C (2026-12-17):** MCPs usados pelo Claude Code: Figma (`whoami`, só leitura) e Playwright
-(captura do dashboard). Context7, Fetch, shadcn/ui e Supabase não se aplicavam (só registros de memória,
-sem código de interface, sem banco e sem documentação externa a consultar).
-
-**Missão 00.1:** nenhum MCP novo foi instalado. A sessão do Claude Code desta missão não tinha
-Context7, Fetch, Playwright, Blender MCP nem REA conectados; nada disso foi necessário, pois a memória usa
-somente Python (biblioteca padrão), PowerShell e leitura de arquivos. A configuração de MCPs do
-Antigravity (`C:\Users\<usuario>\.gemini\config\mcp_config.json`) **não foi lida** por poder conter credenciais.
-
-## Ferramentas da memória
-
-- CLI: `PROJECT-MEMORY\memoria.cmd` / `memoria.ps1` → `scripts\memoria.py` (pacote `memcli`).
-- Testes: `python -m unittest discover -s "PROJECT-MEMORY\tests"`.
-- Dashboard: `PROJECT-MEMORY\dashboard\index.html` (abre direto no navegador, sem servidor).
+- Limites oficiais de linhas (`AGENTS.md`): `node ferramentas\verificar-limites-linhas\verificar.mjs` (fonte única usada por `check:lines` nos dois sites).
+- Requisitos universais (`pt-BR` e `"Design e desenvolvimento por S. Tarif"`): `ferramentas\verificar-requisitos-site\`.
+- Memória CLI: `PROJECT-MEMORY\memoria.cmd` / `memoria.ps1` → `scripts\memoria.py`.
+- Testes da memória: `python -m unittest discover -s "PROJECT-MEMORY\tests"`.

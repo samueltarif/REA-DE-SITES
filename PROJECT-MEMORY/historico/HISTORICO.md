@@ -1,11 +1,26 @@
 <!-- GERADO AUTOMATICAMENTE pela CLI da memória (build). NÃO EDITE: fonte = data/history.jsonl -->
 # Histórico de alterações da memória
 
-> Documento gerado · revisão da memória 699 · hash-dados: ed5a1ad36cfdec5e · gerado em 2026-12-22T17:11:14-03:00
+> Documento gerado · revisão da memória 709 · hash-dados: 573fea5f8e07c4da · gerado em 2026-12-23T05:01:53-03:00
 > Para alterar, edite os registros em `data/` pela CLI e rode `build`.
 
 Últimos 300 eventos (o arquivo completo é append-only).
 
+- 2026-12-23T05:01:51-03:00 · cli · BUILD ·  · 202 arquivos gerados
+- 2026-12-23T05:01:49-03:00 · Antigravity · CHECKPOINT · CKP-0130 · CKP-0130 M-CAT-09.2: Aprovacao formal (APR-0061/0062), encerramento oficial, backup complementar e preparacao de commit/push
+- 2026-12-23T05:01:33-03:00 · Antigravity · MISSION_STATE · M-CAT-09.2 · M-CAT-09.2: AGUARDANDO_REVISAO_HUMANA -> APROVADA
+- 2026-12-23T05:01:33-03:00 · Antigravity · MISSION_LINK_APPROVAL · M-CAT-09.2 · M-CAT-09.2 <- APR-0062
+- 2026-12-23T05:01:33-03:00 · Antigravity · HUMAN_APPROVAL · APR-0062 · APR-0062 REFERENCIA APROVADO M-CAT-09.2
+- 2026-12-23T05:01:32-03:00 · Antigravity · MISSION_LINK_APPROVAL · M-CAT-09.2 · M-CAT-09.2 <- APR-0061
+- 2026-12-23T05:01:32-03:00 · Antigravity · HUMAN_APPROVAL · APR-0061 · APR-0061 VISUAL APROVADO M-CAT-09.2
+- 2026-12-22T22:37:01-03:00 · cli · EXPORT ·  · pacote REA-SITES-CONTEXTO-2026-12-22-2236.zip (1193 arquivos)
+- 2026-12-22T22:36:58-03:00 · cli · BUILD ·  · 198 arquivos gerados
+- 2026-12-22T22:36:23-03:00 · cli · BUILD ·  · 202 arquivos gerados
+- 2026-12-22T22:36:22-03:00 · Antigravity · CHECKPOINT · CKP-0129 · CKP-0129 M-PORT-01: Consolidacao do ambiente 3D e atualizacao das diretrizes permanentes
+- 2026-12-22T22:35:59-03:00 · Antigravity · DECISION_ADD · ADR-0042 · ADR-0042 Diretriz permanente de economia de tokens [ACEITA]
+- 2026-12-22T22:35:58-03:00 · Antigravity · DECISION_ADD · ADR-0041 · ADR-0041 Diretriz permanente de máxima autonomia dos agentes [ACEITA]
+- 2026-12-22T22:35:58-03:00 · Antigravity · DECISION_ADD · ADR-0040 · ADR-0040 Limites oficiais de linhas por responsabilidade principal [ACEITA]
+- 2026-12-22T17:11:16-03:00 · cli · BUILD ·  · 202 arquivos gerados
 - 2026-12-22T17:11:14-03:00 · Claude Code · CHECKPOINT · CKP-0128 · CKP-0128 M-CAT-09.2: Commit e push da correcao autorizados por Samuel
 - 2026-12-22T17:11:13-03:00 · Claude Code · project-update · M-CAT-09.2 · Commit e push da M-CAT-09.2 autorizados por Samuel
 - 2026-12-22T17:10:21-03:00 · cli · EXPORT ·  · pacote REA-SITES-CONTEXTO-2026-12-22-1710.zip (1189 arquivos)
@@ -291,18 +306,3 @@
 - 2026-12-21T12:32:18-03:00 · cli · EXPORT ·  · pacote REA-SITES-CONTEXTO-2026-12-21-1232.zip (933 arquivos)
 - 2026-12-21T12:32:12-03:00 · cli · BUILD ·  · 166 arquivos gerados
 - 2026-12-21T12:32:06-03:00 · cli · BUILD ·  · 170 arquivos gerados
-- 2026-12-21T12:32:03-03:00 · Claude Code · WORK_FINISH · WRK-0024 · WRK-0024 CONCLUIDO
-- 2026-12-21T12:32:02-03:00 · Antigravity · REVIEW_REQUEST · M-F4 · M-F4 revisão de encerramento
-- 2026-12-21T12:32:02-03:00 · Antigravity · CHECKPOINT · CKP-0090 · CKP-0090 M-F4: conclusão técnica
-- 2026-12-21T12:31:56-03:00 · Antigravity · MISSION_STATE · M-F4 · M-F4: CONCLUIDA_TECNICAMENTE -> AGUARDANDO_REVISAO_HUMANA
-- 2026-12-21T12:31:56-03:00 · Antigravity · MISSION_FINISH · M-F4 · M-F4 concluída tecnicamente
-- 2026-12-21T12:31:56-03:00 · Antigravity · MISSION_STATE · M-F4 · M-F4: EM_EXECUCAO -> CONCLUIDA_TECNICAMENTE
-- 2026-12-21T11:31:25-03:00 · Antigravity · CHECKPOINT · CKP-0089 · CKP-0089 M-F4: GLBs desktop (3.36MB) e mobile (2.88MB) aprovados com 0 FAIL no asset-validator
-- 2026-12-21T11:05:52-03:00 · Antigravity · CHECKPOINT · CKP-0088 · CKP-0088 M-F4: 2/8 FreeCAD B-Rep DN25 H370 concluido
-- 2026-12-21T10:57:23-03:00 · Antigravity · CHECKPOINT · CKP-0087 · CKP-0087 M-F4: 1/8 documentacao HEROSE 01321 e ADR-0037
-- 2026-12-21T10:56:12-03:00 · Antigravity · CHECKPOINT · CKP-0086 · CKP-0086 M-F4: escopo WRK-0024 declarado
-- 2026-12-21T10:56:12-03:00 · Antigravity · WORK_START · WRK-0024 · Antigravity iniciou M-F4
-- 2026-12-21T10:55:47-03:00 · Antigravity · MISSION_STATE · M-F4 · M-F4: AUTORIZADA -> EM_EXECUCAO
-- 2026-12-21T10:55:47-03:00 · Antigravity · MISSION_STATE · M-F4 · M-F4: PLANEJADA -> AUTORIZADA
-- 2026-12-21T10:55:46-03:00 · Antigravity · DECISION_ACCEPT · ADR-0037 · ADR-0037 ACEITA por Samuel (APR-0041)
-- 2026-12-21T10:55:46-03:00 · Antigravity · DECISION_ADD · ADR-0037 · ADR-0037 Nova diretriz artistica universal de minimalismo e leveza para todos os proximos sites [PROPOSTA]

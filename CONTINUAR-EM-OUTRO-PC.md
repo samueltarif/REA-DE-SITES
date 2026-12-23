@@ -74,6 +74,21 @@ Sem o pacote, os dois sites funcionam. No laboratório do catálogo, o Generant 
 python -m pip install -r requirements.txt
 ```
 
+Ambiente isolado para automação 3D (`.venv-3d`, separado do sistema, Blender, FreeCAD e CloudCompare):
+
+```powershell
+python -m venv .venv-3d
+.\.venv-3d\Scripts\python.exe -m pip install -r requirements-3d.txt
+setx REA_PYTHON_3D "$PWD\.venv-3d\Scripts\python.exe"
+```
+
+Gerenciador de Node.js (o repositório fixa `24` LTS em `.node-version`):
+
+```powershell
+winget install --id Schniz.fnm
+fnm install 24; fnm default 24
+```
+
 ```powershell
 cd premium-react-engine; npm ci; npm run fonte; cd ..
 ```
@@ -82,19 +97,26 @@ cd premium-react-engine; npm ci; npm run fonte; cd ..
 cd premium-web-lab; npm ci; npx playwright install chromium; cd ..
 ```
 
-Opcional, para a parte avançada do validador de GLB:
+Recomendado para validação completa de GLB (`58/58` testes no `asset-validator`):
 
 ```powershell
-npm install -g @gltf-transform/cli
+npm install -g @gltf-transform/cli gltf-validator sharp
+```
+
+Ferramentas auxiliares para MCPs e CLI GitHub:
+
+```powershell
+winget install --id astral-sh.uv
+winget install --id GitHub.cli
 ```
 
 Confira tudo de uma vez:
 
 ```powershell
 python ferramentas\portabilidade\verificar_ambiente.py
+node ferramentas\verificar-limites-linhas\verificar.mjs
 ```
 
-Sem os grupos 1 e 2, `memoria.cmd validate` avisa que faltam imagens e vídeos de evidência. São só avisos.
 Os testes de `3d-toolchain` precisam do Blender e do FreeCAD instalados.
 
 ## 5. Abrir

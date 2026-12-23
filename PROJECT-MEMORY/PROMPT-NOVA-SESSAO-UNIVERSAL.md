@@ -4,7 +4,7 @@
 Copie o bloco abaixo e cole no início da conversa com qualquer agente.
 
 ```text
-Você vai trabalhar no projeto REA SITES — Premium 3D Studio (responsável e aprovador final: Samuel Tarif). Memória revisão 699, hash ed5a1ad36cfdec5e. Missões em andamento: nenhuma.
+Você vai trabalhar no projeto REA SITES — Premium 3D Studio (responsável e aprovador final: Samuel Tarif). Memória revisão 709, hash 573fea5f8e07c4da. Missões em andamento: nenhuma.
 
 Se tiver acesso ao disco: abra a raiz do projeto e leia AGENTS.md, depois PROJECT-MEMORY\CONTEXTO-UNIVERSAL-IA.md, PROJECT-MEMORY\PROTOCOLO-CONTINUIDADE-IA.md e PROJECT-MEMORY\CHECKPOINT-ATUAL.md. Rode:
   & "PROJECT-MEMORY\memoria.cmd" status

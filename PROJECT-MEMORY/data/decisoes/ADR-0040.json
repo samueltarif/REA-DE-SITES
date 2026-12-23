@@ -1,0 +1,27 @@
+{
+  "id": "ADR-0040",
+  "title": "Limites oficiais de linhas por responsabilidade principal",
+  "topic": "modularidade",
+  "date": "2026-12-22",
+  "problem": "Os limites antigos de 200/500 linhas (ADR-0012) não diferenciavam componentes visuais, modelagem 3D (Blender/FreeCAD), automação Python e shaders.",
+  "context": null,
+  "alternatives": null,
+  "criteria": null,
+  "decision": "Substituir ADR-0012: lógica geral ≤ 300; componentes visuais e interfaces ≤ 900; scripts Python/Blender/FreeCAD de modelagem 3D ≤ 800; automação e validação 3D (incl. Python) ≤ 500; shaders GLSL/WGSL ≤ 500; demais códigos ≤ 500; CAD/3D, texturas/binários e auditorias/relatórios/evidências sem limite. Limites são máximos, nunca metas; fonte única em AGENTS.md e validador em ferramentas/verificar-limites-linhas/.",
+  "rationale": null,
+  "consequences": null,
+  "limitations": null,
+  "owner": "Samuel Tarif",
+  "status": "ACEITA",
+  "evidence": "Solicitação explícita de Samuel Tarif na consolidação do ambiente 3D (2026-12-22), AGENTS.md",
+  "supersedes": "ADR-0012",
+  "tags": [
+    "modularidade",
+    "governanca",
+    "limites"
+  ],
+  "sourceLevel": "SAMUEL",
+  "rev": 1,
+  "updatedAt": "2026-12-22T22:35:58-03:00",
+  "updatedBy": "Antigravity"
+}

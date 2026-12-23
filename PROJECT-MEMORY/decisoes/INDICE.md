@@ -1,7 +1,7 @@
 <!-- GERADO AUTOMATICAMENTE pela CLI da memória (build). NÃO EDITE: fonte = data/decisoes -->
 # Registro de decisões
 
-> Documento gerado · revisão da memória 699 · hash-dados: ed5a1ad36cfdec5e · gerado em 2026-12-22T17:11:14-03:00
+> Documento gerado · revisão da memória 709 · hash-dados: 573fea5f8e07c4da · gerado em 2026-12-23T05:01:53-03:00
 > Para alterar, edite os registros em `data/` pela CLI e rode `build`.
 
 
@@ -192,7 +192,7 @@
 | supersedes | — |
 | sourceLevel | SAMUEL |
 
-## ADR-0012 — Desenvolvimento modular com limites de linhas [ACEITA]
+## ADR-0012 — Desenvolvimento modular com limites de linhas [SUBSTITUIDA]
 | Campo | Valor |
 |---|---|
 | date | 2026-12-16 |
@@ -205,7 +205,7 @@
 | consequences | — |
 | limitations | — |
 | owner | Samuel Tarif |
-| evidence | AGENTS.md |
+| evidence | AGENTS.md (substituída em 2026-12-22 pela diretriz oficial de limites por responsabilidade) |
 | supersedes | — |
 | sourceLevel | SAMUEL |
 
@@ -665,5 +665,56 @@
 | limitations | Nao autoriza deploy. A uniao dos dois repositorios locais em um so foi escolha tecnica do Claude Code, reversivel pelos bundles. Arquivo privado novo exige gerar outro pacote. Cota gratuita do Git LFS: 10 GB de armazenamento e 10 GB de trafego por mes. Atualizacao de 2026-12-22T19:24Z (PRM-0036): Samuel decidiu que o repositorio deve ser privado. O pacote privado e as exclusoes do Git continuam valendo. |
 | owner | Samuel Tarif |
 | evidence | Samuel Tarif (2026-12-22, PRM-0035): 'Faça commit e push para o repositório privado do projeto', 'Preserve separadamente os ativos que não possam ser enviados ao repositório' e, depois, 'pode ser repositorio publico'. |
+| supersedes | — |
+| sourceLevel | SAMUEL |
+
+## ADR-0040 — Limites oficiais de linhas por responsabilidade principal [ACEITA]
+| Campo | Valor |
+|---|---|
+| date | 2026-12-22 |
+| problem | Os limites antigos de 200/500 linhas (ADR-0012) não diferenciavam componentes visuais, modelagem 3D (Blender/FreeCAD), automação Python e shaders. |
+| context | — |
+| alternatives | — |
+| criteria | — |
+| decision | Substituir ADR-0012: lógica geral ≤ 300; componentes visuais e interfaces ≤ 900; scripts Python/Blender/FreeCAD de modelagem 3D ≤ 800; automação e validação 3D (incl. Python) ≤ 500; shaders GLSL/WGSL ≤ 500; demais códigos ≤ 500; CAD/3D, texturas/binários e auditorias/relatórios/evidências sem limite. Limites são máximos, nunca metas; fonte única em AGENTS.md e validador em ferramentas/verificar-limites-linhas/. |
+| rationale | — |
+| consequences | — |
+| limitations | — |
+| owner | Samuel Tarif |
+| evidence | Solicitação explícita de Samuel Tarif na consolidação do ambiente 3D (2026-12-22), AGENTS.md |
+| supersedes | ADR-0012 |
+| sourceLevel | SAMUEL |
+
+## ADR-0041 — Diretriz permanente de máxima autonomia dos agentes [ACEITA]
+| Campo | Valor |
+|---|---|
+| date | 2026-12-22 |
+| problem | Reduzir tarefas manuais repetitivas transferidas ao usuário. |
+| context | — |
+| alternatives | — |
+| criteria | — |
+| decision | Claude Code, Antigravity e demais agentes devem executar autonomamente pesquisa, download, instalação, configuração de venv/env/MCPs, restauração de backups, diagnóstico, testes, inicialização de servidores e atualização da memória dentro do escopo autorizado. Intervenção humana apenas para autenticação, autorização administrativa, decisão indispensável ou ação destrutiva. Nunca aprovar estética ou tecnicamente em nome de Samuel Tarif. |
+| rationale | — |
+| consequences | — |
+| limitations | — |
+| owner | Samuel Tarif |
+| evidence | Solicitação explícita de Samuel Tarif na consolidação do ambiente 3D (2026-12-22), AGENTS.md |
+| supersedes | — |
+| sourceLevel | SAMUEL |
+
+## ADR-0042 — Diretriz permanente de economia de tokens [ACEITA]
+| Campo | Valor |
+|---|---|
+| date | 2026-12-22 |
+| problem | Reduzir consumo de contexto sem prejudicar qualidade, testes ou precisão. |
+| context | — |
+| alternatives | — |
+| criteria | — |
+| decision | Reutilizar scripts determinísticos locais, JSON compacto, logs filtrados, leituras direcionadas, cache com verificação de alterações, comparações automáticas antes de inspeção visual e resumos com evidências completas em disco. Proibido reduzir qualidade de modelos, omitir testes, ignorar erros ou declarar percentuais de economia sem medição real. |
+| rationale | — |
+| consequences | — |
+| limitations | — |
+| owner | Samuel Tarif |
+| evidence | Solicitação explícita de Samuel Tarif na consolidação do ambiente 3D (2026-12-22), AGENTS.md |
 | supersedes | — |
 | sourceLevel | SAMUEL |

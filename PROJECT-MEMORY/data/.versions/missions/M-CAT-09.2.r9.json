@@ -1,0 +1,75 @@
+{
+  "id": "M-CAT-09.2",
+  "title": "Corrigir a borracha do obturador no Generant",
+  "order": 5.33,
+  "state": "AGUARDANDO_REVISAO_HUMANA",
+  "objective": "Anel no canal da parede interna do obturador, encostado no tubo central da tampa, como no desenho GDR-500",
+  "sourceLevel": "PLANEJAMENTO",
+  "agents": [],
+  "historical": false,
+  "dependencies": [
+    "M-CAT-09.1"
+  ],
+  "evidence": [
+    "experimentos-3d/cat-09-generant-4gdr-500b-refinado/LEIA-ME.md",
+    "experimentos-3d/cat-09-generant-4gdr-500b-refinado/guia_inferior.py",
+    "experimentos-3d/cat-09-generant-4gdr-500b-refinado/validador/conferencia_glb.json",
+    "experimentos-3d/cat-09-generant-4gdr-500b-refinado/comparacao/07-borracha-antes-depois.jpg"
+  ],
+  "conflicts": [],
+  "notes": "",
+  "preflightCategories": [],
+  "relatedErrors": [],
+  "approvalIds": [
+    "APR-0060",
+    "APR-0061",
+    "APR-0062"
+  ],
+  "humanReview": {
+    "status": "REGISTRADA",
+    "byScope": {
+      "VISUAL": "APROVADO"
+    }
+  },
+  "authorization": {
+    "status": "APROVADO",
+    "approvalId": "APR-0060"
+  },
+  "technical": {
+    "completedAt": "2026-12-22T17:10:04-03:00",
+    "summary": "Borracha no canal da parede interna do obturador, encostada no tubo central da tampa, com a mola dentro do tubo. Sem interferencia nova, sem cruzamentos em 9 posicoes, 110 testes de clique sem falha."
+  },
+  "rev": 9,
+  "updatedAt": "2026-12-23T05:01:33-03:00",
+  "updatedBy": "Antigravity",
+  "stateHistory": [
+    {
+      "from": "PLANEJADA",
+      "to": "AUTORIZADA",
+      "at": "2026-12-22T17:09:36-03:00",
+      "by": "Claude Code",
+      "note": "autorização registrada"
+    },
+    {
+      "from": "AUTORIZADA",
+      "to": "EM_EXECUCAO",
+      "at": "2026-12-22T17:09:36-03:00",
+      "by": "Claude Code",
+      "note": "início da execução"
+    },
+    {
+      "from": "EM_EXECUCAO",
+      "to": "CONCLUIDA_TECNICAMENTE",
+      "at": "2026-12-22T17:10:04-03:00",
+      "by": "Claude Code",
+      "note": "Borracha no canal da parede interna do obturador, encostada no tubo central da tampa, com a mola dentro do tubo. Sem interferencia nova, sem cruzamentos em 9 posicoes, 110 testes de clique sem falha."
+    },
+    {
+      "from": "CONCLUIDA_TECNICAMENTE",
+      "to": "AGUARDANDO_REVISAO_HUMANA",
+      "at": "2026-12-22T17:10:04-03:00",
+      "by": "Claude Code",
+      "note": "aguardando revisão humana obrigatória"
+    }
+  ]
+}

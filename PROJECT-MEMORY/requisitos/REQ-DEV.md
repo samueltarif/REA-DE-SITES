@@ -1,11 +1,11 @@
 <!-- GERADO AUTOMATICAMENTE pela CLI da memória (build). NÃO EDITE: fonte = data/requisitos/REQ-DEV.json -->
 # Regras de desenvolvimento
 
-> Documento gerado · revisão da memória 699 · hash-dados: ed5a1ad36cfdec5e · gerado em 2026-12-22T17:11:14-03:00
+> Documento gerado · revisão da memória 709 · hash-dados: 573fea5f8e07c4da · gerado em 2026-12-23T05:01:53-03:00
 > Para alterar, edite os registros em `data/` pela CLI e rode `build`.
 
-- REQ-DEV-01 — Máximo de 200 linhas por arquivo de lógica (e bloco script de .vue)
-- REQ-DEV-02 — Máximo de 500 linhas nos demais arquivos, exceto auditorias
+- REQ-DEV-01 — Limites oficiais por responsabilidade principal (substitui 200/500 da ADR-0012): lógica geral ≤ 300 linhas; componentes visuais e interfaces ≤ 900 linhas; scripts Python/Blender/FreeCAD de modelagem 3D ≤ 800 linhas; automação/validação 3D (incl. Python) ≤ 500 linhas; shaders GLSL/WGSL ≤ 500 linhas
+- REQ-DEV-02 — Demais arquivos de código sem classificação específica ≤ 500 linhas; arquivos CAD/3D (STEP, FCStd, GLB, GLTF, OBJ, FBX, BLEND), texturas/binários e auditorias/relatórios/evidências sem limite (fonte única: AGENTS.md)
 - REQ-DEV-03 — Modularização
 - REQ-DEV-04 — Responsabilidade única
 - REQ-DEV-05 — Tipagem adequada

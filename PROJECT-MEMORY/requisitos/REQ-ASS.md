@@ -1,7 +1,7 @@
 <!-- GERADO AUTOMATICAMENTE pela CLI da memória (build). NÃO EDITE: fonte = data/requisitos/REQ-ASS.json -->
 # Assinatura obrigatória no rodapé: "Design e desenvolvimento por S. Tarif"
 
-> Documento gerado · revisão da memória 699 · hash-dados: ed5a1ad36cfdec5e · gerado em 2026-12-22T17:11:14-03:00
+> Documento gerado · revisão da memória 709 · hash-dados: 573fea5f8e07c4da · gerado em 2026-12-23T05:01:53-03:00
 > Para alterar, edite os registros em `data/` pela CLI e rode `build`.
 
 - REQ-ASS-01 — Todo site apresenta obrigatoriamente a assinatura "Design e desenvolvimento por S. Tarif" (texto exato), inclusive os sites demonstrativos

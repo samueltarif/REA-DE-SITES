@@ -1,7 +1,7 @@
 # Generant 4GDR-500B-V-C, versão visual refinada
 
-**Versão aprovada: APR-0058 (22/12/2026).** Os hashes de `docs/catalogo-3d/generant-4gdr-500b-refinado-congelado.sha256` valem para ela, guardada em `backups-codigo/M-CAT-09.2-20261222/antes`.
-**Depois da aprovação, a parte inferior interna foi corrigida a pedido de Samuel (M-CAT-09.2) e aguarda avaliação.** Veja "Guia do obturador".
+**Versão aprovada: M-CAT-09.2 (APR-0061 VISUAL e APR-0062 REFERENCIA, 23/12/2026).** Referência de qualidade para os próximos produtos. Os hashes de `docs/catalogo-3d/generant-4gdr-500b-refinado-congelado.sha256` valem para esta versão aprovada, preservada integralmente em `backups-codigo/M-CAT-09.2-20261223-aprovada`.
+A versão anterior (`M-CAT-09.1`, `APR-0058`) segue preservada em `backups-codigo/M-CAT-09.2-20261222/antes`. Veja "Guia do obturador".
 A licença do CAD continua só de estudo: geometria e imagens não vão para o GitHub.
 
 Parte da versão aprovada (`../cat-09-generant-4gdr-500b`, congelada) e muda só três áreas, pedidas por Samuel Tarif em 22/12/2026 com base na foto do fabricante. O CAD oficial e a versão aprovada continuam intactos.

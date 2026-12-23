@@ -1,10 +1,12 @@
 {
   "optionalModules": {
     "sharp": [
-      "global:@gltf-transform/cli/node_modules/sharp"
+      "global:@gltf-transform/cli/node_modules/sharp",
+      "global:sharp"
     ],
     "gltfValidator": [
-      "global:@gltf-transform/cli/node_modules/gltf-validator"
+      "global:@gltf-transform/cli/node_modules/gltf-validator",
+      "global:gltf-validator"
     ]
   },
   "catalog": "biblioteca-3d/catalogos/catalogo-consolidado.json",

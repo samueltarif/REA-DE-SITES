@@ -65,7 +65,7 @@ def privados() -> tuple[list[str], list[str]]:
     lista, credenciais = [], []
     for pasta, subs, nomes in os.walk(RAIZ):
         rel = Path(pasta).relative_to(RAIZ).as_posix()
-        subs[:] = sorted(s for s in subs if s not in PASTAS_FORA and not (rel == "." and s in RAIZ_FORA))
+        subs[:] = sorted(s for s in subs if s not in PASTAS_FORA and not s.startswith(".venv") and not (rel == "." and s in RAIZ_FORA))
         if rel == ".":
             continue  # na raiz só há programas instalados e arquivos que já estão no Git
         for nome in sorted(nomes):

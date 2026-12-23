@@ -1,7 +1,7 @@
 <!-- GERADO AUTOMATICAMENTE pela CLI da memória (build). NÃO EDITE: fonte = data/missoes -->
 # Evidências locais referenciadas
 
-> Documento gerado · revisão da memória 699 · hash-dados: ed5a1ad36cfdec5e · gerado em 2026-12-22T17:11:14-03:00
+> Documento gerado · revisão da memória 709 · hash-dados: 573fea5f8e07c4da · gerado em 2026-12-23T05:01:53-03:00
 > Para alterar, edite os registros em `data/` pela CLI e rode `build`.
 
 - 3d-toolchain/asset-validator
@@ -36,6 +36,7 @@
 - docs/auditoria-claude-03-1b/00-RESUMO-EXECUTIVO.md
 - docs/auditoria-claude-03-1b/08-CAUSAS-RAIZ.md
 - docs/auditoria-claude-03-1b/14-PLANO-MISSAO-03-1B.md
+- docs/catalogo-3d/generant-4gdr-500b-refinado-congelado.sha256
 - docs/missao-00-1-project-memory
 - docs/missao-00-1-project-memory/00-RESUMO-EXECUTIVO.md
 - docs/missao-00-1-project-memory/evidencias/testes-automatizados.txt

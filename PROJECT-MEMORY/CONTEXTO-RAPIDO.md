@@ -1,7 +1,7 @@
 <!-- GERADO AUTOMATICAMENTE pela CLI da memória (build). NÃO EDITE: fonte = data/ -->
 # Contexto rápido (Nível 1)
 
-> Projeto: REA SITES — Premium 3D Studio · gerado em 2026-12-22T17:11:14-03:00 · revisão da memória 699 · hash-dados: ed5a1ad36cfdec5e
+> Projeto: REA SITES — Premium 3D Studio · gerado em 2026-12-23T05:01:53-03:00 · revisão da memória 709 · hash-dados: 573fea5f8e07c4da
 > Se o hash não coincidir com `memoria status`, regenere com `memoria build`.
 
 ## Identidade
@@ -12,7 +12,9 @@ O projeto REA SITES pretende construir uma infraestrutura profissional e reutili
 
 ## Regras permanentes
 - Orçamento adicional R$ 0,00; nada pago, nenhuma compra.
-- Lógica ≤ 200 linhas por arquivo; demais ≤ 500 (auditorias isentas).
+- Limites oficiais por responsabilidade principal (substitui 200/500 da ADR-0012; fonte única: AGENTS.md): lógica geral ≤ 300; componentes visuais/UI ≤ 900; modelagem 3D Python/Blender/FreeCAD ≤ 800; automação e validação 3D (incl. Python) ≤ 500; shaders GLSL/WGSL ≤ 500; demais códigos ≤ 500; CAD/3D, texturas/binários e auditorias/relatórios sem limite.
+- Máxima autonomia (ADR-0041): executar autonomamente pesquisa, downloads, instalações, venv/env/MCPs, restauração, diagnóstico, testes, servidores locais e memória dentro do escopo autorizado; intervenção humana só para auth, admin, decisão indispensável ou ação destrutiva.
+- Economia de tokens (ADR-0042): reutilizar scripts determinísticos locais, JSON compacto, logs filtrados, leituras direcionadas, cache e comparações automáticas; nunca reduzir qualidade nem omitir testes.
 - Não modificar nem executar o ERP legado (legado/erp-qualitec); não ler .env nem credenciais.
 - Sem commits automáticos e sem Git destrutivo.
 - Aprovação estética, comercial e de publicação é exclusiva de Samuel; silêncio não é aprovação.
@@ -71,10 +73,9 @@ Ordem oficial de fases aprovada por Samuel (ADR-0024, ADR-0028): F0 → F1 → F
 - M-CAT-09 Catalogo industrial, item 09: regulador Generant 4GDR-500B-V-C e laboratorio do catalogo
 - M-CAT-09.1 Catalogo industrial, item 09: ajuste visual do Generant 4GDR-500B-V-C em tres areas
 - M-PORT-01 Preparar o projeto para continuar em outro computador
-- M-CAT-09.2 Corrigir a borracha do obturador no Generant
 
 ## Próxima ação
-M-CAT-09.2 (borracha do obturador do Generant corrigida conforme o desenho) aguarda avaliação visual de Samuel. Se aprovada, refazer a lista de hashes congelados; commit e push autorizados por Samuel em 2026-12-22T19:56Z ('DEPOIS DESSAS ALTERAÇÕES ATUALIZA O REPOSITORIO'). Repositório: Samuel escreveu em 2026-12-22T19:24Z que o deixou privado, mas às 20:10Z o GitHub ainda o mostrava público sem login; conferir. M-PORT-01 (continuidade em outro computador): repositório único na raiz, publicado em https://github.com/samueltarif/REA-DE-SITES (main, Git LFS), e pacote privado com o que não pode ser publicado. Guia: CONTINUAR-EM-OUTRO-PC.md. M-CAT-09.1 (Generant refinado) aprovada visualmente em 2026-12-22 (APR-0058) e congelada; M-CAT-09 continua como padrão mínimo do catálogo (ADR-0038). Pendentes: ERR-0099 (manopla da variante), ERR-0100 (licença do CAD Generant: não publicar), ERR-0101 (pontas do corpo da HEROSE 01321, adiada por Samuel: não corrigir nem cobrar até novo pedido), ERR-0095 a ERR-0098 (otimização conjunta), ERR-0093, ERR-0094, ERR-0058 (autoria dos HDRIs do curso) e ERR-0060 (licença GSAP). Sem deploy. Nenhuma outra missão autorizada; aguardar instrução de Samuel.
+M-CAT-09.2 APROVADA e encerrada formalmente por Samuel Tarif em 2026-12-23 (APR-0061 VISUAL e APR-0062 REFERENCIA). Generant 4GDR-500B-V-C (versao refinada com guia inferior corrigida) registrado como referencia de qualidade para proximos produtos; hashes congelados em docs/catalogo-3d/generant-4gdr-500b-refinado-congelado.sha256, snapshot aprovado em backups-codigo/M-CAT-09.2-20261223-aprovada e backup complementar em PACOTE-PRIVADO-20261223. Diretrizes permanentes unificadas em AGENTS.md (ADR-0040..0042). Pendentes: ERR-0099 (manopla da variante), ERR-0100 (licenca SOMENTE_ESTUDO do CAD Generant: nao publicar), ERR-0101 (pontas do corpo da HEROSE 01321, adiada), ERR-0095 a ERR-0098, ERR-0093, ERR-0094, ERR-0058 e ERR-0060. Sem deploy. Nenhuma outra missao autorizada ou iniciada ate o proximo prompt de Samuel Tarif.
 
 ## Próximo passo autorizado
 Nenhum. F3 (Site 01) encerrada; M-F4.2 APROVADA com ressalvas (APR-0044; commit local 03284bb). M-F4 e M-F4.1 aguardam revisao de Samuel. A F2 e obrigatoria antes da F5.
@@ -88,7 +89,7 @@ Nenhum. F3 (Site 01) encerrada; M-F4.2 APROVADA com ressalvas (APR-0044; commit 
 - Requisitos universais em todos os sites: pt-BR integral e assinatura "Design e desenvolvimento por S. Tarif" no rodapé (ADR-0025).
 
 ## Último checkpoint
-CKP-0128 (M-CAT-09.2, 2026-12-22T17:11:14-03:00): Aguardar avaliacao visual de Samuel; se aprovada, refazer a lista de hashes congelados.
+CKP-0130 (M-CAT-09.2, 2026-12-23T05:01:49-03:00): Aguardar proximo prompt de Samuel Tarif antes de iniciar qualquer nova missao.
 Protocolo obrigatório para qualquer IA: `PROTOCOLO-CONTINUIDADE-IA.md`; contexto universal: `CONTEXTO-UNIVERSAL-IA.md`; retomada: `memoria checkpoint resume`.
 
 ## Referências estéticas aprovadas por Samuel
@@ -135,6 +136,7 @@ Líquidos, gases, vapor e VFX são obrigatórios (REQ-VFX). A Missão 05.2 (aça
 - M-F5.1 (Claude Code, 2026-12-22, PRM-0028): volante HEROSE e correcoes da 01321.2533.002 so no Site 02 (public/models/s-tarif-industrial), sem commit. Relatorio em docs/missao-f5-1-volante/RELATORIO-M-F5.1.md.
 - 2026-12-22 (PRM-0029): Samuel aprovou visualmente M-F5 e M-F5.1 com ressalvas tecnicas. Commit local 5bef055, sem push ou deploy. Valvula HEROSE 01321 registrada como referencia de qualidade visual para modelos industriais (APR-0052).
 - M-CAT-02 (Claude Code, 2026-12-22, PRM-0030/PRM-0031): estudo 3D isolado da HEROSE 01331.2533.000 em experimentos-3d/cat-02-herose-01331, APROVADO visualmente com ressalvas (APR-0054), geometria preservada, sem commit nem integracao. H = 140 mm e nominal documentada; altura fechada 127,9 mm e curso 12,1 mm sao hipoteses visuais, nao do fabricante. Pendencias ERR-0095 a ERR-0098 para otimizacao conjunta futura do catalogo. Backup em backups-codigo/M-CAT-02-20261222.
+- M-CAT-09.2 e consolidacao do ambiente (Antigravity, 2026-12-23): ambiente 3D consolidado (Node 24 LTS via fnm, .venv-3d, CloudCompare C2M/pycc, gltf-validator 58/58, Blender Cycles HIP RX 7600, MCPs); diretrizes permanentes unificadas em AGENTS.md (ADR-0040 limites por responsabilidade, ADR-0041 maxima autonomia, ADR-0042 economia de tokens); Generant 4GDR-500B-V-C regenerado localmente a partir do commit 4024434, validado (110/110 cliques, zero alteracoes inesperadas), APROVADO formalmente por Samuel Tarif (APR-0061 VISUAL, APR-0062 REFERENCIA) como referencia de qualidade para os proximos produtos, preservado em backups-codigo/M-CAT-09.2-20261223-aprovada e no pacote PACOTE-PRIVADO-20261223.
 
 ## Comandos essenciais (PowerShell, na raiz do projeto)
 ```powershell

@@ -1,0 +1,18 @@
+{
+  "id": "APR-0062",
+  "mission": "M-CAT-09.2",
+  "scope": "REFERENCIA",
+  "decision": "APROVADO",
+  "planVersion": null,
+  "date": "2026-12-23",
+  "approver": "Samuel Tarif",
+  "approvedScope": "",
+  "evidence": "Samuel Tarif (2026-12-23T04:59:29-03:00, conversa Antigravity): 'O resultado superou minhas expectativas e passa a ser referência de qualidade para os próximos produtos.'",
+  "caveats": "Generant 4GDR-500B-V-C (M-CAT-09.2) registrado como referência de qualidade para próximos produtos (geometria restrita SOMENTE_ESTUDO fora do Git).",
+  "pendingRequirements": "",
+  "recordedBy": "Antigravity",
+  "trustNote": "Registro local sem autenticação: válido somente com evidência rastreável da manifestação explícita de Samuel Tarif. Silêncio não é aprovação.",
+  "rev": 1,
+  "updatedAt": "2026-12-23T05:01:33-03:00",
+  "updatedBy": "Antigravity"
+}

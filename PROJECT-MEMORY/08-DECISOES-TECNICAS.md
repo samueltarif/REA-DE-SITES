@@ -1,7 +1,7 @@
 <!-- GERADO AUTOMATICAMENTE pela CLI da memória (build). NÃO EDITE: fonte = data/decisoes/*.json -->
 # 08 — Decisões técnicas (ADR simplificado)
 
-> Documento gerado · revisão da memória 699 · hash-dados: ed5a1ad36cfdec5e · gerado em 2026-12-22T17:11:14-03:00
+> Documento gerado · revisão da memória 709 · hash-dados: 573fea5f8e07c4da · gerado em 2026-12-23T05:01:53-03:00
 > Para alterar, edite os registros em `data/` pela CLI e rode `build`.
 
 | ID | Decisão | Estado | Data | Responsável | Evidência |
@@ -17,7 +17,7 @@
 | ADR-0009 | Uso de CAD oficial somente quando autorizado | ACEITA | 2026-12-16 | Samuel Tarif | Prompt Missão 00.1 (Samuel Tarif, 2026-12-16) §21 |
 | ADR-0010 | Validação independente de GLBs (quem implementa não aprova) | ACEITA | 2026-12-16 | Samuel Tarif | docs/missao-03-1b-1-validator/00-RESUMO-EXECUTIVO.md |
 | ADR-0011 | Aprovação estética exclusivamente humana | ACEITA | 2026-12-16 | Samuel Tarif | AGENTS.md |
-| ADR-0012 | Desenvolvimento modular com limites de linhas | ACEITA | 2026-12-16 | Samuel Tarif | AGENTS.md |
+| ADR-0012 | Desenvolvimento modular com limites de linhas | SUBSTITUIDA | 2026-12-16 | Samuel Tarif | AGENTS.md (substituída em 2026-12-22 pela diretriz oficial de limites por responsabilidade) |
 | ADR-0013 | Orçamento adicional zero | ACEITA | 2026-12-16 | Samuel Tarif | Prompt Missão 00.1 (Samuel Tarif, 2026-12-16) §3 |
 | ADR-0014 | Separação de responsabilidades entre agentes | ACEITA | 2026-12-16 | Samuel Tarif | Prompt Missão 00.1 (Samuel Tarif, 2026-12-16) §22 |
 | ADR-0015 | Controle de qualidade: Auto único dinâmico; manuais fixos e persistidos | ACEITA | 2026-12-16 | Samuel Tarif | AGENTS.md |
@@ -45,5 +45,8 @@
 | ADR-0037 | Nova diretriz artistica universal de minimalismo e leveza para todos os proximos sites | ACEITA | 2026-12-21 | Samuel Tarif | Samuel Tarif (2026-12-21, F4 §2): Registrar permanentemente para todos os proximos sites. |
 | ADR-0038 | Generant 4GDR-500B como padrao minimo de qualidade do catalogo 3D | ACEITA | 2026-12-22 | Samuel Tarif | Samuel Tarif (2026-12-22T15:54:50Z, PRM-0033): 'Esse será o novo padrão mínimo de qualidade para todos os produtos do catálogo.' |
 | ADR-0039 | Repositorio unico publico, com pacote privado para o que nao pode ser publicado | ACEITA | 2026-12-22 | Samuel Tarif | Samuel Tarif (2026-12-22, PRM-0035): 'Faça commit e push para o repositório privado do projeto', 'Preserve separadamente os ativos que não possam ser enviados ao repositório' e, depois, 'pode ser repositorio publico'. |
+| ADR-0040 | Limites oficiais de linhas por responsabilidade principal | ACEITA | 2026-12-22 | Samuel Tarif | Solicitação explícita de Samuel Tarif na consolidação do ambiente 3D (2026-12-22), AGENTS.md |
+| ADR-0041 | Diretriz permanente de máxima autonomia dos agentes | ACEITA | 2026-12-22 | Samuel Tarif | Solicitação explícita de Samuel Tarif na consolidação do ambiente 3D (2026-12-22), AGENTS.md |
+| ADR-0042 | Diretriz permanente de economia de tokens | ACEITA | 2026-12-22 | Samuel Tarif | Solicitação explícita de Samuel Tarif na consolidação do ambiente 3D (2026-12-22), AGENTS.md |
 
 Detalhes completos: [decisoes/INDICE.md](decisoes/INDICE.md)

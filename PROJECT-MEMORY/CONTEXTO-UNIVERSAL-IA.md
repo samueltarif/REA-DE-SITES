@@ -1,7 +1,7 @@
 <!-- GERADO AUTOMATICAMENTE pela CLI da memória (build). NÃO EDITE: fonte = data/ -->
 # Contexto universal para qualquer IA
 
-> Projeto: REA SITES — Premium 3D Studio · gerado em 2026-12-22T17:11:14-03:00 · revisão da memória 699 · hash-dados: ed5a1ad36cfdec5e
+> Projeto: REA SITES — Premium 3D Studio · gerado em 2026-12-23T05:01:53-03:00 · revisão da memória 709 · hash-dados: 573fea5f8e07c4da
 > Documento autossuficiente para qualquer IA, sem histórico de conversa. Se o hash divergir de `memoria status`, rode `memoria build`.
 
 ## Como usar
@@ -99,7 +99,7 @@ O usuário deseja utilizar essa infraestrutura em diversos clientes e segmentos.
 | M-CAT-09 | Catalogo industrial, item 09: regulador Generant 4GDR-500B-V-C e laboratorio do catalogo | AGUARDANDO_REVISAO_HUMANA | sim | REGISTRADA | APROVADO |
 | M-CAT-09.1 | Catalogo industrial, item 09: ajuste visual do Generant 4GDR-500B-V-C em tres areas | AGUARDANDO_REVISAO_HUMANA | sim | REGISTRADA | APROVADO |
 | M-PORT-01 | Preparar o projeto para continuar em outro computador | AGUARDANDO_REVISAO_HUMANA | sim | PENDENTE | APROVADO |
-| M-CAT-09.2 | Corrigir a borracha do obturador no Generant | AGUARDANDO_REVISAO_HUMANA | sim | PENDENTE | APROVADO |
+| M-CAT-09.2 | Corrigir a borracha do obturador no Generant | APROVADA | sim | REGISTRADA | APROVADO |
 | M-06 | Engine gráfica compartilhada e componentes reutilizáveis | PLANEJADA | não | NAO_APLICAVEL | NAO_AUTORIZADA |
 | M-07 | Direção artística, identidade visual e scroll cinematográfico | PLANEJADA | não | NAO_APLICAVEL | NAO_AUTORIZADA |
 | M-08 | Skills especializadas e automação da produção | PLANEJADA | não | NAO_APLICAVEL | NAO_AUTORIZADA |
@@ -209,7 +209,9 @@ Requisitos do açaí: 28 itens obrigatórios em REQ-ACAI (Missão 05.2), preserv
 
 ## Restrições
 - Orçamento adicional R$ 0,00; nada pago, nenhuma compra.
-- Lógica ≤ 200 linhas por arquivo; demais ≤ 500 (auditorias isentas).
+- Limites oficiais por responsabilidade principal (substitui 200/500 da ADR-0012; fonte única: AGENTS.md): lógica geral ≤ 300; componentes visuais/UI ≤ 900; modelagem 3D Python/Blender/FreeCAD ≤ 800; automação e validação 3D (incl. Python) ≤ 500; shaders GLSL/WGSL ≤ 500; demais códigos ≤ 500; CAD/3D, texturas/binários e auditorias/relatórios sem limite.
+- Máxima autonomia (ADR-0041): executar autonomamente pesquisa, downloads, instalações, venv/env/MCPs, restauração, diagnóstico, testes, servidores locais e memória dentro do escopo autorizado; intervenção humana só para auth, admin, decisão indispensável ou ação destrutiva.
+- Economia de tokens (ADR-0042): reutilizar scripts determinísticos locais, JSON compacto, logs filtrados, leituras direcionadas, cache e comparações automáticas; nunca reduzir qualidade nem omitir testes.
 - Não modificar nem executar o ERP legado (legado/erp-qualitec); não ler .env nem credenciais.
 - Sem commits automáticos e sem Git destrutivo.
 - Aprovação estética, comercial e de publicação é exclusiva de Samuel; silêncio não é aprovação.
@@ -233,11 +235,11 @@ Requisitos do açaí: 28 itens obrigatórios em REQ-ACAI (Missão 05.2), preserv
 - Decisões complementares (ADR-0026): Prismic opcional; GLBs industriais corrigidos em staging, sem promover modelos públicos; Nuxt preservado como laboratório; validador de assets preservado; vulnerabilidades preservadas até a F8.
 
 ## Último checkpoint
-CKP-0128 · missão M-CAT-09.2 · 2026-12-22T17:11:14-03:00 · Claude Code
+CKP-0130 · missão M-CAT-09.2 · 2026-12-23T05:01:49-03:00 · Antigravity
 
-Etapa: Commit e push da correcao autorizados por Samuel
+Etapa: Aprovacao formal (APR-0061/0062), encerramento oficial, backup complementar e preparacao de commit/push
 
-Ponto de retomada: Aguardar avaliacao visual de Samuel; se aprovada, refazer a lista de hashes congelados.
+Ponto de retomada: Aguardar proximo prompt de Samuel Tarif antes de iniciar qualquer nova missao.
 
 ## Próximo passo autorizado
 Nenhum. F3 (Site 01) encerrada; M-F4.2 APROVADA com ressalvas (APR-0044; commit local 03284bb). M-F4 e M-F4.1 aguardam revisao de Samuel. A F2 e obrigatoria antes da F5.

@@ -1,7 +1,7 @@
 <!-- GERADO AUTOMATICAMENTE pela CLI da memória (build). NÃO EDITE: fonte = data/checkpoints + data/project.json -->
 # Checkpoints
 
-> Documento gerado · revisão da memória 699 · hash-dados: ed5a1ad36cfdec5e · gerado em 2026-12-22T17:11:14-03:00
+> Documento gerado · revisão da memória 709 · hash-dados: 573fea5f8e07c4da · gerado em 2026-12-23T05:01:53-03:00
 > Para alterar, edite os registros em `data/` pela CLI e rode `build`.
 
 ## Checkpoints de execução (retomada de missão)
@@ -136,6 +136,8 @@
 | CKP-0126 | 2026-12-22T17:09:55-03:00 | M-CAT-09.2 | Claude Code | MANUAL | Guia do obturador refeita, GLBs gerados, conferidos e no laboratorio | Aguardar avaliacao de Samuel; se aprovada, refazer a lista de hashes congelados, atualizar o pacote privado e pedir autorizacao para commit e push. |
 | CKP-0127 | 2026-12-22T17:10:04-03:00 | M-CAT-09.2 | Claude Code | AUTO_MISSION_FINISH | conclusão técnica | aguardar revisão humana de Samuel; não iniciar a missão seguinte |
 | CKP-0128 | 2026-12-22T17:11:14-03:00 | M-CAT-09.2 | Claude Code | MANUAL | Commit e push da correcao autorizados por Samuel | Aguardar avaliacao visual de Samuel; se aprovada, refazer a lista de hashes congelados. |
+| CKP-0129 | 2026-12-22T22:36:22-03:00 | M-PORT-01 | Antigravity | MANUAL | Consolidacao do ambiente 3D e atualizacao das diretrizes permanentes | Aguardar avaliacao visual de Samuel (M-CAT-09.2) e autorizacao para iniciar a proxima missao / automacao industrial 3D. |
+| CKP-0130 | 2026-12-23T05:01:49-03:00 | M-CAT-09.2 | Antigravity | MANUAL | Aprovacao formal (APR-0061/0062), encerramento oficial, backup complementar e preparacao de commit/push | Aguardar proximo prompt de Samuel Tarif antes de iniciar qualquer nova missao. |
 
 ## Checkpoints Git conhecidos
 

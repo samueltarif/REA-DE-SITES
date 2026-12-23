@@ -1,0 +1,37 @@
+{
+  "id": "CKP-0129",
+  "mission": "M-PORT-01",
+  "agent": "Antigravity",
+  "at": "2026-12-22T22:36:22-03:00",
+  "kind": "MANUAL",
+  "step": "Consolidacao do ambiente 3D e atualizacao das diretrizes permanentes",
+  "done": [
+    "Novos limites oficiais (AGENTS.md, validador central 802/802 PASS)",
+    "Diretrizes de maxima autonomia (ADR-0041) e economia de tokens (ADR-0042)",
+    "Restauracao verificada de 1-essencial.zip (572 novos) e 2-evidencias.zip (6095 novos)",
+    "Node 24.24.0 LTS via fnm, .venv-3d, CloudCompare C2M/pycc, uv, gh 2.108.0, gltf-validator, sharp, Chromium",
+    "MCPs fetch, blender, shadcn, context7, playwright, rea testados",
+    "HIP render RX 7600 (3.01s) e FFmpeg h264_amf OK"
+  ],
+  "pending": [
+    "gh auth login (autenticacao humana)",
+    "Avaliacao visual humana M-CAT-09.2 e aprovacao da proxima missao"
+  ],
+  "tests": [
+    "asset-validator 58/58",
+    "limites 8/8",
+    "react unit 42/42",
+    "nuxt unit 18/18",
+    "skills 3/3",
+    "memory 61/61"
+  ],
+  "resumePoint": "Aguardar avaliacao visual de Samuel (M-CAT-09.2) e autorizacao para iniciar a proxima missao / automacao industrial 3D.",
+  "notes": "",
+  "activeWork": [],
+  "memoryRevision": 702,
+  "dataHash": "297dfb390fd24c03",
+  "files": [],
+  "rev": 1,
+  "updatedAt": "2026-12-22T22:36:22-03:00",
+  "updatedBy": "Antigravity"
+}

@@ -1,7 +1,7 @@
 <!-- GERADO AUTOMATICAMENTE pela CLI da memória (build). NÃO EDITE: fonte = data/ -->
 # Protocolo de continuidade para qualquer IA
 
-> Projeto: REA SITES — Premium 3D Studio · gerado em 2026-12-22T17:11:14-03:00 · revisão da memória 699 · hash-dados: ed5a1ad36cfdec5e
+> Projeto: REA SITES — Premium 3D Studio · gerado em 2026-12-23T05:01:53-03:00 · revisão da memória 709 · hash-dados: 573fea5f8e07c4da
 > Documento autossuficiente para qualquer IA, sem histórico de conversa. Se o hash divergir de `memoria status`, rode `memoria build`.
 
 Obrigatório para Claude Code, Antigravity, ChatGPT e qualquer agente novo. Fonte: `data/project.json` (`aiProtocol`). Comandos em PowerShell; no Git Bash use `python -X utf8 PROJECT-MEMORY/scripts/memoria.py <comando>`.

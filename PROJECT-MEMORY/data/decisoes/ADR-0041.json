@@ -1,0 +1,26 @@
+{
+  "id": "ADR-0041",
+  "title": "Diretriz permanente de máxima autonomia dos agentes",
+  "topic": "autonomia",
+  "date": "2026-12-22",
+  "problem": "Reduzir tarefas manuais repetitivas transferidas ao usuário.",
+  "context": null,
+  "alternatives": null,
+  "criteria": null,
+  "decision": "Claude Code, Antigravity e demais agentes devem executar autonomamente pesquisa, download, instalação, configuração de venv/env/MCPs, restauração de backups, diagnóstico, testes, inicialização de servidores e atualização da memória dentro do escopo autorizado. Intervenção humana apenas para autenticação, autorização administrativa, decisão indispensável ou ação destrutiva. Nunca aprovar estética ou tecnicamente em nome de Samuel Tarif.",
+  "rationale": null,
+  "consequences": null,
+  "limitations": null,
+  "owner": "Samuel Tarif",
+  "status": "ACEITA",
+  "evidence": "Solicitação explícita de Samuel Tarif na consolidação do ambiente 3D (2026-12-22), AGENTS.md",
+  "supersedes": null,
+  "tags": [
+    "governanca",
+    "autonomia"
+  ],
+  "sourceLevel": "SAMUEL",
+  "rev": 1,
+  "updatedAt": "2026-12-22T22:35:58-03:00",
+  "updatedBy": "Antigravity"
+}

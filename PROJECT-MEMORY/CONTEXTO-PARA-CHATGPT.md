@@ -1,7 +1,7 @@
 <!-- GERADO AUTOMATICAMENTE pela CLI da memória (build). NÃO EDITE: fonte = data/ -->
 # Contexto para Chatgpt
 
-> Projeto: REA SITES — Premium 3D Studio · gerado em 2026-12-22T17:11:14-03:00 · revisão da memória 699 · hash-dados: ed5a1ad36cfdec5e
+> Projeto: REA SITES — Premium 3D Studio · gerado em 2026-12-23T05:01:53-03:00 · revisão da memória 709 · hash-dados: 573fea5f8e07c4da
 > Se o hash não coincidir com `memoria status`, regenere com `memoria build`.
 
 ## Seu papel
@@ -15,7 +15,9 @@ O projeto REA SITES pretende construir uma infraestrutura profissional e reutili
 
 ## Regras permanentes
 - Orçamento adicional R$ 0,00; nada pago, nenhuma compra.
-- Lógica ≤ 200 linhas por arquivo; demais ≤ 500 (auditorias isentas).
+- Limites oficiais por responsabilidade principal (substitui 200/500 da ADR-0012; fonte única: AGENTS.md): lógica geral ≤ 300; componentes visuais/UI ≤ 900; modelagem 3D Python/Blender/FreeCAD ≤ 800; automação e validação 3D (incl. Python) ≤ 500; shaders GLSL/WGSL ≤ 500; demais códigos ≤ 500; CAD/3D, texturas/binários e auditorias/relatórios sem limite.
+- Máxima autonomia (ADR-0041): executar autonomamente pesquisa, downloads, instalações, venv/env/MCPs, restauração, diagnóstico, testes, servidores locais e memória dentro do escopo autorizado; intervenção humana só para auth, admin, decisão indispensável ou ação destrutiva.
+- Economia de tokens (ADR-0042): reutilizar scripts determinísticos locais, JSON compacto, logs filtrados, leituras direcionadas, cache e comparações automáticas; nunca reduzir qualidade nem omitir testes.
 - Não modificar nem executar o ERP legado (legado/erp-qualitec); não ler .env nem credenciais.
 - Sem commits automáticos e sem Git destrutivo.
 - Aprovação estética, comercial e de publicação é exclusiva de Samuel; silêncio não é aprovação.
@@ -74,10 +76,9 @@ Ordem oficial de fases aprovada por Samuel (ADR-0024, ADR-0028): F0 → F1 → F
 - M-CAT-09 Catalogo industrial, item 09: regulador Generant 4GDR-500B-V-C e laboratorio do catalogo
 - M-CAT-09.1 Catalogo industrial, item 09: ajuste visual do Generant 4GDR-500B-V-C em tres areas
 - M-PORT-01 Preparar o projeto para continuar em outro computador
-- M-CAT-09.2 Corrigir a borracha do obturador no Generant
 
 ## Próxima ação
-M-CAT-09.2 (borracha do obturador do Generant corrigida conforme o desenho) aguarda avaliação visual de Samuel. Se aprovada, refazer a lista de hashes congelados; commit e push autorizados por Samuel em 2026-12-22T19:56Z ('DEPOIS DESSAS ALTERAÇÕES ATUALIZA O REPOSITORIO'). Repositório: Samuel escreveu em 2026-12-22T19:24Z que o deixou privado, mas às 20:10Z o GitHub ainda o mostrava público sem login; conferir. M-PORT-01 (continuidade em outro computador): repositório único na raiz, publicado em https://github.com/samueltarif/REA-DE-SITES (main, Git LFS), e pacote privado com o que não pode ser publicado. Guia: CONTINUAR-EM-OUTRO-PC.md. M-CAT-09.1 (Generant refinado) aprovada visualmente em 2026-12-22 (APR-0058) e congelada; M-CAT-09 continua como padrão mínimo do catálogo (ADR-0038). Pendentes: ERR-0099 (manopla da variante), ERR-0100 (licença do CAD Generant: não publicar), ERR-0101 (pontas do corpo da HEROSE 01321, adiada por Samuel: não corrigir nem cobrar até novo pedido), ERR-0095 a ERR-0098 (otimização conjunta), ERR-0093, ERR-0094, ERR-0058 (autoria dos HDRIs do curso) e ERR-0060 (licença GSAP). Sem deploy. Nenhuma outra missão autorizada; aguardar instrução de Samuel.
+M-CAT-09.2 APROVADA e encerrada formalmente por Samuel Tarif em 2026-12-23 (APR-0061 VISUAL e APR-0062 REFERENCIA). Generant 4GDR-500B-V-C (versao refinada com guia inferior corrigida) registrado como referencia de qualidade para proximos produtos; hashes congelados em docs/catalogo-3d/generant-4gdr-500b-refinado-congelado.sha256, snapshot aprovado em backups-codigo/M-CAT-09.2-20261223-aprovada e backup complementar em PACOTE-PRIVADO-20261223. Diretrizes permanentes unificadas em AGENTS.md (ADR-0040..0042). Pendentes: ERR-0099 (manopla da variante), ERR-0100 (licenca SOMENTE_ESTUDO do CAD Generant: nao publicar), ERR-0101 (pontas do corpo da HEROSE 01321, adiada), ERR-0095 a ERR-0098, ERR-0093, ERR-0094, ERR-0058 e ERR-0060. Sem deploy. Nenhuma outra missao autorizada ou iniciada ate o proximo prompt de Samuel Tarif.
 
 ## Próximo passo autorizado
 Nenhum. F3 (Site 01) encerrada; M-F4.2 APROVADA com ressalvas (APR-0044; commit local 03284bb). M-F4 e M-F4.1 aguardam revisao de Samuel. A F2 e obrigatoria antes da F5.
@@ -91,7 +92,7 @@ Nenhum. F3 (Site 01) encerrada; M-F4.2 APROVADA com ressalvas (APR-0044; commit 
 - Requisitos universais em todos os sites: pt-BR integral e assinatura "Design e desenvolvimento por S. Tarif" no rodapé (ADR-0025).
 
 ## Último checkpoint
-CKP-0128 (M-CAT-09.2, 2026-12-22T17:11:14-03:00): Aguardar avaliacao visual de Samuel; se aprovada, refazer a lista de hashes congelados.
+CKP-0130 (M-CAT-09.2, 2026-12-23T05:01:49-03:00): Aguardar proximo prompt de Samuel Tarif antes de iniciar qualquer nova missao.
 Protocolo obrigatório para qualquer IA: `PROTOCOLO-CONTINUIDADE-IA.md`; contexto universal: `CONTEXTO-UNIVERSAL-IA.md`; retomada: `memoria checkpoint resume`.
 
 ## Referências estéticas aprovadas por Samuel
@@ -138,6 +139,7 @@ Líquidos, gases, vapor e VFX são obrigatórios (REQ-VFX). A Missão 05.2 (aça
 - M-F5.1 (Claude Code, 2026-12-22, PRM-0028): volante HEROSE e correcoes da 01321.2533.002 so no Site 02 (public/models/s-tarif-industrial), sem commit. Relatorio em docs/missao-f5-1-volante/RELATORIO-M-F5.1.md.
 - 2026-12-22 (PRM-0029): Samuel aprovou visualmente M-F5 e M-F5.1 com ressalvas tecnicas. Commit local 5bef055, sem push ou deploy. Valvula HEROSE 01321 registrada como referencia de qualidade visual para modelos industriais (APR-0052).
 - M-CAT-02 (Claude Code, 2026-12-22, PRM-0030/PRM-0031): estudo 3D isolado da HEROSE 01331.2533.000 em experimentos-3d/cat-02-herose-01331, APROVADO visualmente com ressalvas (APR-0054), geometria preservada, sem commit nem integracao. H = 140 mm e nominal documentada; altura fechada 127,9 mm e curso 12,1 mm sao hipoteses visuais, nao do fabricante. Pendencias ERR-0095 a ERR-0098 para otimizacao conjunta futura do catalogo. Backup em backups-codigo/M-CAT-02-20261222.
+- M-CAT-09.2 e consolidacao do ambiente (Antigravity, 2026-12-23): ambiente 3D consolidado (Node 24 LTS via fnm, .venv-3d, CloudCompare C2M/pycc, gltf-validator 58/58, Blender Cycles HIP RX 7600, MCPs); diretrizes permanentes unificadas em AGENTS.md (ADR-0040 limites por responsabilidade, ADR-0041 maxima autonomia, ADR-0042 economia de tokens); Generant 4GDR-500B-V-C regenerado localmente a partir do commit 4024434, validado (110/110 cliques, zero alteracoes inesperadas), APROVADO formalmente por Samuel Tarif (APR-0061 VISUAL, APR-0062 REFERENCIA) como referencia de qualidade para os proximos produtos, preservado em backups-codigo/M-CAT-09.2-20261223-aprovada e no pacote PACOTE-PRIVADO-20261223.
 
 ## Comandos essenciais (PowerShell, na raiz do projeto)
 ```powershell
@@ -173,7 +175,7 @@ Instrumentação industrial; Válvulas; Reguladores; Manômetros; Máquinas indu
 
 **REQ-AUT — Escopo progressivo da automação:** Recebimento de referências do cliente; Interpretação de catálogos; Interpretação de fotografias; Pesquisa de modelos profissionais; Aquisição autorizada de recursos gratuitos; Processamento de CAD; Modelagem complementar; Preparação de materiais; Iluminação; Produção de renders; Validação gráfica; Otimização; Montagem e desmontagem; Desenvolvimento de VFX; Desenvolvimento de interfaces; Desenvolvimento de sites; Testes; Preparação para publicação; Manutenção e evolução.
 
-**REQ-DEV — Regras de desenvolvimento:** Máximo de 200 linhas por arquivo de lógica (e bloco script de .vue); Máximo de 500 linhas nos demais arquivos, exceto auditorias; Modularização; Responsabilidade única; Tipagem adequada; Tratamento de erros; Caminhos configuráveis; Compatibilidade com Windows; Suporte a diretórios contendo espaços; UTF-8; Testes automatizados; Documentação em português brasileiro; Ausência de duplicações desnecessárias; Three.js puro desacoplado da reatividade Vue (shallowRef) e descarte explícito de recursos GPU; Auto é o único modo que ajusta qualidade; Econômico, Alto e Ultra fixos e persistidos em localStorage.
+**REQ-DEV — Regras de desenvolvimento:** Limites oficiais por responsabilidade principal (substitui 200/500 da ADR-0012): lógica geral ≤ 300 linhas; componentes visuais e interfaces ≤ 900 linhas; scripts Python/Blender/FreeCAD de modelagem 3D ≤ 800 linhas; automação/validação 3D (incl. Python) ≤ 500 linhas; shaders GLSL/WGSL ≤ 500 linhas; Demais arquivos de código sem classificação específica ≤ 500 linhas; arquivos CAD/3D (STEP, FCStd, GLB, GLTF, OBJ, FBX, BLEND), texturas/binários e auditorias/relatórios/evidências sem limite (fonte única: AGENTS.md); Modularização; Responsabilidade única; Tipagem adequada; Tratamento de erros; Caminhos configuráveis; Compatibilidade com Windows; Suporte a diretórios contendo espaços; UTF-8; Testes automatizados; Documentação em português brasileiro; Ausência de duplicações desnecessárias; Three.js puro desacoplado da reatividade Vue (shallowRef) e descarte explícito de recursos GPU; Auto é o único modo que ajusta qualidade; Econômico, Alto e Ultra fixos e persistidos em localStorage.
 
 **REQ-GOV — Governança, segurança e orçamento:** Orçamento adicional máximo de R$ 0,00; Não instalar programas pagos; Não realizar compras ou assinaturas; Não acessar .env, senhas, credenciais, cookies, chaves privadas ou tokens; Não modificar nem executar o ERP legado (legado/erp-qualitec); Não modificar projetos fora de D:\REA SITES; Não realizar commits automaticamente nem comandos Git destrutivos; Aprovação estética exige inspeção visual real e aprovação humana (testes e 60 FPS não bastam); Nenhum agente registra aprovação humana fictícia; silêncio não é aprovação; Aprovação técnica de IA não equivale à aprovação de Samuel; Missões futuras não estão autorizadas automaticamente; Ao alcançar missão planejada, pedir autorização para revisar o plano antes de implementar; Ao concluir tecnicamente, solicitar revisão humana e não iniciar a missão seguinte; Não declarar resultados sem evidências.
 
@@ -262,7 +264,7 @@ Instrumentação industrial; Válvulas; Reguladores; Manômetros; Máquinas indu
 - M-CAT-09 Catalogo industrial, item 09: regulador Generant 4GDR-500B-V-C e laboratorio do catalogo: AGUARDANDO_REVISAO_HUMANA (concluída tecnicamente; revisão humana REGISTRADA)
 - M-CAT-09.1 Catalogo industrial, item 09: ajuste visual do Generant 4GDR-500B-V-C em tres areas: AGUARDANDO_REVISAO_HUMANA (concluída tecnicamente; revisão humana REGISTRADA)
 - M-PORT-01 Preparar o projeto para continuar em outro computador: AGUARDANDO_REVISAO_HUMANA (concluída tecnicamente; revisão humana PENDENTE)
-- M-CAT-09.2 Corrigir a borracha do obturador no Generant: AGUARDANDO_REVISAO_HUMANA (concluída tecnicamente; revisão humana PENDENTE)
+- M-CAT-09.2 Corrigir a borracha do obturador no Generant: APROVADA (concluída tecnicamente; revisão humana REGISTRADA)
 - M-06 Engine gráfica compartilhada e componentes reutilizáveis: PLANEJADA
 - M-07 Direção artística, identidade visual e scroll cinematográfico: PLANEJADA
 - M-08 Skills especializadas e automação da produção: PLANEJADA
@@ -285,6 +287,7 @@ Instrumentação industrial; Válvulas; Reguladores; Manômetros; Máquinas indu
 - M-F5.1 (Claude Code, 2026-12-22, PRM-0028): volante HEROSE e correcoes da 01321.2533.002 so no Site 02 (public/models/s-tarif-industrial), sem commit. Relatorio em docs/missao-f5-1-volante/RELATORIO-M-F5.1.md.
 - 2026-12-22 (PRM-0029): Samuel aprovou visualmente M-F5 e M-F5.1 com ressalvas tecnicas. Commit local 5bef055, sem push ou deploy. Valvula HEROSE 01321 registrada como referencia de qualidade visual para modelos industriais (APR-0052).
 - M-CAT-02 (Claude Code, 2026-12-22, PRM-0030/PRM-0031): estudo 3D isolado da HEROSE 01331.2533.000 em experimentos-3d/cat-02-herose-01331, APROVADO visualmente com ressalvas (APR-0054), geometria preservada, sem commit nem integracao. H = 140 mm e nominal documentada; altura fechada 127,9 mm e curso 12,1 mm sao hipoteses visuais, nao do fabricante. Pendencias ERR-0095 a ERR-0098 para otimizacao conjunta futura do catalogo. Backup em backups-codigo/M-CAT-02-20261222.
+- M-CAT-09.2 e consolidacao do ambiente (Antigravity, 2026-12-23): ambiente 3D consolidado (Node 24 LTS via fnm, .venv-3d, CloudCompare C2M/pycc, gltf-validator 58/58, Blender Cycles HIP RX 7600, MCPs); diretrizes permanentes unificadas em AGENTS.md (ADR-0040 limites por responsabilidade, ADR-0041 maxima autonomia, ADR-0042 economia de tokens); Generant 4GDR-500B-V-C regenerado localmente a partir do commit 4024434, validado (110/110 cliques, zero alteracoes inesperadas), APROVADO formalmente por Samuel Tarif (APR-0061 VISUAL, APR-0062 REFERENCIA) como referencia de qualidade para os proximos produtos, preservado em backups-codigo/M-CAT-09.2-20261223-aprovada e no pacote PACOTE-PRIVADO-20261223.
 
 ## Erros críticos abertos (P0/P1)
 - ERR-0001 [P0] Texturas PBR procedurais pretas (normal map e metallic-roughness zerados) — EM_CORRECAO. Prevenção: REG-0001: colorspace antes dos pixels; portão do validador (NORMAL_MAP_INVALID) antes de promover GLB.
@@ -327,7 +330,6 @@ Instrumentação industrial; Válvulas; Reguladores; Manômetros; Máquinas indu
 - ADR-0009 Uso de CAD oficial somente quando autorizado
 - ADR-0010 Validação independente de GLBs (quem implementa não aprova)
 - ADR-0011 Aprovação estética exclusivamente humana
-- ADR-0012 Desenvolvimento modular com limites de linhas
 - ADR-0013 Orçamento adicional zero
 - ADR-0014 Separação de responsabilidades entre agentes
 - ADR-0015 Controle de qualidade: Auto único dinâmico; manuais fixos e persistidos
@@ -352,6 +354,9 @@ Instrumentação industrial; Válvulas; Reguladores; Manômetros; Máquinas indu
 - ADR-0037 Nova diretriz artistica universal de minimalismo e leveza para todos os proximos sites
 - ADR-0038 Generant 4GDR-500B como padrao minimo de qualidade do catalogo 3D
 - ADR-0039 Repositorio unico publico, com pacote privado para o que nao pode ser publicado
+- ADR-0040 Limites oficiais de linhas por responsabilidade principal
+- ADR-0041 Diretriz permanente de máxima autonomia dos agentes
+- ADR-0042 Diretriz permanente de economia de tokens
 
 ## Responsabilidades
 - Antigravity: Blender MCP; FreeCAD; Produção e processamento de modelos; Materiais; Iluminação; Acabamento artístico; Renders; Desenvolvimento visual; Implementação de animações; Interfaces comerciais; Revisão técnica quando Claude implementa
